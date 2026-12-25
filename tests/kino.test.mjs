@@ -1684,9 +1684,10 @@ test('catalogue: Great Thinkers\' courses are short introductions, linked to the
     const want = shelf.filter(b => d.subjects.some(s => s.qid === b.author)).map(({ slug, title }) => ({ slug, title }));
     assert.deepEqual(d.books || [], want, d.id);
   }
-  assert.deepEqual(Object.fromEntries(courses.map(d => [d.id, (d.books || []).map(b => b.slug)])), { 'niccolo-machiavelli': ['the-prince', 'discourses-on-livy'], 'adam-smith': ['wealth-of-nations-1', 'wealth-of-nations-2', 'theory-of-moral-sentiments'], 'karl-marx': ['communist-manifesto', 'free-trade'] });
+  assert.deepEqual(Object.fromEntries(courses.map(d => [d.id, (d.books || []).map(b => b.slug)])), { 'niccolo-machiavelli': ['the-prince', 'discourses-on-livy'], 'adam-smith': ['wealth-of-nations-1', 'wealth-of-nations-2', 'theory-of-moral-sentiments'], 'karl-marx': ['communist-manifesto', 'eighteenth-brumaire', 'eastern-question', 'free-trade'] });
   // Since 20 December 2026 the Marx course also links his free-trade speech (Brussels, 1848; step 8e, the D1 articles).
   // Since 24 December 2026 the Machiavelli course also links his Discourses on Livy (step 8's books).
+  // Since 25 December 2026 the Marx course also links his Eighteenth Brumaire of Louis Bonaparte and The Eastern Question (step 8's books).
   assert.ok(index.docs.filter(d => d.category !== 'great-thinkers').every(d => !d.books), 'only courses link to books');
   assert.doesNotMatch(courseWords([{ minutes: 6 }]), /book/, 'no promise of a book where the shelf has none');
   const reg = JSON.parse(readFileSync(join(ROOT, 'registry.json'), 'utf8')).suites.find(s => s.id === 'kino').modules.find(m => m.id === 'kino-great-thinkers');

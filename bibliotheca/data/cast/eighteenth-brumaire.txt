@@ -1,0 +1,919 @@
+The Eighteenth Brumaire of Louis Bonaparte: the cast — 565 names the lake does not know, seen at least once (Wikidata: 0 requests, 4284 answers from the cache)
+  resolved 258 into 234 records: 234 auto (fed to the lake), 0 review (fed once a human flips them); 227 unresolved; 80 skipped by the overrides
+  threshold 0.75; 343 overrides; era 1848–1852, names bound to 1852 (1852 for a name only a note uses)
+
+Auto: fed to the lake: 234
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.72  Q7721      person       1808–1873   Bonaparte (175) + Louis Bonaparte               Napoleon III — President of the Second French Republic, Emperor of the Second French Empire and la
+  0.40  Q3224971   null         1830–1924   National (164)                                  Le National — French daily newspaper
+  0.45  Q2867094   null         1849–1851   National Assembly (114)                         National Legislative Assembly of the French Second Republic
+  0.78  Q52090     null                     bourgeoisie (108)                               bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.80  Q7270      polity                   republic (72)                                   republic — form of government where the head of state is elected
+  0.41  Q2995224   null                     Constitution (66)                               French Constitution of 1848 — constitution passed in France on 4 November 1848
+  0.79  Q10931     null                     revolution (63)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.91  Q90        place        300 BC–     Paris (46)                                      Paris — capital and most populous city in France
+  0.38  Q281349    null         1849–1852   Mountain (44)                                   The Mountain (1849–1852) — parliamentary group
+  0.76  Q569416    person       1793–1877   Changarnier (40)                                Nicolas Anne Théodule Changarnier — French general (1793-1877)
+  0.78  Q132603    null                     proletariat (34)                                proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.79  Q13222423  organisation             Legitimists (31) + Legitimist                   Legitimists — political mouvement in France
+  0.81  Q63410698  organisation 1849–1850   Society of December (29)                        Society of December 10 — organization
+  0.70  Q4445093   null                     suffrage (29)                                   suffrage — right to take part in public elections
+  0.67  Q431192    null         1815–       Orleanists (28) + Orleanist                     Orléanism — political movement
+  0.78  Q170924    null                     interest (25)                                   interest — fee paid by a debtor to a creditor for borrowed capital
+  0.45  Q3187019   null         1849–       June 13 (24)                                    Q3187019
+  0.79  Q7771      person       1773–1850   Louis Philippe (22)                             Louis-Philippe I — King of the French from 1830 to 1848 (1773-1850)
+  0.76  Q319891    null                     universal suffrage (21)                         universal suffrage — political concept, the right to vote for all adult citizens
+  0.81  Q1059047   organisation 1789–       National Guard (18) + French National Guard     National Guard of France (1789-1872) — 1789–1872 military reserve and police branch of France's mi
+  0.87  Q58202     polity       1830–1848   July (17) + July Monarchy                       July Monarchy — kingdom governing France, 1830–1848
+  0.74  Q602644    person       1791–1873   Odillon Barrot (15) + Barrot                    Odilon Barrot — French politician (1791-1873)
+  0.86  Q1347533   organisation 1661–       Orleans (15) + House of Orleans                 House of Orléans — French noble family
+  0.89  Q123432    polity                   aristocracy (14)                                aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.51  Q672087    null                     Bonapartist (14) + Bonapartists                 Bonapartism — French monarchist ideology
+  0.82  Q58389     organisation 1272–       Bourbon (14) + Bourbons, House of Bourbon       House of Bourbon — European royal house of French origin
+  0.66  Q5738      person       1797–1877   Thiers (13)                                     Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.75  Q241588    null                     middle class (12)                               middle class — class of people in the middle of a societal hierarchy
+  0.73  Q75617     null                     petite bourgeoisie (11)                         petite bourgeoisie — social class
+  0.74  Q88851     person       1820–1883   Henry V (10) + Chambord                         Prince Henri, Count of Chambord — French Royal (1820–1883)
+  0.41  Q3258469   null                     law of May 31 (9)                               Q3258469
+  0.74  Q31895     null                     anarchy (8)                                     anarchy — society without a publicly enforced government or violently enforced political authority
+  0.68  Q379702    person       1802–1857   Cavaignac (8) + Cavalignac                      Louis-Eugène Cavaignac — French general and politician (1802-1857)
+  0.28  Q3221742   null         1815–1914   Constitutional (8)                              Le Constitutionnel — French political and literary newspaper
+  0.63  Q188190    place        1722–       Elysée (8)                                      Élysée Palace — official residence of the President of France
+  0.88  Q46        place                    Europe (8)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.63  Q1095337   polity                   Claremont (7) + Clarmont                        Claremont — country house and gardens in Esher, Surrey, England, UK
+  0.56  Q3385651   person       1802–1870   Baroche (6)                                     Jules Baroche — French statesman and lawyer (1802-1870)
+  0.70  Q917890    person       1790–1868   Berryer (6) + Berryers                          Pierre-Antoine Berryer — French politician and lawyer (1790-1868)
+  0.36  Q1410997   null         1789–1901   Moniteur (6)                                    Le Moniteur universel — French newspaper
+  0.56  Q652688    person       1783–1865   Dupin (5)                                       André Marie Jean Jacques Dupin — French politician, magistrate and lawyer (1783-1865)
+  0.71  Q340215    person       1800–1867   Fould (5)                                       Achille Fould — French banker and politician (1800-1867)
+  0.74  Q157324    person       1787–1874   Guizot (5) + Guizots                            François Guizot — French historian, orator and statesman (1787–1874)
+  0.70  Q677730    person       1801–1852   Marrast (5)                                     Armand Marrast — French politician (1801-1852)
+  0.72  Q133182    null                     superstition (5)                                superstition — belief in irrational supernatural causality
+  0.87  Q234364    place        1564–1883   Tuileries (5)                                   Tuileries Palace — royal and imperial palace in Paris which stood on the right bank of the River S
+  0.89  Q41746     person                   Achilles (4)                                    Achilles — Greek mythological hero of the Trojan War
+  0.31  Q178513    null         1724–2000   Bourse (4)                                      Paris Bourse — French securities market, replaced by Euronext Paris
+  0.54  Q178367    person       1799–1858   Carlier (4) + Police Prefect Carlier            Pierre Carlier — French politician and police officer (1799-1858)
+  0.70  Q1744607   null                     class struggle (4)                              class struggle — political, economic and social struggle between classes with conflicting interest
+  0.56  Q476300    null                     competition (4)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.50  Q769657    polity       1799–       Council of State (4)                            Conseil d'État — French administrative justice institution and legal counsel to the government
+  0.70  Q179352    null                     despotism (4)                                   despotism — form of government
+  0.69  Q380351    null                     emancipation (4)                                emancipation — effort to procure economic and social rights, political rights or equality
+  0.71  Q37739     null                     feudalism (4)                                   feudalism — combination of legal and military customs and form of government in medieval Europe
+  0.56  Q454337    person       1818–1900   Joinville (4)                                   Prince François, Prince of Joinville — Admiral of the French Navy (1818-1900)
+  0.70  Q1382222   person       1807–1874   Ledru-Rollin (4)                                Alexandre Auguste Ledru-Rollin — French politician (1807-1874)
+  0.65  Q456       place                    Lyons (4) + Lyon                                Lyon — city of France
+  0.67  Q1658779   person       1785–1854   Mauguin (4)                                     François Mauguin — French politician and lawyer (1785-1854)
+  0.54  Q262812    person       1791–1863   Oudinot (4)                                     Charles Oudinot — eldest son of Napoleon I's marshal Nicolas Oudinot of his first marriage with Ch
+  0.60  Q3366274   null         1848–1852   Party of Order (4)                              Parti de l'Ordre — political group formed by monarchists and conservatives in the French Parliamen
+  0.57  Q6602      polity       12 BC–      Strassburg (4)                                  Strasbourg — capital and largest city of Grand Est, located in the historical region of Alsace
+  0.66  Q115995    person       1795–1878   Baraguay d’Hilliers (3) + General Baraguay d’H  Achille Baraguey d'Hilliers — Marshal of France and politician (1795-1878)
+  0.62  Q81997     place                    Boulogne (3)                                    Boulogne-sur-Mer — French commune in Pas-de-Calais, Hauts-de-France
+  0.57  Q338386    person       1785–1870   Broglie (3) + Broglies                          Victor de Broglie — French politician (1785-1870)
+  0.91  Q99        polity       1850–       California (3)                                  California — state of the United States of America
+  0.57  Q44279     person       1599–1658   Cromwell (3)                                    Oliver Cromwell — English military and political leader (1599–1658)
+  0.68  Q180089    null         1843–       Economist (3)                                   The Economist — British weekly news and international affairs publication (founded 1843)
+  0.39  Q2986629   null         1848–1848   Executive Committee (3)                         French Executive Commission — second government of the French Second Republic
+  0.79  Q954880    person       1803–1854   Faucher (3) + Léon Faucher                      Léon Faucher — French economist, journalist and politician (1803-1854)
+  0.42  Q273095    null         1851–1851   Industrial Exposition (3) + London Industrial   Great Exhibition — 1st World's Fair in 1851 in London, England
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.62  Q9061      person       1818–1883   Marx (3)                                        Karl Marx — German-born philosopher (1818–1883)
+  0.37  Q3285894   null         1848–       May 15 (3)                                      French demonstration of 15 May 1848 — demonstrations in France on 15 May 1848
+  0.48  Q577504    person       1810–1870   Montalembert (3)                                Charles de Montalembert — French publicist, historian and Count of Montalembert, Deux-Sèvres (1810
+  0.68  Q17946     null                     public opinion (3)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.72  Q1072140   polity       1849–1849   Roman republic (3)                              Roman Republic — short-lived state entity declared on February 9, 1849
+  0.74  Q3473975   place                    Satory (3)                                      Satory — human settlement in France
+  0.56  Q8161      null                     tax (3)                                         tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.81  Q641       polity       421–        Venice (3)                                      Venice — capital city of Veneto, Italy
+  0.83  Q8409      person       356 BC–323 BC Alexander (2)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.85  Q3561      place        944–        Algiers (2)                                     Algiers — capital city of Algeria
+  0.84  Q806950    organisation 1800–       Bank of France (2)                              Bank of France — central bank of France
+  0.47  Q3165331   person       1800–1881   Baze (2)                                        Jean-Didier Baze — French politician (1800-1881)
+  0.64  Q705787    person       1804–1863   Bedeau (2)                                      Marie Alphonse Bedeau — French general and minister (1804-1863)
+  0.66  Q3022537   person       1796–1880   Benoist d’Azy (2) + Benoit d’Azy                Denis Benoist d'Azy — French politician (1796–1880)
+  0.77  Q626655    place                    Cevennes (2) + Cévennes                         Cévennes — mountain range in southern France
+  0.80  Q8465      war                      civil war (2)                                   civil war — war between organized groups within the same sovereign state or republic
+  0.69  Q8432      null                     civilization (2)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.55  Q2867090   organisation 1848–1849   Constitutional National Assembly (2)            National Constituent Assembly
+  0.75  Q354477    person       1838–1894   Count of Paris (2)                              Prince Philippe, Count of Paris — head of the house of Orléans (1838-1894)
+  0.81  Q184623    person       1759–1794   Danton (2)                                      Georges Danton — French revolutionary (1759–1794)
+  0.31  Q2565164   null         1789–1944   Debats (2) + Débats                             Journal des débats — French daily (1789-1944)
+  0.41  Q1142326   null         1790–1967   Department of the Seine (2)                     Seine — former French department (1790–1968)
+  0.45  Q60748     person       1814–1858   Duchess of Orleans (2)                          Helene of Mecklenburg-Schwerin — French Crown Princess (1814-1858)
+  0.73  Q1230537   person       1815–1885   Duprat (2) + Pascal Duprat                      Pascal Pierre Duprat — French politician (1815-1885)
+  0.59  Q490670    place                    Ems (2)                                         Bad Ems — seat of Rhein-Lahn-Kreis and town in Rhineland-Palatinate, Germany
+  0.59  Q2627019   person       1811–1886   Falloux (2)                                     Frédéric Alfred Pierre, comte de Falloux — French politician and author (1811–1886)
+  0.67  Q22688     null                     freedom of the press (2)                        freedom of the press — freedom of communication and expression through mediums including various e
+  0.57  Q116993    person       1791–1865   General Magnan (2)                              Bernard Pierre Magnan — Marshal of France (1791-1865)
+  0.80  Q207776    organisation 1792–1793   Girondins (2)                                   Girondists — political faction
+  0.73  Q365735    person       1806–1880   Granier (2) + Granier de Cassagnac              Adolphe Granier de Cassagnac — French historian and writer (1806-1880)
+  0.58  Q128473    person       1794–1870   Jean d’Angley (2)                               Auguste Regnaud de Saint-Jean d'Angély — Marshal of France (1794-1870)
+  0.84  Q36380     organisation 1540–       Jesuits (2)                                     Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.59  Q1311465   person       1806–1865   Lamorcière (2)                                  Christophe Léon Louis Juchault de Lamoricière — French general (1806-1865)
+  0.43  Q365755    person       1804–1887   Leflo (2) + Leflô                               Adolphe Charles Le Flô — French general (1804-1887)
+  0.81  Q7750      person       1755–1824   Louis XVIII (2)                                 Louis XVIII of France — King of France and Navarre from 1814 to 1815 and from 1815 to 1824 (1755-1
+  0.47  Q193313    place                    Maur (2)                                        Saint-Maur-des-Fossés — commune in Val-de-Marne, France
+  0.80  Q19786     work                     Old Testament (2)                               Old Testament — first division of the Christian biblical canon
+  0.58  Q3174556   person       1808–1872   Persigny (2)                                    Jean Gilbert Victor Fialin, duke of Persigny — French politician of the Second Empire (1808–1872)
+  0.70  Q44197     person       1758–1794   Robespierre (2)                                 Maximilien Robespierre — French revolutionary, lawyer and politician (1758–1794)
+  0.81  Q34001     place                    Roubaix (2)                                     Roubaix — commune in Nord, France
+  0.60  Q560853    person       1782–1867   Soulonque (2)                                   Faustin Soulouque — president and emperor of Haiti (1782-1867)
+  0.66  Q52389     null                     tariff (2)                                      tariff — tax on the import and export of goods
+  0.83  Q184437    person                   Thetis (2)                                      Thetis — Nereid of Greek mythology
+  0.55  Q3427088   person       1798–1869   Thorigny Ministry (2)                           René de Thorigny — French lawyer and politician
+  0.67  Q8628      war          1793–1796   Vendée (2)                                      War in the Vendée — 1793–1796 set of battles between the French revolutionaries and the royalists
+  0.66  Q178074    null                     veto power (2)                                  veto power — power to unilaterally stop an official action
+  0.66  Q191159    null                     working class (2)                               working class — social class composed of members of the society employed in lower tier jobs
+  0.79  Q43423     person       620 BC–564 BC Æsop (1)                                        Aesop — ancient Greek storyteller (619 BC–563 BC)
+  0.77  Q15        place                    Africa (1)                                      Africa — continent
+  0.68  Q271850    person       444 BC–360 BC Agesilaus (1)                                   Agesilaus II — king of Sparta
+  0.80  Q9200      person       5–66        Apostle Paul (1)                                Paul the Apostle — Early Christian apostle and missionary (c. AD 5 – c. 64/65)
+  0.57  Q115687    person       1798–1854   Arnaud (1)                                      Jacques Leroy de Saint Arnaud — Marshal of France (1798–1854)
+  0.65  Q48        place                    Asia (1)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.66  Q134114    battle       1805–       Austerlitz (1)                                  Battle of Austerlitz — 1805 battle during the War of the Third Coalition
+  0.48  Q1685301   person       1736–1793   Bailly (1)                                      Jean Sylvain Bailly — French astronomer, mathematician, freemason, and political leader (1736-1793
+  0.58  Q9711      person       1799–1850   Balzac (1)                                      Honoré de Balzac — French novelist and playwright (1799–1850)
+  0.48  Q815838    place                    Belle Isle (1)                                  Belle Île — island in Morbihan, France
+  0.57  Q123089    person       1767–1830   Benjamin Constants (1)                          Benjamin Constant — French-Swiss politician, writer on politics and religion (1767-2011)
+  0.61  Q505189    person       1805–1863   Billault (1)                                    Adolphe Billault — French politician (1805-1863)
+  0.62  Q309722    person       1805–1881   Blanqui (1)                                     Louis Auguste Blanqui — French socialist and political activist (1805-1881)
+  0.58  Q1027566   null         1676–       Boulevard Montmartre (1)                        boulevard Montmartre — boulevard in Paris, France
+  0.66  Q132404    place                    Bourges (1)                                     Bourges — French commune and prefecture of Cher, Centre-Val de Loire
+  0.63  Q275500    person       1295–1358   Buridan (1)                                     Jean Buridan — medieval philosopher (ca. 1300-1358)
+  0.52  Q1048      person       100 BC–44 BC Caesar (1)                                      Julius Caesar — Roman general and dictator
+  0.82  Q1409      person       12–41       Caligula (1)                                    Caligula — third Roman emperor (37–41)
+  0.79  Q249313    person       1760–1794   Camille Desmoulins (1)                          Camille Desmoulins — French journalist, politician and revolutionary (1760-1794)
+  0.55  Q318580    person       1350–1419   Cardinal d’Ailly (1)                            Pierre d'Ailly — French theologian and astrologer (1351–1420)
+  0.60  Q939772    person       1807–1861   Caussidiere (1)                                 Marc Caussidière — French police chief (1808-1861)
+  0.57  Q543       null                     censorship (1)                                  censorship — practice of suppressing speech or other public communication which is illegal or agai
+  0.64  Q154782    person       1781–1838   Chamisso (1)                                    Adelbert von Chamisso — German poet and botanist (1781–1838)
+  0.66  Q7758      person       1757–1836   Charles X (1)                                   Charles X of France — King of France and Navarre from 1824 to 1830 (1757–1836)
+  0.44  Q3163754   person       1810–1865   Charras (1)                                     Jean-Baptiste Adolphe Charras — French politician and military historian (1810–1865)
+  0.48  Q3286      null         1790–       Cher (1)                                        Cher — French department
+  0.80  Q302       person       7 BC–30     Christ (1)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.62  Q187602    null                     Circe (1)                                       Circe — enchantress-goddess in Greek mythology
+  0.59  Q242533    place                    Civita-Vecchia (1)                              Civitavecchia — Italian comune
+  0.75  Q47805     polity                   Cossacks (1)                                    Cossacks — military estate of East Slavic people
+  0.80  Q154001    organisation 1414–1418   Council of Constance (1)                        Council of Constance — Catholic ecumenical council (1414–1418) held in Constance that ended the We
+  0.58  Q434346    person       1792–1867   Cousins (1)                                     Victor Cousin — French philosopher (1792–1867)
+  0.78  Q116437    person       –400 BC     Damocles (1)                                    Damocles — figure featured in an ancient Greek moral anecdote
+  0.52  Q3372480   person       1817–1860   Deflotte (1)                                    Paolo De Flotte — French explorer, inventor and politician (1817-1860)
+  0.40  Q12657     null         1790–       Departments of Nièvre (1)                       Nièvre — French department
+  0.71  Q7003      place                    Dijon (1)                                       Dijon — city and commune in Côte-d'Or, France
+  0.61  Q839452    null                     divine right of kings (1)                       divine right of kings — political and religious doctrine of the legitimacy of monarchs
+  0.61  Q207449    null                     division of labour (1)                          division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.46  Q713867    person       1803–1867   Duchatel (1)                                    Tanneguy Duchâtel — French politician (1803-1867)
+  0.76  Q3047474   person       1812–1882   Edgar Ney (1)                                   Edgar Ney — French soldier, politician and officer
+  0.59  Q733414    place                    Elbeuf (1)                                      Elbeuf — commune in Seine-Maritime, France
+  0.56  Q2979717   polity       1849–1859   Empire of Hayti (1)                             Second Empire of Haiti — 1849-1859 empire in the Caribbean
+  0.45  Q42716     place                    Etienne (1)                                     Saint-Étienne — commune in Loire, France
+  0.81  Q315220    person       1804–1857   Eugene Sue (1)                                  Eugène Sue — French writer (1804-1857)
+  0.56  Q1955865   person       1789–1865   General d’Hautpoul (1)                          Alphonse Henri d'Hautpoul — French soldier, politician and officer (1789-1865)
+  0.52  Q3173868   person       1789–1884   General Schramm (1)                             Jean-Paul, comte de Schramm — French general
+  0.42  Q286644    person       1802–1881   Girardin (1)                                    Émile de Girardin — French politician and journalist (1802-1881)
+  0.45  Q2959217   person       1802–1881   Giraud (1)                                      Charles Giraud — French lawyer and politician (1802-1881)
+  0.62  Q3024789   null                     government debt (1)                             government debt — total financial liabilities of a government sector, accumulated through borrowin
+  0.59  Q3135206   null                     Gracchi (1)                                     Gracchi — ancient Roman brothers known for their populism
+  0.46  Q732579    person       1614–1664   Guise (1)                                       Henry II of Lorraine, Duke of Guise — Duke of Guise (1614-1664)
+  0.76  Q135106    person       626 BC–600 BC Habakuk (1)                                     Habakkuk — biblical prophet associated to the Book of Habakkuk
+  0.60  Q629049    place                    Ham (1)                                         Ham — commune in Somme, France
+  0.62  Q160337    person       1421–1471   Henry VI (1)                                    Henry VI of England — King of England from 1422 to 1461 and from 1470 to 1471, disputed King of Fr
+  0.75  Q72296     person       1639–1703   Iron Mask (1)                                   man in the Iron Mask — 17th century prisoner, among the most famous in French history
+  0.58  Q220979    organisation 1084–       Italian Carthusian (1)                          Carthusian Order — Roman Catholic religious order
+  0.33  Q895082    null                     Italiens (1)                                    boulevard des Italiens — boulevard in Paris, France
+  0.73  Q179885    organisation 1789–1794   Jacobins (1)                                    Jacobins — political club during the French Revolution
+  0.37  Q3171933   person       1789–1878   Lahitte (1)                                     Jean-Ernest Ducos de La Hitte — French politician (1789-1878)
+  0.61  Q188697    person       1790–1869   Lamartine (1)                                   Alphonse de Lamartine — French author, poet and statesman (1790-1869)
+  0.53  Q3130336   person       1805–1867   Laroche Jacquelein (1)                          Henri-Auguste-Georges de La Rochejaquelein — French politician (1805–1867)
+  0.79  Q163700    polity       1802–       Legion of Honor (1)                             Legion of Honour — highest French order of merit
+  0.85  Q24826     place        1207–       Liverpool (1)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.62  Q9353      person       1632–1704   Locke (1)                                       John Locke — English philosopher and physician (1632-1704)
+  0.59  Q535158    null         1640–1660   Long Parliament (1)                             Long Parliament — English Parliament which lasted from 1640 until 1660
+  0.79  Q355112    person       1811–1882   Louis Blanc (1)                                 Louis Blanc — French politician and historian (1811-1882)
+  0.77  Q7742      person       1638–1715   Louis XIV (1)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.70  Q7738      person       1710–1774   Louis XV (1)                                    Louis XV of France — King of France and Navarre 1715 to 1774 (1710–1774)
+  0.57  Q9554      person       1483–1546   Luther (1)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.57  Q437094    person       1804–1855   Madame de Girardin (1)                          Delphine de Girardin — French writer (1804–1855)
+  0.37  Q3271444   person       1803–1879   Malleville (1)                                  Léon de Maleville — French politician (1803–1879)
+  0.55  Q735619    person       1620–1647   Massaniello (1)                                 Masaniello — Italian (Neapolitan) fisherman and rebel of the 17th century
+  0.37  Q2957873   person       1818–1888   Maupas (1)                                      Charlemagne de Maupas — French politician (1818-1888)
+  0.40  Q452741    null         1841–1898   Mazas (1)                                       Mazas Prison — former prison in Paris
+  0.62  Q260747    null                     means of production (1)                         means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.44  Q1371497   person       1781–1855   Molés (1)                                       Louis-Mathieu Molé — French politician (1781-1855)
+  0.62  Q965335    person       1811–1865   Morny (1)                                       Charles de Morny, Duke of Morny — French statesman (1811-1865)
+  0.80  Q9077      person       1393 BC–1273 BC Moses (1)                                       Moses — Abrahamic prophet said to have led the Israelites out of Egypt
+  0.44  Q79815     place                    Muehlhausen (1)                                 Mulhouse — commune in Haut-Rhin, France
+  0.49  Q15968965  person       1798–1864   Orleanist Representative Creton (1)             Nicolas Créton — French politician
+  0.55  Q1381121   person       1795–1856   Orleanist Salvandy (1)                          Narcisse-Achille de Salvandy — French politician (1795-1856)
+  0.55  Q530065    person       354–449     Orsenius (1)                                    Arsenius the Great — Desert Father
+  0.59  Q836994    null                     pauperism (1)                                   pauperism — the state of being reliant on charity or public social assistance, often associated wi
+  0.57  Q2895974   person       1791–1865   Perrot (1)                                      Benjamin-Pierre Perrot — French soldier, politician and officer (1791–1865)
+  0.77  Q1093419   work         1813–       Peter Schlemihl (1)                             Peter Schlemihl — literary fairy tale by Adelbert von Chamisso
+  0.40  Q350613    person       1780–1847   Polignac (1)                                    Prince Jules de Polignac, 3rd Duke of Polignac — French politician (1780-1847)
+  0.53  Q43720     person       1792–1878   Pope (1)                                        Pius IX — Pope of the Catholic Church from 1846 to 1878
+  0.61  Q285950    null                     popular sovereignty (1)                         popular sovereignty — principle that the legitimacy of state authority and ultimate political sove
+  0.25  Q3211911   null         1836–1927   Presse (1)                                      La Presse — French newspaper
+  0.73  Q555911    organisation             private property (1)                            private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.68  Q5749      person       1809–1865   Proudhon (1)                                    Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.46  Q3112649   null         1848–1848   Provisional Government (1)                      French Provisional Government of 1848 — Interim government of the French Second Republic in 1848
+  0.55  Q318726    person       600 BC–503 BC Publicolas (1)                                  Publius Valerius Poplicola — Roman aristocrat who helped overthrow the monarchy (died 503 BC)
+  0.21  Q1362712   null         1715–1723   Regency (1)                                     Régence — period in French history between 1715 and 1723
+  0.40  Q344454    person       1797–1875   Remusat (1)                                     Charles de Rémusat — French politician and writer (1797-1875)
+  0.52  Q3169692   person       1800–1887   Representative Rateau (1)                       Jean-Pierre Rateau — French politician (1800-1887)
+  0.71  Q43048     polity       1600 BC–    Rhodes (1)                                      Rhodes — island in Aegean sea, Greece
+  0.57  Q133028    person       1452–1485   Richard III (1)                                 Richard III of England — king of England from 1483 to 1485
+  0.69  Q30974     place                    Rouen (1)                                       Rouen — commune in Seine-Maritime, France
+  0.61  Q3060162   person       1814–1884   Rouher (1)                                      Eugène Rouher — French politician (1814-1884)
+  0.54  Q965524    person       1763–1845   Royer-Collards (1)                              Pierre Paul Royer-Collard — French academic (1763-1845)
+  0.46  Q13513     person       1767–1832   Says (1)                                        Jean-Baptiste Say — French economist and businessman (1767–1832)
+  0.65  Q36755     place                    Sinai (1)                                       Sinai Peninsula — peninsula in the Red Sea
+  0.43  Q2289762   person                   Snug the Joiner (1)                             Snug — character in A Midsummer Night's Dream
+  0.57  Q27764     person       1767–1794   St. Juste (1)                                   Louis Antoine de Saint-Just — Philosopher, military and political leader (1767-1794)
+  0.73  Q140694    person       1805–1859   Tocqueville (1)                                 Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+  0.52  Q182481    place                    Tourcoign (1)                                   Tourcoing — commune in Nord department, Hauts-de-France, France
+  0.79  Q3138      place        16 BC–      Trier (1)                                       Trier — city in Rhineland-Palatinate, Germany
+  0.57  Q3551587   null         1806–       University of France (1)                        University of France — former university in France
+  0.57  Q3263306   person       1798–1867   Véron (1)                                       Louis-Désiré Véron — French politician and opera director
+  0.76  Q188761    organisation –385        Vestals (1)                                     Vestal Virgin — priestesses of goddess Vesta in Ancient Rome
+  0.43  Q16637168  person       1812–1872   Vidal (1)                                       François Vidal — French politician
+  0.43  Q959645    person       1773–1854   Villèle (1)                                     Jean-Baptiste de Villèle — Plantation and slave owner, Prime Minister of France (1773-1854)
+  0.43  Q663673    place        1340–       Vincennes (1)                                   Château de Vincennes — castle
+  0.49  Q6821213   null                     wage (1)                                        wage — distribution of a security paid by an employer to an employee
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 135, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Bonaparte": 'Q7721', // Napoleon III (in the shelf)
+  "Louis Bonaparte": 'Q7721', // Napoleon III (in the shelf)
+  "National Assembly": 'Q2867094', // National Legislative Assembly of the French Second Republic (in the shelf)
+  "Constitution": 'Q2995224', // French Constitution of 1848 (in the shelf)
+  "Mountain": 'Q281349', // The Mountain (1849–1852) (in the shelf)
+  "Changarnier": 'Q569416', // Nicolas Anne Théodule Changarnier (in the shelf)
+  "Legitimist": 'Q13222423', // Legitimists (in the shelf)
+  "Orleanists": 'Q431192', // Orléanism (in the shelf)
+  "June 13": 'Q3187019', // Q3187019 (in the shelf)
+  "July": 'Q58202', // July Monarchy
+  "Odillon Barrot": 'Q602644', // Odilon Barrot (in the shelf)
+  "Barrot": 'Q602644', // Odilon Barrot (in the shelf)
+  "Orleans": 'Q1347533', // House of Orléans (in the shelf)
+  "Bonapartist": 'Q672087', // Bonapartism (in the shelf)
+  "Bonapartists": 'Q672087', // Bonapartism (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+  "Chambord": 'Q88851', // Prince Henri, Count of Chambord (in the shelf)
+  "law of May 31": 'Q3258469', // Q3258469 (in the shelf)
+  "Cavaignac": 'Q379702', // Louis-Eugène Cavaignac (in the shelf)
+  "Cavalignac": 'Q379702', // Louis-Eugène Cavaignac (in the shelf)
+  "Elysée": 'Q188190', // Élysée Palace (in the shelf)
+  "Clarmont": 'Q1095337', // Claremont (in the shelf)
+  "Baroche": 'Q3385651', // Jules Baroche (in the shelf)
+  "Berryer": 'Q917890', // Pierre-Antoine Berryer (in the shelf)
+  "Berryers": 'Q917890', // Pierre-Antoine Berryer (in the shelf)
+  "Moniteur": 'Q1410997', // Le Moniteur universel (in the shelf)
+  "Dupin": 'Q652688', // André Marie Jean Jacques Dupin (in the shelf)
+  "Fould": 'Q340215', // Achille Fould (in the shelf)
+  "Guizots": 'Q157324', // François Guizot (in the shelf)
+  "Marrast": 'Q677730', // Armand Marrast (in the shelf)
+  "Bourse": 'Q178513', // Paris Bourse (in the shelf)
+  "Carlier": 'Q178367', // Pierre Carlier (in the shelf)
+  "Joinville": 'Q454337', // Prince François, Prince of Joinville (in the shelf)
+  "Lyons": 'Q456', // Lyon (in the shelf)
+  "Mauguin": 'Q1658779', // François Mauguin (in the shelf)
+  "Oudinot": 'Q262812', // Charles Oudinot (in the shelf)
+  "Strassburg": 'Q6602', // Strasbourg (in the shelf)
+  "Baraguay d’Hilliers": 'Q115995', // Achille Baraguey d'Hilliers (in the shelf)
+  "Broglie": 'Q338386', // Victor de Broglie (in the shelf)
+  "Broglies": 'Q338386', // Victor de Broglie (in the shelf)
+  "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
+  "Executive Committee": 'Q2986629', // French Executive Commission (in the shelf)
+  "Faucher": 'Q954880', // Léon Faucher (in the shelf)
+  "Industrial Exposition": 'Q273095', // Great Exhibition (in the shelf)
+  "London Industrial Exposition": 'Q273095', // Great Exhibition (in the shelf)
+  "Marx": 'Q9061', // Karl Marx
+  "May 15": 'Q3285894', // French demonstration of 15 May 1848 (in the shelf)
+  "Montalembert": 'Q577504', // Charles de Montalembert (in the shelf)
+  "Alexander": 'Q8409', // Alexander the Great (in the shelf)
+  "Baze": 'Q3165331', // Jean-Didier Baze (in the shelf)
+  "Bedeau": 'Q705787', // Marie Alphonse Bedeau (in the shelf)
+  "Benoist d’Azy": 'Q3022537', // Denis Benoist d'Azy (in the shelf)
+  "Benoit d’Azy": 'Q3022537', // Denis Benoist d'Azy (in the shelf)
+  "Constitutional National Assembly": 'Q2867090', // National Constituent Assembly (in the shelf)
+  "Count of Paris": 'Q354477', // Prince Philippe, Count of Paris (in the shelf)
+  "Department of the Seine": 'Q1142326', // Seine (in the shelf)
+  "Duchess of Orleans": 'Q60748', // Helene of Mecklenburg-Schwerin (in the shelf)
+  "Duprat": 'Q1230537', // Pascal Pierre Duprat (in the shelf)
+  "Falloux": 'Q2627019', // Frédéric Alfred Pierre, comte de Falloux (in the shelf)
+  "Granier": 'Q365735', // Adolphe Granier de Cassagnac (in the shelf)
+  "Lamorcière": 'Q1311465', // Christophe Léon Louis Juchault de Lamoricière (in the shelf)
+  "Leflo": 'Q365755', // Adolphe Charles Le Flô (in the shelf)
+  "Leflô": 'Q365755', // Adolphe Charles Le Flô
+  "Persigny": 'Q3174556', // Jean Gilbert Victor Fialin, duke of Persigny (in the shelf)
+  "Robespierre": 'Q44197', // Maximilien Robespierre (in the shelf)
+  "Soulonque": 'Q560853', // Faustin Soulouque (in the shelf)
+  "Vendée": 'Q8628', // War in the Vendée (in the shelf)
+  "Bailly": 'Q1685301', // Jean Sylvain Bailly (in the shelf)
+  "Balzac": 'Q9711', // Honoré de Balzac (in the shelf)
+  "Belle Isle": 'Q815838', // Belle Île (in the shelf)
+  "Benjamin Constants": 'Q123089', // Benjamin Constant (in the shelf)
+  "Billault": 'Q505189', // Adolphe Billault (in the shelf)
+  "Blanqui": 'Q309722', // Louis Auguste Blanqui (in the shelf)
+  "Buridan": 'Q275500', // Jean Buridan (in the shelf)
+  "Caesar": 'Q1048', // Julius Caesar (in the shelf)
+  "Cardinal d’Ailly": 'Q318580', // Pierre d'Ailly (in the shelf)
+  "Caussidiere": 'Q939772', // Marc Caussidière (in the shelf)
+  "Chamisso": 'Q154782', // Adelbert von Chamisso (in the shelf)
+  "Charras": 'Q3163754', // Jean-Baptiste Adolphe Charras (in the shelf)
+  "Civita-Vecchia": 'Q242533', // Civitavecchia (in the shelf)
+  "Cousins": 'Q434346', // Victor Cousin (in the shelf)
+  "Deflotte": 'Q3372480', // Paolo De Flotte (in the shelf)
+  "Duchatel": 'Q713867', // Tanneguy Duchâtel (in the shelf)
+  "Empire of Hayti": 'Q2979717', // Second Empire of Haiti (in the shelf)
+  "Girardin": 'Q286644', // Émile de Girardin (in the shelf)
+  "Giraud": 'Q2959217', // Charles Giraud (in the shelf)
+  "Guise": 'Q732579', // Henry II of Lorraine, Duke of Guise (in the shelf)
+  "Lahitte": 'Q3171933', // Jean-Ernest Ducos de La Hitte (in the shelf)
+  "Lamartine": 'Q188697', // Alphonse de Lamartine (in the shelf)
+  "Laroche Jacquelein": 'Q3130336', // Henri-Auguste-Georges de La Rochejaquelein (in the shelf)
+  "Locke": 'Q9353', // John Locke (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "Malleville": 'Q3271444', // Léon de Maleville (in the shelf)
+  "Massaniello": 'Q735619', // Masaniello (in the shelf)
+  "Maupas": 'Q2957873', // Charlemagne de Maupas (in the shelf)
+  "Mazas": 'Q452741', // Mazas Prison (in the shelf)
+  "Molés": 'Q1371497', // Louis-Mathieu Molé (in the shelf)
+  "Morny": 'Q965335', // Charles de Morny, Duke of Morny (in the shelf)
+  "Muehlhausen": 'Q79815', // Mulhouse (in the shelf)
+  "Perrot": 'Q2895974', // Benjamin-Pierre Perrot (in the shelf)
+  "Polignac": 'Q350613', // Prince Jules de Polignac, 3rd Duke of Polignac (in the shelf)
+  "Pope": 'Q43720', // Pius IX (in the shelf)
+  "Presse": 'Q3211911', // La Presse (in the shelf)
+  "Provisional Government": 'Q3112649', // French Provisional Government of 1848 (in the shelf)
+  "Publicolas": 'Q318726', // Publius Valerius Poplicola (in the shelf)
+  "Regency": 'Q1362712', // Régence (in the shelf)
+  "Remusat": 'Q344454', // Charles de Rémusat (in the shelf)
+  "Rouher": 'Q3060162', // Eugène Rouher (in the shelf)
+  "Royer-Collards": 'Q965524', // Pierre Paul Royer-Collard (in the shelf)
+  "Says": 'Q13513', // Jean-Baptiste Say (in the shelf)
+  "Snug the Joiner": 'Q2289762', // Snug (in the shelf)
+  "St. Juste": 'Q27764', // Louis Antoine de Saint-Just (in the shelf)
+  "Tocqueville": 'Q140694', // Alexis de Tocqueville (in the shelf)
+  "Tourcoign": 'Q182481', // Tourcoing (in the shelf)
+  "Vidal": 'Q16637168', // François Vidal (in the shelf)
+  "Vincennes": 'Q663673', // Château de Vincennes (in the shelf)
+  None proposed for 19, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "National" (Q3224971 Le National): Le National, the paper of the “pure” republicans, at the places the shelf gives it (25 December 2026)
+    "Constitutional" (Q3221742 Le Constitutionnel): Le Constitutionnel, Dr. Véron’s paper, at the place the shelf gives it (25 December 2026)
+    "Police Prefect Carlier" (Q178367 Pierre Carlier): the same (25 December 2026)
+    "General Baraguay d’Hilliers" (Q115995 Achille Baraguey d'Hilliers): the same (25 December 2026)
+    "General Magnan" (Q116993 Bernard Pierre Magnan): Bernard Magnan (25 December 2026)
+    "Jean d’Angley" (Q128473 Auguste Regnaud de Saint-Jean d'Angély): Auguste Regnaud de Saint-Jean d’Angély, the general made minister in January 1851 (“St. Jean d’Angley”) (25 December 2026)
+    "Maur" (Q193313 Saint-Maur-des-Fossés): Saint-Maur near Paris (“the review of St. Maur”), not a place in Zürich (25 December 2026)
+    "Thorigny Ministry" (Q3427088 René de Thorigny): René de Thorigny, minister of the Interior in October 1851 (25 December 2026)
+    "Arnaud" (Q115687 Jacques Leroy de Saint Arnaud): Leroy de Saint-Arnaud, “The Minister of War, St. Arnaud”, not a bishop (25 December 2026)
+    "Departments of Nièvre" (Q12657 Nièvre): the department (25 December 2026)
+    "Etienne" (Q42716 Saint-Étienne): Saint-Étienne (“St. Etienne”), not the poet (25 December 2026)
+    "General d’Hautpoul" (Q1955865 Alphonse Henri d'Hautpoul): the minister (25 December 2026)
+    "General Schramm" (Q3173868 Jean-Paul, comte de Schramm): the minister of War (25 December 2026)
+    "Italian Carthusian" (Q220979 Carthusian Order): the Carthusian order (25 December 2026)
+    "Italiens" (Q895082 boulevard des Italiens): the Boulevard des Italiens, not a painting (25 December 2026)
+    "Orleanist Representative Creton" (Q15968965 Nicolas Créton): Nicolas Créton (25 December 2026)
+    "Orleanist Salvandy" (Q1381121 Narcisse-Achille de Salvandy): the minister of Louis-Philippe (25 December 2026)
+    "Orsenius" (Q530065 Arsenius the Great): Arsenius the Great, whose saying it is (“Fuge, Tace, Quiesce!”), by the text’s spelling (25 December 2026)
+    "Representative Rateau" (Q3169692 Jean-Pierre Rateau): the mover of the dissolution (25 December 2026)
+
+Skipped by the overrides: 80
+  "French" (67) → Q30971 French Polynesia: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "October" (16) → Q116476883 October: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "English" (11) → Q34640 English Channel: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Presidential" (9) → Q35525 White House: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "St" (9) → Q656 Saint Petersburg: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Roman" (8) → Q202458 Roman: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Napoleonic" (7) → Q78994 Napoleonic Wars: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "August" (6) → Q84 London: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "European" (5) → Q46 Europe: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Yon" (4) → Q128114 Yonkers: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Anglo-Saxon" (3) → Q212746 Anglo-Saxon Chronicle: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Messrs" (3) → Q911673 Longman: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Social Democratic" (3) → Q3896757 Social Democracy: the coalition of small traders and workingmen of 1849, which the book calls the Mountain, not the Italian party (25 December 2026)
+  "Uncle" (3) → Q91 Abraham Lincoln: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Allais" (2) → Q98672603 Allais: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Bacchus" (2) → Q2011510 Bacchus: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Baissé" (2) → Q1102971 Baissey: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Bohéme" (2) → Q42585 Kingdom of Bohemia: “la Bohéme”, the Paris of adventurers, not the kingdom (25 December 2026)
+  "Cabinet" (2) → Q1364279 Juste-Aurèle Meissonnier: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Catholic" (2) → Q9592 Catholic Church: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Christian" (2) → Q76349 Christian Gottfried Daniel Nees von Esenbeck: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Clichy" (2) → Q201982 Clichy: the debtors’ prison in Paris (the note says), not the commune (25 December 2026)
+  "Cossack" (2) → Q212439 Cossack Hetmanate: “republican or Cossack”: a figure for Russian rule (25 December 2026)
+  "Fuge" (2) → Q3891987 Figa: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Loud" (2) → Q1932507 Loudon: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Mayor" (2) → Q6813432 military staff: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Parliamentary Republic" (2) → Q16249924 history of the Republic of Egypt: the form of state of 1849–51, not Egypt’s (25 December 2026)
+  "Social Democracy" (2) → Q3896757 Social Democracy: the coalition of small traders and workingmen of 1849, which the book calls the Mountain, not the Italian party (25 December 2026)
+  "African" (1) → Q15 Africa: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Alais" (1) → Q193183 Alès: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Anglas" (1) → Q651516 Saint-Maurice-de-Lestapel: a representative for whom no item was found (25 December 2026)
+  "Ascension" (1) → Q46197 Ascension Island: a figure for Bonaparte’s taking office (25 December 2026)
+  "Assemblée Nationale" (1) → Q876424 National Constituent Assembly: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Austrians" (1) → Q303649 culture of Austria: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Bernard" (1) → Q188411 Bernard of Clairvaux: Colonel Bernard of the military commission of 1848, for whom no item was found (25 December 2026)
+  "British" (1) → Q6373 British Museum: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Chambers" (1) → Q455155 William Chambers: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Chinese" (1) → Q8733 Qing dynasty: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Christians" (1) → Q2415 Kristiansand Municipality: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Col" (1) → Q739 Colombia: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Crevel" (1) → Q12114408 Crevelești: Balzac’s character, for whom no item was found (25 December 2026)
+  "Daughter" (1) → Q228896 Salome: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Day of Judgment" (1) → Q124936130 Day of Judgment: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Democratic Republic" (1) → Q42186 Democratic-Republican Party: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Elysian" (1) → Q2333989 Elysian: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Emperor Louis" (1) → Q1588 Louisiana: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Ethiopian" (1) → Q207521 Ethiopian Empire: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Fables" (1) → Q2748292 La Fontaine's Fables: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "French Constitution" (1) → Q69323 French constitutional monarchy: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "French Parliament" (1) → Q632552 French Parliament: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Frère" (1) → Q323928 Théodore Frère: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Gardes" (1) → Q1470948 Gardes-le-Pontaroux: the Mobile Guard of 1848: Wikidata’s Garde Mobile (Q1356625) is dated from 1868, so the era’s rule refuses it (25 December 2026)
+  "General Staff" (1) → Q6813432 military staff: a common word, the shelf’s own decision, or a Latin form in a quotation (25 December 2026)
+  "Guard" (1) → Q1059047 National Guard of France (1789-1872): an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Harassed" (1) → Q5876312 Harassed cat: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Juste" (1) → Q1364279 Juste-Aurèle Meissonnier: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "King Agis" (1) → Q314364 Agis III: a Spartan king of an anecdote the text does not date: Wikidata has several of the name (25 December 2026)
+  "Marsan" (1) → Q861715 Marsan: the Pavillon de Marsan of the Tuileries, not the commune (25 December 2026)
+  "Messieurs" (1) → Q127171 Jean-Honoré Fragonard: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Minister" (1) → Q2602778 Ministry of the Ecological Transition: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Montagnards" (1) → Q820122 The Mountain: a common word, the shelf’s own decision, or a Latin form in a quotation (25 December 2026)
+  "Neapolitans" (1) → Q201385 Gulf of Naples: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Nous" (1) → Q22361 Nousseviller-Saint-Nabor: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Nov" (1) → Q6046 Novara: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Orsay" (1) → Q372281 Orsay: the barracks on the Quai d’Orsay in Paris, not the commune (25 December 2026)
+  "Popes" (1) → Q732243 Popești: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Praetorian" (1) → Q181733 Praetorian Guard: an image: the guards of 2 December 1851 (25 December 2026)
+  "Priest" (1) → Q42603 priest: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Républicain" (1) → Q3456351 Republican faction: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Rhodus" (1) → Q43048 Rhodes: a common word, the shelf’s own decision, or a Latin form in a quotation (25 December 2026)
+  "Sainte Beuve" (1) → Q1063392 Charles-Augustin Sainte-Beuve: a deputy who voted on 18 January 1851, not the critic, who sat in no Assembly (25 December 2026)
+  "Senate" (1) → Q66096 United States Senate: the French Senate of 1852, not the United States’ (25 December 2026)
+  "Sept" (1) → Q1442 Septimius Severus: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Swords" (1) → Q987745 Swords: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Tu" (1) → Q38511 Turku: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "University" (1) → Q3918 university: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Vivent" (1) → Q3030296 Viventiolus: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Vous" (1) → Q1016902 Volx: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "Yes" (1) → Q302 Jesus Christ: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+  "York" (1) → Q42462 York: an adjective, a common word, a date or a part of a longer name (which the shelf links whole where it is one), not the entity the run picked (25 December 2026)
+
+Unresolved: 227
+  "December" (50): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …of the Napoleonic memory, as the election of [December] 10th proved. They longed to escape from the …
+  "June" (40): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p23: …l all the classes, with whom it contended in [June], shall lie prostrate along with itself. But …
+  "January" (25): no candidate fits: Q223786 January Jones (first dated 1978, after 1852); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c02-p28: … assembly, through Representative Rateau, on [January] 6, 1849, to let the organic laws go, and rat…
+  "February" (20): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: …s monarchy is called the “July Monarchy.” In [February], 1848, a revolt of a lower tier of the capit…
+  "November" (19): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c02-p31: …d not like “bayonettes intelligentes.”[6] In [November], 1851, as the coalized royalists wanted to b…
+  "April" (16): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1852); Q2858967 April (first dated 1996, after 1852)
+        c03-p03: …etrayed by the latter and allowed to fall on [April] 16, May 15, and in the June days. In its tur…
+  "Parisian" (10): no candidate fits: Q13917 Île-de-France (first dated 1960, after 1852); Q7137461 Parisian (first dated 1877, after 1852); Q29932625 Parisian (first dated 1910, after 1852)
+        c01-p21: …lienation of its several elements. While the [Parisian] proletariat was still gloating over the sigh…
+  "Permanent Committee" (10): no candidate fits: Q1455111 Permanent Committee on Geographical Names (undated and little known (2 sitelinks): a namesake)
+        c03-p33: … middle of October, after it had appointed a [Permanent Committee] for the period of its absence. During these …
+  "Minister of War" (9): no candidate fits: Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c02-p31: …dom of the late constitutional assembly. The [Minister of War], St. Arnaud, answered him as Changarnier had…
+  "National Guards" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p13: …dons to individual criminals; suspending the [National Guards]; of removing with the consent of the Council…
+  "Pretender" (7): no candidate fits: Q31538855 Pretender (undated and little known (2 sitelinks): a namesake); Q27862835 Pretender (dated 2006, after 1852)
+        c03-p10: …nst each other, each aiming to raise its own [Pretender] to the throne, and exclude the Pretender of …
+  "Frenchmen" (6): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c01-p05: …lf of the rooted thought of making gold. The [Frenchmen], so long as they were busy with a revolution…
+  "Minister of the Interior" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p15: …olly independent of the Police Prefects. The [Minister of the Interior], Baroche, protested against this trespass on…
+  "Englishman" (4): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c01-p05: …nation takes on the appearance of that crazy [Englishman] in Bedlam, who imagines he is living in the …
+  "First Military Division" (4): Wikidata has no item of that name
+        c03-p06: …te in his person the command-in-chief of the [First Military Division] and of the Parisian National Guard. Finally,…
+  "September" (4): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1852); Q150812 1939 Invasion of Poland (first dated 1939, after 1852)
+        c06-p06: … revision was rejected, openly proclaimed in [September].
+  "Small-Trader" (4): no candidate fits: Q114772498 Small Traders New Village (undated and little known (2 sitelinks): a namesake); Q119712363 Small Trader (undated and little known (0 sitelinks): a namesake)
+        c07-p08: … was incited to fight by Messrs. Bourgeois & [Small-Trader]. On the evening of that day, several legions…
+  "Barrot Ministry" (3): Wikidata has no item of that name
+        c04-p02: The [Barrot Ministry] was, as we have seen, composed of Legitimist…
+  "Barrot-Falloux Ministry" (3): Wikidata has no item of that name
+        c03-p06: … the Legitimist and Orleanist coalition. The [Barrot-Falloux Ministry] had weathered the republican constitutive co…
+  "Bravo" (3): no candidate fits: Q445147 Helia Bravo Hollis (first dated 1901, after 1852)
+        c06-p41: …ion... I promise you peace for the future.” ([Bravo]! Bravo! Stormy bravos.)
+  "Bulwark of Society" (3): Wikidata has no item of that name
+        c05-p07: …he “Savior” of January 29, and June 13, the “[Bulwark of Society],” candidate of the Party of Order for the of…
+  "C’est" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p10: “[C’est] le triomphe complet et definitif du Socialis…
+  "d’Hautpoul Ministry" (3): Wikidata has no item of that name
+        c04-p06: The new Ministry was called the [d’Hautpoul Ministry]. Not that General d’Hautpoul had gained the …
+  "Frenchman" (3): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c02-p18: … whole French people, and of each individual [Frenchman],” after having just before, in another parag…
+  "Friends of Order" (3): Wikidata has no item of that name
+        c02-p11: …ganic laws are called into existence by the “[Friends of Order],” and all the above named freedoms are so re…
+  "Mayors" (3): no candidate fits: Q1586610 Mayors and Independents (first dated 2004, after 1852); Q747279 Mayors for Peace (first dated 1982, after 1852); Q12056111 Mayors for the Liberec Region (first dated 2008, after 1852)
+        c04-p10: …the clergy; by the systematic baiting of the [Mayors], whom it subjected to the Prefects; and by a…
+  "Minister of Justice" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: …n inquiry by the President of the Court, the [Minister of Justice], Rouher, declared that an order of arrest sh…
+  "Napoléonienne" (3): Wikidata has no item of that name
+        c07-p31: … richly gallooned and well fed is that “idée [Napoléonienne]” that above all others suits the requirement…
+  "Parliamentary Idiocy" (3): Wikidata has no item of that name
+        c05-p26: …e 1848, has raged over the whole continent, “[Parliamentary Idiocy],”—that fetters those whom it infects to an i…
+  "President of the National Assembly" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p31: …to enforce the principle of the right of the [President of the National Assembly] to issue direct requisitions for troops. One…
+  "Quæstors" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p38: …appealed from the people to the Army by its “[Quæstors]’ Bill.” This bill was to establish its right…
+  "Socialists" (3): no candidate fits: Q752521 Socialist Party of Serbia (first dated 1990, after 1852); Q110780090 Revolutionary Socialist Party (first dated 2022, after 1852); Q2055003 Socialists' Party of Catalonia (first dated 1978, after 1852)
+        c01-p22: … the republicans, and the republicans by the [Socialists], but all France was surprised by Paris. The …
+  "Bonapartist Representatives" (2): Wikidata has no item of that name
+        c05-p25: …is class to this or that private motive. The [Bonapartist Representatives] belonged from the start to the party of Orde…
+  "Chap" (2): no candidate fits: Q2361780 Chapel-en-le-Frith (undated and little known (18 sitelinks): a namesake)
+        c02-p08: …al rights of others and the public safety.” ([Chap]. II. of the French Constitution, Section 8.)
+  "Colonel" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p31: … the Constitution, made a requisition upon a [Colonel], together with his regiment, the Colonel ref…
+  "Committee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p24: …etreats into its Committees, and appoints a “[Committee] on Extraordinary Measures.” Paris steps all …
+  "Committee of the National Assembly" (2): Wikidata has no item of that name
+        c05-p02: …tes he had been subsequently cheated of. The [Committee of the National Assembly] turned the importunate fellow away. The Bona…
+  "Constitutive Assembly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p50: …r 20, 1848, to May 20, 1849. Struggle of the [Constitutive Assembly] with Bonaparte and with the united party of …
+  "Decembrists" (2): no candidate fits: Q130467562 The Decembrists in Chita (first dated 1910, after 1852)
+        c05-p04: …rder occasionally got under the clubs of the [Decembrists]. Nay, more. Police Commissioner Yon, who had…
+  "Eighteenth Brumaire of Louis Bonaparte" (2): Wikidata has no item of that name
+        c00-p01: “The [Eighteenth Brumaire of Louis Bonaparte]” is one of Karl Marx’ most profound and most…
+  "General Changarnier" (2): Wikidata has no item of that name
+        c05-p04: …the Decembrists had decided on the murder of [General Changarnier] and of Dupin, the President of the National …
+  "High Court" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p18: …o the tender, inquisitorial attention of the [High Court], instituted by itself.
+  "Minister of Bonaparte" (2): Wikidata has no item of that name
+        c04-p16: …aris for a June insurgent against Lahitte, a [Minister of Bonaparte]’s, and, in the Departments, mostly for the c…
+  "Neumeyer" (2): no candidate fits: Q95339817 Harald Neumeyer (first dated 1962, after 1852)
+        c05-p07: …ich filed by under the command of his friend [Neumeyer], should observe an icy silence. In punishmen…
+  "Parisian National Guard" (2): Wikidata has no item of that name
+        c03-p06: …ef of the First Military Division and of the [Parisian National Guard]. Finally, the general elections had secured …
+  "Parisians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p34: …oup” had become so familiar a spectre to the [Parisians], that they refused to believe it when it fin…
+  "Prefect of Police" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p06: …Police through the appointment of Carlier as [Prefect of Police].
+  "Prefects" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p10: …ting of the Mayors, whom it subjected to the [Prefects]; and by a system of espionage to which all w…
+  "Public Prosecutor" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p17: …he d’Hautpoul Ministry. This Baroche had, as [Public Prosecutor], stormed before the High Court at Bourges, o…
+  "Quiesce" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p02: …St. Orsenius to the Christians: “Fuge, Tace, [Quiesce]!”—flee, be silent, submit!—; Bonaparte shout…
+  "Red Spectre" (2): Wikidata has no item of that name
+        c03-p04: …ersaries with passionate violence. When the “[Red Spectre],” constantly conjured up and exorcised by th…
+  "Tace" (2): no candidate fits: Q46996989 Tamale College of Education (first dated 1958, after 1852)
+        c07-p02: …ge of St. Orsenius to the Christians: “Fuge, [Tace], Quiesce!”—flee, be silent, submit!—; Bonapa…
+  "Tenth Arrondissement" (2): Wikidata has no item of that name
+        c03-p12: …assembled before the Mayor’s building of the [Tenth Arrondissement], as a tribune in the name of the Republic; t…
+  "Vieyra" (2): no candidate fits: Q49900794 Q49900794 (undated and little known (3 sitelinks): a namesake); Q105089894 Adalberto Ramon Vieyra (first dated 1944, after 1852)
+        c03-p28: …f the Constitution. Another hero of June 13, [Vieyra], who earned praise from the tribune of the N…
+  "Academy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p24: … of the Church, in the civil service, of the [Academy] and of the press, divided themselves on both…
+  "African Generals Cavaignac" (1): Wikidata has no item of that name
+        c03-p09: …lted down to a clique of fifty men, with the [African Generals Cavaignac], Lamorcière and Bedeau at its head. The grea…
+  "Allotment Farmer" (1): Wikidata has no item of that name
+        c07-p15: …ost numerous in the commonweal of France—the [Allotment Farmer].[24]
+  "American" (1): no candidate fits: Q32396 American Airlines (first dated 1926, after 1852)
+        c05-p09: …e sent to the National Assembly a message of [American] excursiveness, overloaded with details, redo…
+  "Anarchist Phrygian" (1): Wikidata has no item of that name
+        c03-p04: …lly does appear, it does not appear with the [Anarchist Phrygian] cap on its head, but in the uniform of Order…
+  "Anti-Parliamentary Ministry" (1): Wikidata has no item of that name
+        c05-p29: …n April 11, he felt strong enough to form an [Anti-Parliamentary Ministry], that harmoniously combined within itself th…
+  "April Fool" (1): no candidate fits: Q2732494 April Fool (first dated 2000, after 1852)
+        c04-p18: …ne word, it turned the 10th of March into an [April Fool].
+  "Aristocracy of Finance" (1): Wikidata has no item of that name
+        c06-p20: … Stock Exchange of Europe.” Accordingly, the [Aristocracy of Finance] condemned the parliamentary strife of the pa…
+  "Army of Order" (1): Wikidata has no item of that name
+        c07-p02: …own from their windows by the grog-inspired “[Army of Order].” It made the apotheosis of the sabre;—now t…
+  "Article IV" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p18: …nst the liberties of other nations; besides, [Article IV]. forbade all declaration of war by the Execu…
+  "Article V" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p18: …the bait thrown at the Mountain. It violated [Article V]. of the Constitution, which forbade the Fren…
+  "Artillery" (1): no candidate fits: Q19923372 Artillery (first dated 1911, after 1852)
+        c03-p33: …y the unequivocal words, “Infantry, Cavalry, [Artillery]!”
+  "Batismenil" (1): Wikidata has no item of that name
+        c05-p28: …pe is needed; then again, a Legitimist, with [Batismenil] and Benoist d’Azy; and yet again, an Orleans…
+  "Bedlam" (1): no candidate fits: Q4879283 Bedlam (dated 2009, after 1852)
+        c01-p05: …n the appearance of that crazy Englishman in [Bedlam], who imagines he is living in the days of th…
+  "Bonapartes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p17: …Orleans are the dynasty of money, so are the [Bonapartes] the dynasty of the farmer, i.e., of the Fren…
+  "Bonapartist General" (1): Wikidata has no item of that name
+        c05-p04: …ch section led by Bonapartist agents, with a [Bonapartist General] at the head of all. Along with ruined roués …
+  "Boulevard" (1): no candidate fits: Q27556231 Boulevard (first dated 1912, after 1852)
+        c07-p02: …citizens of the Boulevard Montmartre and the [Boulevard] des Italiens shot down from their windows by…
+  "Bourgeois Republic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p24: …onarchy.” It revealed the fact that here the [Bourgeois Republic] meant the unbridled despotism of one class o…
+  "Bourses" (1): no candidate fits: Q2095705 Traveling Scholarships (first dated 1903, after 1852)
+        c05-p21: …although no dog barks over the event, in the [Bourses] the stock quotations rise.
+  "Brutuses" (1): Wikidata has no item of that name
+        c01-p03: … with them, the resuscitated Roman world—the [Brutuses], Gracchi, Publicolas, the Tribunes, the Sena…
+  "Californian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p37: …f whom is to be good to themselves, and draw [Californian] tickets out of the national treasury. And he…
+  "Capitol" (1): no candidate fits: Q193023 Capitol Records (first dated 1942, after 1852); Q5035837 Capitol (dated 1979, after 1852)
+        c01-p12: …by when the cackling of geese could save the [Capitol].
+  "Changarnier President of the National Assembly" (1): Wikidata has no item of that name
+        c05-p21: …tional power hereto. It needed only to elect [Changarnier President of the National Assembly] in order to make a requisition for whatever …
+  "Chief of the National Guard" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p07: …, at once member of the Permanent Committee, [Chief of the National Guard], the “Savior” of January 29, and June 13, th…
+  "Chief of the Slum-Proletariat" (1): Wikidata has no item of that name
+        c05-p04: … The Bonaparte, who here constitutes himself [Chief of the Slum-Proletariat]; who only here finds again in plenteous form…
+  "Chiliasts" (1): Wikidata has no item of that name
+        c01-p12: …nium to begin had formed in the heads of the [Chiliasts]. Weakness had, as it ever does, taken refuge…
+  "Circus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p40: …the industrial bourgeoisie, assembled at the [Circus], to receive from his hands the prize-medals …
+  "City Usurer" (1): Wikidata has no item of that name
+        c07-p30: …in the course of the nineteenth century, the [City Usurer] stepped into the shoes of the Feudal Lord, t…
+  "Commander-in-chief of the Army of Paris" (1): Wikidata has no item of that name
+        c05-p07: …At both reviews Changarnier had commanded as [Commander-in-chief of the Army of Paris]. He, at once member of the Permanent Committ…
+  "Commander-in-chief of the Fourteenth" (1): Wikidata has no item of that name
+        c05-p07: …s, under the pretext of providing for him as [Commander-in-chief of the Fourteenth] and Fifteenth Military Divisions. Neumeyer d…
+  "Commissioner Yon" (1): Wikidata has no item of that name
+        c05-p04: … clubs of the Decembrists. Nay, more. Police [Commissioner Yon], who had been assigned to the National Assem…
+  "Committee of the Nation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p43: … names had grouped themselves round him in a [Committee of the Nation].
+  "Communists" (1): no candidate fits: Q4229942 Communists of Russia (first dated 2012, after 1852); Q19833223 Communists of Catalonia (first dated 2014, after 1852); Q4229941 Communists of Petersburg and the Leningrad Oblast (first dated 2003, after 1852)
+        c02-p17: …f the Bonapartists, of the democrats, of the [Communists], rose daily, together with their own discred…
+  "Constitutive National Assembly" (1): Wikidata has no item of that name
+        c06-p47: …hich the republic is constituted, and of the [Constitutive National Assembly].
+  "Councilmen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p13: …of State the general, cantonal and municipal [Councilmen], elected by the citizens themselves. The ini…
+  "Couriers" (1): no candidate fits: Q142296664 Couriers Outbound (dated 2026, after 1852)
+        c06-p06: …of, as heretofore, in the amateurs’ theater. [Couriers] flew from Paris to Venice, from Venice to Cl…
+  "Crapulinsky" (1): Wikidata has no item of that name
+        c01-p26: …es the “holy phalanx of Order,” and the hero [Crapulinsky] makes his entry into the Tuileries as the “S…
+  "Dans" (1): no candidate fits: Q1164910 Dansk Biografisk Leksikon (undated and little known (11 sitelinks): a namesake); Q507170 Danish People's Party (first dated 1995, after 1852); Q1241260 Ørsted (first dated 2006, after 1852)
+        c07-p03: …e had long since solved Napoleon’s dilemma: “[Dans] cinquante ans l’Europe sera républicaine ou …
+  "Debs Movement" (1): Wikidata has no item of that name
+        c00-p02: …e recent populist uprising; the more recent “[Debs Movement]”; the thousand and one utopian and chimerica…
+  "Democratic Representatives" (1): Wikidata has no item of that name
+        c03-p14: … avoid running away with the notion that the [Democratic Representatives] are all “shopkeepers,” or enthuse for these.…
+  "Democrats of June" (1): Wikidata has no item of that name
+        c04-p17: …tionists of May 15, another time against the [Democrats of June] 13, both times on the charge of “attentats” …
+  "Department" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p18: …up a village; a bunch of villages makes up a [Department]. Thus the large mass of the French nation is…
+  "Departmental" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p09: …d by special circumstances. Not only did the [Departmental] election returns show that it had gained a c…
+  "Departmental Councilmen" (1): Wikidata has no item of that name
+        c03-p33: …; Bonaparte through princely excursions; the [Departmental Councilmen] in conferences over the revision of the Cons…
+  "Drafting of the Constitution" (1): Wikidata has no item of that name
+        c06-p49: …tatorship of the pure bourgeois republicans. [Drafting of the Constitution]. The state of siege hangs over Paris. The bo…
+  "Eighteenth Brumaire" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: …ok place, is the “February Revolution.” The “[Eighteenth Brumaire]” starts with that event.
+  "Elysium" (1): no candidate fits: Q16210356 Elysium (undated and little known (0 sitelinks): a namesake); Q131445349 Elysium (dated 2014, after 1852)
+        c05-p17: … Lottery.” This lottery was a “Daughter from [Elysium]”; Bonaparte, together with his faithful, had…
+  "End With Fright" (1): Wikidata has no item of that name
+        c06-p29: …ut at his parliamentary republic: “Rather an [End With Fright], Than a Fright Without End.”
+  "Extra-Parliamentary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p29: …n Unparliamentary, in January, 1851, with an [Extra-Parliamentary], on April 11, he felt strong enough to form …
+  "Extraordinary Measures" (1): no candidate fits: Q134715861 Extraordinary Measures (dated 1991, after 1852)
+        c05-p24: …its Committees, and appoints a “Committee on [Extraordinary Measures].” Paris steps all the less out of the ruts o…
+  "Fearing" (1): no candidate fits: Q125843760 Fearing the Black Body (undated and little known (2 sitelinks): a namesake); Q5439448 Fearing Pond (undated and little known (1 sitelinks): a namesake); Q106888951 Olin S. Fearing (first dated 1928, after 1852)
+        c05-p12: …he Executive, to weaken and to blur it over. [Fearing] to lose its conquests over the revolution, i…
+  "February-barricade" (1): Wikidata has no item of that name
+        c03-p03: …lf in this retreating motion before the last [February-barricade] is cleared away, and the first governmental …
+  "Feudal Duties" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p30: …he Feudal Lord, the Mortgage substituted the [Feudal Duties] formerly yielded by the soil, bourgeois Capi…
+  "Feudal Lord" (1): no candidate fits: Q142188165 Feudal Lord (undated and little known (0 sitelinks): a namesake); Q142188199 Feudal Lord (undated and little known (0 sitelinks): a namesake); Q142188447 Feudal Lord (undated and little known (0 sitelinks): a namesake)
+        c07-p30: …he City Usurer stepped into the shoes of the [Feudal Lord], the Mortgage substituted the Feudal Duties …
+  "Fifteenth Military Divisions" (1): Wikidata has no item of that name
+        c05-p07: … as Commander-in-chief of the Fourteenth and [Fifteenth Military Divisions]. Neumeyer declined the exchange, and had, in…
+  "First Division" (1): no candidate fits: Q162533 Russian First League (first dated 1992, after 1852); Q244464 Belarusian Premier League (first dated 1992, after 1852); Q155965 Cypriot First Division (first dated 1935, after 1852)
+        c05-p21: …etween Baraguay d’Hilliers, who receives the [First Division], and Perrot, who is placed over the National…
+  "First Military Division Magnan" (1): Wikidata has no item of that name
+        c06-p35: …sly replaced by Maupas; and the chief of the [First Military Division Magnan], concentrated the most reliable regiments in…
+  "First Period" (1): no candidate fits: Q137857745 First period of the Lyon anarchist press (first dated 1882, after 1852)
+        c06-p46: I.—[First Period]. From February 24 to May 4, 1848. February p…
+  "Formal Republican" (1): Wikidata has no item of that name
+        c02-p02: … “True Republican,” “Political Republican,” “[Formal Republican],” etc., etc.
+  "French Departments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p04: … part, justified in making tours through the [French Departments], and—according to the disposition of the tow…
+  "French Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: And yet the [French Government] does not float in the air. Bonaparte represe…
+  "Fright Without End" (1): Wikidata has no item of that name
+        c06-p29: …republic: “Rather an End With Fright, Than a [Fright Without End].”
+  "General Commercial Crisis" (1): Wikidata has no item of that name
+        c06-p28: …arrive again at their point of departure—the [General Commercial Crisis]. At such intervals in the history of trade, …
+  "General Councils of the Departments" (1): Wikidata has no item of that name
+        c06-p24: The [General Councils of the Departments], these provisional representative bodies of …
+  "General Neumeyer" (1): Wikidata has no item of that name
+        c05-p07: …ar, at the instigation of Bonaparte, deposed [General Neumeyer] from his post in Paris, under the pretext of…
+  "General of the Constitution" (1): Wikidata has no item of that name
+        c03-p28: …d to the people by the party of Order as the [General of the Constitution]. Another hero of June 13, Vieyra, who earned…
+  "General Staff of the National Guard" (1): Wikidata has no item of that name
+        c07-p41: …hs, the public buildings, the railroads, the [General Staff of the National Guard], exclusive of the rank and file, the confisc…
+  "German" (1): no candidate fits: Q16957 East Germany (first dated 1949, after 1852); Q183 Germany (first dated 1949, after 1852); Q189266 Eastern Front (first dated 1941, after 1852)
+        c06-p27: …ourgeois world. Of course, I do not refer to [German] cross-road politicians and kindred blockhead…
+  "Goldbar Lottery" (1): Wikidata has no item of that name
+        c05-p17: …ellated the Minister of the Interior on the “[Goldbar Lottery].” This lottery was a “Daughter from Elysium”…
+  "Ground-Rent" (1): no candidate fits: Q100271342 Ground Rents Act (Northern Ireland) 2001 (undated and little known (0 sitelinks): a namesake)
+        c03-p11: …admission that their enthusiasm was only for [Ground-Rent].
+  "Guardian of Order" (1): Wikidata has no item of that name
+        c06-p27: … the “coup d’état” pronounced Bonaparte the “[Guardian of Order]” and Thiers and Berryer “Anarchists,” and as…
+  "High Court of Bourges" (1): Wikidata has no item of that name
+        c03-p18: …led abroad, another part was assigned to the [High Court of Bourges], and a parliamentary regulation placed the r…
+  "High Priest Samuel" (1): Wikidata has no item of that name
+        c03-p29: …itiative in the affair. After he had led the [High Priest Samuel] back into the Vatican, he could hope as King…
+  "High Priests" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p26: …” and is branded as “Socialism.” Finally the [High Priests] of “Religion and Order” themselves are kicke…
+  "Higher Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p06: …ted to the conviction that there are certain [Higher Powers], whom man, particularly the soldier, cannot …
+  "Imperial Mantle" (1): Wikidata has no item of that name
+        c07-p48: …he Napoleonic Imperial mantle. But, when the [Imperial Mantle] shall have finally fallen upon the shoulders…
+  "Imperial Pretender" (1): Wikidata has no item of that name
+        c04-p04: …, in Bonaparte, be it always remembered, the [Imperial Pretender] was so closely blended with the impecunious …
+  "Industrial Bourgeoisie" (1): Wikidata has no item of that name
+        c06-p21: But the [Industrial Bourgeoisie] also, in its fanaticism for order, was annoy…
+  "Instigated" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p18: …tion impeaching Bonaparte and his Ministers. [Instigated] by the wasp-stings of Thiers, he even allowe…
+  "Instinct" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p12: …appened not out of royalist traditions only: [Instinct] taught them that while, indeed, the republic…
+  "Intelligent" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n32: [6] [Intelligent] bayonets.
+  "Jew Fould" (1): Wikidata has no item of that name
+        c04-p06: …nly one man of parliamentary reputation, the [Jew Fould], one of the most notorious members of the hi…
+  "Labor Movement" (1): no candidate fits: Q11399888 Labor Movement Library (undated and little known (1 sitelinks): a namesake); Q126915967 Labor Movement: How Migration Regulates Labor Markets (undated and little known (1 sitelinks): a namesake)
+        c00-p02: …ve their day, mark the present period of the [Labor Movement] in the nation a critical one. The best infor…
+  "Landed Property" (1): no candidate fits: Q106303364 Landed Property Improvement (Ireland) Act 1847 (undated and little known (0 sitelinks): a namesake); Q106327490 Landed Property Improvement (Ireland) Act 1849 (undated and little known (0 sitelinks): a namesake); Q106345945 Landed Property Improvement (Ireland) Act 1852 (undated and little known (0 sitelinks): a namesake)
+        c07-p30: …Capital took the place of the aristocracy of [Landed Property]. The former allotments are now only a pretex…
+  "Large Landed Property" (1): Wikidata has no item of that name
+        c03-p11: …erent shades of royalty? Under the Bourbons, [Large Landed Property] ruled together with its parsons and lackeys;…
+  "Legislative National Assembly" (1): Wikidata has no item of that name
+        c06-p51: …od of the constitutional republic and of the [Legislative National Assembly].
+  "Legitimist Berryer" (1): Wikidata has no item of that name
+        c03-p12: …hat the republic divides them least, down to [Legitimist Berryer], who, on December 2, 1851, the scarf of the …
+  "Legitimist King" (1): Wikidata has no item of that name
+        c05-p04: …mpetus from the death of Louis Philippe. The [Legitimist King], Henry V, had even appointed a regular Minis…
+  "Legitimist Orleanist" (1): Wikidata has no item of that name
+        c06-p06: …was to turn the Orleanist Legitimist and the [Legitimist Orleanist]. The kingship, in which their antagonism was…
+  "Lower House" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p12: …ntains its own antithesis, its own Upper and [Lower House]—freedom as a generalization, the abolition o…
+  "Majority Decisions of the National Assembly" (1): Wikidata has no item of that name
+        c03-p28: …the Subordination of the Constitution to the [Majority Decisions of the National Assembly]. So, indeed, did the republic understand it,…
+  "Market of Paris" (1): Wikidata has no item of that name
+        c06-p40: … occasion of laying the corner-stone for the [Market of Paris],—though, it must be admitted, one fishwife w…
+  "Material Interest of the French" (1): Wikidata has no item of that name
+        c04-p05: …ndependent of government censorship. But the [Material Interest of the French] bourgeoisie is most intimately bound up in m…
+  "Mediators" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p06: …gitimacy as the last amulet against anarchy. [Mediators], in their imagination, between Orleans and B…
+  "Messager de l’Assemblée" (1): Wikidata has no item of that name
+        c06-p32: …win Changarnier over to the “coup,” and the “[Messager de l’Assemblée]” newspaper had published this conversation. …
+  "Messieurs Burgraves" (1): Wikidata has no item of that name
+        c05-p21: …f deserted in its camp. Instead of this, the [Messieurs Burgraves] betook themselves to the Elysée on the eveni…
+  "Messieurs Democrats" (1): Wikidata has no item of that name
+        c01-p12: …-satisfied yelpings of victory wherewith the [Messieurs Democrats] mutually congratulated one another upon the …
+  "Messieurs Rouher" (1): Wikidata has no item of that name
+        c05-p28: …re, on April 11, the Ministry of January 18; [Messieurs Rouher], Fould, Baroche, etc., reinforced by Mr. Léo…
+  "Military Committees" (1): Wikidata has no item of that name
+        c02-p20: …oves at this period again at the head of the [Military Committees] now active in Paris.
+  "Minister Baroche" (1): Wikidata has no item of that name
+        c05-p15: …ridiculous light. Thereupon, on December 29, [Minister Baroche] writes a letter to Dupin, in which he demand…
+  "Minister of Finance" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p19: … of War, of the Minister of the Navy, of the [Minister of Finance], whereby the National Assembly indicated its…
+  "Minister of the Navy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p19: …r of Justice, of the Minister of War, of the [Minister of the Navy], of the Minister of Finance, whereby the Nat…
+  "Ministerial President" (1): Wikidata has no item of that name
+        c04-p06: …at General d’Hautpoul had gained the rank of [Ministerial President]. Along with Barrot, Bonaparte abolished this…
+  "Ministry of January" (1): Wikidata has no item of that name
+        c05-p28: …e could venture to restore, on April 11, the [Ministry of January] 18; Messieurs Rouher, Fould, Baroche, etc., …
+  "Monday" (1): no candidate fits: Q93969529 Monday (first dated 2002, after 1852)
+        c02-p13: … prefer traveling to Clichy[5] on the second [Monday] of the beautiful month of May.”
+  "Moniteurs" (1): no candidate fits: Q116847826 Q116847826 (undated and little known (2 sitelinks): a namesake); Q132015775 Q132015775 (first dated 2008, after 1852)
+        c05-p04: …e official “Moniteur” and the small private “[Moniteurs]” of Bonaparte were, of course, bound to cele…
+  "Mountaineers" (1): no candidate fits: Q7752493 The Mountaineers (first dated 1906, after 1852); Q60594530 Mountaineers Attacked by Bears (first dated 1910, after 1852)
+        c03-p26: As to the “[Mountaineers],” who had fled abroad, it suffices here to s…
+  "Mountainers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: …, in case of need, an asylum for troublesome [Mountainers], it declared the imprisonment of a Represent…
+  "Movement of the Proletariat" (1): Wikidata has no item of that name
+        c00-p01: …th an eye especially upon the history of the [Movement of the Proletariat], together with the bourgeois and other manif…
+  "Napoleonic Imperial" (1): no candidate fits: Q112819787 Napoleonic Imperialism and the Savoyard Monarchy 1773-1821 State Building in Piedmont (dated 1997, after 1852)
+        c07-p48: …he sacred coat of Trier with the cult of the [Napoleonic Imperial] mantle. But, when the Imperial Mantle shall …
+  "Official Republican Opposition" (1): Wikidata has no item of that name
+        c02-p03: …uis Philippe, this party had constituted the [Official Republican Opposition], and consequently had been a recognized elem…
+  "Orleanist Legitimist" (1): Wikidata has no item of that name
+        c06-p06: …enus. Now, however, the plan was to turn the [Orleanist Legitimist] and the Legitimist Orleanist. The kingship, …
+  "Orleanist Ministers Guizot" (1): Wikidata has no item of that name
+        c06-p06: … of the throne on which it was born. The old [Orleanist Ministers Guizot], Duchatel, etc., who likewise hastened to Cl…
+  "Orleanist Thiers" (1): Wikidata has no item of that name
+        c03-p12: …, not as Royalists—and this is done from the [Orleanist Thiers], who warns the National Assembly that the re…
+  "Orleansist" (1): Wikidata has no item of that name
+        c05-p28: …ismenil and Benoist d’Azy; and yet again, an [Orleansist], with Malleville. While thus throwing the se…
+  "Paladins" (1): no candidate fits: Q140491845 Paladins (undated and little known (0 sitelinks): a namesake); Q136416303 ISL Paladins (undated and little known (0 sitelinks): a namesake)
+        c06-p32: …rom not very reserved Vestals and indiscreet [Paladins], the danger it had once more escaped. During…
+  "Paris Deputies" (1): Wikidata has no item of that name
+        c03-p09: …but, furthermore, it numbered almost all the [Paris Deputies] in its camp; the Army had, by the election o…
+  "Paris-Avignon" (1): Wikidata has no item of that name
+        c04-p14: … that, for instance, the discussion over the [Paris-Avignon] railroad, opened in the winter of 1850, was …
+  "Parisian Philistine" (1): Wikidata has no item of that name
+        c07-n45: …ional” newspaper, as a type of the dissolute [Parisian Philistine].
+  "Parliamentary Representatives" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p25: …equivocally than in its falling out with its [Parliamentary Representatives], did the bourgeoisie exhibit its wrath at it…
+  "Party of Anarchy" (1): Wikidata has no item of that name
+        c01-p26: …he proletariat, which was designated as the “[Party of Anarchy],” of Socialism, of Communism. They claimed t…
+  "Peculation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p39: …artist slum-proletariat is to enrich itself. [Peculation] is carried on with railroad concessions on t…
+  "Peers of Louis Phillipe" (1): Wikidata has no item of that name
+        c03-p06: …to the party of Order. Here the Deputies and [Peers of Louis Phillipe] met a saintly crowd of Legitimists, for whos…
+  "Pharaohs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …who imagines he is living in the days of the [Pharaohs], and daily laments the hard work that he mus…
+  "Police Commissioner" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p16: …tion over the appointment and dismissal of a [Police Commissioner]? Thus we see the party of Order, during this…
+  "Police Commissioner of the Assembly" (1): Wikidata has no item of that name
+        c05-p15: … compromise followed, according to which the [Police Commissioner of the Assembly] was to be paid out of its own private budget…
+  "Police Commissioner Yon" (1): Wikidata has no item of that name
+        c05-p15: …ered that, upon the testimony of one Allais, [Police Commissioner Yon] had charged a Section of Decembrists with a …
+  "Police Prefects" (1): Wikidata has no item of that name
+        c05-p15: …sembly itself, and wholly independent of the [Police Prefects]. The Minister of the Interior, Baroche, prot…
+  "Political Interests" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p05: …erest, rent and fees. On the other hand, its [Political Interests] daily compel it to increase the power of rep…
+  "Political Republican" (1): Wikidata has no item of that name
+        c02-p02: …f “Tricolor Republican,” “True Republican,” “[Political Republican],” “Formal Republican,” etc., etc.
+  "Powers of Government" (1): Wikidata has no item of that name
+        c05-p20: …r the Third Power, standing beside the other [Powers of Government]. He shares the faith of all the other heroes…
+  "President of the Assembly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p20: … smuggling a protest into the pockets of the [President of the Assembly]. To the election law followed a new press la…
+  "President of the Constitutional National Assembly" (1): Wikidata has no item of that name
+        c02-p03: …in-chief of the “National”, became permanent [President of the Constitutional National Assembly], and the Secretaryship of State, together wi…
+  "President of the Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: … of the Representatives. Upon inquiry by the [President of the Court], the Minister of Justice, Rouher, declared t…
+  "President of the Military Committee" (1): Wikidata has no item of that name
+        c02-p20: …rved in passing, that Col. Bernard, the same [President of the Military Committee], who, under Cavaignac, helped to deport 15,0…
+  "President of the Republic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p17: …y did not here have before it the fictitious [President of the Republic], but Bonaparte himself in flesh and blood. H…
+  "Pretenders" (1): no candidate fits: Q20783532 Pretenders (first dated 1970, after 1852)
+        c03-p11: … held these two factions to their respective [Pretenders], and inversely kept them apart from each oth…
+  "Prime Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p32: …arnier a proposition to that effect. His own [Prime Minister], Odillon Barrot, had covertly, in 1849, and …
+  "Protestant State Church" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p06: …ist resignation, a repentful return from the [Protestant State Church] into the Catholic;—a return, at that, that d…
+  "Puritan Faucher" (1): Wikidata has no item of that name
+        c05-p28: …ld and Baroche should be able to take up the [Puritan Faucher] as third in their ministerial league.
+  "Puritanical" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …eap a popularity and too rich a material for [Puritanical] leading articles, not to be exploited. The i…
+  "Questors Bill" (1): Wikidata has no item of that name
+        c02-p31: …e, they sought, by means of their notorious “[Questors Bill],” to enforce the principle of the right of t…
+  "Red Breeches of the French Soldier" (1): Wikidata has no item of that name
+        c03-p04: …ts head, but in the uniform of Order, in the [Red Breeches of the French Soldier].
+  "Responsibility Law" (1): Wikidata has no item of that name
+        c06-p40: …ew parliamentary intrigue in the shape of a “[Responsibility Law],” that was intended to lock up the President…
+  "Round Table" (1): no candidate fits: Q378190 Round Table (first dated 1927, after 1852); Q38778615 Roundtable (first dated 2017, after 1852)
+        c05-p17: … leave Paris, were Bonaparte himself and his [Round Table] of desperate insolvents. The three millions …
+  "Sallandrouze" (1): no candidate fits: Q100968946 Sallandrouze family (undated and little known (1 sitelinks): a namesake)
+        c06-p42: …f cannon on December 4, and the house of Mr. [Sallandrouze], who had been loudest in applauding, was the…
+  "Savior" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p07: …Committee, Chief of the National Guard, the “[Savior]” of January 29, and June 13, the “Bulwark of…
+  "Savior of Society" (1): Wikidata has no item of that name
+        c01-p26: …y makes his entry into the Tuileries as the “[Savior of Society].”
+  "Schlemihls" (1): Wikidata has no item of that name
+        c03-p04: … is this. Men and events appear as reversed “[Schlemihls],”[7] as shadows, the bodies of which have be…
+  "Second Period" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p47: II.—[Second Period]. Period in which the republic is constituted…
+  "Secretaryship of State" (1): Wikidata has no item of that name
+        c02-p03: …he Constitutional National Assembly, and the [Secretaryship of State], together with all the other important posts…
+  "Senators" (1): no candidate fits: Q7186987 Phoenix Senators (first dated 1915, after 1852)
+        c01-p03: …uses, Gracchi, Publicolas, the Tribunes, the [Senators], and Caesar himself. In its sober reality, b…
+  "Seven-hundred-and-fiftieth" (1): Wikidata has no item of that name
+        c02-p16: …ibly only the necessity of electing some one [Seven-hundred-and-fiftieth] or other, with whom neither the issue nor th…
+  "Silk-stocking" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n06: [1] [Silk-stocking] republican.
+  "Sixteen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p30: … mass of the French nation into troglodytes. [Sixteen] million farmers (women and children included…
+  "Social Republic" (1): no candidate fits: Q4921442 Social Republican Party (first dated 1972, after 1852); Q6157117 Social-Republican Union of the Wage Earners of Chile (first dated 1925, after 1852)
+        c07-p01: The [Social Republic] appeared as a mere phrase, as a prophecy on …
+  "Stock Exchange of Europe" (1): Wikidata has no item of that name
+        c06-p20: …recognized as the guardian of order on every [Stock Exchange of Europe].” Accordingly, the Aristocracy of Finance co…
+  "Subordination of the Constitution" (1): Wikidata has no item of that name
+        c03-p28: …up the Mountain, it had also established the [Subordination of the Constitution] to the Majority Decisions of the National As…
+  "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1852); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c02-p13: … mourir![4] Your power expires on the second [Sunday] of the beautiful month of May, in the fourth…
+  "Third Period" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p51: III.—[Third Period]. Period of the constitutional republic and o…
+  "Third Power" (1): no candidate fits: Q141633792 Third Power (undated and little known (1 sitelinks): a namesake)
+        c05-p20: …by the bourgeoisie. He takes himself for the [Third Power], standing beside the other Powers of Governm…
+  "Transition Class" (1): Wikidata has no item of that name
+        c03-p23: …esenting the middle class, that is to say, a [Transition Class], in which the interests of two other classes…
+  "Tree of Knowledge" (1): no candidate fits: Q20880850 Tree of Knowledge (undated and little known (0 sitelinks): a namesake); Q50394686 Tree of knowledge (undated and little known (0 sitelinks): a namesake); Q96031395 Tree of Knowledge (first dated 1981, after 1852)
+        c02-p04: …ruit fell into its lap, but it fell from the [Tree of Knowledge], not from the Tree of Life.
+  "Tree of Life" (1): no candidate fits: Q2300489 Tree of Life Web Project (first dated 1995, after 1852); Q1020197 Böðvar Guðmundsson (first dated 1939, after 1852)
+        c02-p04: …ell from the Tree of Knowledge, not from the [Tree of Life].
+  "Tricolor Republican" (1): Wikidata has no item of that name
+        c02-p02: …y which is known under the several names of “[Tricolor Republican],” “True Republican,” “Political Republican,”…
+  "True Republican" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p02: …the several names of “Tricolor Republican,” “[True Republican],” “Political Republican,” “Formal Republican…
+  "Underhand" (1): no candidate fits: Q26330366 Underhand longwall program at Lucky Friday Mine, Mullan, ID (dated 1995, after 1852)
+        c03-p30: …ication that he finally believed in himself. [Underhand], however, the corps that seemed doubtful wer…
+  "Véron Crevel" (1): Wikidata has no item of that name
+        c07-p41: …“Society of December 10” by considering that [Véron Crevel][33] is their preacher of morality, and Grani…
+  "Vice-President of the Senate" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p17: …n as the comfortably stalled and dearly paid [Vice-President of the Senate]. He had spat into the soup of the revolution…
+  "Voltarianism" (1): Wikidata has no item of that name
+        c04-p09: …the liberal bourgeois, these old apostles of [Voltarianism] and of eclectic philosophy, entrusting the s…
+  "Wage-slavery" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p14: …, not to remove the two extremes—Capital and [Wage-slavery]—, but in order to weaken their antagonism an…
+  "Wallachians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p26: …der for 1852, and periodically issued to the [Wallachians] and other peoples circulars in which “despot…
+  "Why" (1): no candidate fits: Q1050798 why the lucky stiff (first dated 1953, after 1852)
+        c07-p06: [Why] did not the Parisian proletariat rise after …

@@ -610,6 +610,87 @@
           "motion": { "kind": "pan", "from": [50, 14, 1.04], "to": [50, 40, 1.13], "seconds": 24 } }
       ]
     },
+    "eighteenth-brumaire": {
+      "pictures": [
+        { "id": "cavalry-paris-1851", "place": "front", "file": "File:Cavalerie rues paris (1851).jpg", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "Cavalry in the streets of Paris on 2 December 1851, the day of the coup d’état, while boys sell the newspaper La Patrie: a wood engraving in The Illustrated London News of 13 December 1851",
+          "motion": { "kind": "pan", "from": [28, 55, 1.05], "to": [70, 55, 1.15], "seconds": 26 } },
+        { "id": "barricade-soufflot-vernet", "place": { "chapters": [1, 1] }, "file": "File:Horace Vernet-Barricade rue Soufflot.jpg", "basis": "pd-art",
+          "alt": "The barricade in the rue Soufflot, June 1848: workers with a red flag against soldiers before the dome of the Panthéon, painted by Horace Vernet",
+          "died": [{ "name": "Horace Vernet", "year": 1863, "source": "https://www.wikidata.org/wiki/Q161145" }],
+          "motion": { "kind": "pan", "from": [36, 45, 1.05], "to": [60, 60, 1.15], "seconds": 26 } },
+        { "id": "mountain-13-june-1849", "place": { "chapters": [3, 3] }, "file": "File:Journée du 13 juin 1849.JPG", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "The deputies of the Mountain on their way to sit as a convention at the Conservatoire, 13 June 1849: an engraving in Victor Duruy’s popular history of France, 1865",
+          "motion": { "kind": "pan", "from": [50, 70, 1.05], "to": [50, 50, 1.14], "seconds": 24 } },
+        { "id": "dix-decembre-daumier", "place": { "chapters": [5, 5] }, "file": "File:Membres de la société de secours du dix Décembre (Charivari, 1850-10-01).jpeg", "basis": "pd-art",
+          "alt": "Three men of the Society of December 10 beating a man to the ground, the caption calling it their philanthropic work: a lithograph by Honoré Daumier in Le Charivari, 1850",
+          "died": [{ "name": "Honoré Daumier", "year": 1879, "source": "https://www.wikidata.org/wiki/Q187506" }],
+          "motion": { "kind": "pan", "from": [35, 45, 1.05], "to": [62, 45, 1.14], "seconds": 24 } },
+        { "id": "arrest-of-changarnier", "place": { "chapters": [6, 6] }, "file": "File:Coup d'État du 2 décembre 1851 - Arrest of General Changarnier.jpg", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "The arrest of General Changarnier in his bedroom at the coup d’état of 2 December 1851: an engraving in The Illustrated London News of 13 December 1851",
+          "motion": { "kind": "pan", "from": [35, 50, 1.05], "to": [68, 50, 1.14], "seconds": 24 } }
+      ]
+    },
+    "british-expedition-to-the-crimea": {
+      "pictures": [
+        { "id": "russell-fenton", "place": "front", "file": "File:Williamhowardrussell.jpg", "basis": "pd-art",
+          "alt": "William Howard Russell of The Times in the Crimea in 1855, seated in a peaked cap, a frock coat and riding boots, photographed by Roger Fenton",
+          "died": [{ "name": "Roger Fenton", "year": 1869, "source": "https://www.wikidata.org/wiki/Q345666" }],
+          "motion": { "kind": "pan", "from": [50, 65, 1.05], "to": [50, 32, 1.18], "seconds": 26 } },
+        { "id": "alma-lami", "place": { "chapters": [204, 204] }, "file": "File:La bataille de l'Alma, le 20 septembre 1854.jpg", "basis": "pd-art",
+          "alt": "The battle of the Alma, 20 September 1854: British infantry on the left, French officers on horseback on the right and the smoke of the guns along the heights, painted by Eugène Lami in 1855",
+          "died": [{ "name": "Eugène Lami", "year": 1890, "source": "https://www.wikidata.org/wiki/Q1355256" }],
+          "motion": { "kind": "pan", "from": [30, 60, 1.05], "to": [70, 60, 1.16], "seconds": 26 } },
+        { "id": "charge-light-brigade-woodville", "place": { "chapters": [302, 302] }, "file": "File:Charge of the Light Brigade, Balaclava, 25 October 1854.jpg", "basis": "pd-art",
+          "alt": "The charge of the Light Brigade at Balaklava, 25 October 1854: lancers and light dragoons at the gallop with sabres drawn, as Richard Caton Woodville painted it forty years later",
+          "died": [{ "name": "Richard Caton Woodville Jr.", "year": 1927, "source": "https://www.wikidata.org/wiki/Q13599544" }],
+          "motion": { "kind": "pan", "from": [28, 50, 1.05], "to": [68, 52, 1.16], "seconds": 26 } },
+        { "id": "balaklava-harbour-fenton", "place": { "chapters": [501, 501] }, "file": "File:Fenton-Balaklava-harbor.jpeg", "basis": "pd-art",
+          "alt": "The cattle pier in Balaklava harbour in 1855, with horses in a pen, piles of baskets and a three-masted ship under the bare hill, photographed by Roger Fenton",
+          "died": [{ "name": "Roger Fenton", "year": 1869, "source": "https://www.wikidata.org/wiki/Q345666" }],
+          "motion": { "kind": "pan", "from": [32, 68, 1.06], "to": [66, 45, 1.16], "seconds": 26 } },
+        { "id": "valley-shadow-death-fenton", "place": { "chapters": [503, 503] }, "file": "File:Valley of the Shadow of Death.jpg", "basis": "pd-art",
+          "alt": "The ravine before Sebastopol called the Valley of the Shadow of Death, its road and ditch strewn with cannonballs, photographed by Roger Fenton on 23 April 1855",
+          "died": [{ "name": "Roger Fenton", "year": 1869, "source": "https://www.wikidata.org/wiki/Q345666" }],
+          "motion": { "kind": "pan", "from": [60, 78, 1.05], "to": [40, 50, 1.16], "seconds": 26 } },
+        { "id": "malakoff-simpson", "place": { "chapters": [706, 706] }, "file": "File:William Simpson - Attack on the Malakoff.jpg", "basis": "pd-art",
+          "alt": "French infantry and Zouaves storming the Malakoff and raising the tricolour on its parapet, September 1855: a lithograph after William Simpson published on 22 October 1855",
+          "died": [{ "name": "William Simpson", "year": 1899, "source": "https://www.wikidata.org/wiki/Q2095810" }],
+          "motion": { "kind": "pan", "from": [34, 62, 1.08], "to": [62, 36, 1.2], "seconds": 26 } }
+      ]
+    },
+    "eastern-question": {
+      "pictures": [
+        { "id": "marx-may-1861", "place": "front", "file": "File:Karl Marx, May 1861.jpg", "basis": "pd-old",
+          "alt": "Karl Marx standing with his hands on the back of a chair and his hat on its seat, photographed in London by Richard Beard in May 1861",
+          "died": [{ "name": "Richard Beard", "year": 1885, "source": "https://www.wikidata.org/wiki/Q7324041" }],
+          "motion": { "kind": "pan", "from": [48, 60, 1.05], "to": [48, 26, 1.2], "seconds": 26 } },
+        { "id": "oltenitza-lanzedelly", "place": { "chapters": [34, 34] }, "file": "File:Schlacht bei Oltenitza.jpg", "basis": "pd-art",
+          "alt": "The battle of Oltenitza, 4 November 1853: Turkish infantry with fixed bayonets driving back the Russians, the Danube behind them, in a lithograph of 1853 by Karl Lanzedelly",
+          "died": [{ "name": "Karl Lanzedelly", "year": 1865, "source": "https://www.wikidata.org/wiki/Q36187327" }],
+          "motion": { "kind": "pan", "from": [32, 55, 1.06], "to": [66, 50, 1.17], "seconds": 26 } },
+        { "id": "sinope-aivazovsky", "place": { "chapters": [36, 36] }, "file": "File:Battle of Sinop.jpg", "basis": "pd-art",
+          "alt": "The night after the battle of Sinope, 30 November 1853: Turkish ships burning in the harbour while the Russian squadron lies at anchor on the left, painted by Ivan Aivazovsky in 1853",
+          "died": [{ "name": "Ivan Aivazovsky", "year": 1900, "source": "https://www.wikidata.org/wiki/Q181568" }],
+          "motion": { "kind": "pan", "from": [26, 62, 1.05], "to": [70, 60, 1.16], "seconds": 28 } },
+        { "id": "saint-arnaud-pierson", "place": { "chapters": [67, 67] }, "file": "File:Leroy de Saint-Arnaud - photo Pierson.jpg", "basis": "pd-old",
+          "alt": "Leroy de Saint-Arnaud in full dress uniform with a sash and orders, his plumed hat under his arm: a photograph by Pierre-Louis Pierson",
+          "died": [{ "name": "Pierre-Louis Pierson", "year": 1913, "source": "https://www.wikidata.org/wiki/Q3383295" }],
+          "motion": { "kind": "pan", "from": [48, 60, 1.05], "to": [48, 24, 1.18], "seconds": 26 } },
+        { "id": "bomarsund-morel-fatio", "place": { "chapters": [82, 82] }, "file": "File:Escadre franco-anglaise devant Bomarsund.jpg", "basis": "pd-art",
+          "alt": "The French and English squadron at anchor before Bomarsund in 1854, a schooner and a rowing boat under the rocks of the shore, painted by Antoine Léon Morel-Fatio",
+          "died": [{ "name": "Antoine Léon Morel-Fatio", "year": 1871, "source": "https://www.wikidata.org/wiki/Q3271211" }],
+          "motion": { "kind": "pan", "from": [28, 62, 1.05], "to": [70, 62, 1.16], "seconds": 26 } },
+        { "id": "malakoff-yvon", "place": { "chapters": [105, 105] }, "file": "File:Assaut français sur la courtine de Malakoff le 8 septembre 1855.jpg", "basis": "pd-art",
+          "alt": "The French attack on the curtain of the Malakoff, 8 September 1855: General Bosquet, wounded, is laid on a stretcher among his officers while the columns of the Guard press on, painted by Adolphe Yvon",
+          "died": [{ "name": "Adolphe Yvon", "year": 1893, "source": "https://www.wikidata.org/wiki/Q365891" }],
+          "motion": { "kind": "pan", "from": [70, 55, 1.05], "to": [40, 64, 1.18], "seconds": 26 } },
+        { "id": "capitulation-of-kars-barker", "place": { "chapters": [113, 113] }, "file": "File:Thomas Jones Barker The Capitulation of Kars 1855.jpg", "basis": "pd-art",
+          "alt": "The capitulation of Kars, November 1855: General Williams on horseback in the snow among the townspeople, the fortress on its hill behind, painted by Thomas Jones Barker",
+          "died": [{ "name": "Thomas Jones Barker", "year": 1882, "source": "https://www.wikidata.org/wiki/Q1550144" }],
+          "motion": { "kind": "pan", "from": [30, 60, 1.05], "to": [66, 56, 1.18], "seconds": 28 } }
+      ]
+    },
     "economic-consequences-of-the-peace": {
       "pictures": [
         { "id": "keynes-title-page-1920", "place": "front", "file": "File:The Economic consequences of peace.jpg", "basis": "pd-art",

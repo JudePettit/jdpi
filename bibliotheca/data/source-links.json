@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19, 20, 23 or 24 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19, 20, 23, 24 or 25 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -3935,6 +3935,760 @@
    "confidence": "high",
    "why": "His own book, in his own voice throughout.",
    "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "eighteenth-brumaire",
+   "wq": "Q1198259",
+   "part": null,
+   "subject": {
+    "q": "Q9061",
+    "label": "Karl Marx",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Marx as the author, and from its first lines chapter I argues in his own voice, setting his reading of how men make their history against Hegel’s remark on how events recur.",
+   "source": [
+    {
+     "book": "eighteenth-brumaire",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "eighteenth-brumaire",
+   "wq": "Q1198259",
+   "part": null,
+   "subject": {
+    "q": "Q1315743",
+    "label": "1851 French coup d'état",
+    "kind": "happening"
+   },
+   "tag": null,
+   "basis": null,
+   "flags": [
+    {
+     "id": "CONTEMPORARY"
+    }
+   ],
+   "evidence": "Chapter I sets out to explain how the coup of 2 December 1851 came about, and chapter VI follows the last months before it, quoting the London Economist for the temper of the financial world. The author lived through the time, and these chapters do not show that he saw the coup himself.",
+   "source": [
+    {
+     "book": "eighteenth-brumaire",
+     "ch": 1
+    },
+    {
+     "book": "eighteenth-brumaire",
+     "ch": 6
+    },
+    {
+     "wd": "Q1315743",
+     "p": "P585"
+    }
+   ],
+   "dates": {
+    "born": [
+     1818,
+     "Q9061",
+     "P569"
+    ],
+    "died": [
+     1883,
+     "Q9061",
+     "P570"
+    ],
+    "start": [
+     1851,
+     "Q1315743",
+     "P585"
+    ],
+    "end": [
+     1851,
+     "Q1315743",
+     "P585"
+    ],
+    "written": [
+     1852,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The coup of Louis Bonaparte is the subject of the book, as its title says.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "eighteenth-brumaire",
+   "wq": "Q1198259",
+   "part": null,
+   "subject": {
+    "q": "Q58326",
+    "label": "French Second Republic",
+    "kind": "happening"
+   },
+   "tag": null,
+   "basis": null,
+   "flags": [
+    {
+     "id": "CONTEMPORARY"
+    }
+   ],
+   "evidence": "Chapter I divides the time from the February revolution of 1848 to December 1851 into three periods, and chapters II to VI go through them in turn, from newspapers, votes and speeches. The author lived through the Republic, and these chapters do not show that he saw its events in Paris himself.",
+   "source": [
+    {
+     "book": "eighteenth-brumaire",
+     "ch": 1
+    },
+    {
+     "book": "eighteenth-brumaire",
+     "ch": 2
+    },
+    {
+     "book": "eighteenth-brumaire",
+     "ch": 6
+    },
+    {
+     "wd": "Q58326",
+     "p": "P571"
+    },
+    {
+     "wd": "Q58326",
+     "p": "P576"
+    }
+   ],
+   "dates": {
+    "born": [
+     1818,
+     "Q9061",
+     "P569"
+    ],
+    "died": [
+     1883,
+     "Q9061",
+     "P570"
+    ],
+    "start": [
+     1848,
+     "Q58326",
+     "P571"
+    ],
+    "end": [
+     1852,
+     "Q58326",
+     "P576"
+    ],
+    "written": [
+     1852,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The book is a history of the Republic’s assemblies and parties, from its beginning to the coup that ended its Assembly.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "british-expedition-to-the-crimea",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q741053",
+    "label": "William Howard Russell",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Russell as the author, and his notice and preface tell in the first person how he wrote the letters from the army and revised them for this book.",
+   "source": [
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 0
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "british-expedition-to-the-crimea",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q254106",
+    "label": "Crimean War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "In his notice of 1858 the author says he was with the first British troops to land in Turkey, saw every great event of the siege and left the Crimea with the last, and his chapters follow the army from place to place in the first person.",
+   "source": [
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 0
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 101
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 204
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 302
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 908
+    },
+    {
+     "wd": "Q254106",
+     "p": "P580"
+    },
+    {
+     "wd": "Q254106",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1820,
+     "Q741053",
+     "P569"
+    ],
+    "died": [
+     1907,
+     "Q741053",
+     "P570"
+    ],
+    "start": [
+     1853,
+     "Q254106",
+     "P580"
+    ],
+    "end": [
+     1856,
+     "Q254106",
+     "P582"
+    ],
+    "written": [
+     1858,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The war, seen from the British camp, is the subject of the whole book.",
+   "judged": "2026-12-25",
+   "entry": true,
+   "note": "The despatches of the appendix are by the commanders themselves; the tag is for Russell’s own nine books."
+  },
+  {
+   "work": "british-expedition-to-the-crimea",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q815216",
+    "label": "Siege of Sevastopol",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "Books III to VII are the author’s own account of the siege from the camp before the town, from the first works to the assault of September 1855, which his notice says he saw.",
+   "source": [
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 0
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 301
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 503
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 706
+    },
+    {
+     "wd": "Q815216",
+     "p": "P580"
+    },
+    {
+     "wd": "Q815216",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1820,
+     "Q741053",
+     "P569"
+    ],
+    "died": [
+     1907,
+     "Q741053",
+     "P570"
+    ],
+    "start": [
+     1854,
+     "Q815216",
+     "P580"
+    ],
+    "end": [
+     1855,
+     "Q815216",
+     "P582"
+    ],
+    "written": [
+     1858,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The siege fills five of the book’s nine books.",
+   "judged": "2026-12-25",
+   "entry": true,
+   "note": "The despatches of the appendix are by the commanders themselves; the tag is for Russell’s own nine books."
+  },
+  {
+   "work": "british-expedition-to-the-crimea",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q913604",
+    "label": "Battle of Alma",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "Chapter IV of Book II tells the battle in the first person: the author rode behind Lord Raglan’s staff and watched the Light Division cross the river under fire.",
+   "source": [
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 0
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 204
+    },
+    {
+     "wd": "Q913604",
+     "p": "P585"
+    }
+   ],
+   "dates": {
+    "born": [
+     1820,
+     "Q741053",
+     "P569"
+    ],
+    "died": [
+     1907,
+     "Q741053",
+     "P570"
+    ],
+    "start": [
+     1854,
+     "Q913604",
+     "P585"
+    ],
+    "end": [
+     1854,
+     "Q913604",
+     "P585"
+    ],
+    "written": [
+     1858,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "A chapter of the book is the author’s own account of the battle.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "british-expedition-to-the-crimea",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q464512",
+    "label": "Battle of Balaclava",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "Chapter II of Book III says the author sets down what passed under his own eyes, with what he heard from men he trusted, and describes the charges of the Heavy and the Light Brigade as he watched them.",
+   "source": [
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 0
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 302
+    },
+    {
+     "wd": "Q464512",
+     "p": "P585"
+    }
+   ],
+   "dates": {
+    "born": [
+     1820,
+     "Q741053",
+     "P569"
+    ],
+    "died": [
+     1907,
+     "Q741053",
+     "P570"
+    ],
+    "start": [
+     1854,
+     "Q464512",
+     "P585"
+    ],
+    "end": [
+     1854,
+     "Q464512",
+     "P585"
+    ],
+    "written": [
+     1858,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "A chapter of the book is the author’s own account of the battle.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "british-expedition-to-the-crimea",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q770536",
+    "label": "Battle of Inkerman",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author’s notice says he was present at Inkerman; chapter III of Book III tells the fight, and in chapter IV he goes over the ground the day after.",
+   "source": [
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 0
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 303
+    },
+    {
+     "book": "british-expedition-to-the-crimea",
+     "ch": 304
+    },
+    {
+     "wd": "Q770536",
+     "p": "P585"
+    }
+   ],
+   "dates": {
+    "born": [
+     1820,
+     "Q741053",
+     "P569"
+    ],
+    "died": [
+     1907,
+     "Q741053",
+     "P570"
+    ],
+    "start": [
+     1854,
+     "Q770536",
+     "P585"
+    ],
+    "end": [
+     1854,
+     "Q770536",
+     "P585"
+    ],
+    "written": [
+     1858,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "Two chapters of the book are given to the battle and the field.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "eastern-question",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q9061",
+    "label": "Karl Marx",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Marx as the author, and the introduction tells how his signed letters and his unsigned leading articles were found in the New York Tribune and gathered here.",
+   "source": [
+    {
+     "book": "eastern-question",
+     "ch": 0
+    },
+    {
+     "book": "eastern-question",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own letters and articles, in his own voice.",
+   "note": "The introduction, the notes and the summaries in square brackets are by the editors of 1897, Eleanor Marx Aveling and Edward Aveling, and most of the military articles, as they say, were written by Engels or grew out of his letters; the tag is for the letters and articles.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "eastern-question",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q254106",
+    "label": "Crimean War",
+    "kind": "happening"
+   },
+   "tag": null,
+   "basis": null,
+   "flags": [
+    {
+     "id": "CONTEMPORARY"
+    }
+   ],
+   "evidence": "The introduction says the articles deal with the events that led to the Crimean War and with the war itself; chapters LVII and LVIII take up its declaration in the spring of 1854 and chapter CVII its battles so far. They are written week by week from newspapers, despatches and debates, and these chapters do not show that he saw the war.",
+   "source": [
+    {
+     "book": "eastern-question",
+     "ch": 0
+    },
+    {
+     "book": "eastern-question",
+     "ch": 57
+    },
+    {
+     "book": "eastern-question",
+     "ch": 58
+    },
+    {
+     "book": "eastern-question",
+     "ch": 107
+    },
+    {
+     "wd": "Q254106",
+     "p": "P580"
+    },
+    {
+     "wd": "Q254106",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1818,
+     "Q9061",
+     "P569"
+    ],
+    "died": [
+     1883,
+     "Q9061",
+     "P570"
+    ],
+    "start": [
+     1853,
+     "Q254106",
+     "P580"
+    ],
+    "end": [
+     1856,
+     "Q254106",
+     "P582"
+    ],
+    "written": [
+     1856,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The war and the diplomacy before it are the subject of the whole book.",
+   "note": "The introduction, the notes and the summaries in square brackets are by the editors of 1897, Eleanor Marx Aveling and Edward Aveling, and most of the military articles, as they say, were written by Engels or grew out of his letters; the tag is for the letters and articles.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "eastern-question",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q815157",
+    "label": "Siege of Kars",
+    "kind": "happening"
+   },
+   "tag": null,
+   "basis": null,
+   "flags": [
+    {
+     "id": "CONTEMPORARY"
+    }
+   ],
+   "evidence": "The last four papers tell the fall of Kars out of the British Government’s own printed papers, as the introduction says, written in the spring after the surrender; these chapters do not show that he saw the siege.",
+   "source": [
+    {
+     "book": "eastern-question",
+     "ch": 0
+    },
+    {
+     "book": "eastern-question",
+     "ch": 110
+    },
+    {
+     "book": "eastern-question",
+     "ch": 111
+    },
+    {
+     "book": "eastern-question",
+     "ch": 112
+    },
+    {
+     "book": "eastern-question",
+     "ch": 113
+    },
+    {
+     "wd": "Q815157",
+     "p": "P580"
+    },
+    {
+     "wd": "Q815157",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1818,
+     "Q9061",
+     "P569"
+    ],
+    "died": [
+     1883,
+     "Q9061",
+     "P570"
+    ],
+    "start": [
+     1855,
+     "Q815157",
+     "P580"
+    ],
+    "end": [
+     1855,
+     "Q815157",
+     "P582"
+    ],
+    "written": [
+     1856,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "Four papers of the book are given to the siege and the despatches about it.",
+   "note": "The introduction, the notes and the summaries in square brackets are by the editors of 1897, Eleanor Marx Aveling and Edward Aveling, and most of the military articles, as they say, were written by Engels or grew out of his letters; the tag is for the letters and articles.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "eastern-question",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q815207",
+    "label": "Siege of Silistria (1854)",
+    "kind": "happening"
+   },
+   "tag": null,
+   "basis": null,
+   "flags": [
+    {
+     "id": "CONTEMPORARY"
+    }
+   ],
+   "evidence": "Chapter LXXIII goes through the siege from day to day, a few weeks after it was raised, from reports that had reached the papers; the chapter does not show that he saw it.",
+   "source": [
+    {
+     "book": "eastern-question",
+     "ch": 73
+    },
+    {
+     "wd": "Q815207",
+     "p": "P580"
+    },
+    {
+     "wd": "Q815207",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1818,
+     "Q9061",
+     "P569"
+    ],
+    "died": [
+     1883,
+     "Q9061",
+     "P570"
+    ],
+    "start": [
+     1854,
+     "Q815207",
+     "P580"
+    ],
+    "end": [
+     1854,
+     "Q815207",
+     "P582"
+    ],
+    "written": [
+     1856,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "A chapter of the book is an account of the siege.",
+   "note": "The introduction, the notes and the summaries in square brackets are by the editors of 1897, Eleanor Marx Aveling and Edward Aveling, and most of the military articles, as they say, were written by Engels or grew out of his letters; the tag is for the letters and articles.",
+   "judged": "2026-12-25",
    "entry": true
   },
   {

@@ -58,8 +58,10 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['anarchy'] },
     'decline-and-fall-5': { words: ['anarchy'] },
     'decline-and-fall-6': { words: ['anarchy'] },
+    'eastern-question': { words: ['anarchy'] },
     'economic-consequences-of-the-peace': { at: { anarchy: 'c07-p06' } },
     'fabian-essays-in-socialism': { words: ['anarchy'] },
+    'eighteenth-brumaire': { words: ['anarchy'] },
     'leviathan': { words: ['anarchy'] },
     'spirit-of-laws-1': { words: ['anarchy'] },
     'spirit-of-laws-2': { words: ['anarchy'] },
@@ -91,6 +93,7 @@ export const IDEAS = [
     'what-is-property': { at: { apprenticeship: 'c06-p490' } },
   } },
   { q: 'Q207946', idea: 'arbitration', books: {
+    'eastern-question': { words: ['arbitration'] },
     'peloponnesian-war': { words: ['arbitration'] },
     'reflections-on-violence': { words: ['arbitration'] },
   } },
@@ -114,6 +117,9 @@ export const IDEAS = [
     'democracy-in-america-1': { words: ['aristocracies', 'aristocracy'] },
     'democracy-in-america-2': { words: ['aristocracies', 'aristocracy'] },
     'old-regime-and-the-revolution': { words: ['aristocracy'] },
+    'eighteenth-brumaire': { words: ['aristocracy'] },
+    'british-expedition-to-the-crimea': { at: { aristocracy: 'c102-p33 c505-p47' } },
+    'eastern-question': { words: ['aristocracy'] },
     'peloponnesian-war': { words: ['aristocracy'] },
     'reflections-on-the-revolution-in-france': { words: ['aristocracy'] },
     'reflections-on-violence': { words: ['aristocracy'] },
@@ -191,6 +197,7 @@ export const IDEAS = [
     'leviathan': { words: ['baptisme'] },
   } },
   { q: 'Q484830', idea: 'barter', books: {
+    'british-expedition-to-the-crimea': { at: { barter: 'c905-p06' } },
     'capital-and-interest': { words: ['barter'] },
     'communist-manifesto': { at: { barter: 'c03-p12' } },
     'decline-and-fall-1': { at: { bartering: 'c02-n138' } },
@@ -234,6 +241,8 @@ export const IDEAS = [
     'origin-of-species': { words: ['geographical distribution'] },
   } },
   { q: 'Q273976', idea: 'blockade', books: {
+    'british-expedition-to-the-crimea': { words: ['blockade'] },
+    'eastern-question': { words: ['blockade'] },
     'decline-and-fall-5': { words: ['blockade'] },
     'decline-and-fall-6': { words: ['blockade'] },
     'economic-consequences-of-the-peace': { words: ['blockade'] },
@@ -248,6 +257,9 @@ export const IDEAS = [
     'god-and-the-state': { words: ['bourgeoisie'] },
     'junius-pamphlet': { words: ['bourgeoisie'] },
     'old-regime-and-the-revolution': { words: ['bourgeoisie'] },
+    'eighteenth-brumaire': { words: ['bourgeoisie'] },
+    'british-expedition-to-the-crimea': { words: ['bourgeoisie'] },
+    'eastern-question': { words: ['bourgeoisie'] },
     'socialism-utopian-and-scientific': { words: ['bourgeoisie'] },
     'what-is-property': { words: ['bourgeoisie'] },
   } },
@@ -321,7 +333,9 @@ export const IDEAS = [
   { q: 'Q543', idea: 'censorship', books: {
     'democracy-in-america-1': { words: ['censorship'] },
     'democracy-in-america-2': { words: ['censorship'] },
+    'eastern-question': { words: ['censorship'] },
     'old-regime-and-the-revolution': { words: ['censorship'] },
+    'eighteenth-brumaire': { at: { censorship: 'c04-p05' } },
     'on-liberty': { words: ['censorship'] },
   } },
   { q: 'Q8272977', idea: 'checks and balances', books: {
@@ -329,6 +343,7 @@ export const IDEAS = [
     'the-federalist': { at: { 'legislative balances': 'c09-p06' } },
   } },
   { q: 'Q1056721', idea: 'chivalry', books: {
+    'british-expedition-to-the-crimea': { words: ['chivalry'] },
     'decline-and-fall-1': { words: ['chivalry'] },
     'decline-and-fall-2': { at: { chivalry: 'c23-p150' } },
     'decline-and-fall-3': { words: ['chivalry'] },
@@ -368,7 +383,9 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['civil war'] },
     'decline-and-fall-5': { words: ['civil wars', 'civil war'] },
     'decline-and-fall-6': { words: ['civil wars', 'civil war'] },
+    'eastern-question': { words: ['civil war'] },
     'economic-consequences-of-the-peace': { words: ['civil war'] },
+    'eighteenth-brumaire': { at: { 'civil war': 'c01-p03', 'civil wars': 'c01-p23' } },
     'leviathan': { words: ['civill warres', 'civill warre', 'civill war'], as: { Q80330: { 'civill warre': 'c03-p04', 'Civill Warre': 'c18-p32', 'Civill warre': 'c48-p04', 'Civill warres': 'c48-p06' }, Q2577772: { 'Civill warres': 'c19-p32' } } },
     'spirit-of-laws-1': { words: ['civil war', 'civil wars'], not: { 'Civil Wars': 'c621-n03 c2207-n04', 'Civil War': 'c2202-n07 c2222-n23#1 c2222-n23#2' } },
     'spirit-of-laws-2': { words: ['civil war', 'civil wars'], not: { 'Civil War': 'c2321-n13' } },
@@ -392,7 +409,9 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['civilization'] },
     'decline-and-fall-5': { at: { civilization: 'c57-p64' } },
     'decline-and-fall-6': { words: ['civilization'] },
+    'eastern-question': { words: ['civilization'] },
     'economic-consequences-of-the-peace': { words: ['civilization'] },
+    'eighteenth-brumaire': { words: ['civilization'] },
     'essay-on-the-principle-of-population': { words: ['civilization'] },
     'fabian-essays-in-socialism': { words: ['civilization', 'civilisation'] },
     'god-and-the-state': { words: ['civilization'] },
@@ -411,6 +430,7 @@ export const IDEAS = [
   { q: 'Q1744607', idea: 'class struggle', books: {
     'communist-manifesto': { words: ['class struggles', 'class struggle'] },
     'fabian-essays-in-socialism': { words: ['class struggle'] },
+    'eighteenth-brumaire': { words: ['class struggle'] },
     'junius-pamphlet': { words: ['class struggles', 'class struggle'] },
   } },
   { q: 'Q4227971', idea: 'collective ownership', books: {
@@ -442,7 +462,9 @@ export const IDEAS = [
     'capital-and-interest': { words: ['competition'], not: { Competition: 'c702-n19' } },
     'communist-manifesto': { words: ['competition'] },
     'conquest-of-bread': { at: { competition: 'c08-p06 c11-p36 c16-p07 c17-p101' }, off: ['competition'] },
+    'eastern-question': { words: ['competition'] },
     'economic-consequences-of-the-peace': { words: ['competition'] },
+    'eighteenth-brumaire': { words: ['competition'] },
     'essay-on-the-principle-of-population': { words: ['competition'] },
     'fabian-essays-in-socialism': { words: ['competition'] },
     'free-trade': { words: ['competition'] },
@@ -471,6 +493,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['confiscations', 'confiscation'] },
     'decline-and-fall-5': { at: { confiscation: 'c54-p27' } },
     'decline-and-fall-6': { words: ['confiscation'] },
+    'eastern-question': { words: ['confiscation'] },
     'economic-consequences-of-the-peace': { words: ['confiscation'] },
     'reflections-on-the-revolution-in-france': { words: ['confiscations', 'confiscation'] },
     'the-federalist': { at: { confiscation: 'c69-p10' } },
@@ -478,6 +501,8 @@ export const IDEAS = [
   } },
   { q: 'Q580750', idea: 'conscription', books: {
     'conquest-of-bread': { at: { conscription: 'c02-p04' } },
+    'british-expedition-to-the-crimea': { words: ['conscription'] },
+    'eastern-question': { words: ['conscription'] },
     'democracy-in-america-1': { words: ['conscription'] },
     'old-regime-and-the-revolution': { words: ['conscription'] },
     'on-war': { at: { conscription: 'c504-p42' } },
@@ -489,6 +514,7 @@ export const IDEAS = [
   } },
   { q: 'Q7755', idea: 'constitution', books: {
     'common-sense': { words: ['constitution'] },
+    'eastern-question': { at: { constitution: 'c04-p10 c24-p08', constitutions: 'c35-p09#1 c35-p09#2 c38-p06', Constitutions: 'c17-p03' } },
     'on-liberty': { words: ['constitution'], not: { constitution: 'c04-p18' } },
     'second-treatise-of-government': { words: ['constitution'], not: { constitution: 'c07-p10 c08-p04' } },
     'peloponnesian-war': { words: ['constitution'], not: { constitution: 'c03-p03' } },
@@ -515,6 +541,8 @@ export const IDEAS = [
     'reflections-on-violence': { words: ['decadence'] },
   } },
   { q: 'Q1985622', idea: 'defense', books: {
+    'british-expedition-to-the-crimea': { at: { defensive: 'c501-p03 c501-p14 c701-p10 c906-p04' } },
+    'eastern-question': { at: { defensive: 'c03-p04 c31-p04 c48-p20 c52-p24 c53-p13#1 c53-p13#2 c78-p09 c89-p03 c89-p05 c89-p13 c110-p21#1 c110-p21#2' } },
     'on-war': { words: ['defensive form of war', 'defensive form', 'defensive war'], at: { 'strategic defensive': 'c702-p01', 'tactical defensive': 'c626-p15', defensive: 'c101-p73#2 c101-p74#1 c102-p23 c102-p24 c102-p57#1 c102-p57#3 c103-p58 c309-p02 c309-p20#1 c316-p18 c412-p28 c504-p31 c514-p62#1 c517-p09 c518-p05 c518-p06#2 c518-p07#1 c518-p07#2 c518-p08 c518-p09#1 c518-p09#2 c518-p10 c601-p04#1 c601-p04#2 c601-p07#1 c601-p07#2 c601-p08#1 c601-p08#2 c601-p08#3 c601-p08#5 c601-p08#6 c601-p11#1 c601-p11#2 c601-p12#2 c601-p12#3 c601-p12#4 c602-p02 c602-p05 c602-p06#1 c602-p06#2 c602-p07#1 c602-p07#2 c602-p07#4 c602-p08 c602-p09#1 c602-p11 c603-p10 c603-p11#2 c603-p11#4 c603-p11#5 c603-p17#1 c603-p17#2 c603-p17#3 c603-p17#4 c603-p17#5 c603-p18#1 c603-p19#2 c603-p22#4 c603-p22#5 c603-p24 c603-p25 c603-p26 c604-p13#1 c605-p01 c605-p02#2 c605-p03#1 c605-p03#2 c605-p03#3 c605-p04 c605-p05#2 c605-p07#2 c605-p07#3 c606-p01 c606-p03#3 c606-p04#1 c606-p04#3 c606-p06 c606-p13 c606-p20 c606-p22 c606-p23#1 c606-p23#3 c607-p01 c607-p02 c607-p03 c607-p04#1 c607-p05#2 c608-p02 c608-p03#2 c608-p05#1 c608-p05#2 c608-p08#2 c608-p09#1 c608-p09#4 c608-p10#1 c608-p11 c608-p12#1 c608-p12#2 c608-p18#1 c608-p18#2 c608-p22 c608-p23#2 c608-p24 c608-p25 c608-p26#1 c608-p26#2 c608-p28#1 c608-p28#2 c608-p31 c608-p37 c608-p38#1 c608-p38#2 c608-p42 c608-p43#1 c608-p43#2 c608-p45 c608-p56#2 c608-p58#3 c609-p05#2 c609-p11#2 c609-p11#3 c610-p09 c610-p10#2 c610-p21 c610-p40 c612-p01#2 c612-p19 c612-p21#1 c612-p21#2 c612-p23 c613-p25 c613-p27 c614-p09#1 c614-p09#2 c615-p01 c615-p11 c615-p16#2 c615-p26#2 c616-p10#1 c616-p10#3 c616-p11 c616-p12 c616-p35#1 c616-p35#2 c616-p39 c616-p42 c618-p35 c618-p49 c618-p51 c618-p61 c619-p04 c619-p06#1 c619-p06#2 c620-p22 c620-p32#1 c624-p02#1 c624-p42 c625-p68 c626-p15#3 c627-p02 c627-p06 c628-p11#2 c628-p12 c628-p13 c628-p14 c628-p53 c628-p84#1 c630-p03#2 c630-p65 c702-p01#1 c702-p01#3 c702-p01#5 c702-p01#6 c702-p02#3 c702-p03 c702-p04 c702-p05#1 c703-p01 c704-p10 c713-p01 c713-p11 c713-p13 c715-p05 c715-p12 c716-p09 c716-p10 c717-p02#1 c717-p20 c722-p45 c722-p48#1 c722-p48#2 c722-p56 c722-p57#3 c722-p60#1 c722-p60#2 c804-p48#1 c804-p48#4 c804-p48#5 c805-p06 c807-p13 c808-p02#2 c808-p02#4 c808-p08#1 c808-p11#1 c808-p11#2 c808-p18 c809-p28 c809-p76 c809-p94 c809-p136', Defensive: 'c102-p25#2 c601-p03' } },
   } },
   { q: 'Q179352', idea: 'despotism', books: {
@@ -528,6 +556,7 @@ export const IDEAS = [
     'english-constitution': { words: ['despotism'] },
     'fabian-essays-in-socialism': { words: ['despotism'] },
     'god-and-the-state': { words: ['despotism', 'despotisms'] },
+    'eastern-question': { words: ['despotism'] },
     'on-liberty': { words: ['despotism'] },
     'second-treatise-of-government': { words: ['despotical power'] },
     'discourses-on-livy': { words: ['despotism'] },
@@ -535,6 +564,7 @@ export const IDEAS = [
     'democracy-in-america-1': { words: ['despotism'] },
     'democracy-in-america-2': { words: ['despotism'] },
     'old-regime-and-the-revolution': { words: ['despotism'] },
+    'eighteenth-brumaire': { words: ['despotism'] },
     'peloponnesian-war': { at: { despotism: 'c09-p37' } },
     'reflections-on-the-revolution-in-france': { words: ['despotism'] },
     'reflections-on-violence': { words: ['despotism'] },
@@ -554,6 +584,7 @@ export const IDEAS = [
     'origin-of-species': { words: ['dimorphism'] },
   } },
   { q: 'Q331662', idea: 'disarmament', books: {
+    'eastern-question': { words: ['disarmament'] },
     'economic-consequences-of-the-peace': { at: { disarmament: 'c05-n118' } },
     'on-war': { off: ['disarmament'] },
   } },
@@ -583,6 +614,8 @@ export const IDEAS = [
     'decline-and-fall-6': { at: { 'divine right': 'c64-p04' } },
     'fabian-essays-in-socialism': { words: ['divine right'] },
     'god-and-the-state': { at: { 'divine right': 'c00-p06' } },
+    'eastern-question': { words: ['divine right of kings'] },
+    'eighteenth-brumaire': { at: { 'divine right': 'c02-p16' } },
     'reflections-on-violence': { at: { 'divine right': 'c107-p93' } },
     'rights-of-man': { words: ['Divine Right'] },
     'what-is-property': { words: ['divine right'] },
@@ -592,6 +625,7 @@ export const IDEAS = [
     'communist-manifesto': { words: ['division of labor'] },
     'conquest-of-bread': { words: ['division of labour'] },
     'decline-and-fall-4': { at: { 'division of labor': 'c40-p71' } },
+    'eighteenth-brumaire': { at: { 'division of labor': 'c07-p18' } },
     'essay-on-the-principle-of-population': { words: ['divisions of labour'] },
     'fabian-essays-in-socialism': { words: ['division of labor'] },
     'free-trade': { words: ['division of labor'] },
@@ -614,6 +648,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['divorce'] },
     'decline-and-fall-5': { words: ['divorce'] },
     'decline-and-fall-6': { words: ['divorce'], at: { divorces: 'c65-p67' } },
+    'eastern-question': { at: { divorces: 'c57-p15' } },
     'reflections-on-violence': { words: ['divorce'] },
     'spirit-of-laws-1': { words: ['divorce', 'divorces'] },
     'spirit-of-laws-2': { words: ['divorce', 'divorces'] },
@@ -669,6 +704,8 @@ export const IDEAS = [
     'communist-manifesto': { words: ['emancipation'] },
     'fabian-essays-in-socialism': { words: ['emancipation'] },
     'god-and-the-state': { words: ['emancipation'] },
+    'eastern-question': { at: { emancipation: 'c57-p16 c59-p03 c86-p06' } },
+    'eighteenth-brumaire': { words: ['emancipation'] },
     'reflections-on-violence': { words: ['emancipation'] },
     'what-is-property': { words: ['emancipation'], not: { emancipation: 'c03-p13' } },
   } },
@@ -689,9 +726,12 @@ export const IDEAS = [
   } },
   // Smith's "Epicurean" system, Part VI (24 December 2026).
   { q: 'Q179541', idea: 'Epicureanism', books: {
+    'british-expedition-to-the-crimea': { at: { Epicurean: 'c704-p10' } },
     'theory-of-moral-sentiments': { words: ['Epicurean'] },
   } },
   { q: 'Q773009', idea: 'equality', books: {
+    'british-expedition-to-the-crimea': { words: ['equality'] },
+    'eastern-question': { words: ['equality'] },
     'common-sense': { words: ['equality'] },
     'communist-manifesto': { at: { equality: 'c03-p34' } },
     'conquest-of-bread': { words: ['equality'] },
@@ -769,6 +809,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['excommunication'], at: { excommunications: 'c47-p64' } },
     'decline-and-fall-5': { words: ['excommunication'], at: { excommunications: 'c56-p121' } },
     'decline-and-fall-6': { words: ['excommunication'] },
+    'eastern-question': { words: ['excommunication'] },
     'leviathan': { words: ['excommunication'] },
     'wealth-of-nations-2': { at: { excommunication: 'c501-p210' } },
     'what-is-property': { at: { excommunications: 'c05-n175' } },
@@ -795,6 +836,8 @@ export const IDEAS = [
     'origin-of-species': { words: ['extinction'] },
   } },
   { q: 'Q168247', idea: 'famine', books: {
+    'british-expedition-to-the-crimea': { words: ['famine'] },
+    'eastern-question': { words: ['famine'] },
     'communist-manifesto': { at: { famine: 'c01-p31' } },
     'conquest-of-bread': { at: { famine: 'c02-p35 c02-p43 c05-p07 c05-p102 c05-p109 c05-p131', Famine: 'c05-p07' } },
     'decline-and-fall-1': { words: ['famine'], at: { famines: 'c02-p134' } },
@@ -816,6 +859,8 @@ export const IDEAS = [
     'what-is-property': { words: ['famine'] },
   } },
   { q: 'Q489750', idea: 'fanaticism', books: {
+    'british-expedition-to-the-crimea': { words: ['fanaticism'] },
+    'eastern-question': { words: ['fanaticism'] },
     'decline-and-fall-1': { words: ['fanaticism'] },
     'decline-and-fall-2': { words: ['fanaticism'] },
     'decline-and-fall-3': { words: ['fanaticism'] },
@@ -826,6 +871,7 @@ export const IDEAS = [
     'reflections-on-violence': { at: { fanaticism: 'c105-n19' } },
   } },
   { q: 'Q29253', idea: 'fatalism', books: {
+    'eastern-question': { words: ['fatalism'] },
     'what-is-property': { at: { fatalism: 'c06-p416' } },
   } },
   { q: 'Q11071039', idea: 'Fee tail', books: {
@@ -845,10 +891,12 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['feudal tenures', 'feudal system', 'feudal'], at: { 'feudal aristocracy': 'c69-p03', 'feudal lords': 'c61-p90', 'feudal laws': 'c64-p103' } },
     'democracy-in-america-1': { words: ['feudal system'] },
     'democracy-in-america-2': { words: ['feudal system'] },
+    'eastern-question': { words: ['feudalism', 'feudal'] },
     'economic-consequences-of-the-peace': { at: { feudalism: 'c07-p65' } },
     'fabian-essays-in-socialism': { words: ['feudalism', 'feudal system'] },
     'natural-value': { at: { feudal: 'c207-p03' } },
     'old-regime-and-the-revolution': { words: ['feudal system', 'feudalism'] },
+    'eighteenth-brumaire': { words: ['feudalism', 'feudal lords', 'feudal'] },
     'on-liberty': { at: { feudality: 'c03-p15' } },
     'on-war': { words: ['feudal'], at: { 'feudal system': 'c803-p38', 'feudal lords': 'c803-p31', 'feudal laws': 'c504-p38', 'feudal law': 'c514-p04' } },
     'reflections-on-the-revolution-in-france': { words: ['feudal'], at: { 'feudal tenure': 'c10-p69' } },
@@ -869,12 +917,14 @@ export const IDEAS = [
     'wealth-of-nations-1': { words: ['fixed capital'], at: { 'fixed capitals': 'c201-p05' } },
   } },
   { q: 'Q1427134', idea: 'flanking maneuver', books: {
+    'british-expedition-to-the-crimea': { at: { 'turning movement': 'c204-p01' } },
     'on-war': { words: ['turning movements', 'turning movement'], at: { 'strategic envelopment': 'c715-p10' } },
   } },
   { q: 'Q1140228', idea: 'fog of war', books: {
     'on-war': { at: { fog: 'c202-p61' } },
   } },
   { q: 'Q9476', idea: 'free will', books: {
+    'british-expedition-to-the-crimea': { words: ['free will'] },
     'decline-and-fall-1': { at: { 'free-will': 'c09-p73' } },
     'decline-and-fall-3': { at: { 'freedom of the will': 'c37-p117', 'free will': 'c33-p36' } },
     'decline-and-fall-4': { at: { 'free will': 'c39-p131' } },
@@ -890,6 +940,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['religious freedom'] },
     'decline-and-fall-5': { words: ['religious freedom'] },
     'decline-and-fall-6': { at: { 'religious freedom': 'c59-p113' } },
+    'eastern-question': { at: { 'religious liberty': 'c04-p08 c04-p09', 'religious freedom': 'c55-p44' } },
     'on-liberty': { words: ['religious freedom'], at: { 'freedom of worship': 'c02-n24', 'religious liberty': 'c01-p07' } },
   } },
   { q: 'Q22692', idea: 'freedom of speech', books: {
@@ -905,7 +956,9 @@ export const IDEAS = [
     'communist-manifesto': { at: { 'freedom of the press': 'c03-p34' } },
     'democracy-in-america-1': { words: ['liberty of the press', 'freedom of the press'] },
     'democracy-in-america-2': { words: ['liberty of the press'] },
+    'eastern-question': { at: { 'liberty of the press': 'c19-p06' } },
     'old-regime-and-the-revolution': { words: ['liberty of the press', 'freedom of the press'] },
+    'eighteenth-brumaire': { at: { 'freedom of the press': 'c02-p07', 'liberty of the press': 'c04-p11' } },
     'on-liberty': { at: { 'liberty of the press': 'c02-p01', 'freedom of the press': 'c05-p20' } },
     'the-federalist': { words: ['liberty of the press', 'freedom of the press'] },
     'what-is-property': { at: { 'liberty of the press': 'c06-p04' } },
@@ -941,6 +994,8 @@ export const IDEAS = [
   { q: 'Q3024789', idea: 'government debt', books: {
     'economic-consequences-of-the-peace': { words: ['national debt', 'public debt'], at: { 'public debts': 'c04-p36' } },
     'fabian-essays-in-socialism': { words: ['national debt'] },
+    'eighteenth-brumaire': { at: { 'national debt': 'c07-p30' } },
+    'british-expedition-to-the-crimea': { at: { 'National Debt': 'c908-p23' } },
     'principles-of-political-economy-and-taxation': { words: ['national debt'] },
     'protection-or-free-trade': { words: ['public debts', 'public debt'] },
     'reflections-on-the-revolution-in-france': { words: ['public debts'], at: { 'national debt': 'c10-p68', 'public debt': 'c10-p48' } },
@@ -953,6 +1008,7 @@ export const IDEAS = [
   { q: 'Q170161', idea: 'guild', books: {
     'communist-manifesto': { words: ['guilds', 'guild'] },
     'conquest-of-bread': { at: { guilds: 'c03-p29 c11-p36' } },
+    'eastern-question': { at: { guilds: 'c19-p06' } },
     'old-regime-and-the-revolution': { words: ['guilds'] },
     'on-war': { at: { guild: 'c305-p03' } },
     'reflections-on-violence': { at: { guild: 'c104-p20' } },
@@ -961,6 +1017,7 @@ export const IDEAS = [
     'what-is-property': { at: { guilds: 'c06-p191' } },
   } },
   { q: 'Q220596', idea: 'habeas corpus', books: {
+    'eastern-question': { words: ['habeas corpus'] },
     'the-federalist': { words: ['habeas corpus'] },
   } },
   { q: 'Q831403', idea: 'harm principle', books: {
@@ -1005,6 +1062,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['holy war'] },
     'decline-and-fall-5': { words: ['holy wars', 'holy war'] },
     'decline-and-fall-6': { words: ['holy war'], at: { 'holy wars': 'c61-p90' } },
+    'eastern-question': { at: { 'holy war': 'c86-p03' } },
     'what-is-property': { off: ['holy war'], at: { 'holy wars': 'c01-p33' } },
   } },
   { q: 'Q15220693', idea: 'homeland for the Jewish people', books: {
@@ -1025,6 +1083,7 @@ export const IDEAS = [
     'origin-of-species': { words: ['hybridism', 'hybrids', 'hybrid'] },
   } },
   { q: 'Q181543', idea: 'iconoclasm', books: {
+    'british-expedition-to-the-crimea': { at: { iconoclasts: 'c102-p24' } },
     'decline-and-fall-2': { at: { 'worship of images': 'c23-n50' } },
     'decline-and-fall-4': { words: ['iconoclasts', 'iconoclast'], at: { 'worship of images': 'c47-p133', 'image worship': 'c48-n23', 'image-worship': 'c48-n23' } },
     'decline-and-fall-5': { words: ['worship of images', 'image-worship', 'iconoclasts', 'iconoclast'] },
@@ -1047,6 +1106,7 @@ export const IDEAS = [
   { q: 'Q480498', idea: 'impeachment', books: {
     'democracy-in-america-1': { words: ['impeachments', 'impeachment'] },
     'english-constitution': { words: ['impeachment'] },
+    'eastern-question': { words: ['impeachment'] },
     'reflections-on-the-revolution-in-france': { words: ['impeachment'] },
     'spirit-of-laws-1': { words: ['impeachment', 'impeachments'] },
     'the-federalist': { words: ['impeachments', 'impeachment', 'impeached'] },
@@ -1111,6 +1171,7 @@ export const IDEAS = [
     'decline-and-fall-5': { off: ['interest'], at: { interest: 'c50-p189 c53-p09' } },
     'decline-and-fall-6': { off: ['interest'] },
     'economic-consequences-of-the-peace': { off: ['interest'], at: { interest: 'c02-p30#1 c02-p30#2 c05-n115 c05-p120 c05-p124 c05-p125#1 c05-p125#2 c05-p125#5 c05-p125#6 c05-p125#7 c05-p125#9 c05-n213#1 c05-p266 c05-n268 c07-p27 c07-n48 c07-p56 c07-p62 c07-n69#2' } },
+    'eighteenth-brumaire': { at: { interest: 'c04-p05 c07-p30#1 c07-p30#2 c07-p30#3 c07-p31' }, off: ['interest'] },
     'magna-carta': { words: ['interest'] }, // a debt to the Jews shall not bear interest while the heir is under age (chapter 10)
     'natural-value': { words: ['interest'], not: { interest: 'c00-p11 c00-p15 c00-p62#1 c107-p01#1 c107-p01#2 c107-p01#3 c107-p03 c110-p11#1 c110-p11#4 c201-p05 c201-p06 c201-p09 c203-p03 c203-p04 c204-p03 c205-p07 c206-p07 c207-p02 c317-n19#3 c410-p09 c505-p05 c509-p06#1 c509-p07 c511-p01#4 c602-p07 c603-p07 c101-p03 c106-p02 c110-p11#2 c110-p11#3 c110-p11#5 c110-p19 c111-p02#1 c111-p02#2 c511-p09#3 c602-p06#1 c602-p06#2 c509-p06#2' } },
     'positive-theory-of-capital': { words: ['interest'], not: { interest: 'c00-p42#1 c101-p19 c102-p08#1 c102-p08#2 c202-p06 c203-p11 c302-p05#1 c302-p05#2 c404-p12 c406-n04 c407-p02 c601-p18#2 c606-p03 c703-n13#10 c704-p04 c704-n30#4 c00-p37 c106-p23', Interest: 'c02-p02#2' } },
@@ -1202,6 +1263,7 @@ export const IDEAS = [
     'on-war': { words: ['levée en masse'] },
   } },
   { q: 'Q6151747', idea: 'line of communication', books: {
+    'eastern-question': { words: ['line of communication', 'lines of communication'] },
     'on-war': { words: ['lines of communications', 'lines of communication', 'line of communication'] },
   } },
   { q: 'Q8078', idea: 'logic', books: {
@@ -1295,6 +1357,7 @@ export const IDEAS = [
     'communist-manifesto': { words: ['instruments of production', 'means of production'] },
     'conquest-of-bread': { words: ['instruments of production', 'means of production'] },
     'fabian-essays-in-socialism': { words: ['means of production', 'instruments of production'] },
+    'eighteenth-brumaire': { at: { 'means of production': 'c01-p24' } },
     'karl-marx-and-the-close-of-his-system': { words: ['means of production'] },
     'natural-value': { words: ['means of production'], at: { 'instruments of production': 'c302-p09' } },
     'positive-theory-of-capital': { words: ['instruments of production', 'means of production'] },
@@ -1343,12 +1406,14 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { 'middle class': 'c44-p133' } },
     'fabian-essays-in-socialism': { words: ['middle class', 'middle classes'] },
     'god-and-the-state': { words: ['middle class'] },
+    'eastern-question': { words: ['middle class', 'middle classes'] },
     'natural-value': { words: ['middle classes'] },
     'on-liberty': { words: ['middle class'], at: { 'middle classes': 'c02-p23' } },
     'representative-government': { words: ['middle classes', 'middle class'] },
     'democracy-in-america-1': { words: ['middle classes'] },
     'democracy-in-america-2': { words: ['middle classes'] },
     'old-regime-and-the-revolution': { words: ['middle classes', 'middle class'] },
+    'eighteenth-brumaire': { words: ['middle class'] },
     'reflections-on-the-revolution-in-france': { at: { 'middle classes': 'c10-p118' } },
     'reflections-on-violence': { words: ['middle classes', 'middle class'] },
     'the-federalist': { at: { 'middle class': 'c09-p21' } },
@@ -1360,6 +1425,8 @@ export const IDEAS = [
     'junius-pamphlet': { words: ['militarism'] },
   } },
   { q: 'Q2088231', idea: 'military reserve', books: {
+    'british-expedition-to-the-crimea': { at: { reserves: 'c101-p05 c204-p26 c204-p28 c204-p44 c303-p30 c503-p11 c601-p11 c601-p20 c601-p29 c702-p12 c702-p19 c702-p20 c704-p43#1 c704-p43#2 c706-p02 c706-p07 c706-p48 c706-p55#1 c706-p55#2 c706-p59 c707-p12 c708-p20 c802-p30 c902-p01 c1007-p02 c1009-p23#1 c1009-p23#2 c1010-p07 c1012-p10 c1012-p13' } },
+    'eastern-question': { at: { reserves: 'c32-p07 c34-p09 c34-p10#1 c34-p10#2 c46-p04 c48-p28 c66-p13 c68-p08 c73-p14#1 c73-p14#2 c89-p04 c94-p06 c105-p07 c105-p09#1 c105-p09#2 c107-p04 c107-p07 c110-p23', reserve: 'c01-p10 c34-p13 c34-p14 c53-p13 c68-p09 c77-p17 c78-p02 c89-p06 c94-p05 c105-p05 c107-p02' } },
     'on-war': { words: ['strategic reserve', 'reserves', 'reserve'], at: { 'strategic reserves': 'c313-p11', 'tactical reserve': 'c312-p15' }, not: { reserves: 'c516-p02', reserve: 'c101-p66 c513-p16 c604-p01' } },
   } },
   { q: 'Q192386', idea: 'military science', books: {
@@ -1372,6 +1439,7 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { tactics: 'c46-p57 c46-p110#1 c46-p110#2' } },
     'decline-and-fall-5': { words: ['tactics'], not: { Tactics: 'c52-n31 c53-n96 c53-n97 c53-n110 c55-p37', tactics: 'c53-p93#2' } },
     'decline-and-fall-6': { words: ['tactics'], not: { Tactics: 'c65-n59' } },
+    'eastern-question': { at: { tactics: 'c34-p12 c34-p13 c40-p06 c66-p13#1 c66-p13#2' } },
     'on-war': { words: ['tactics'], not: { Tactics: 'c201-p41' } },
     'peloponnesian-war': { words: ['tactics'] },
   } },
@@ -1379,6 +1447,8 @@ export const IDEAS = [
     'on-war': { words: ['theory for the conduct of war', 'theory of the conduct of war', 'military theory', 'theory of war'] },
   } },
   { q: 'Q153936', idea: 'militia', books: {
+    'british-expedition-to-the-crimea': { at: { militia: 'c505-p18' } },
+    'eastern-question': { words: ['militia'] },
     'decline-and-fall-1': { words: ['militia'], not: { Militia: 'c01-n62 c01-n81 c06-n34' } },
     'decline-and-fall-3': { at: { militia: 'c31-p195' } },
     'decline-and-fall-4': { at: { Militia: 'c41-n124' } },
@@ -1420,6 +1490,7 @@ export const IDEAS = [
     'decline-and-fall-2': { words: ['monopoly'], not: { monopoly: 'c24-n123' } },
     'decline-and-fall-4': { words: ['monopolies', 'monopoly'], not: { monopoly: 'c44-p81 c44-n84 c44-p188' } },
     'decline-and-fall-5': { words: ['monopoly'] },
+    'eastern-question': { at: { monopoly: 'c03-p04 c22-p03 c22-p31' } },
     'economic-consequences-of-the-peace': { at: { monopolies: 'c02-p04' } },
     'fabian-essays-in-socialism': { words: ['monopoly', 'monopolies'] },
     'karl-marx-and-the-close-of-his-system': { words: ['monopoly'] },
@@ -1449,6 +1520,7 @@ export const IDEAS = [
     'origin-of-species': { words: ['morphology'] },
   } },
   { q: 'Q1210930', idea: 'mountain warfare', books: {
+    'eastern-question': { words: ['mountain warfare'] },
     'on-war': { words: ['mountain warfare'] },
   } },
   { q: 'Q844212', idea: 'mutualism', books: {
@@ -1525,6 +1597,7 @@ export const IDEAS = [
     'discourses-on-livy': { words: ['nobility'], not: { nobility: 'c127-p01 c327-p02' } },
     'english-constitution': { words: ['nobility'] },
     'god-and-the-state': { words: ['nobility'] },
+    'eastern-question': { words: ['nobility'] },
     'reflections-on-the-revolution-in-france': { words: ['nobility'], not: { nobility: 'c10-p22', Nobility: 'c10-p102' } },
     'reflections-on-violence': { off: ['nobility'], at: { nobility: 'c102-p28 c800-p09' } },
     'rights-of-man': { words: ['nobility'] },
@@ -1542,6 +1615,8 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { Novatians: 'c47-p36' } },
   } },
   { q: 'Q2001676', idea: 'offensive', books: {
+    'british-expedition-to-the-crimea': { at: { offensive: 'c301-p11 c501-p03 c702-p01 c1008-p04 c1009-p24 c1012-p17' } },
+    'eastern-question': { at: { offensive: 'c31-p09 c31-p10 c34-p13 c40-p09 c43-p10 c53-p13#1 c53-p13#2 c53-p14 c54-p09 c66-p13 c68-p09 c78-p06 c78-p09 c87-p04 c89-p03 c96-p06 c97-p04 c107-p07 c111-p02' } },
     'on-war': { words: ['offensive war'], off: ['offensive'], at: { offensive: 'c101-p73 c101-p74 c309-p20#2 c316-p11 c317-p02#2 c402-p05 c405-p04 c408-p11 c411-p12#1 c411-p12#2 c412-p13 c504-p29 c504-p31 c504-p32#1 c504-p32#2 c504-p37 c514-p62 c516-p07 c518-p09 c518-p10 c601-p02#1 c601-p02#3 c601-p02#5 c601-p04#1 c601-p07#1 c601-p07#3 c601-p08 c601-p09#1 c601-p10#2 c601-p12#1 c601-p12#2 c601-p12#3 c602-p02 c602-p03 c602-p04 c602-p06#1 c602-p06#3 c602-p08 c602-p09#1 c602-p09#3 c603-p09 c603-p10#2 c603-p11#1 c603-p11#3 c603-p11#4 c603-p17#1 c603-p17#2 c603-p17#3 c603-p17#4 c603-p17#5 c603-p22#2 c603-p22#3 c603-p23 c603-p24 c603-p25 c603-p26 c604-p01 c604-p02 c605-p01 c605-p03#1 c605-p03#2 c605-p06 c605-p07#1 c606-p03 c606-p04 c606-p06 c606-p22 c607-p01 c607-p02 c607-p04#1 c607-p05#1 c608-p18 c608-p22 c608-p31 c608-p43 c608-p49 c608-p55 c608-p59 c609-p01#4 c609-p09 c609-p11 c615-p13 c615-p26 c618-p61 c624-p02 c628-p11 c628-p40#2 c628-p59 c628-p84 c630-p01 c630-p03#2 c630-p44#2 c630-p64#3 c630-p65 c630-p68#2 c702-p01#2 c703-p01#1 c703-p01#2 c703-p02#1 c703-p02#2 c707-p04#3 c708-p10 c710-p01 c710-p03 c713-p01 c713-p02#1 c713-p02#2 c713-p11 c714-p03 c715-p03#1 c715-p03#2 c716-p09 c716-p10 c717-p03#1 c717-p03#2 c717-p03#3 c717-p07 c717-p20 c722-p48#1 c722-p54#1 c722-p58 c722-p59 c722-p60#1 c722-p60#2 c803-p57 c805-p05#2 c807-p03 c808-p02 c809-p18 c809-p31 c809-p36 c809-p94#1 c809-p136#2', Offensive: 'c102-p25' } },
   } },
   { q: 'Q79751', idea: 'oligarchy', books: {
@@ -1601,6 +1676,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['paganism'] },
     'decline-and-fall-5': { words: ['paganism'] },
     'decline-and-fall-6': { words: ['paganism'] },
+    'eastern-question': { at: { Paganism: 'c25-p07' } },
     'on-liberty': { at: { Paganism: 'c02-p42' } },
     'reflections-on-violence': { words: ['paganism'] },
   } },
@@ -1653,6 +1729,7 @@ export const IDEAS = [
   { q: 'Q836994', idea: 'pauperism', books: {
     'communist-manifesto': { at: { pauperism: 'c01-p56' } },
     'fabian-essays-in-socialism': { words: ['pauperism'] },
+    'eighteenth-brumaire': { at: { pauperism: 'c07-p29' } },
     'on-liberty': { at: { pauperism: 'c05-p23' } },
     'protection-or-free-trade': { words: ['pauperism'] },
     'what-is-property': { words: ['pauperism'] },
@@ -1677,6 +1754,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['persecution'], at: { persecutions: 'c49-n31' } },
     'decline-and-fall-6': { words: ['persecution'], at: { persecutions: 'c64-n11' } },
     'god-and-the-state': { words: ['persecution'] },
+    'eastern-question': { at: { persecution: 'c22-p15 c49-p16' } },
     'on-liberty': { words: ['persecutions', 'persecution'] },
     'reflections-on-the-revolution-in-france': { words: ['persecutions', 'persecution'], not: { 'persécutions': 'c10-n128' } },
     'reflections-on-violence': { words: ['persecutions', 'persecution'] },
@@ -1687,6 +1765,7 @@ export const IDEAS = [
   } },
   { q: 'Q75617', idea: 'petite bourgeoisie', books: {
     'communist-manifesto': { words: ['petty bourgeoisie', 'petty bourgeois'] },
+    'eighteenth-brumaire': { at: { 'small traders’ class': 'c01-p20 c01-p23 c02-p03 c03-p14#1 c03-p14#2 c03-p14#3 c03-p14#4 c03-p16 c03-p17 c03-p18 c03-p32' } },
   } },
   { q: 'Q120999319', idea: 'phlogiston theory', books: {
     'on-liberty': { at: { phlogiston: 'c02-p28' } },
@@ -1697,6 +1776,7 @@ export const IDEAS = [
     'protection-or-free-trade': { words: ['French economists'] },
   } },
   { q: 'Q1644573', idea: 'pilgrimage', books: {
+    'british-expedition-to-the-crimea': { at: { pilgrimage: 'c106-p11 c106-p20' } },
     'decline-and-fall-1': { at: { pilgrimage: 'c06-p60' } },
     'decline-and-fall-2': { words: ['pilgrimage'], at: { pilgrimages: 'c25-p102' } },
     'decline-and-fall-3': { words: ['pilgrimages', 'pilgrimage'] },
@@ -1719,6 +1799,8 @@ export const IDEAS = [
     'what-is-property': { at: { representation: 'c04-p251' } },
   } },
   { q: 'Q721368', idea: 'poll tax', books: {
+    'british-expedition-to-the-crimea': { at: { 'capitation-tax': 'c908-p19' } },
+    'eastern-question': { at: { 'capitation tax': 'c49-p24 c57-p14' } },
     'decline-and-fall-1': { words: ['capitation'] },
     'decline-and-fall-2': { words: ['capitation tax', 'capitation'], not: { capitation: 'c17-p227#2' } },
     'decline-and-fall-4': { words: ['capitation tax'], at: { capitation: 'c48-p37' } },
@@ -1757,7 +1839,9 @@ export const IDEAS = [
     'decline-and-fall-1': { at: { 'sovereignty of the people': 'c02-p105' } },
     'democracy-in-america-1': { words: ['sovereignty of the people'] },
     'democracy-in-america-2': { words: ['sovereignty of the people'] },
+    'eastern-question': { at: { 'sovereignty of the people': 'c86-p09' } },
     'old-regime-and-the-revolution': { words: ['sovereignty of the people'] },
+    'eighteenth-brumaire': { at: { 'sovereignty of the people': 'c05-p02' } },
     'what-is-property': { words: ['sovereignty of the people'] },
   } },
   { q: 'Q193203', idea: 'predestination', books: {
@@ -1766,9 +1850,11 @@ export const IDEAS = [
     'decline-and-fall-3': { words: ['predestination'] },
     'decline-and-fall-4': { at: { predestination: 'c43-p140' } },
     'decline-and-fall-5': { words: ['predestination'] },
+    'eastern-question': { words: ['predestination'] },
     'reflections-on-violence': { at: { predestination: 'c01-p39' } },
   } },
   { q: 'Q179742', idea: 'prejudice', books: {
+    'eastern-question': { at: { prejudices: 'c11-p28 c21-p12 c95-p06 c104-p04' } },
     'reflections-on-the-revolution-in-france': { words: ['prejudices', 'prejudice'], not: { prejudice: 'c02-p37 c10-p28 c10-p45 c10-p52', 'préjudice': 'c12-n20' } },
   } },
   { q: 'Q1497716', idea: 'prices of production', books: {
@@ -1799,7 +1885,9 @@ export const IDEAS = [
     'decline-and-fall-3': { words: ['private property'] },
     'decline-and-fall-4': { at: { 'private property': 'c41-p125' } },
     'decline-and-fall-6': { at: { 'private property': 'c71-p76' } },
+    'eastern-question': { at: { 'private property': 'c63-p09' } },
     'economic-consequences-of-the-peace': { words: ['private property'] },
+    'eighteenth-brumaire': { at: { 'private property': 'c05-p14' } },
     'essay-on-the-principle-of-population': { words: ['administration of property'] },
     'fabian-essays-in-socialism': { words: ['private property', 'Private Property'] },
     'natural-value': { words: ['private property'] },
@@ -1842,8 +1930,10 @@ export const IDEAS = [
   { q: 'Q132603', idea: 'proletariat', books: {
     'communist-manifesto': { words: ['proletarians', 'proletariat', 'proletarian'] },
     'conquest-of-bread': { words: ['proletarians', 'proletariat', 'proletarian'] },
+    'eastern-question': { words: ['proletariat', 'proletarian', 'proletarians'] },
     'economic-consequences-of-the-peace': { at: { proletariat: 'c06-p14' } },
     'fabian-essays-in-socialism': { words: ['proletariat', 'proletarians'] },
+    'eighteenth-brumaire': { words: ['proletariat', 'proletarians'] },
     'free-trade': { words: ['proletarians', 'proletariat'] },
     'god-and-the-state': { words: ['proletariat'] },
     'junius-pamphlet': { words: ['proletarians', 'proletariat'] },
@@ -1855,10 +1945,12 @@ export const IDEAS = [
   // Protection", "protection to home industry"), and the lake's protectionism has it for a name.
   { q: 'Q179073', idea: 'protectionism', books: {
     'fabian-essays-in-socialism': { at: { Protection: 'c05-p23#1 c05-p23#2 c05-p23#3' }, off: ['protection'] },
+    'eastern-question': { at: { protection: 'c02-p05', protectionist: 'c46-p08' } },
     'free-trade': { words: ['protection', 'protectionist'] },
     'protection-or-free-trade': { words: ['protectionism', 'protection', 'protectionist'] },
   } },
   { q: 'Q164142', idea: 'protectorate', books: {
+    'eastern-question': { at: { protectorate: 'c01-p08 c04-p06' } },
     'economic-consequences-of-the-peace': { at: { protectorates: 'c04-p42' } },
   } },
   { q: 'Q23540', idea: 'Protestantism', books: {
@@ -1881,6 +1973,9 @@ export const IDEAS = [
     'democracy-in-america-1': { words: ['public opinion'] },
     'democracy-in-america-2': { words: ['public opinion'] },
     'old-regime-and-the-revolution': { words: ['public opinion'] },
+    'eighteenth-brumaire': { words: ['public opinion'] },
+    'british-expedition-to-the-crimea': { words: ['public opinion'] },
+    'eastern-question': { words: ['public opinion'] },
     'on-war': { words: ['public opinion'] },
     'positive-theory-of-capital': { at: { 'public opinion': 'c104-n11' } },
     'protection-or-free-trade': { words: ['public opinion'] },
@@ -1897,6 +1992,8 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { at: { purgatory: 'c11-p52' } },
   } },
   { q: 'Q11639276', idea: 'pursuit', books: {
+    'british-expedition-to-the-crimea': { at: { pursuit: 'c204-p28 c205-p07 c303-p31 c908-p11 c1010-p29' } },
+    'eastern-question': { at: { pursuit: 'c40-p10 c80-p07' } },
     'on-war': { words: ['pursuit'], not: { pursuit: 'c103-p27 c306-p13 c612-p10 c809-p72' } },
   } },
   { q: 'Q2112141', idea: 'Rate of profit', books: {
@@ -1920,6 +2017,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['religious toleration', 'toleration'] },
     'decline-and-fall-5': { words: ['toleration'] },
     'decline-and-fall-6': { words: ['toleration'] },
+    'eastern-question': { at: { toleration: 'c55-p10' } },
     'on-liberty': { words: ['toleration'], at: { 'religious toleration': 'c01-p16' } },
     'reflections-on-the-revolution-in-france': { words: ['toleration'], not: { toleration: 'c10-p140 c10-p142' } },
     'rights-of-man': { words: ['toleration'] },
@@ -1938,6 +2036,8 @@ export const IDEAS = [
   { q: 'Q7270', idea: 'republic', books: {
     'common-sense': { words: ['republic'] },
     'english-constitution': { words: ['republic', 'Republic', 'republics'] },
+    'eastern-question': { words: ['republic', 'republics'] },
+    'eighteenth-brumaire': { words: ['republics', 'republic'] },
     'on-liberty': { at: { republics: 'c01-p14', republic: 'c01-p04' } },
     'second-treatise-of-government': { at: { republic: 'c18-p13' } },
     'discourses-on-livy': { words: ['republics', 'republic'] },
@@ -1961,10 +2061,12 @@ export const IDEAS = [
   { q: 'Q10931', idea: 'revolution', books: {
     'communist-manifesto': { words: ['revolutions', 'revolution'], not: { revolution: 'c00-p02 c00-p03 c00-p12 c02-p11 c03-p03', Revolution: 'c04-p02' } },
     'conquest-of-bread': { words: ['revolutions', 'revolution'], not: { revolution: 'c15-p10', Revolution: 'c00-p08 c00-p13 c04-p02 c05-p26#2 c05-n91#2', Revolutions: 'c16-p45' }, as: { 'Q6534': { Revolution: 'c00-p06 c02-p35#1 c02-p35#2 c05-p87#2 c05-p102#2 c05-p118 c07-p07 c13-p40#2 c16-p04' } } },
+    'eastern-question': { at: { revolution: 'c01-p04#2 c05-p08#1 c05-p08#2 c08-p12 c08-p13#1 c08-p13#2 c12-p04 c16-p17 c24-p08 c25-p04 c29-p09 c43-p05 c49-p16 c51-p10 c52-p26 c53-p22 c56-p67 c56-p76 c57-p16 c63-p18 c64-p02 c72-p19 c77-p08 c80-p07 c83-p07 c83-p08 c99-p05', revolutions: 'c49-p17', Revolution: 'c03-p17#1 c03-p17#2 c03-p17#3 c08-p12 c17-p15#1 c17-p15#2 c17-p15#3 c43-p11 c65-p13 c93-p06' } },
     'economic-consequences-of-the-peace': { words: ['revolution'], at: { revolutions: 'c07-p94' } },
     'english-constitution': { words: ['revolution', 'revolutions'], not: { Revolution: 'c03-p12#1 c03-p12#2 c04-p43' } },
     'fabian-essays-in-socialism': { at: { revolution: 'c00-p02 c04-n08 c09-p30' }, off: ['revolution', 'revolutions'] },
     'god-and-the-state': { at: { revolution: 'c00-p06 c01-p199', revolutions: 'c00-p05' }, off: ['revolution', 'revolutions'] },
+    'eighteenth-brumaire': { words: ['revolutions', 'revolution'] },
     'on-liberty': { words: ['revolution'], not: { revolution: 'c00-p11' } },
     'peloponnesian-war': { words: ['revolution'], at: { revolutions: 'c01-p13' } },
     'reflections-on-violence': { words: ['revolutions', 'revolution'], not: { 'révolution': 'c107-n08', revolutions: 'c104-p141' } },
@@ -2032,12 +2134,14 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['pirates'] },
     'decline-and-fall-5': { words: ['pirates', 'piracy'] },
     'decline-and-fall-6': { words: ['piracy'] },
+    'eastern-question': { at: { piracy: 'c25-p12 c26-p14 c42-p03' } },
     'peloponnesian-war': { words: ['pirates', 'piracy'] },
     'the-federalist': { words: ['piracies'], at: { pirates: 'c41-p07', piracy: 'c40-p06' } },
     'wealth-of-nations-2': { words: ['pirates'] },
     'what-is-property': { words: ['pirates'] },
   } },
   { q: 'Q544394', idea: 'sedition', books: {
+    'eastern-question': { words: ['sedition'] },
     'leviathan': { words: ['seditions', 'sedition'] },
     'discourses-on-livy': { words: ['sedition'] },
     'peloponnesian-war': { at: { sedition: 'c25-p39' } },
@@ -2061,6 +2165,7 @@ export const IDEAS = [
   { q: 'Q103350', idea: 'serfdom', books: {
     'communist-manifesto': { words: ['serfs', 'serf'], at: { serfdom: 'c01-p56' } },
     'conquest-of-bread': { words: ['serfdom'] },
+    'eastern-question': { words: ['serfs', 'serfdom'] },
     'magna-carta': { words: ['villein'] }, // a villein amerced saving his wainage (chapter 20)
     'old-regime-and-the-revolution': { words: ['serfdom'] },
     'protection-or-free-trade': { words: ['serfdom'] },
@@ -2072,6 +2177,8 @@ export const IDEAS = [
     'origin-of-species': { words: ['sexual selection'] },
   } },
   { q: 'Q188055', idea: 'siege', books: {
+    'british-expedition-to-the-crimea': { words: ['siege'] },
+    'eastern-question': { words: ['siege', 'sieges'] },
     'discourses-on-livy': { words: ['siege'] },
     'on-war': { words: ['sieges', 'siege'] },
   } },
@@ -2090,6 +2197,8 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['sinking fund'], at: { 'Sinking funds': 'c503-p39' } },
   } },
   { q: 'Q8463', idea: 'slavery', books: {
+    'british-expedition-to-the-crimea': { at: { slaves: 'c102-p15' } },
+    'eastern-question': { words: ['slaves', 'slavery'] },
     'capital-and-interest': { words: ['slavery'] },
     'communist-manifesto': { off: ['slavery'] },
     'conquest-of-bread': { at: { slavery: 'c03-p05 c04-p52 c07-p09 c12-p16 c12-p45' }, off: ['slavery'] },
@@ -2124,6 +2233,7 @@ export const IDEAS = [
     'what-is-property': { words: ['slavery'], not: { slavery: 'c03-p41 c05-p131 c05-p139 c05-n233 c06-p420' } },
   } },
   { q: 'Q184840', idea: 'smuggling', books: {
+    'eastern-question': { words: ['smuggling'] },
     'economic-consequences-of-the-peace': { at: { smuggling: 'c05-n29', smuggled: 'c05-p157' } },
     'peloponnesian-war': { at: { smugglers: 'c12-p48' } },
     'principles-of-political-economy-and-taxation': { words: ['smuggling'] },
@@ -2192,6 +2302,7 @@ export const IDEAS = [
   { q: 'Q49776', idea: 'strike', books: {
     'conquest-of-bread': { at: { strike: 'c11-p23' }, off: ['strike'] },
     'fabian-essays-in-socialism': { at: { strike: 'c01-p29 c05-p04 c05-p32' }, off: ['strike', 'strikes'] },
+    'eastern-question': { at: { strikes: 'c26-p22 c30-p10 c39-p03' } },
     'reflections-on-violence': { words: ['strikes', 'strike'], not: { strikes: 'c800-p02#2 c800-p06', strike: 'c104-p90 c104-p97' } },
   } },
   { q: 'Q3510630', idea: 'struggle for existence', books: {
@@ -2219,6 +2330,7 @@ export const IDEAS = [
   { q: 'Q4445093', idea: 'suffrage', books: {
     'english-constitution': { words: ['suffrage'] },
     'fabian-essays-in-socialism': { words: ['suffrage'] },
+    'eighteenth-brumaire': { words: ['suffrage'] },
     'reflections-on-violence': { words: ['suffrage'] },
     'representative-government': { words: ['suffrage'] },
     'spirit-of-laws-1': { words: ['suffrage', 'suffrages'] },
@@ -2241,6 +2353,8 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['superstition'], at: { superstitions: 'c40-p94' } },
     'decline-and-fall-5': { words: ['superstition'], at: { superstitions: 'c56-p18' } },
     'decline-and-fall-6': { words: ['superstition'], at: { superstitions: 'c61-p86' } },
+    'eastern-question': { words: ['superstition'] },
+    'eighteenth-brumaire': { words: ['superstition'] },
     'leviathan': { words: ['superstition'] },
     'spirit-of-laws-1': { words: ['superstition'] },
     'spirit-of-laws-2': { words: ['superstition'] },
@@ -2282,7 +2396,9 @@ export const IDEAS = [
   { q: 'Q52389', idea: 'tariff', books: {
     'capital-and-interest': { off: ['tariff'] },
     'communist-manifesto': { at: { tariff: 'c01-p27' } },
+    'eastern-question': { words: ['tariff'] },
     'economic-consequences-of-the-peace': { words: ['tariffs', 'tariff'], not: { tariffs: 'c04-n142' } },
+    'eighteenth-brumaire': { words: ['tariff'] },
     'importation-act-1846': { words: ['Duties of Customs', 'Duties', 'Duty'] },
     'on-war': { off: ['tariff'] },
     'protection-or-free-trade': { words: ['tariffs', 'tariff'] },
@@ -2293,8 +2409,10 @@ export const IDEAS = [
   { q: 'Q8161', idea: 'tax', books: {
     'conquest-of-bread': { words: ['taxation', 'taxes', 'tax'] },
     'constitution-of-the-empire-of-japan': { words: ['taxes'] },
+    'eastern-question': { words: ['tax', 'taxes', 'taxation'] },
     'economic-consequences-of-the-peace': { words: ['taxation'] },
     'english-constitution': { words: ['taxation'] },
+    'eighteenth-brumaire': { words: ['taxation', 'taxes'] },
     'essay-on-the-principle-of-population': { words: ['taxes'] },
     'fabian-essays-in-socialism': { words: ['taxation'] },
     'natural-value': { words: ['taxation'], off: ['tax'] },
@@ -2320,6 +2438,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['theology'] },
     'decline-and-fall-5': { words: ['theology'] },
     'decline-and-fall-6': { words: ['theology'] },
+    'eastern-question': { words: ['theology'] },
     'economic-consequences-of-the-peace': { at: { theology: 'c06-p02' } },
     'god-and-the-state': { words: ['theology'] },
     'on-liberty': { at: { theology: 'c02-p15' } },
@@ -2343,6 +2462,7 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { tithe: 'c45-p14' } },
     'decline-and-fall-5': { words: ['tithes'] },
     'decline-and-fall-6': { words: ['tithes'] },
+    'eastern-question': { at: { tithes: 'c83-p07' } },
     'economic-consequences-of-the-peace': { at: { tithe: 'c04-p100' } },
     'essay-on-the-principle-of-population': { words: ['tithes'] },
     'old-regime-and-the-revolution': { words: ['tithes', 'tithe'] },
@@ -2392,6 +2512,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['treason'] },
     'decline-and-fall-5': { words: ['treason'], at: { treasons: 'c49-p138' } },
     'decline-and-fall-6': { words: ['treason'] },
+    'eastern-question': { words: ['treason'] },
     'leviathan': { words: ['Treason'] },
     'peloponnesian-war': { words: ['treason'] },
     'reflections-on-the-revolution-in-france': { words: ['treason'], at: { treasons: 'c05-p06' } },
@@ -2415,11 +2536,14 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['tribute'], not: { tribute: 'c51-p115 c57-p73' } },
     'decline-and-fall-6': { words: ['tribute'], not: { tribute: 'c67-p06 c68-p28' } },
     'discourses-on-livy': { words: ['tribute'], not: { tribute: 'c200-p01' } },
+    'eastern-question': { at: { tribute: 'c18-p06#1 c18-p06#2 c19-p03 c57-p15#1 c57-p15#2 c71-p26 c71-p29' } },
     'peloponnesian-war': { words: ['tribute'] },
     'spirit-of-laws-1': { words: ['tribute', 'tributes'] },
     'spirit-of-laws-2': { words: ['tribute'] },
   } },
   { q: 'Q22082330', idea: 'tyranny', books: {
+    'british-expedition-to-the-crimea': { words: ['tyranny'] },
+    'eastern-question': { words: ['tyranny'] },
     'common-sense': { words: ['tyranny'] },
     'decline-and-fall-1': { words: ['tyranny'] },
     'decline-and-fall-2': { words: ['tyranny'] },
@@ -2458,6 +2582,7 @@ export const IDEAS = [
   } },
   { q: 'Q180095', idea: 'tyrant', books: {
     'common-sense': { words: ['tyrant', 'tyrants'] },
+    'eastern-question': { words: ['tyrant'] },
     'on-liberty': { words: ['tyrant'] },
     'second-treatise-of-government': { words: ['tyrant'] },
     'discourses-on-livy': { words: ['tyrants', 'tyrant'] },
@@ -2473,12 +2598,14 @@ export const IDEAS = [
   { q: 'Q319891', idea: 'universal suffrage', books: {
     'english-constitution': { words: ['universal suffrage'] },
     'god-and-the-state': { words: ['universal suffrage', 'popular suffrage'] },
+    'eastern-question': { words: ['universal suffrage'] },
     'protection-or-free-trade': { words: ['universal suffrage'] },
     'reflections-on-violence': { words: ['universal suffrage'] },
     'representative-government': { words: ['universal suffrage'] },
     'democracy-in-america-1': { words: ['universal suffrage'] },
     'democracy-in-america-2': { words: ['universal suffrage'] },
     'old-regime-and-the-revolution': { words: ['universal suffrage'] },
+    'eighteenth-brumaire': { words: ['universal suffrage'] },
     'the-federalist': { at: { 'universal suffrage': 'c38-p07' } },
     'what-is-property': { words: ['universal suffrage'] },
   } },
@@ -2537,8 +2664,10 @@ export const IDEAS = [
   } },
   { q: 'Q178074', idea: 'veto power', books: {
     'democracy-in-america-1': { words: ['veto'] },
+    'eastern-question': { at: { veto: 'c32-p04' } },
     'economic-consequences-of-the-peace': { at: { veto: 'c07-p21' } },
     'english-constitution': { words: ['veto'] },
+    'eighteenth-brumaire': { at: { veto: 'c03-p28 c06-p03' } },
     'on-liberty': { words: ['veto'] },
     'the-federalist': { words: ['qualified negative', 'absolute negative'], at: { VETO: 'c73-p17' } },
     'what-is-property': { at: { veto: 'c05-p199' } },
@@ -2550,7 +2679,9 @@ export const IDEAS = [
     'capital-and-interest': { words: ['wages of labour', 'rate of wages', 'wages', 'wage'], off: ['wage fund'], not: { wage: 'c105-p16' } },
     'communist-manifesto': { words: ['wages', 'wage'], at: { 'rate of wages': 'c01-p42' } },
     'conquest-of-bread': { words: ['wages', 'wage'] },
+    'eastern-question': { at: { wages: 'c95-p05' } },
     'economic-consequences-of-the-peace': { at: { wages: 'c06-p23' } },
+    'eighteenth-brumaire': { at: { wages: 'c07-p30' } },
     'essay-on-the-principle-of-population': { words: ['wages'] },
     'fabian-essays-in-socialism': { words: ['wages'] },
     'karl-marx-and-the-close-of-his-system': { words: ['wages of labour', 'rate of wages', 'wages'], at: { wage: 'c03-p68' } },
@@ -2573,8 +2704,10 @@ export const IDEAS = [
   } },
   { q: 'Q191159', idea: 'working class', books: {
     'communist-manifesto': { words: ['working class'], at: { 'working classes': 'c00-p07' } },
+    'eastern-question': { words: ['working class', 'working classes', 'labouring classes'] },
     'economic-consequences-of-the-peace': { words: ['laboring classes'] },
     'fabian-essays-in-socialism': { words: ['working class', 'working classes'] },
+    'eighteenth-brumaire': { words: ['working class'] },
     'free-trade': { words: ['working class'] },
     'on-liberty': { words: ['labouring classes'], not: { 'Labouring Classes': 'c00-p15' } },
     'representative-government': { words: ['working classes'] },

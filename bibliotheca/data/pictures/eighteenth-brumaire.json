@@ -1,0 +1,204 @@
+{
+ "slug": "eighteenth-brumaire",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "cavalry-paris-1851",
+   "place": "front",
+   "file": "File:Cavalerie rues paris (1851).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cavalerie_rues_paris_(1851).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cavalerie_rues_paris_%281851%29.jpg/500px-Cavalerie_rues_paris_%281851%29.jpg",
+   "width": 500,
+   "height": 364,
+   "title": "Cavalerie rues paris (1851)",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1851-12-13",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 88031,
+   "read": "2026-12-25",
+   "alt": "Cavalry in the streets of Paris on 2 December 1851, the day of the coup d’état, while boys sell the newspaper La Patrie: a wood engraving in The Illustrated London News of 13 December 1851",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     28,
+     55,
+     1.05
+    ],
+    "to": [
+     70,
+     55,
+     1.15
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "barricade-soufflot-vernet",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Horace Vernet-Barricade rue Soufflot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Horace_Vernet-Barricade_rue_Soufflot.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Horace_Vernet-Barricade_rue_Soufflot.jpg/500px-Horace_Vernet-Barricade_rue_Soufflot.jpg",
+   "width": 500,
+   "height": 392,
+   "title": "On the barricades on the Rue Soufflot, Paris, 25 June 1848",
+   "author": "Horace Vernet",
+   "date": "between 1848 and 1849",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Horace Vernet",
+     "year": 1863,
+     "source": "https://www.wikidata.org/wiki/Q161145"
+    }
+   ],
+   "bytes": 61094,
+   "read": "2026-12-25",
+   "alt": "The barricade in the rue Soufflot, June 1848: workers with a red flag against soldiers before the dome of the Panthéon, painted by Horace Vernet",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     36,
+     45,
+     1.05
+    ],
+    "to": [
+     60,
+     60,
+     1.15
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "mountain-13-june-1849",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Journée du 13 juin 1849.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Journ%C3%A9e_du_13_juin_1849.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Journ%C3%A9e_du_13_juin_1849.JPG/500px-Journ%C3%A9e_du_13_juin_1849.JPG",
+   "width": 500,
+   "height": 503,
+   "title": "Journée du 13 juin 1849",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1865",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 107393,
+   "read": "2026-12-25",
+   "alt": "The deputies of the Mountain on their way to sit as a convention at the Conservatoire, 13 June 1849: an engraving in Victor Duruy’s popular history of France, 1865",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     70,
+     1.05
+    ],
+    "to": [
+     50,
+     50,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "dix-decembre-daumier",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:Membres de la société de secours du dix Décembre (Charivari, 1850-10-01).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Membres_de_la_soci%C3%A9t%C3%A9_de_secours_du_dix_D%C3%A9cembre_(Charivari,_1850-10-01).jpeg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Membres_de_la_soci%C3%A9t%C3%A9_de_secours_du_dix_D%C3%A9cembre_%28Charivari%2C_1850-10-01%29.jpeg/500px-Membres_de_la_soci%C3%A9t%C3%A9_de_secours_du_dix_D%C3%A9cembre_%28Charivari%2C_1850-10-01%29.jpeg",
+   "width": 500,
+   "height": 433,
+   "title": "\"Membres de la société de secours du dix Décembre, dans l'exercice de leurs philantropiques fonctions.\".",
+   "author": "Honoré Daumier",
+   "date": "1850",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Honoré Daumier",
+     "year": 1879,
+     "source": "https://www.wikidata.org/wiki/Q187506"
+    }
+   ],
+   "bytes": 97738,
+   "read": "2026-12-25",
+   "alt": "Three men of the Society of December 10 beating a man to the ground, the caption calling it their philanthropic work: a lithograph by Honoré Daumier in Le Charivari, 1850",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     45,
+     1.05
+    ],
+    "to": [
+     62,
+     45,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "arrest-of-changarnier",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Coup d'État du 2 décembre 1851 - Arrest of General Changarnier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Coup_d%27%C3%89tat_du_2_d%C3%A9cembre_1851_-_Arrest_of_General_Changarnier.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Coup_d%27%C3%89tat_du_2_d%C3%A9cembre_1851_-_Arrest_of_General_Changarnier.jpg/500px-Coup_d%27%C3%89tat_du_2_d%C3%A9cembre_1851_-_Arrest_of_General_Changarnier.jpg",
+   "width": 500,
+   "height": 281,
+   "title": "Coup d'État du 2 décembre 1851 - Arrest of General Changarnier",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1851-12-13",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 65485,
+   "read": "2026-12-25",
+   "alt": "The arrest of General Changarnier in his bedroom at the coup d’état of 2 December 1851: an engraving in The Illustrated London News of 13 December 1851",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     50,
+     1.05
+    ],
+    "to": [
+     68,
+     50,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

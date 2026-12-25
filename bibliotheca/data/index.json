@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:37:32.710Z",
+ "generated": "2026-12-25T13:45:19.236Z",
  "books": [
   {
    "slug": "the-prince",
@@ -792,6 +792,60 @@
    "paragraphs": 1526,
    "terms": 1931,
    "generated": "2026-12-24T22:29:02.198Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "eighteenth-brumaire",
+   "title": "The Eighteenth Brumaire of Louis Bonaparte",
+   "shelf": "books",
+   "author": "Karl Marx",
+   "translator": "Daniel De Leon",
+   "year": 1852,
+   "era": [
+    1848,
+    1852
+   ],
+   "words": 40367,
+   "chapters": 8,
+   "paragraphs": 261,
+   "terms": 1914,
+   "generated": "2026-12-25T13:45:01.229Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "british-expedition-to-the-crimea",
+   "title": "The British Expedition to the Crimea",
+   "shelf": "books",
+   "author": "William Howard Russell",
+   "translator": null,
+   "year": 1858,
+   "era": [
+    1854,
+    1856
+   ],
+   "words": 286764,
+   "chapters": 68,
+   "paragraphs": 2094,
+   "terms": 5352,
+   "generated": "2026-12-25T13:45:09.261Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "eastern-question",
+   "title": "The Eastern Question",
+   "shelf": "books",
+   "author": "Karl Marx",
+   "translator": null,
+   "year": 1897,
+   "era": [
+    1853,
+    1856
+   ],
+   "words": 201479,
+   "chapters": 114,
+   "paragraphs": 1921,
+   "terms": 12519,
+   "generated": "2026-12-25T13:45:17.358Z",
    "positionNone": "applies-none"
   },
   {

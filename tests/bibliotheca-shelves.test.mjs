@@ -118,7 +118,9 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // And, since step 8's card 7.1 and Bagehot (24 December 2026), both volumes of Montesquieu's Spirit of Laws and Bagehot's
 // English Constitution.
 // And, since step 8's cards 9.3 to 9.5 (25 December 2026), Kropotkin's Conquest of Bread, Bakunin's God and the State and the Fabian Essays in Socialism.
-const ON_BOOKS = 98;
+// And Marx's Eighteenth Brumaire of Louis Bonaparte, Russell's British Expedition to the Crimea and Marx's Eastern
+// Question (25 December 2026).
+const ON_BOOKS = 101;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -248,6 +250,7 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['democracy-in-america-1', 'applies-none'],
     ['democracy-in-america-2', 'applies-none'],
     ['old-regime-and-the-revolution', 'applies-none'],
+    ['eighteenth-brumaire', 'applies-none'], ['british-expedition-to-the-crimea', 'applies-none'], ['eastern-question', 'applies-none'],
     ['what-is-property', 'Far left · vm-course'],
     ['reflections-on-the-revolution-in-france', 'Right · vm-course'],
     ['the-federalist', 'applies-none'],

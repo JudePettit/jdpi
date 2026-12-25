@@ -17,6 +17,7 @@ import { servedTranslated } from './translated.mjs';
 import { SHELF_IDS } from '../lib/marks.js';
 import { expandBook, compactBook, isCompact } from '../lib/terms.js';
 import { ideaDecisions } from './ideas.mjs';
+import { openings as EQ_OPENINGS, respell as EQ_RESPELL, fix as EQ_FIX } from './eastern-question.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -747,6 +748,140 @@ export function usGovernmentReasons(entry) {
     `the comparison of terms, a reading the owner has accepted: ${L.eu.cite}; ${L.uk.cite}; for Ireland the Directive (${L.ireland.cite}, revoked)`,
   ];
 }
+// Two pieces of Russell's British Expedition to the Crimea that its Gutenberg file sets as boxes of lines: the tables on the
+// plan of Balaklava, and the "State of Army, March, 1855" of its appendix, as plain rows and columns, every figure and total
+// the file's own (step 8, 25 December 2026; the entry's layout sets them in).
+const BALAKLAVA_TABLES = `Plan of Balaklava, shewing the cavalry action of Oct 25th 1854: table of killed & wounded.
+
+                      Officers    Officers         Men         Men      Horses
+                        killed     wounded      killed     wounded      killed
+British                     13          27         142         197         361
+French                       2           4          21          33          79
+Turkish                      3           7  285 in all                      --
+Total                       18          38  678 in all                     450
+
+Russian: 700 killed & wounded.
+
+Total numbers on the field.
+
+                           Men        Guns
+British                  9,900          24
+French                   4,800          12
+Turkish                    400           8
+Russians                18,500          40
+Total                   33,600          84`;
+const ARMY_OF_MARCH_1855 = `STATE OF ARMY, MARCH, 1855.
+
+Officers.
+
+                                        Field officers        Captains      Subalterns           Staff
+Mounted Staff                                       ..               1               2              ..
+Cavalry Division                                    16              29              39              46
+Infantry                                            85             246             391             218
+Ambulance                                            1               1               1               1
+Artillery: Staff                                     7              12              ..               5
+Artillery: Field Batteries                          ..              16              25              10
+Artillery: Siege Train                              ..              28              34               4
+Artillery: Total                                     7              56              59              19
+Royal Engineers, Sappers, and Miners                 4               9              15               6
+
+Serjeants.
+
+                                       Under arms  Otherwise      Sick,      Sick,    Command   POWs and      Total
+                                                    employed    present     absent               missing
+Mounted Staff                                   2         ..         ..         ..          1         ..          3
+Cavalry Division                              125         45          9         14         15         ..        208
+Infantry                                     1293        165        150        406        134          2       2150
+Ambulance                                       6         ..         ..          1          3         ..         10
+Artillery: Staff                               27         ..         ..          2         ..         ..         29
+Artillery: Field Batteries                     52         ..         ..          5         ..         ..         57
+Artillery: Siege Train                         66          1          3          8          1         ..         79
+Artillery: Total                              145          1          3         13          1         ..        163
+Royal Engineers, Sappers, and Miners           19          2          3          4         20         ..         48
+
+Trumpeters or drummers.
+
+                                       Under arms  Otherwise      Sick,      Sick,    Command   POWs and      Total
+                                                    employed    present     absent               missing
+Mounted Staff                                  ..         ..         ..         ..         ..         ..         ..
+Cavalry Division                               28         ..          1          2          2         ..         33
+Infantry                                      488          2         35        106          8         ..        638
+Ambulance                                      ..         ..         ..          1         ..         ..          1
+Artillery: Staff                               ..         ..         ..         ..         ..         ..         ..
+Artillery: Field Batteries                     11         ..          1          1         ..         ..         13
+Artillery: Siege Train                         26         ..          1          2         ..         ..         29
+Artillery: Total                               37         ..          2          3         ..         ..         42
+Royal Engineers, Sappers, and Miners           12         ..         ..         ..          2         ..         14
+
+Rank and file.
+
+                                       Under arms  Otherwise      Sick,      Sick,    Command   POWs and      Total
+                                                    employed    present     absent               missing
+Mounted Staff                                  15          1         ..          9         12         ..         37
+Cavalry Division                              989        233        140        312        114          1      1,789
+Infantry                                   15,920       1854       3394       9476       1713         64     32,421
+Ambulance                                      85         ..          4         66         41         ..        196
+Artillery: Staff                               ..         68         ..         ..         ..         ..         68
+Artillery: Field Batteries                  1,196         ..        175        307         ..          3      1,681
+Artillery: Siege Train                      1,608          6         90        291         ..         ..      1,995
+Artillery: Total                            2,804         74        265        598         ..          3      3,744
+Royal Engineers, Sappers, and Miners          406         43         37         76        106         ..        668
+
+Horses (the Artillery's are native horses).
+
+                                               Present            Sick         Command           Total
+Mounted Staff                                       18               6              31              55
+Cavalry Division                                   315             323              82             720
+Infantry                                            ..              ..              ..              ..
+Ambulance                                           ..              ..              ..              ..
+Artillery: Staff                                    51              12              ..
+Artillery: Field Batteries                         749             290              ..
+Artillery: Siege Train                              17              73              ..
+Artillery: Total                                   817             375              ..
+Royal Engineers, Sappers, and Miners                ..              ..              ..
+
+Ordnance: siege guns.
+
+10-inch                                  2
+8-inch                                  15
+68-pounders                              6
+32-pounders                             62
+24-pounders                             24
+9-pounder field guns                     2
+13-inch mortars                          8
+10-inch mortars                         14
+Total                                  135
+
+Ordnance: field guns.
+
+9-pounders                              36
+24-pounder howitzers                    18
+6-pounders                               4
+12-pounder howitzers                     2
+Total                                   60
+
+Grand total: Cavalry and Infantry.
+
+Officers                             1,077
+Sergeants                            2,371
+Trumpeters, &c.                        673
+Rank and File                       34,443
+Horses                                 775
+
+Grand total: Ordnance Corps.
+
+Officers                               175
+Sergeants                              211
+Drummers                                56
+Rank and File                        4,412
+Horses                               1,192
+
+Grand total: Whole Army.
+
+Men                                 43,318
+Horses                               1,967
+Guns                                   195`;
+
 export const SHELF = [
   {
     slug: 'the-prince',
@@ -9811,6 +9946,589 @@ export const SHELF = [
       Necker: 'Q123062', Richelieu: 'Q26702', Schlosser: 'Q67667', Tocqueville: 'Q140694',
     },
   },
+  /* Marx's Der achtzehnte Brumaire des Louis Bonaparte (New York, 1852, in Joseph Weydemeyer's Die Revolution), in Daniel
+     De Leon's translation: Project Gutenberg eBook #1346, the third edition (Chicago: Charles H. Kerr & Company), whose
+     publisher's note, signed "C. H. K., March, 1913", says the first edition of the translation appeared in New York in 1897
+     and that this one changes it only in "a few slight verbal corrections". The Gutenberg text was compared word by word with
+     the OCR of a printing from the same plates (Internet Archive, eighteenthbrum00marxrich, dated there 1919), 25 December
+     2026: it keeps the print's own "1793-05", "St. Juste" and "gaunts jaunes", mends a few of its misprints
+     ("supernumaries", "irreconciliable"), and has one slip of its own, "ofand" (`fix`). */
+  {
+    slug: 'eighteenth-brumaire',
+    title: 'The Eighteenth Brumaire of Louis Bonaparte',
+    author: { name: 'Karl Marx', qid: 'Q9061', born: 1818, died: 1883 },
+    translator: { name: 'Daniel De Leon', died: 1914 },
+    // The work: Wikidata Q1198259, "1852 essay by Karl Marx on the French coup of 1851" (through the cast's client); English
+    // Wikipedia's The Eighteenth Brumaire of Louis Bonaparte (revision 1379751031) gives its writing as December 1851 to
+    // March 1852 and its publication as 1852; both read 25 December 2026. Its era is the years it narrates, from the
+    // February Revolution (1848) to the year it was written, after the coup of 2 December 1851.
+    work: { qid: 'Q1198259', written: 1852, published: 1852 },
+    era: [1848, 1852],
+    gutenberg: 1346,
+    published: 1913,
+    edition: 'Daniel De Leon’s translation, with his preface of 1897, third edition, Charles H. Kerr & Company, Chicago',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Karl Marx died on 14 March 1883 and his translator Daniel De Leon, whose the preface and the notes are as well, on 11 May 1914 '
+        + '(Project Gutenberg, eBook #1346, gives Marx, Karl, 1818-1883, and De Leon, Daniel, 1852-1914; Wikidata Q931775; English Wikipedia, '
+        + 'Daniel De Leon, revision 1392706834; all read 25 December 2026), so the last term in Ireland and the UK (life plus 70 years: '
+        + 'Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1984. The translation was first published in New York '
+        + 'in 1897 and this third edition in Chicago in 1913 (its publisher’s note), and every work published before 1931 is in the public '
+        + 'domain in the United States. The publisher’s note of 1913 is left out. The Project Gutenberg licence allows the text to be used '
+        + 'freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-25',
+    },
+    // No position: the site's course does not name the book (fe/learning and kino searched 25 December 2026). Its unit on
+    // the far left says only that that tradition "builds on Karl Marx" (fe/learning/politics.md), which places no work of
+    // his, and the shelf's other works of Marx have none; no other source read for this entry places it.
+    positionNone: 'applies-none',
+    // The layout. Chapter 0 is De Leon's preface, in his own voice (he writes of the Populists and the "Debs Movement" of
+    // the 1890s); then the seven chapters, which the book numbers and does not title. The title page and the publisher's note
+    // go (`start`), and the title set again over chapter I (`drop`). The thirty-six notes, numbered through the book, stand
+    // at its end under "Endnotes" as "[n]: …": each is set after the paragraph that cites it (`fix`, `notes`: 'end'). The
+    // print has them, unsigned, at the foot of the page; they gloss the French phrases and speak of later events ("A
+    // prophecy that a few years later …"), so they are not Marx's, and one that dates his text ("This was written at the
+    // beginning of 1852") may be.
+    layout: {
+      start: /^ +TRANSLATOR’S PREFACE$/,
+      fix: [['-'.repeat(70) + '\n\n                               Endnotes\n', 'FOOTNOTES:\n'], [']: ', '] ', 36], ['ofand', 'of and']],
+      sections: [{ heading: /^ +TRANSLATOR’S PREFACE$/, n: 0, title: 'Translator’s preface' }],
+      drop: [/^THE EIGHTEENTH BRUMAIRE OF LOUIS BONAPARTE$/],
+      chapter: { heading: /^ +([IV]+)\.$/, count: 7, titles: { 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII' } },
+      notes: 'end', verse: false,
+    },
+    // Marx's France is the Second Republic's, which has its own entry; "France" is plain, as in What Is Property?'s decisions.
+    // England is the country, Prussia the kingdom, Haiti Soulouque's empire. "Bonaparte" is Louis Bonaparte throughout,
+    // whom he sets against "the first Napoleon"; "Napoleon" is the first but where the sentence names the President.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'paper', 'glasses', 'Tenth', 'Swiss', 'Switzerland', 'English Constitution',
+        'Constitutional Convention', 'Vatican', 'Samuel', 'Legislative Assembly', 'Vendôme', 'Vendome', 'Church',
+        // Parts of longer names and common words with a capital, left standing once the name beside them is a term.
+        'Police Prefect', 'African Generals', 'Commander-in-chief of the Army', 'Drafting', 'Duties', 'Italian', 'Jew', 'Lord',
+        'Majority Decisions', 'Puritan', 'Stock Exchange',
+        // The Mobile Guard of 1848: Wikidata's Garde Mobile (Q1356625) is the force of 1868.
+        'Guarde Mobile', 'Gardes mobiles'),
+      England: 'Q21', Prussia: 'Q27306', 'French Republic': 'Q58326', 'Empire of Hayti': 'Q2979717', Geneva: 'Q71', ...at('Egypt', 'Q11768', 'c01-p05'),
+      // The two Bonapartes and their coups.
+      Bonaparte: 'Q7721', ...at('Bonaparte', null, 'c01-p05'), 'Louis Bonaparte': 'Q7721', ...at('Napoleon', 'Q7721', 'c02-p29#1', 'c02-p29#2', 'c03-p18',
+        'c05-n08', 'c07-p41'), ...at('Napoleon', null, 'c07-p19#1', 'c07-p19#2'), ...at('Napoléon', 'Q7721', 'c05-p07'), 'Code Napoléon': 'Q151060', Bonapartist: 'Q672087', Bonapartists: 'Q672087',
+      '18th Brumaire': 'Q620965', ...at('eighteenth Brumaire', 'Q620965', 'c01-p01'), 'coup d’état': 'Q1315743', ...at('coup d’état', null, 'c04-p22'), '2d of December': 'Q1315743',
+      'Society of December': 'Q63410698', Decembrists: 'Q63410698',
+      // The Republic's assemblies, parties and days. "National Assembly" is the Legislative of 1849 to 1851 but where the
+      // sentence is about the Constituent of 1848; the "Mountain" of 1848 to 1851 but where Marx names the Convention's.
+      'National Assembly': 'Q2867094', ...at('National Assembly', 'Q2867090', 'c02-p24', 'c02-p27#1', 'c02-p27#2', 'c02-p28', 'c02-p29#1',
+        'c02-p29#2', 'c02-p29#3', 'c02-p31#1', 'c02-p31#2', 'c04-p02'),
+      'Constitutional National Assembly': 'Q2867090', 'Constitutive National Assembly': 'Q2867090', 'Constitutive Assembly': 'Q2867090', 'constitutive assembly': 'Q2867090',
+      'constitutive national assembly': 'Q2867090', 'constitutional national assembly': 'Q2867090', 'Legislative National Assembly': 'Q2867094', 'legislative national assembly': 'Q2867094',
+      Constitution: 'Q2995224', 'Provisional Government': 'Q3112649', 'Executive Committee': 'Q2986629',
+      Mountain: 'Q281349', ...at('Mountain', 'Q820122', 'c01-p01#2'), Montagnards: 'Q281349', 'party of Order': 'Q3366274', 'Party of Order': 'Q3366274',
+      Legitimist: 'Q13222423', Orleanist: 'Q431192', Orleanists: 'Q431192', Orleans: 'Q1347533', 'Duchess of Orleans': 'Q60748', 'Count of Paris': 'Q354477',
+      'February Revolution': 'Q622774', 'February revolution': 'Q622774', 'French revolution of February 24th, 1848': 'Q622774', 'revolution of 1848': 'Q622774',
+      'June days': 'Q671542', 'June insurrection': 'Q671542', 'June insurgents': 'Q671542', 'June 13': 'Q3187019', '13th of June': 'Q3187019', 'May 15': 'Q3285894',
+      'law of May 31': 'Q3258469', 'May 31, 1850': 'Q3258469', ...at('May 31, 1850', null, 'c06-p12', 'c06-p54', 'c06-p55'), 'Roman republic': 'Q1072140', ...at('Roman republic', 'Q17167', 'c01-p03'),
+      'Council of State': 'Q769657', 'parliamentary régime': 'Q230568', 'parliamentary regime': 'Q230568',
+      // France before it: "the first French revolution" and the monarchies between.
+      'old French revolution': 'Q6534', 'first French revolution': 'Q6534', 'first French Revolution': 'Q6534', 'revolution of 1789–1814': 'Q6534',
+      'July Monarchy': 'Q58202', 'July monarchy': 'Q58202', 'July revolution': 'Q214028', ...at('Restoration', 'Q207162', 'c03-p04'),
+      ...at('restoration', 'Q207162', 'c02-p24', 'c03-p31', 'c04-p09', 'c06-p06#1', 'c07-p14'), Regency: 'Q1362712', 'treaties of Vienna': 'Q46362',
+      Jacqueries: 'Q7126013', centralization: 'Q190632', 'University of France': 'Q3551587',
+      // Rome: the city the expedition took, but for "the days of Rome" of antiquity.
+      Rome: 'Q220', ...at('Rome', 'Q1747689', 'c01-p03'),
+      // The book's own names, each the man, place or paper its cast's record says
+      // (bibliotheca/data/cast/eighteenth-brumaire.json).
+      Changarnier: 'Q569416', Thiers: 'Q5738', Chambord: 'Q88851', Cavaignac: 'Q379702', Cavalignac: 'Q379702', Clarmont: 'Q1095337',
+      Moniteur: 'Q1410997', Marrast: 'Q677730', Bourse: 'Q178513', Berryer: 'Q917890', Berryers: 'Q917890', Broglie: 'Q338386',
+      Broglies: 'Q338386', Molés: 'Q1371497', 'Ledru-Rollin': 'Q1382222', Oudinot: 'Q262812', Strassburg: 'Q6602', Lyons: 'Q456',
+      Cromwell: 'Q44279', Luther: 'Q9554', Locke: 'Q9353', Caesar: 'Q1048', Robespierre: 'Q44197', Bailly: 'Q1685301', Balzac: 'Q9711',
+      Montalembert: 'Q577504', Baroche: 'Q3385651', Dupin: 'Q652688', Joinville: 'Q454337', 'Baraguay d’Hilliers': 'Q115995',
+      Baze: 'Q3165331', Bedeau: 'Q705787', Carlier: 'Q178367', Duprat: 'Q1230537', Falloux: 'Q2627019', Faucher: 'Q954880',
+      Leflo: 'Q365755', Lamorcière: 'Q1311465', Persigny: 'Q3174556', Vendée: 'Q8628', 'Belle Isle': 'Q815838', Blanqui: 'Q309722',
+      Charras: 'Q3163754', Duchatel: 'Q713867', Girardin: 'Q286644', Giraud: 'Q2959217', Guise: 'Q732579', Granier: 'Q365735',
+      Lahitte: 'Q3171933', Malleville: 'Q3271444', Massaniello: 'Q735619', Maupas: 'Q2957873', Muehlhausen: 'Q79815', Polignac: 'Q350613',
+      Presse: 'Q3211911', Remusat: 'Q344454', Vidal: 'Q16637168', Vincennes: 'Q663673', 'Civita-Vecchia': 'Q242533', Morny: 'Q965335',
+      Lamartine: 'Q188697', Pope: 'Q43720', 'Odillon Barrot': 'Q602644', Barrot: 'Q602644', Fould: 'Q340215', Guizot: 'Q157324',
+      Guizots: 'Q157324', Mauguin: 'Q1658779', Soulonque: 'Q560853', Rouher: 'Q3060162', Billault: 'Q505189', 'Benoist d’Azy': 'Q3022537',
+      'Benoit d’Azy': 'Q3022537', Caussidiere: 'Q939772', 'Laroche Jacquelein': 'Q3130336', Deflotte: 'Q3372480', Perrot: 'Q2895974',
+      'Benjamin Constants': 'Q123089', Cousins: 'Q434346', 'Royer-Collards': 'Q965524', 'Cardinal d’Ailly': 'Q318580', Chamisso: 'Q154782',
+      Tourcoign: 'Q182481', Mazas: 'Q452741', 'London Industrial Exposition': 'Q273095', 'Industrial Exposition': 'Q273095',
+      'Department of the Seine': 'Q1142326', Publicolas: 'Q318726', Says: 'Q13513', Buridan: 'Q275500', 'St. Juste': 'Q27764',
+      'Snug the Joiner': 'Q2289762', Alexander: 'Q8409', Tocqueville: 'Q140694',
+      'Journal des Debats': 'Q2565164', ...at('National', 'Q3224971', 'c02-p03#1', 'c02-p03#2', 'c02-p03#3', 'c02-p03#5', 'c02-p03#6', 'c02-p23', 'c02-p24#2',
+        'c04-p20'), ...at('Constitutional', 'Q3221742', 'c07-n45'),
+      'St. Arnaud': 'Q115687', 'St. Etienne': 'Q42716', 'St. Maur': 'Q193313', 'St. Jean d’Angley': 'Q128473', 'St. Orsenius': 'Q530065', 'Elysée': 'Q188190', 'Molé': 'Q1371497', 'King David': 'Q41370',
+      ...at('Empire', 'Q71084', 'c04-p04', 'c07-p17', 'c07-p24', 'c07-p34'),
+      'Boulevard des Italiens': 'Q895082', Creton: 'Q15968965', Salvandy: 'Q1381121', Schramm: 'Q3173868', Rateau: 'Q3169692',
+      Thorigny: 'Q3427088', Magnan: 'Q116993', 'd’Hautpoul': 'Q1955865', Carthusian: 'Q220979', Nièvre: 'Q12657',
+    },
+  },
+  /* W. H. Russell's The British Expedition to the Crimea: Project Gutenberg eBook #46242, the "New and Revised Edition, with
+     maps and plans" (London: George Routledge and Sons, 1877). It is his own revised book, not the despatches as The Times
+     printed them day by day: his notice of July 1858 says he revised "letters written under very difficult circumstances"
+     and re-wrote "those portions of them which relate to the most critical actions of the war", and his preface of August
+     1876 sets this edition beside the Eastern Question of that year. The letters were collected in two volumes as The War in
+     1856, revised and retitled in 1858, and published again in 1877 (English Wikipedia, William Howard Russell, revision
+     1377661927, read 25 December 2026). */
+  {
+    slug: 'british-expedition-to-the-crimea',
+    title: 'The British Expedition to the Crimea',
+    author: { name: 'William Howard Russell', qid: 'Q741053', born: 1820, died: 1907 },
+    // The work: Wikidata has no item for the book (searched through the cast's client, 25 December 2026). Its year is that of
+    // the revision its text is, 1858; the preface and the last documents of the appendix are later (1876; 1870 and 1871).
+    // Its era is the war it follows, from the first troops' departure in February 1854 to the evacuation of July 1856.
+    work: { qid: null, written: 1858, published: 1858 },
+    era: [1854, 1856],
+    gutenberg: 46242,
+    published: 1877,
+    edition: 'the new and revised edition, George Routledge and Sons, London',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'William Howard Russell died in February 1907 (Project Gutenberg, eBook #46242, gives Russell, William Howard, Sir, 1820-1907; '
+        + 'Wikidata Q741053, 11 February; English Wikipedia, William Howard Russell, revision 1377661927, 10 February; all read 25 December '
+        + '2026), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended '
+        + 'on 31 December 1977. The book was published in London in 1858 and in this edition in 1877, and every work published before 1931 is '
+        + 'in the public domain in the United States. The despatches and state papers of the appendix are by Lord Raglan (died 1855), Marshal '
+        + 'de Saint-Arnaud (1854), General Canrobert (1895), Marshal Pélissier (1864), General Simpson (1868), General La Marmora (1878), Lord '
+        + 'Granville (1891) and Prince Gorchakov (1883), each year from English Wikipedia or Wikidata, read the same day (Q335138, Q115687, '
+        + 'Q551525, Q128764, Q3806728, Q471272, Q334053, Q327020). The Project Gutenberg licence allows the text to be used freely once its '
+        + 'header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-25',
+    },
+    // No position: the site's course does not name Russell or the book (fe/learning and kino searched 25 December 2026), and no
+    // source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The layout. Chapter 0 is Russell's notice to the edition of 1858 and 1 his preface to the edition of 1876 with its note;
+    // the contents list goes (`skip`), and then nine books of chapters, numbered within each book. A chapter's title is the
+    // summary the edition prints under its number. Book I has no title over it in the text: the contents list's is set
+    // there (`fix`), as the other books have theirs. The running heads, which the file sets between paragraphs as
+    // "[Sidenote: …]" (244), go, and so do the lines that stand for the edition's maps and plans ("[Illustration …]") and
+    // the file's own rows of stars; the two tables on the plan of Balaklava are kept, as rows. The appendix's despatches
+    // and documents are chapters of their own (1001 to 1015), under the headings the edition gives them. In it the file
+    // has "HANG" or "Hang" on three lines, a note for its own typesetting, which goes, and the tables of the "State of Army,
+    // March, 1855", boxes three pages wide, are set as plain rows and columns, every figure and total the file's own. The
+    // index goes; the thirty-six notes, numbered through the book, stand after it and are set where they are cited
+    // (`notes`: 'end'); the transcriber's list of misprints mended goes (`end`).
+    layout: {
+      start: /^NOTICE TO THE READER\.$/,
+      end: /^Typographical errors corrected by the etext transcriber:$/,
+      skip: [
+        { from: /^CONTENTS\.$/, to: /^BOOK I\.$/ },
+        { from: /^\[Illustration:$/, to: /^Through the clouds of smoke we could see their sabres flashing/ },
+        ...[1, 2, 3].map(() => ({ from: /^\[Illustration$/, to: /^\]$/ })),
+        { from: /^ {2}\+-{10}\+-{21}\+/, to: /^THE TREATY OF PARIS\.$/ },
+        { from: /^INDEX\.$/, to: /^FOOTNOTES:$/ },
+      ],
+      fix: [
+        ['\n\n\n\n\nBOOK I.\n', '\n\n\n\n\nBOOK I.\n\nTHE CONCENTRATION OF THE BRITISH TROOPS IN TURKEY--THEIR CAMPS AND CAMP-LIFE AT GALLIPOLI, SCUTARI, AND IN BULGARIA.\n'],
+        ['\n[Illustration:\n\nPLAN OF\nBALAKLAVA\n', `\n${BALAKLAVA_TABLES}\n\n[Illustration:\n\nPLAN OF\nBALAKLAVA\n`],
+        ['  STATE OF ARMY, MARCH, 1855.\n', `${ARMY_OF_MARCH_1855}\n`],
+        ['\nHANG\n', '\n', 2], ['\nHang\n', '\n'],
+        ['[Greek: D]', 'Δ'], ['"[Cyrillic:\nTULA]', '"ТУЛА'], // the edition's two words in other letters, which the file spells in Latin ones
+      ],
+      drop: [/^\[Sidenote: /, /^\[Illustration /, /^\]$/, /^(\* *)+$/, /^THE BRITISH EXPEDITION TO THE CRIMEA\.$/, /^APPENDIX\.$/, /^DISPATCHES AND DOCUMENTS\.$/],
+      sections: [
+        { heading: /^NOTICE TO THE READER\.$/, n: 0, title: 'Notice to the reader, edition of 1858' },
+        { heading: /^PREFACE TO THE EDITION OF 1876\.$/, n: 1, title: 'Preface to the edition of 1876' },
+        ...[[/^THE LANDING IN THE CRIMEA\.$/, 'The landing in the Crimea: Lord Raglan’s despatch'],
+          [/^LORD RAGLAN'S DESPATCH AS TO THE BATTLE OF$/, 'Lord Raglan’s despatch as to the battle of the Alma'],
+          [/^MARSHAL DE ST\. ARNAUD'S DESPATCH AS TO$/, 'Marshal de St. Arnaud’s despatch as to the Alma'],
+          [/^FRENCH ACCOUNT OF THE FIRST BOMBARDMENT OF$/, 'French account of the first bombardment of Sebastopol'],
+          [/^LORD RAGLAN'S BALAKLAVA DESPATCH\.$/, 'Lord Raglan’s Balaklava despatch'],
+          [/^LORD RAGLAN AT INKERMAN, Nov\. 5\.$/, 'Lord Raglan at Inkerman, Nov. 5'],
+          [/^THE BATTLE OF INKERMAN\.$/, 'The battle of Inkerman: the French despatch'],
+          [/^ASSAULT ON REDAN, JUNE 18\.$/, 'Assault on Redan, June 18: Lord Raglan’s despatch'],
+          [/^GENERAL PELISSIER'S DESPATCH\.$/, 'General Pelissier’s despatch'],
+          [/^THE BATTLE OF THE TCHERNAYA\.$/, 'The battle of the Tchernaya'],
+          [/^GENERAL SIMPSON'S DESPATCH\.$/, 'General Simpson’s despatch'],
+          [/^FINAL ASSAULT ON SEBASTOPOL\.$/, 'Final assault on Sebastopol'],
+          [/^THE TREATY OF PARIS\.$/, 'The Treaty of Paris'],
+          [/^THE DENUNCIATION OF THE TREATY OF PARIS\.$/, 'The denunciation of the Treaty of Paris'],
+          [/^THE {2}CONFERENCE {2}OF {2}1871\.$/, 'The Conference of 1871']]
+          .map(([heading, title], i) => ({ heading, n: 1001 + i, title, after: true })),
+      ],
+      part: { heading: /^BOOK ([IVX]+)\.$/, label: 'Book', title: 'next', count: 9 },
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', within: true },
+      notes: 'end', verse: false, tables: 'rows',
+    },
+    decisions: {
+      // Words that are not the thing the lake has: the ordinary senses, the ships, the surnames of junior officers and of
+      // private men, the regiments named for Russian towns, and the figures of speech.
+      ...untag(...LATER_STATES, 'paper', 'glasses', 'secession', 'Republic', 'comparative advantage', 'command of the Sea', 'nucleus',
+        'combustion', 'hydrogen', 'Jordan', 'Maxwell', 'Niger', 'Trent', 'Essex', 'Hamilton', 'Walker', 'Wallace', 'Gambia', 'Brutus',
+        'Albion', 'Elamites', 'St. Martin', 'Jerusalem', 'Geneva', 'Athens', 'Swiss', 'Scot', 'Armenia', 'Australia', 'Turkish',
+        'His Imperial Majesty', 'Virgin Queen', 'Monastir', 'Indian Empire', 'Cathcart’s Hill', 'Volhynia', 'Napoleons', 'Fort Paul'),
+      // Ranks, styles and halves of longer names, which stand twice or more before different men and things.
+      ...untag('Brigadier-General', 'Lieutenant-General Sir', 'Commissary-General', 'His Majesty', 'Major-General Sir', 'Ville',
+        'Commissioner', 'French Parc', 'His Royal Highness', 'Lieutenant-General the Honourable', 'Rear-Admiral Sir', 'Second Battalion',
+        'Brigadiers Sir', 'Cabinet', 'Good Friday', 'His Majesty the King', 'Imperial Highness', 'Imperial Majesty',
+        'Imperial Post-house', 'Lieutenant-General His Royal Highness', 'Liman', 'Parc', 'Scottish',
+        // Constantinople's quarter: Wikidata's item (Beyoğlu, Q217411) is dated from 1926.
+        'Pera'),
+      // The regiments of Kazan, Minsk and Moscow at the Alma, and three ships.
+      ...untag('c204-v41: Kazan', 'c204-p45: Kazan', 'c204-v41: Minsk', 'c204-p44: Minsk', 'c204-p45: Minsk #1', 'c204-p45: Minsk #2',
+        'c204-v41: Moscow', 'c204-p14: Moscow', 'c204-p44: Moscow #1', 'c204-p44: Moscow #2', 'c204-p45: Moscow #1', 'c204-p45: Moscow #2',
+        'c204-p45: Moscow #3', 'c102-p08: Cape of Good Hope #1', 'c102-p08: Cape of Good Hope #2', 'c401-p36: England', 'c102-p05: Ireland', 'c301-p36: Rome', 'c101-p15: liberty', 'c906-p03: liberty', 'Bulgaria'),
+      // The powers of 1854 to 1856 as they were. Bulgaria was then a part of the Ottoman Empire, Italy and Germany were no
+      // states, and the Australian colonies were six: they stay untagged (LATER_STATES and the list above).
+      England: 'Q174193', 'Great Britain': 'Q174193', France: 'Q71092', Russia: 'Q34266', Turkey: 'Q12560', Austria: 'Q131964',
+      Prussia: 'Q27306', Malta: 'Q6744657', Ireland: 'Q22890', Scotland: 'Q22', Poland: 'Q221457', Hungary: 'Q171150', India: 'Q60140',
+      ...at('Greece', 'Q209065', 'c102-p06', 'c102-p07'), Boulogne: 'Q81997', Sinope: 'Q599416', 'Sublime Porte': 'Q12560', Porte: 'Q12560',
+      // The sovereigns, by their titles: Nicholas I until he died on 2 March 1855, Alexander II after him.
+      Czar: 'Q130734', 'Emperor Nicholas': 'Q130734', ...at('Czar', 'Q83171', 'c707-p12', 'c707-p15', 'c803-p38', 'c804-p21', 'c906-p31'),
+      ...untag('c501-p14: Czar', 'c803-p23: Czar', 'c906-p10: Czar'), ...at('Emperor', 'Q130734', 'c303-p19#1', 'c303-p19#2'),
+      'Emperor of all the Russias': 'Q83171', Sultan: 'Q174772', Queen: 'Q9439',
+      ...untag('c106-p19: Queen', 'c505-p01: Queen', 'c601-p31: Queen', 'c803-p28: Queen', 'c905-p14: Queen'),
+      'Emperor of the French': 'Q7721', 'Emperor Napoleon': 'Q7721', 'Napoleon III': 'Q7721', 'Louis Napoleon': 'Q7721',
+      ...at('Emperor', 'Q7721', 'c403-p22', 'c504-p11', 'c504-p13', 'c505-p05', 'c505-p06#2', 'c505-p06#3', 'c702-p16', 'c1010-p14', 'c1012-p18'),
+      'Prince Napoleon': 'Q434077', 'Prince Jerome Napoleon': 'Q434077', 'Division Napoleon': 'Q434077',
+      ...untag('c201-p20: Napoleon', 'c201-p24: Napoleon'),
+      'Duke of Cambridge': 'Q435182', 'Duke of Newcastle': 'Q2492102', 'DUKE OF NEWCASTLE': 'Q2492102',
+      // Three Princes Gortschakoff: Michael, Commander-in-Chief from 1855; Peter, who had the centre at the Alma; and
+      // Alexander, the Chancellor whose circular of 1870 the appendix and the preface speak of.
+      'Prince Gortschakoff': 'Q661233', 'General Gortschakoff': 'Q661233', Gortschakoff: 'Q661233', 'Prince Gortschakoff I': 'Q2389089',
+      ...at('Prince Gortschakoff', 'Q2389089', 'c205-p06'), ...at('Gortschakoff', 'Q2389089', 'c302-p05'),
+      ...at('Prince Gortschakoff', 'Q327020', 'c01-p01', 'c01-p06', 'c1014-p04', 'c1014-p05', 'c1014-p12', 'c1014-p13', 'c1014-p15', 'c1014-p18',
+        'c1014-p38', 'c1014-p39', 'c1014-p44', 'c1014-p47'),
+      // The commanders by the shorter names the book gives them.
+      'General Canrobert': 'Q551525', 'Division Canrobert': 'Q551525', 'St. Arnaud': 'Q115687', 'Marshal St. Arnaud': 'Q115687',
+      'General Adams': 'Q134742479', 'General Jones': 'Q16065827', 'William Eyre': 'Q8008730', 'General Rose': 'Q335777',
+      'Major-General Barnard': 'Q5730190', 'Lieutenant-General Barnard': 'Q5730190', 'General Forey': 'Q82992', 'M’Mahon': 'Q158838',
+      Markham: 'Q18730295', Lucan: 'Q335779', Cardigan: 'Q335449', 'C. Campbell': 'Q336049', 'R. England': 'Q7325517', 'E. Lyons': 'Q335522',
+      'Imperial Guard': 'Q3095403',
+      ...untag('c302-p17: Royals', 'c504-p03: Royals'), // the 1st Royal Dragoons, not the 1st Foot
+      // The names the cast found that are the book's own (bibliotheca/data/cast/british-expedition-to-the-crimea.json, 25
+      // December 2026): the short names and the print's spellings, none of which Wikidata gives the item.
+      RAGLAN: 'Q335138', 'Lacy Evans': 'Q573834', 'General Evans': 'Q573834', Cathcart: 'Q767917', 'Lord Lucan': 'Q335779',
+      'Earl of Lucan': 'Q335779', 'Lord Cardigan': 'Q335449', 'General Scarlett': 'Q333223', 'Brigadier-General Scarlett': 'Q333223',
+      'Colin Campbell': 'Q336049', Codrington: 'Q322902', Pennefather: 'Q1700765', Bentinck: 'Q91393', Buller: 'Q18115270',
+      'Brigadier Adams': 'Q134742479', 'Brigadier-General Adams': 'Q134742479', 'Colonel Adams': 'Q134742479', Goldie: 'Q109559333',
+      'General Strangways': 'Q61721758', 'Brigadier-General Strangways': 'Q61721758', Torrens: 'Q711719', 'General Eyre': 'Q8008730',
+      'Brigadier-General Eyre': 'Q8008730', 'Major-General Eyre': 'Q8008730', Estcourt: 'Q15072591', Airey: 'Q7323649',
+      'Richard Airey': 'Q7323649', 'John Burgoyne': 'Q1504395', Simpson: 'Q3806728', 'General Barnard': 'Q5730190',
+      'Lord Rokeby': 'Q5725955', Windham: 'Q16065683', Shirley: 'Q16859092', Yea: 'Q6469188', Dacres: 'Q7325065', Beatson: 'Q18681542',
+      'Colonel Hodge': 'Q5343473', Nolan: 'Q1871643', 'Colonel Steele': 'Q7792516', 'Colonel Herbert': 'Q7167325',
+      'Brigadier-General Rose': 'Q335777', Lysons: 'Q5217990', 'Lord de Ros': 'Q8009089', 'Brigadier-General Tylden': 'Q18531628',
+      Filder: 'Q18531225', 'Colonel Tulloch': 'Q4720262', 'Major Claremont': 'Q16062538', Romaine: 'Q18811376',
+      'Captain Vicars': 'Q5697498', Mouat: 'Q6140097', 'Admiral Lyons': 'Q335522', 'Lord Lyons': 'Q335522', 'Captain Lyons': 'Q5339682',
+      'Admiral Dundas': 'Q509060', 'Admiral Stewart': 'Q16065355', 'Admiral Boxer': 'Q3719934', Spratt: 'Q557403',
+      'Captain Peel': 'Q6039520', 'Lord Panmure': 'Q333304', 'Lord Granville': 'Q334053', Seacole: 'Q963703', Soyer: 'Q2834666',
+      Canrobert: 'Q551525', 'Marshal Pelissier': 'Q128764', 'General Pelissier': 'Q128764', Bosquet: 'Q128772',
+      'Colonel Trochu': 'Q441235', Forey: 'Q82992', 'General d’Autemarre': 'Q2959112', Mayran: 'Q26792390', Camou: 'Q1415335',
+      Failly: 'Q563726', 'General Niel': 'Q115701', Niel: 'Q115701', Mellinet: 'Q3588658', 'General d’Allonville': 'Q1237007',
+      'La Motterouge': 'Q3185902', Bizot: 'Q3309024', 'General Martimprey': 'Q12806867', 'General Morris': 'Q3260753',
+      Levaillant: 'Q2959643', Cler: 'Q3172826', 'General de Lourmel': 'Q3089878', Bazancourt: 'Q3010475', 'Jean d’Angely': 'Q128473',
+      Spahis: 'Q2996618', 'Chasseurs Indigènes': 'Q447393', Menschikoff: 'Q374393', 'Prince Menschikoff': 'Q374393',
+      Nachimoff: 'Q345365', Korniloff: 'Q928921', 'General Osten-Sacken': 'Q709419', 'General Lüders': 'Q521500',
+      'Prince Woronzoff': 'Q466151', Suwaroff: 'Q154232', Turk: 'Q84072', Tartars: 'Q117458', Cossack: 'Q47805', Coldstreams: 'Q1107953',
+      'Scots Fusileer Guards': 'Q1856034', 'Royal Welsh Fusileers': 'Q752760', 'Royal Fusileers': 'Q248220', 'Scots Greys': 'Q776841',
+      Enniskilleners: 'Q2818186', Enniskillens: 'Q2818186', Royals: 'Q3446069', Katcha: 'Q2011766', Belbeck: 'Q2455088',
+      Bouljanak: 'Q19931192', Bulganac: 'Q19931192', Tchernaya: 'Q2044660', 'Black River': 'Q2044660', Malakoff: 'Q122820159',
+      Malakhoff: 'Q122820159', 'Round Tower': 'Q122820159', 'Mount Sapoune': 'Q4408178', 'Sapoune-hill': 'Q4408178',
+      Fedukhine: 'Q79886193', Kamara: 'Q16682134', Komara: 'Q16682134', Camara: 'Q16682134', Tchorgoun: 'Q16718003',
+      Karanyi: 'Q16712206', Varnutka: 'Q4143209', Ozenbasch: 'Q4447777', Bourliouk: 'Q3915403', Bouliouk: 'Q3915403', Baidar: 'Q4336563',
+      Phoros: 'Q1437932', Foross: 'Q1437932', Bakschiserai: 'Q158604', Bakshiserai: 'Q158604', Simpheropol: 'Q19566',
+      Kazatch: 'Q14948324', Kasatch: 'Q14948324', Karabelnaia: 'Q12112729', 'Fort Constantine': 'Q79337728', Chersonese: 'Q638445',
+      Aloupka: 'Q448047', Aloushta: 'Q46001', Simeis: 'Q514390', 'Tchatir Dagh': 'Q2629660', 'Straits of Kertch': 'Q187890',
+      Taman: 'Q216664', 'Spit of Arabat': 'Q623684', Genitchi: 'Q761130', Tchongar: 'Q30889174', 'Soudjak Kaleh': 'Q4445412',
+      Cherson: 'Q156732', Oczakoff: 'Q850072', Nicholaieff: 'Q41572', Bug: 'Q188940', Berislaff: 'Q829317', 'Fort Kinburn': 'Q2467458',
+      'Kinburn Fort': 'Q2467458', 'Cape Tarkan': 'Q4452225', Gallipoli: 'Q216907', Bulair: 'Q2987585',
+      Bujukderé: 'Q6093119', Kostendji: 'Q79808', Kostendje: 'Q79808', Principalities: 'Q627527',
+      Piedmont: 'Q165154', Sardinia: 'Q165154', 'Horse Artillery': 'Q3445962', 'Earl Granville': 'Q334053',
+      'Henry Bentinck': 'Q91393', 'Battle of the Alma': 'Q913604', Markham: 'Q18730295', 'Lord Burghersh': 'Q5480880',
+      'La Marmora': 'Q471272', Paniutin: 'Q1001870', 'Grand Duke Michael': 'Q161199', Ourkousta: 'Q4350293',
+      'valley of Baidar': 'Q2444821', 'Quarantine Bay': 'Q4214119', 'Fort Michael': 'Q12093136', Orianda: 'Q3894036',
+      // (the Sea of Marmora is given here and not by the cast: fed there, it would leave the fifth volume of Gibbon)
+      'Sea of Marmora': 'Q35367', 'Putrid Sea': 'Q1130771', Medjidji: 'Q599024', 'fleet of Sinope': 'Q427958', 'siege of Silistra': 'Q815207',
+      'Grand Cross of the Bath': 'Q506369', 'siege of Sebastopol': 'Q815216', 'battle of Balaklava': 'Q464512',
+      'battle of the Tchernaya': 'Q2342758',
+      // Its events and places by phrases the run cannot find, and the names that stand in it once.
+      'John Bull': 'Q742971', Portsmouth: 'Q72259', Greenwich: 'Q179385', 'Hyde Park': 'Q123738', Marseilles: 'Q23482', Chobham: 'Q1986679',
+      'The Times': 'Q50008', 'Connaught Rangers': 'Q9067519', 'Highland Light Infantry': 'Q4643099', Valetta: 'Q23800',
+      'Della Marmora': 'Q471272', Kertch: 'Q157065', Yenikale: 'Q772781', 'Siege of Silistria': 'Q815207', 'battle of the Alma': 'Q913604', 'battle of Inkerman': 'Q770536',
+      'Treaty of 1856': 'Q319260', 'Treaty of Paris': 'Q319260', 'Malakoff Tower': 'Q122820159', 'Tower of Malakoff': 'Q122820159',
+      ...at('Constantine', 'Q79337728', 'c301-p27', 'c705-p01'), 'St. Michael’s': 'Q12093136', Ozembash: 'Q4447777',
+    },
+  },
+  /* The Eastern Question: Marx's letters and articles for the New-York Tribune on the crisis and the war that is called the
+     Crimean, written from March 1853 to the first months of 1856 and gathered after his death by his daughter Eleanor Marx Aveling
+     and Edward Aveling (London: Swan Sonnenschein & Co., 1897), with their introduction. No transcription of the book was found
+     (Project Gutenberg has none), so the text is the scan's own OCR (scan-text.mjs, `scan` with no `econlib`): the Internet
+     Archive's scan of Cornell University's copy, read with two more copies of the same printing (Butler & Tanner, Frome). It is
+     the editors' text of the articles, as they print it: they leave out the passages that are not on the Eastern Question and
+     give long quotations in short, in square brackets (their introduction says so). */
+  {
+    slug: 'eastern-question',
+    title: 'The Eastern Question',
+    author: { name: 'Karl Marx', qid: 'Q9061', born: 1818, died: 1883 },
+    editors: [
+      { name: 'Eleanor Marx Aveling', died: 1898, role: 'editor; introduction, notes and the summaries in square brackets (1897)' },
+      { name: 'Edward Aveling', died: 1898, role: 'editor; introduction, notes and the summaries in square brackets (1897)' },
+      { name: 'Frederick Engels', died: 1895, role: 'writer of the military articles, most if not all, or of the letters they grew out of, as the editors’ introduction says' },
+    ],
+    // The work: Wikidata has no item for the book (searched through the cast's client, 25 December 2026). Its articles carry
+    // dates from March 1853 to 1856, the years of the title page ("letters written 1853–1856"), which are its era.
+    work: { qid: null, written: 1856, published: 1897 },
+    era: [1853, 1856],
+    scan: {
+      licence: 'Internet Archive scan cu31924102205253, Cornell University’s copy of the London edition (Swan Sonnenschein, 1897), '
+        + 'its OCR checked word by word against the OCR of a second copy of the same printing (archive.org/details/dli.ernet.247534) '
+        + 'and of a third (archive.org/details/in.ernet.dli.2015.284265). No transcription is used. The words are the edition’s, and the edition '
+        + 'is in the public domain.',
+      id: 'cu31924102205253', pages: '11-15,22-669', cut: 1,
+      witness: 'dli.ernet.247534', witnessFile: '247534-The Eastern Question', witnessDrop: [],
+      second: 'in.ernet.dli.2015.284265', secondFile: '2015.284265.The-Eastern',
+      headGap: 2.6, keepCase: true, runOn: true,
+      // the running heads and the pages' numbers, as the OCR reads them
+      furniture: [
+        /^(?:[\d\\]\S{0,3} )?(?:Russian Policy against Turkey|Curious Diplomatic Correspondence|The Turkish Question in the House|War on the Danube|Nesselrode's Latest Note|Russia and the Western Powers|Traditional Policy of Russia|The Turkish Question in the Commons|The English Ministry Outwitted|The War on the Danube|England and the War|The Russian Victory|The Czar's Views|France and England|SL Arnaud|Speeches|speeches|Debate in Parliament|The Siege of Silistria|Napoleon's Apology|The Birmingham Conference|The Fall of Kars|Traditional English Policy)(?: \S{2,5})?(?: \S)?$/,
+        /^\S{0,3} ?\S{2,4} [TtJ'^]\S{2} \S*astern Question$/,
+        /^(?:43\^|no|5Q|7\$|28o-|6i6|■ 37\^|4o6|2o6|54\^) .{0,5} ?Eastern Question$/,
+        /^(?:\d{1,3} )?The Eastern Question$/,
+        /^Introduction [ivx]+$/,
+        /^[ivxX]+ Introduction$/,
+        /^[\dioOlISsrgcz^'JT]{1,5}$/,
+        /^[\dioOlISsrgcz^'JT\/]{0,5}[ .]*[T1I7^][h^H'][^ ]{0,3} ?E[^ ]{4,7} ?Q[^ ]{4,8}$/,
+      ],
+      openings: EQ_OPENINGS, respell: EQ_RESPELL, fix: EQ_FIX,
+    },
+    published: 1897,
+    edition: 'edited by Eleanor Marx Aveling and Edward Aveling, Swan Sonnenschein & Co., London',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Karl Marx died on 14 March 1883, Frederick Engels on 5 August 1895, Eleanor Marx Aveling on 31 March 1898 and Edward Aveling on 2 '
+        + 'August 1898 (Wikidata Q9061, Q34787, Q61412 and Q2735441, through the cast’s client; English Wikipedia, Eleanor Marx, revision '
+        + '1391246367, and Edward Aveling, revision 1391445935; all read 25 December 2026), so the last term in Ireland and the UK (life plus 70 '
+        + 'years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1968. The book was published in London in 1897 '
+        + '(its title page), and every work published before 1931 is in the public domain in the United States. The text is from the Internet '
+        + 'Archive’s scan of Cornell University’s copy (archive.org/details/cu31924102205253), read against two more copies of the same '
+        + 'printing (archive.org/details/dli.ernet.247534 and archive.org/details/in.ernet.dli.2015.284265). No transcription is used.',
+      checked: '2026-12-25',
+    },
+    // No position: the site's course does not name the book (fe/learning and kino searched 25 December 2026), and the shelf's
+    // other works of Marx have none; no source read for this entry places it on the line from left to right. No context mark
+    // either: its polemic is against a government, its policy and the statesmen of the day.
+    positionNone: 'applies-none',
+    // The layout. Chapter 0 is the editors' introduction (its first page, v, is wanting in Cornell's copy and is read from the
+    // second); then the 113 divisions, numbered I to CXIII, each with its title and, where the page gives them, the date it was
+    // written and the date the Tribune printed it, which open the chapter as lines of their own. The contents list, the two
+    // folding maps and the index are not carried. The eight footnotes are set after the paragraphs that cite them.
+    layout: {
+      sections: [{ heading: /^Introduction$/, n: 0, title: 'Introduction' }],
+      chapter: { heading: /^([CLXVI]+)$/, title: 'block', count: 113 },
+      notes: 'bracket',
+    },
+    decisions: {
+      // Words that are not the thing the lake has: the ordinary senses, the ships, the namesakes and the figures of speech.
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...untag('paper', 'States', 'Congress', 'Hamilton', 'Bulgaria', 'Georgia', 'Republic', 'Turkish', 'Roman Empire', 'Latin', 'Persian',
+        'African', 'nucleus', 'Brutus', 'Tenth', 'Liberals', 'Social Democracy', 'Roumania', 'Roumanian', 'European Turkey', 'Macedonia',
+      
+        'Bosnia and Herzegovina', 'Roman Republic', 'French Republic', 'Cambridge', 'Canada', 'Algeria', 'Afghanistan', 'Kingdom of Poland',
+      
+        'Charles II', 'hydrogen', 'Colossus', 'President', 'Nepal'),
+      // Halves of longer names, titles and styles that stand twice or more before different things, and papers with no item of their own.
+      
+      ...untag('Gazette', 'Roman Catholic', 'Circular Note', 'First Lord', 'John', 'Lithographic Correspondence', 'Servian Minister', 'Story of the Life',
+        'Transylvanian', 'Vive', 'Wanderer', 'National Zeitung', 'Cabul', 'Pera', 'Beicos', 'Imeritia', 'Gustafsvarn', 'Fort Gustafsvarn', 'Oldenburg'),
+      // The powers of 1853 to 1856 as they were. Bulgaria and Bosnia were provinces of the Ottoman Empire, Italy and Germany no
+      // states; Sweden, Spain, Belgium and Greece before 1832 stay as LATER_STATES and the list above leave them.
+      England: 'Q174193', 'Great Britain': 'Q174193', France: 'Q71092', Russia: 'Q34266', Turkey: 'Q12560', Porte: 'Q12560',
+      'Ottoman Porte': 'Q12560', 'Sublime Porte': 'Q12560', 'Ottoman Empire': 'Q12560', Austria: 'Q131964', Prussia: 'Q27306',
+      Denmark: 'Q756617', Servia: 'Q684030', Montenegro: 'Q779011', Persia: 'Q63158027', Egypt: 'Q491507', Hungary: 'Q171150',
+      Poland: 'Q221457', 'French Empire': 'Q71092', Holland: 'Q29999', ...at('Holland', null, 'c49-p24', 'c108-p06', 'c109-p07'),
+      China: 'Q8733', Wurtemberg: 'Q159631', 'Würtemberg': 'Q159631', Principalities: 'Q627527', Rome: 'Q220',
+      ...at('Rome', 'Q2277', 'c01-p10'), ...at('Rome', null, 'c100-p04'), Washington: 'Q61', Marseilles: 'Q23482',
+      'John Bull': 'Q742971', Portsmouth: 'Q72259', Brest: 'Q12193', 'New York': 'Q60', 'Charles X': 'Q7758', Alexandria: 'Q87',
+      Epirus: 'Q565751', Archipelago: 'Q34575', Lancashire: 'Q23077', Sinope: 'Q599416',
+      ...at('Greek Empire', null, 'c07-p08', 'c16-p17', 'c22-p16'), ...at('Holy Alliance', null, 'c52-p21', 'c55-p14'),
+      Piedmont: 'Q165154', Sardinia: 'Q165154', India: 'Q60140', Hanover: 'Q164079', Saxony: 'Q153015', Bavaria: 'Q154195',
+      Greece: 'Q209065', Jerusalem: 'Q1218',
+      ...at('Poland', 'Q172107', 'c07-p08', 'c07-p14', 'c14-p10', 'c53-p16#2', 'c53-p16#3'),
+      ...at('Greece', null, 'c01-p08', 'c02-p05', 'c04-p09'),
+      // The sovereigns, by their titles: Nicholas I until the news of his death (chapter XCII), Alexander II after it.
+      Czar: 'Q130734', 'Emperor Nicholas': 'Q130734', 'Czar Nicholas': 'Q130734', 'Emperor of Russia': 'Q130734',
+      'Russian Emperor': 'Q130734', Autocrat: 'Q130734', 'Emperor of all the Russias': 'Q130734',
+      ...at('Czar', 'Q83171', 'c92-p02#1', 'c98-p03'), ...at('Czar', 'Q83171', 'c98-p09', 'c108-p05', 'c108-p11', 'c108-p12'),
+      ...at('Czar', null, 'c01-p03', 'c01-p14#1', 'c01-p14#2', 'c04-p03'),
+      ...at('Emperor', 'Q130734', 'c05-p05', 'c11-p13', 'c11-p19', 'c12-p05#2', 'c16-p03#1', 'c19-p05', 'c21-p06#1', 'c21-p09#3', 'c21-p09#6', 'c21-p09#8', 'c21-p09#9', 'c22-p07', 'c25-p07', 'c25-p16#2', 'c26-p12#1', 'c26-p12#2', 'c26-p14', 'c37-p03', 'c38-p05', 'c52-p12', 'c55-p13', 'c55-p17#1', 'c55-p17#2', 'c55-p19', 'c55-p21', 'c55-p34', 'c55-p44#3', 'c55-p44#6', 'c56-p28', 'c56-p33', 'c56-p45', 'c56-p47#1', 'c56-p47#2', 'c56-p48#1', 'c56-p55#1', 'c56-p55#2', 'c56-p60', 'c56-p68', 'c58-p08', 'c62-p17', 'c70-p03', 'c102-p09'),
+      ...at('Emperor', 'Q83171', 'c92-p02#2', 'c92-p02#3', 'c92-p03#1', 'c92-p03#2'), ...at('Emperor', 'Q51056', 'c49-p25#1'),
+      ...at('Emperor', 'Q7721', 'c16-p03#2', 'c35-p09', 'c49-p12#1', 'c64-p04', 'c93-p02#1', 'c93-p02#2', 'c94-p04#1', 'c94-p04#3', 'c95-p05', 'c96-p05', 'c96-p08', 'c111-p16', 'c113-p06', 'c113-p10'),
+      'Emperor of the French': 'Q7721', 'Emperor of France': 'Q7721', 'French Emperor': 'Q7721', Bonaparte: 'Q7721',
+      'Louis Bonaparte': 'Q7721', 'Louis Napoleon': 'Q7721', 'Emperor Napoleon': 'Q7721', 'Napoleon III': 'Q7721',
+      'Emperor of Austria': 'Q51056', 'Austrian Emperor': 'Q51056', 'Francis Joseph': 'Q51056',
+      'Emperor Francis Joseph': 'Q51056', ...at('Emperor Francis', 'Q51056', 'c12-p05'),
+      ...at('Napoleon', 'Q7721', 'c50-p08#2', 'c50-p08#3', 'c50-p12#1', 'c50-p12#2', 'c50-p12#3', 'c50-p12#4', 'c64-p05', 'c64-p06', 'c99-p04'),
+      ...at('Napoleon', 'Q434077', 'c94-p04#1', 'c94-p04#2'), ...at('Napoleon', 'Q517', 'c94-p04#4', 'c94-p04#7'),
+      ...at('Napoleon', null, 'c94-p04#3', 'c94-p04#8', 'c94-p08'), 'Prince Napoleon': 'Q434077', 'Lord Granville': 'Q334053',
+      'Earl Granville': 'Q334053', 'Earl of Granville': 'Q334053', Granville: 'Q334053', 'General d’Allonville': 'Q1237007',
+      'Marshal Marmont': 'Q312676', Vauban: 'Q192839', Massena: 'Q242609', 'William III': 'Q129987', Trajan: 'Q1425',
+      Volga: 'Q626', Vistula: 'Q548', Tigris: 'Q35591', 'Persian Gulf': 'Q34675',
+      // Five names given here and not by the cast: fed there, they would leave older books of the shelf (25 December 2026). Cabul and
+      // Poushkin stay untagged: their items bring in others (Media; Keats) that move names in older books.
+      Strasburg: 'Q6602', 'Manchester School': 'Q1888807', 'Sea of Marmora': 'Q35367', Holstein: 'Q704288', Shakspeare: 'Q692',
+      Rioni: 'Q203409', Rion: 'Q203409', ...at('Presse', 'Q3211911', 'c06-p07', 'c17-p06'), 'Wiener Presse': 'Q689934',
+      'Siècle': 'Q1703605', Univers: 'Q3204824', Milnes: 'Q334614', 'Prince Ghika': 'Q1363670', Ghika: 'Q1363670',
+      'Prince Stirbey': 'Q790321', Stirbey: 'Q790321', Stirbei: 'Q790321', Roumanians: 'Q485150', Mendelssohns: 'Q885129',
+      Sterns: 'Q16635719', 'Prince Adam Czartoryski': 'Q342889', 'Prince Czartoryski': 'Q342889', Czartoryski: 'Q342889',
+      Empress: 'Q36450', 'Empress Catherine': 'Q36450', Czarina: 'Q36450', Catherine: 'Q36450', 'Peter the Great': 'Q8479',
+      'Peter I': 'Q8479', ...at('Peter', 'Q8479', 'c92-p02'), ...at('St. Peter', 'Q33923', 'c86-p09', 'c86-p12'),
+      ...at('Alexander', 'Q15193', 'c01-p04#1', 'c01-p04#2', 'c01-p04#3', 'c26-p18', 'c91-p05#1', 'c91-p05#2', 'c91-p05#3'),
+      ...at('Emperor Alexander', 'Q15193', 'c91-p04'),
+      ...at('Alexander', 'Q83171', 'c92-p02#2', 'c94-p08', 'c97-p06#1', 'c97-p06#2', 'c99-p02#2', 'c99-p04', 'c107-p06#2', 'c107-p08', 'c108-p03'),
+      ...at('Alexander', 'Q15193', 'c92-p02#3'), ...at('Alexander', 'Q327020', 'c91-p04#2'),
+      ...at('Emperor Alexander', 'Q83171', 'c99-p02', 'c107-p06'), 'Emperor Alexander': 'Q83171', 'Alexander II': 'Q83171',
+      'Grand Duke Alexander': 'Q83171', 'Prince Alexander': 'Q317578', Sultan: 'Q174772', 'Sultan Abdul Medjed': 'Q174772',
+      ...at('Sultan', null, 'c11-p13', 'c11-p19', 'c11-p26#1', 'c11-p26#2', 'c14-p13', 'c49-p18#2', 'c49-p18#3', 'c57-p24'),
+      Queen: 'Q9439', 'Queen Victoria': 'Q9439', Victoria: 'Q9439', ...at('Queen', null, 'c45-p10#1'),
+      ...at('King of Prussia', 'Q33550', 'c53-p16'), 'King of Prussia': 'Q57180', 'King of Denmark': 'Q94941',
+      'King Otho': 'Q77067', ...at('King George', 'Q127318', 'c109-p05'), Leopold: 'Q12971', 'King Leopold': 'Q12971',
+      // The two Princes Gortschakoff: Michael, who commanded on the Danube and in the Crimea, and Alexander, the envoy at Vienna.
+      Gortschakoff: 'Q661233', 'Prince Gortschakoff': 'Q661233', 'General Gortschakoff': 'Q661233',
+      ...at('Prince Alexander Gortschakoff', 'Q327020', 'c91-p04'), Raglan: 'Q335138', Russell: 'Q157259',
+      ...at('Tchetalea', null, 'c44-p09'),
+      ...at('Prince Gortschakoff', 'Q327020', 'c74-p08#1', 'c74-p08#2', 'c75-p03#1', 'c81-p04', 'c91-p03#1', 'c91-p03#2'),
+      ...at('Gortschakoff', 'Q327020', 'c72-p03', 'c91-p03#3', 'c91-p03#4', 'c91-p04#3', 'c91-p05#1', 'c91-p05#2', 'c91-p05#3', 'c91-p06#1', 'c91-p06#2', 'c91-p07#1', 'c91-p07#2', 'c91-p07#3', 'c91-p08', 'c95-p03'),
+      // Namesakes, place by place.
+      Aberdeen: 'Q24631', 'Lord Aberdeen': 'Q24631', 'Earl of Aberdeen': 'Q24631', 'Earl of Clarendon': 'Q335305',
+      'Lord Clarendon': 'Q335305', Clarendon: 'Q335305', Seymour: 'Q3432393', 'Hamilton Seymour': 'Q3432393',
+      'Sir Hamilton': 'Q3432393', 'G. H. Seymour': 'Q3432393', 'Lord Derby': 'Q237829', 'Earl of Derby': 'Q237829',
+      'Earl of Ellenborough': 'Q333207', 'Lord Ellenborough': 'Q333207', Ellenborough: 'Q333207', 'Duke of Newcastle': 'Q2492102',
+      'Duke of Wellington': 'Q131691', Wellington: 'Q131691', 'Sidney Herbert': 'Q337595', 'S. Herbert': 'Q337595',
+      Herbert: 'Q337595', 'John Pakington': 'Q333339', ...at('Newcastle', 'Q1425428', 'c102-p03'),
+      ...at('Earl Grey', 'Q294662', 'c41-p13'), ...at('Lord Grey', 'Q294662', 'c109-p10'),
+      ...at('Halifax', 'Q826561', 'c14-p15#1', 'c14-p15#2', 'c14-p15#3', 'c102-p03'), ...at('Brown', null, 'c16-p14'),
+      ...at('Simpson', null, 'c49-p13', 'c49-p34'), 'General Beatson': 'Q18681542', 'General Simpson': 'Q3806728',
+      Simpson: 'Q3806728', ...at('Isabella', null, 'c53-p22'), ...at('Mehemet Ali Pasha', null, 'c52-p24'),
+      ...at('Mehemet Ali', null, 'c26-p20'), ...at('Bug', null, 'c89-p14'),
+      // Its treaties, battles and risings by the names it gives them: "the treaty of Balta-Liman" is the convention of 1 May 1849
+      // in every place, never the treaty of commerce of 1838.
+      'Treaty of Kutchuk-Kainardji': 'Q123227', 'Treaty of Kainardji': 'Q123227', 'treaty of Kainardji': 'Q123227',
+      'Treaties of Kainardji': 'Q123227', 'Treaty of Adrianople': 'Q137847', 'treaty of Adrianople': 'Q137847',
+      'Treaty of Unkiar-Skelessi': 'Q1051748', 'treaty of Unkiar-Skelessi': 'Q1051748', 'Unkiar Skelessi': 'Q1051748',
+      'Unkiar-Skelessi': 'Q1051748', 'Treaty of Balta-Liman': 'Q28726448', 'treaty of Balta-Liman': 'Q28726448',
+      'Convention of Balta-Liman': 'Q28726448', 'treaty of 1841': 'Q700363', 'Treaty of 1841': 'Q700363',
+      'Convention of 1841': 'Q700363', 'treaty of July 13, 1841': 'Q700363', 'Treaty of the Dardanelles': 'Q700363',
+      ...at('Convention of the Straits', 'Q700363', 'c80-p05'), 'treaty of 1840': 'Q700848',
+      ...at('Treaty of London', 'Q700848', 'c102-p15'), ...at('Treaty of London', 'Q616951', 'c11-p08'),
+      ...at('Treaty of July 6th', 'Q616951', 'c11-p08'), ...at('treaty of July 6, 1827', 'Q616951', 'c41-p11'),
+      'treaty of 1827': 'Q616951', ...at('Treaty of London', 'Q11136035', 'c18-p19'),
+      ...at('treaty of London', 'Q11136035', 'c18-p22'), ...at('treaty of the 8th of May', 'Q11136035', 'c18-p20'),
+      ...at('treaty of 8th May, 1852', 'Q11136035', 'c21-p08'), 'Treaty of Sistowa': 'Q697368', 'Quadruple alliance': 'Q3056641',
+      'peace of Tilsit': 'Q154596', 'Treaty of Paris': 'Q319260', 'Treaty of Vienna': 'Q46362', 'treaty of Vienna': 'Q46362',
+      'Vienna Congress': 'Q46362', 'Peace of Vienna': 'Q46362', 'Congress of Vienna': 'Q46362',
+      ...at('Congress at Vienna', 'Q46362', 'c01-p05'), 'Congress of Verona': 'Q476641',
+      ...at('Verona', 'Q476641', 'c01-p04', 'c05-p08'), 'Congresses of Laibach': 'Q114275', 'congresses of Laibach': 'Q114275',
+      'Treaty of Westphalia': 'Q150995', 'Succession War': 'Q150701', 'French Republican Convention': 'Q219825',
+      ...at('first partition of Poland', 'Q597506', 'c53-p16'), ...at('partition of Poland', 'Q152006', 'c04-p08'),
+      'battle of Navarino': 'Q238440', Navarino: 'Q238440', 'siege of Silistria': 'Q815207', 'siege of Sebastopol': 'Q815216',
+      'siege of Kars': 'Q815157', 'fall of Kars': 'Q815157', 'Fall of Kars': 'Q815157', 'battle of the Alma': 'Q913604',
+      'battle of Sinope': 'Q427958', 'Battle of Oltenitza': 'Q601152', 'Crimean War': 'Q254106', 'Eastern war': 'Q254106',
+      'Eastern War': 'Q254106', 'Oriental War': 'Q254106', 'Franco-German war': 'Q46083',
+      'American War of Independence': 'Q40949', 'Peninsular War': 'Q152499', 'Spanish War': 'Q152499', 'Afghan War': 'Q989092',
+      'Afghan war': 'Q989092', 'Slavonian Congress': 'Q1542601', 'Congress at Prague': 'Q1542601', 'battle of June': 'Q671542',
+      'revolution of July': 'Q214028', 'Revolutions of 1848': 'Q3588', 'revolutions of 1848': 'Q3588',
+      'Servian insurrection of 1809': 'Q368689', 'Greek rising in 1821': 'Q182062',
+      ...at('Greek insurrection', 'Q5383233', 'c52-p25#1', 'c52-p25#2', 'c53-p17#1', 'c53-p17#2', 'c61-p05', 'c62-p03', 'c62-p05', 'c62-p06', 'c63-p18'),
+      ...at('2nd of December', 'Q1315743', 'c36-p13', 'c39-p06', 'c47-p07', 'c95-p04'),
+      ...at('2nd December', 'Q1315743', 'c49-p12'), ...at('campaign of 1828', 'Q287942', 'c11-p21'),
+      ...at('campaign of 1829', 'Q287942', 'c31-p05', 'c96-p03'), ...at('campaign of 1787', 'Q123210', 'c106-p05'),
+      ...at('campaign of 1831', 'Q462964', 'c92-p03'), ...at('Reform Bill', 'Q1619120', 'c101-p07'),
+      'will of Peter the Great': 'Q4183027', 'Testament of Peter I': 'Q4183027', 'Koszta affair': 'Q1401086',
+      ...at('Vendee', null, 'c67-p15'), ...at('Hume', 'Q37160', 'c86-p05'), ...at('Newcastle', 'Q1425428', 'c26-p22'),
+      ...at('Napoleon', 'Q517', 'c64-p06'), ...at('Islamism', 'Q432', 'c04-p09', 'c57-p13'), ...at('Prague', null, 'c107-p05'),
+      ...at('Sydney', null, 'c22-p32'), ...at('gunpowder', null, 'c39-p05', 'c39-p06'),
+      ...at('liberty', null, 'c55-p15', 'c55-p19', 'c56-p31', 'c71-p15'), Finland: 'Q62633', Don: 'Q1229',
+      ...at('Syria', 'Q13415123', 'c15-p13', 'c15-p19', 'c22-p17', 'c57-p24'),
+      ...at('Sir James', 'Q333983', 'c104-p03#2', 'c104-p03#3', 'c104-p04#2', 'c104-p06#1', 'c104-p06#2', 'c104-p07#1', 'c104-p07#2', 'c104-p08#2', 'c104-p08#3', 'c104-p08#4', 'c104-p08#5', 'c104-p08#6', 'c104-p09#1', 'c104-p09#2', 'c104-p09#3', 'c104-p09#5'),
+      ...at('Sir Charles', 'Q212700', 'c104-p05#3', 'c104-p08#2', 'c104-p08#3', 'c104-p08#4', 'c104-p08#5', 'c104-p08#6', 'c104-p08#7', 'c104-p09#1', 'c104-p09#2'),
+      ...at('Hope', 'Q1627524', 'c68-p06', 'c68-p12', 'c71-p03', 'c108-p05#2', 'c108-p05#3', 'c108-p05#4', 'c108-p10', 'c108-p11#1', 'c108-p11#2'),
+      ...at('siege', null, 'c53-p17', 'c77-p03'), ...at('Established Church', 'Q2325038', 'c02-p05'), 'State Church': 'Q2325038',
+      // The names that the cast finds and Wikidata does not give the item, and names standing once whose item the book already has.
+      // Five of them (Palmerston, Lord Derby, George Grey, Lord Brougham, Admiralty) are fed by the cast all the same since the
+      // landing of 25 December 2026: Bagehot's English Constitution gives the lake the same names for the same items, so they
+      // cannot be this book's alone (the cast test: an override's book-only name is not the lake's). The decisions stay.
+      'Lord Palmerston': 'Q193656', Palmerston: 'Q193656', 'Lord John Russell': 'Q157259', 'Lord John': 'Q157259',
+      'Lord J': 'Q157259', Redcliffe: 'Q943984', 'Lord Redcliffe': 'Q943984', 'Lord Stratford': 'Q943984',
+      'Lord Stratford de Redcliffe': 'Q943984', Disraeli: 'Q82006', Layard: 'Q275013', Urquhart: 'Q334374',
+      'David Urquhart': 'Q334374', Cobden: 'Q333072', 'Richard Cobden': 'Q333072', Bright: 'Q176524', SEYMOUR: 'Q3432393',
+      'James Graham': 'Q333983', Graham: 'Q333983', 'Lord Malmesbury': 'Q321003', Malmesbury: 'Q321003',
+      'Earl of Malmesbury': 'Q321003', 'James Harris': 'Q333555', Harris: 'Q333555', 'Lord Lyndhurst': 'Q333136',
+      Clanricarde: 'Q7878978', 'Lord Clanricarde': 'Q7878978', 'Earl of Hardwicke': 'Q5083776', Hume: 'Q332685',
+      'George Grey': 'Q5771276', 'Earl Grey': 'Q320291', 'Charles Wood': 'Q333354', Newcastle: 'Q2492102', Panmure: 'Q333304',
+      'Lord Panmure': 'Q333304', Canning: 'Q219731', Roebuck: 'Q6219504', Butt: 'Q1141134', Blackett: 'Q6222086',
+      Horsfall: 'Q13529945', Pakington: 'Q333339', 'Bulwer Lytton': 'Q318462', 'Lord Brougham': 'Q333220',
+      'Lord Melbourne': 'Q312567', Wilson: 'Q94765', Reeves: 'Q5727465', 'Ernest Jones': 'Q1356273', Napier: 'Q212700',
+      'Admiral Dundas': 'Q509060', Dundas: 'Q509060', 'Admiral Lyons': 'Q335522', 'Rear-Admiral Lyons': 'Q335522',
+      Berkeley: 'Q11771724', 'General Brown': 'Q657454', Brown: 'Q657454', 'General Evans': 'Q573834',
+      'General Codrington': 'Q322902', Codrington: 'Q322902', Beatson: 'Q18681542', Williams: 'Q1760329',
+      'General Williams': 'Q1760329', 'Brigadier-General Williams': 'Q1760329', Vivian: 'Q17627031',
+      'General Vivian': 'Q17627031', 'Lieutenant-General Vivian': 'Q17627031', 'Colonel Simmons': 'Q1149920', Simmons: 'Q1149920',
+      'Colonel Rose': 'Q335777', 'Lord Cowley': 'Q320817', Cowley: 'Q320817', Arnaud: 'Q115687', 'Leroy Saint Arnaud': 'Q115687',
+      Drouyn: 'Q274294', 'Drouyn de l’Huys': 'Q274294', Pelissier: 'Q128764', 'General Pelissier': 'Q128764',
+      'Marshal Pelissier': 'Q128764', Canrobert: 'Q551525', 'Rulhières': 'Q3185301', 'General Rulhières': 'Q3185301',
+      Niel: 'Q115701', 'General Niel': 'Q115701', MacMahon: 'Q158838', Espinasse: 'Q706789', 'Lamoricière': 'Q1311465',
+      Bugeaud: 'Q349167', 'General Bugeaud': 'Q349167', Bedeau: 'Q705787', Changarnier: 'Q569416',
+      'Baraguay d’Hilliers': 'Q115995', 'Admiral Hamelin': 'Q722983', Bruat: 'Q563629', 'Admiral Bruat': 'Q563629',
+      Cour: 'Q29638237', Castelbajac: 'Q2885965', Brennier: 'Q957346', Thiers: 'Q5738', 'Louis Philippe': 'Q7771',
+      Guizot: 'Q157324', Montalembert: 'Q577504', 'Marc-Girardin': 'Q1317629', 'Villèle': 'Q959645', Berri: 'Q234931',
+      'Count Walewski': 'Q435375', Orleans: 'Q1347533', Nicholas: 'Q130734', 'Nicholas I': 'Q130734', Mentschikoff: 'Q374393',
+      'Prince Mentschikoff': 'Q374393', Nesselrode: 'Q314196', Brunnow: 'Q918942', 'Baron Brunnow': 'Q918942',
+      Paskevitch: 'Q126656', 'Prince Paskevitch': 'Q126656', 'Marshal Paskevitch': 'Q126656', Orloff: 'Q957733',
+      'Count Orloff': 'Q957733', Woronzow: 'Q466151', 'Prince Woronzow': 'Q466151', 'Prince Lieven': 'Q459448',
+      'Pozzo di Borgo': 'Q510334', 'Lüders': 'Q521500', 'Osten-Sacken': 'Q709419', Schilders: 'Q4523938', Dannenberg: 'Q1239241',
+      'General Dannenberg': 'Q1239241', Budberg: 'Q4097976', Muravieff: 'Q715262', 'General Muravieff': 'Q715262',
+      Liprandi: 'Q1234327', Meyendorff: 'Q443722', 'Baron Meyendorff': 'Q443722', Titoff: 'Q4458257', Rudiger: 'Q614753',
+      'Count Rudiger': 'Q614753', 'Prince Dolgoroucki': 'Q2655409', Nachimoff: 'Q345365', Diebitsch: 'Q703307',
+      'Münnich': 'Q61710', Suvaroff: 'Q154232', Derzhavin: 'Q270275', 'Capo d’Istria': 'Q220430', Metternich: 'Q45662',
+      'Prince Metternich': 'Q45662', Buol: 'Q79001', 'Count Buol': 'Q79001', Bruck: 'Q87194', Hess: 'Q637649',
+      'General Hess': 'Q637649', Manteuffel: 'Q63386', 'Bethman-Hollweg': 'Q95736', Bunsen: 'Q67409', Radetzky: 'Q153500',
+      Neumann: 'Q3379124', 'Baron Thugut': 'Q78802', Kossuth: 'Q157040', Mazzini: 'Q187336', Koszta: 'Q1401086', Kolar: 'Q220550',
+      Dobrovsky: 'Q283121', Omer: 'Q560045', 'Reschid Pasha': 'Q1330145', Reschid: 'Q1330145', 'Fuad Effendi': 'Q715917',
+      'Dost Mahomed': 'Q32027', Schamyl: 'Q244742', Metaxas: 'Q499559', Garaschanin: 'Q1259535', 'Prince Daniel': 'Q1262875',
+      'Prince Michael': 'Q434252', 'Prince Albert': 'Q152245', 'Prince Consort': 'Q152245', Marx: 'Q9061', Dana: 'Q2958396',
+      Rothschild: 'Q159386', Rothschilds: 'Q159386', Stieglitz: 'Q4526863', Divan: 'Q18693391', Seraskier: 'Q260681',
+      'Grand Vizier': 'Q18811', Hospodar: 'Q1394172', Hospodars: 'Q1394172', Boyards: 'Q203563', Ulemas: 'Q189459',
+      'Sheik-ul-Islam': 'Q1410729', 'Patriarch of Constantinople': 'Q60719', 'Danubian Principalities': 'Q627527',
+      'Danubian Provinces': 'Q627527', 'Little Wallachia': 'Q208629', 'Lesser Wallachia': 'Q208629', Mingrelia: 'Q2907860',
+      Schleswig: 'Q26167', 'Holstein-Gottorp': 'Q695919', Rigsdag: 'Q3493553', Landthing: 'Q918666', 'Lex Regia': 'Q1700739',
+      'Danish Constitution': 'Q1030151', 'House of Commons': 'Q11010', Commons: 'Q11010', 'Lower House': 'Q11010',
+      Admiralty: 'Q2333895', 'Admiralty Board': 'Q2333895', 'Master-General of the Ordnance': 'Q3851558',
+      'Stock Exchange': 'Q171240', 'Downing Street': 'Q192687', Whitehall: 'Q214820', 'Printing-House Square': 'Q7245314',
+      'Morning Chronicle': 'Q2381797', Chronicle: 'Q2381797', 'Morning Post': 'Q1750567', 'Morning Herald': 'Q9086959',
+      'Morning Advertiser': 'Q6912784', 'Daily News': 'Q2605160', Globe: 'Q7736796', 'London Times': 'Q50008',
+      'New York Tribune': 'Q983247', Tribune: 'Q983247', Economist: 'Q180089', Moniteur: 'Q1410997', 'Paris Moniteur': 'Q1410997',
+      'French Moniteur': 'Q1410997', 'Débats': 'Q2565164', Constitutionnel: 'Q3221742', 'Paris Presse': 'Q3211911',
+      'Independence Belge': 'Q25381777', 'Augsburger Zeitung': 'Q1432339', 'Augsburger Allgemeine Zeitung': 'Q1432339',
+      'Kölnische Zeitung': 'Q1795887', 'Neue Preussische Zeitung': 'Q212478', 'Vienna Presse': 'Q689934',
+      'Hamburger Correspondent': 'Q822923', 'Agram Zeitung': 'Q395955', 'Journal de St': 'Q3186843', Turks: 'Q84072',
+      Turk: 'Q84072', Greeks: 'Q539051', Bulgarians: 'Q133255', Armenians: 'Q79797', Jews: 'Q7325', Jew: 'Q7325',
+      Servians: 'Q127885', Montenegrins: 'Q19109', Wallachians: 'Q485150', 'Moldo-Wallachians': 'Q485150', Arnauts: 'Q2863045',
+      Albanians: 'Q179248', Slavonians: 'Q40477', Slavs: 'Q40477', Hungarians: 'Q133032', Magyars: 'Q133032',
+      Circassians: 'Q15763', Copts: 'Q146744', Ruthenes: 'Q690869', Croats: 'Q167420', Bedouins: 'Q180688', Tartars: 'Q117458',
+      Cossack: 'Q47805', 'Bashi-Bazouks': 'Q812768', Zouaves: 'Q13638325', Peelites: 'Q2633397', Peelite: 'Q2633397',
+      Orleanist: 'Q431192', Panslavism: 'Q182267', Bourbons: 'Q58389', 'Eastern Question': 'Q735165', Austerlitz: 'Q134114',
+      Waterloo: 'Q48314', Jena: 'Q154426', Eylau: 'Q331347', Friedland: 'Q241108', Poltava: 'Q152486', Kunersdorf: 'Q170400',
+      Tchetalea: 'Q1351343', Oltenitza: 'Q737188', Kalafat: 'Q652856', Turtukai: 'Q404939', Matschin: 'Q851001',
+      Isaktschi: 'Q248018', 'Baba Dagh': 'Q386945', Kustendji: 'Q79808', Fokchany: 'Q192265', Buseo: 'Q201404',
+      Crajova: 'Q168057', Chotin: 'Q45883', Ismail: 'Q147739', Arjish: 'Q214811', Aluta: 'Q126822', Sereth: 'Q208302',
+      Frateschti: 'Q3791204', Nish: 'Q129259', Chabliak: 'Q393311', Sutorina: 'Q2715074', Kleck: 'Q320623', Enos: 'Q610751',
+      Gallipoli: 'Q216907', 'Thracian Chersonesus': 'Q3774282', 'Besika Bay': 'Q4080909', Bujukdere: 'Q6093119',
+      'Golden Horn': 'Q179839', Galata: 'Q2706262', Batum: 'Q25475', 'Redut Kaleh': 'Q16377708', 'Sukum Kaleh': 'Q40811',
+      Shefkatil: 'Q12870589', Akhaltzikh: 'Q212546', Akhalzikh: 'Q212546', Kutais: 'Q172415', Bayazid: 'Q849535',
+      Araxes: 'Q179751', Choruk: 'Q70970', Dariel: 'Q1165879', Kertch: 'Q157065', Yenikale: 'Q772781', Kinburn: 'Q2467458',
+      Otchakov: 'Q850072', Nikolaiev: 'Q41572', Bug: 'Q188940', Simpheropol: 'Q19566', Alma: 'Q864843', Chernaya: 'Q2044660',
+      Malakoff: 'Q122820159', Mamelon: 'Q3844168', Baidar: 'Q4336563', Kamara: 'Q16682134', Karabelnaya: 'Q12112729',
+      Kaffa: 'Q158491', 'Hangöudd': 'Q1575641', Boulogne: 'Q81997', 'Dudley Stuart': 'Q6679196', Halifax: 'Q826561',
+      'West Riding': 'Q1934075', Frankfort: 'Q1794', Olti: 'Q915429', Caspian: 'Q5484', Arta: 'Q208573', Grivas: 'Q4148984',
+      Christendom: 'Q641707', Modena: 'Q252580', 'Horse Guards': 'Q492350', 'Holy Sepulchre': 'Q187702', Kainardji: 'Q123227',
+      Hammer: 'Q89546', Isabella: 'Q45859', Burnes: 'Q375933', Wysocki: 'Q634174', Blucher: 'Q153522', Sviataslaff: 'Q1058572',
+      Bandieras: 'Q503060', Patrie: 'Q3211400', Kur: 'Q156557', Salamis: 'Q202422', Bischoffsheims: 'Q16065447',
+      'Belgian Bischoffsheim': 'Q16065447', 'Timour Tamerlane': 'Q8462', 'House of Lords': 'Q11007',
+      'treaty of 8th May, 1852': 'Q11136035', 'Greek insurrection': 'Q5383233', 'first partition of Poland': 'Q597506',
+      'Skander Bey': 'Q570059', Bosquet: 'Q128772', Bem: 'Q266339', 'Hope & Co': 'Q1627524', 'Lord Grey': 'Q294662',
+      'Prince Alexander Gortschakoff': 'Q327020', Tunis: 'Q4899891', Athens: 'Q1524', Malta: 'Q6744657', Fox: 'Q438131',
+      'Lord Holland': 'Q723938',
+    },
+  },
   /* Keynes's Economic Consequences of the Peace (London: Macmillan, December 1919), in the first American edition (New
      York: Harcourt, Brace and Howe, 1920), whose figures are in dollars: Project Gutenberg eBook #15776. The words are
      Keynes's alone; his preface is dated November 1919. */
@@ -16828,6 +17546,10 @@ const DEATH_SOURCES = {
   'Alexis de Tocqueville': 'Project Gutenberg, eBooks #815, #816 and #54187, give Tocqueville, Alexis de, 1805-1859; Wikidata Q140694, date of death 16 April 1859, through the cast’s client; both read 24 December 2026',
   'Henry Reeve': 'Project Gutenberg, eBooks #815, #816 and #54187, give Reeve, Henry, 1813-1895; Wikidata Q5727465, date of death 21 October 1895, through the cast’s client; English Wikipedia, Henry Reeve (journalist), revision 1387630467, gives 21 October 1895; all read 24 December 2026',
   'Lucie Duff Gordon': 'Wikidata Q6696946 (Lucie, Lady Duff-Gordon), date of death 14 July 1869, through the cast’s client; English Wikipedia, Lucie, Lady Duff-Gordon, revision 1392215532, gives 1869; both read 24 December 2026',
+  // Step 8, the ready list's Batches 9 and 18 (25 December 2026): Marx's Eighteenth Brumaire, Russell's Crimea, Marx's Eastern Question.
+  'Daniel De Leon': 'Project Gutenberg, eBook #1346, gives De Leon, Daniel, 1852-1914; Wikidata Q931775, date of death 11 May 1914, through the cast’s client; English Wikipedia, Daniel De Leon, revision 1392706834, gives 11 May 1914; all read 25 December 2026',
+  'William Howard Russell': 'Project Gutenberg, eBook #46242, gives Russell, William Howard, Sir, 1820-1907; Wikidata Q741053, date of death 11 February 1907, through the cast’s client; English Wikipedia, William Howard Russell, revision 1377661927, gives 10 February 1907; all read 25 December 2026',
+  'Eleanor Marx Aveling': 'Wikidata Q61412 (Eleanor Marx), date of death 31 March 1898, through the cast’s client; English Wikipedia, Eleanor Marx, revision 1391246367, gives 31 March 1898; both read 25 December 2026',
   'John Maynard Keynes': wdDec('Q9317', 1946, 'Author:John Maynard Keynes'),
   'Pierre-Joseph Proudhon': wdDec('Q5749', 1865, 'Author:Pierre-Joseph Proudhon'),
   'Benjamin R. Tucker': wdDec('Q505871', 1939, 'Author:Benjamin Ricketson Tucker'),

@@ -762,6 +762,197 @@ export function checkAgainst(toks, witness, known, log = [], { fill = false, tru
   return stats;
 }
 
+/** Two further copies' readings (`second`: a second witness, beside `witness`), the three put to the vote word by word:
+    what two of the three read alike stands, whichever they are, unless no book has it and the third reads a word it is
+    an obvious misreading of; where all three differ, the reading whose words the shelf knows, the commoner in this book
+    first; and else letter by letter, or the scan's own, named in the log. The capitals and the stops are voted on apart
+    from the letters. The witnesses' running heads go first: the lines that are one of the scan's (`heads`). Sets t.t and
+    t.gone as checkAgainst does. */
+export function voteThree(toks, src1, src2, known, heads, log = []) {
+  const stats = { same: 0, scan: 0, witness: 0, gone: 0, left: 0 };
+  const only = t => letters(t).replace(/\d+/g, '');
+  const hs = [...new Set(heads.map(only).filter(h => h.length > 3))];
+  const isHead = l => {
+    const t = l.trim(), h = only(t);
+    if (/^[\divxl\W]{1,7}$/i.test(t) && /[\divx]/i.test(t)) return true; // a page's number alone
+    if (h.length < 4 || h.length > 60) return false;
+    return hs.some(x => Math.abs(x.length - h.length) <= 4 && lev(x, h) <= Math.max(2, Math.floor(x.length / 5)));
+  };
+  const QUOTE = /^["“”„]$/, STOP = /^[.,;:!?)\]]+["”’']*$/;
+  // a witness's words, its running heads gone, a stop spaced off its word closed up, a quotation mark set on its word
+  const read = src => {
+    const ls = String(src).replace(/\f/g, '\n').split('\n');
+    // (a head stands alone, a blank line above it or below; a line of the text that ends in a figure does not)
+    const kept = ls.filter((l, i) => !(l.trim() && isHead(l) && !(ls[i - 1]?.trim() && ls[i + 1]?.trim())));
+    const out = []; let open = false, since = 0;
+    for (const { t } of textWords(kept.filter(l => l.trim()).join('\n'))) {
+      const last = out.at(-1);
+      if (!open) since = 0; else if (++since > 120) open = false; // (a closing mark the OCR lost)
+      if (last && STOP.test(t) && !last.hold) { last.t += t; if (/["”]/.test(t)) open = false; continue; }
+      if (QUOTE.test(t)) {
+        const opens = t === '“' || (t !== '”' && !open);
+        if (!opens && last) { last.t += '”'; open = false; } else { out.push({ t: '“', hold: true }); open = true; }
+        continue;
+      }
+      const w = t.startsWith('"') ? `“${t.slice(1)}` : t.replace(/"/g, '”');
+      if (/^“/.test(w)) open = true; if (/”/.test(w)) open = false;
+      if (last?.hold) { last.t += w.replace(/^“/, ''); last.hold = false; } else out.push({ t: w });
+    }
+    return out.map(x => x.t).filter(t => letters(t) || /^[—–-]$/.test(t));
+  };
+  // the scan's own words the same way: its stops and quotation marks set on their words
+  let open = false;
+  toks.forEach((x, i) => {
+    const prev = toks[i - 1], next = toks[i + 1], live = (y, f) => { while (y && y.gone) y = toks[toks.indexOf(y) + f]; return y; };
+    if (prev && prev.blk !== x.blk) open = false;
+    const p = live(prev, -1);
+    if (STOP.test(x.t) && p && p.blk === x.blk && !p.mark && !x.mark) { p.t += x.t; x.t = ''; x.gone = true; if (/["”]/.test(p.t)) open = false; return; }
+    if (QUOTE.test(x.t) && !x.mark) {
+      if (open && p && p.blk === x.blk && !p.mark) { p.t += '”'; x.t = ''; x.gone = true; open = false; } else if (next && next.blk === x.blk) { next.t = `“${next.t.replace(/^["“]/, '')}`; x.t = ''; x.gone = true; open = true; }
+      return;
+    }
+    // (a quotation mark set hard on a W is this OCR's reading of the letter's own stroke, "“Western": the witnesses say)
+    if (/^["“]W/.test(x.t)) x.t = x.t.slice(1);
+    if (/^["“]/.test(x.t)) { open = true; x.t = `“${x.t.slice(1)}`; }
+    if (/["”]\W*$/.test(x.t.slice(1))) { open = false; x.t = x.t[0] + x.t.slice(1).replace(/"/g, '”'); }
+  });
+  const T = toks.filter(x => !x.gone && x.t), w1 = read(src1), w2 = read(src2);
+  // how often each word stands in the three readings together: "he" and not "lie", "Redcliffe" and not "Eedcliffe"
+  const freq = new Map(), count = t => { const k = letters(t); if (k) freq.set(k, (freq.get(k) || 0) + 1); };
+  T.forEach(x => count(x.t)); w1.forEach(count); w2.forEach(count);
+  const norm = t => t.replace(/[‘’'`´]/g, "'").replace(/[“”"„]/g, '"').replace(/[—–]/g, '—');
+  const odd = t => /[^\p{L}\p{N}.,;:!?()[\]’‘“”'"—–\-%&£$§/ ]|\p{Ll}\p{Lu}|\p{L}\d|\d\p{L}/u.test(t.replace(/\d(?:st|nd|rd|th|d|s)\b/g, '').replace(/\bMc|\bMac/g, ''));
+  const part = w => !letters(w) || known(w) || /^\W*\d[\d.,/-]*\W*$/.test(w);
+  const knows = t => t.split(/[ —]|(?<=\p{L})-(?=\p{L})/u).every(w => part(w) && (letters(w).length !== 1 || /[aAIO\d]/.test(w))) || (known(t) && !t.includes(' '));
+  // (words a book may have that are, from an OCR, others: "tho", "bo", "hut", "modem")
+  const FALSE = /^(?:tho|tlio|bo|lias|hut|hy|modem|ns|wo|ot|bis|thc)$/;
+  const sound = t => Boolean(letters(t)) && knows(t) && !odd(t) && !FALSE.test(letters(t));
+  // each of the scan's words' reading in a witness: the runs both read alike, and between them the nearest words, one
+  // against one, one against two that the OCR parted, or two against one it ran together
+  const far = (a, b) => (a === b ? 0 : lev(a, b) / Math.max(a.length, b.length, 1));
+  const readings = w => {
+    const at = new Array(T.length).fill(''), extra = new Map(), mine = T.map(x => letters(x.t)), other = w.map(letters);
+    const add = (i, words) => { if (words.length) extra.set(i, [...(extra.get(i) || []), ...words]); };
+    for (const op of align(mine, other)) {
+      if (op.op === 'eq') { for (let i = op.i0; i < op.i1; i++) at[i] = w[op.j0 + i - op.i0]; continue; }
+      const n = op.i1 - op.i0, m = op.j1 - op.j0;
+      if (!n) { add(op.i0 - 1, w.slice(op.j0, op.j1)); continue; }
+      if (!m) continue;
+      const D = Array.from({ length: n + 1 }, () => new Float64Array(m + 1).fill(Infinity)), P = Array.from({ length: n + 1 }, () => new Array(m + 1));
+      D[0][0] = 0; const GAP = 0.55, band = Math.abs(n - m) + 60;
+      for (let i = 0; i <= n; i++) for (let j = Math.max(0, i - band); j <= Math.min(m, i + band); j++) {
+        const d = D[i][j]; if (d === Infinity) continue;
+        const A = mine[op.i0 + i], B = other[op.j0 + j], go = (x, y, c) => { if (d + c < D[i + x][j + y]) { D[i + x][j + y] = d + c; P[i + x][j + y] = [x, y]; } };
+        if (i < n) go(1, 0, GAP);
+        if (j < m) go(0, 1, GAP);
+        if (i < n && j < m) go(1, 1, far(A, B) * 1.05);
+        const near = (a, b) => { const d = far(a, b); return d <= 0.34 ? d : Infinity; };
+        if (i < n && j + 1 < m) go(1, 2, 0.12 + near(A, B + other[op.j0 + j + 1]));
+        if (i + 1 < n && j < m) go(2, 1, 0.12 + near(A + mine[op.i0 + i + 1], B));
+      }
+      for (let i = n, j = m; i || j;) {
+        const [x, y] = P[i][j]; i -= x; j -= y;
+        if (x === 1 && y) { at[op.i0 + i] = w.slice(op.j0 + j, op.j0 + j + y).join(' '); } else if (x === 2) { at[op.i0 + i] = { two: w[op.j0 + j] }; at[op.i0 + i + 1] = { second: true }; } else if (!x) { const k = op.i0 + i - 1; extra.set(k, [w[op.j0 + j], ...(extra.get(k) || [])]); }
+      }
+    }
+    return { at, extra };
+  };
+  const R1 = readings(w1), R2 = readings(w2);
+  const where = x => `p${x?.p ?? '?'}`;
+  const chars = (a, b, c) => (a.length === b.length && b.length === c.length ? [...a].map((x, i) => (b[i] === c[i] ? b[i] : x)).join('') : null);
+  // the ends (the stops and marks about a word) and the capitals, by the vote of those whose letters are the word's
+  const dress = (best, all) => {
+    const like = all.filter(t => t && letters(t) === letters(best));
+    const start = t => norm(t).match(/^[^\p{L}\p{N}]*/u)[0].length, end = t => norm(t).match(/[^\p{L}\p{N}]*$/u)[0].length;
+    const top = (vals, own) => { const c = new Map(); vals.forEach(v => c.set(norm(v), [...(c.get(norm(v)) || []), v])); const [a, b] = [...c.values()].sort((x, y) => y.length - x.length); return a && (!b || a.length > b.length) ? a[0] : own; };
+    // (a reading that is no word still has its stops: they vote too, where it has the word's length or nearly)
+    const near = all.filter(t => t && !odd(t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')) && Math.abs(letters(t).length - letters(best).length) <= 1);
+    const S = top(near.map(t => t.slice(0, start(t))), best.slice(0, start(best))), E = top(near.map(t => t.slice(t.length - end(t))), best.slice(best.length - end(best)));
+    const C = top(like.map(t => t.slice(start(t), t.length - end(t))), best.slice(start(best), best.length - end(best)));
+    const clean = e => (/^[.,;:!?()[\]’‘“”'"—–\- ]*$/.test(e) ? e : '');
+    return clean(S) + C + clean(E);
+  };
+  // a reading no book has, by the letters this OCR takes for one another ("tlie", "tHeir", "wMcli", "aU", "Eoyal"):
+  // the commonest word of the shelf's or of this book's that one or two such letters make of it
+  const TAKEN = [['li', 'h'], ['H', 'h'], ['H', 'li'], ['U', 'll'], ['M', 'hi'], ['tb', 'th'], ['Tb', 'Th'], ['E', 'R'], ['B', 'R'], ['Gr', 'G'], ['G-', 'G'], ['cli', 'ch'], ['^', ''], ['q[', 'q'], ['c[u', 'qu'], ['tK', 'th'], ['ob', 'oh'], ['bo', 'ho'], ['cl', 'd'], ['[', ''], ['ffi', 'ffi'], ['iu', 'in'], ['oii', 'on'], ['P', 'f'], ['vn', 'wi'], ['v^', 'w'], ['w^', 'w'], ['mh', 'mb'], ['L', 'h'], ['1', 'l'], ['n', 'u'], ['u', 'n'], ['c', 'e'], ['i', 'l'], ['l', 'i']];
+  const PLAIN = 16; // (the first so many are plain misreadings; the rest turn one word into another, and want the better proof)
+  const ONLY = [['o', 'e'], ['m', 'rn'], ['h', 'b']]; // (for the false words)
+  const mend = t => {
+    const out = new Map();
+    const from = (w, depth, plain) => { for (const [n, [x, y]] of [...TAKEN, ...(FALSE.test(letters(t)) ? ONLY : [])].entries()) for (let i = w.indexOf(x); i >= 0; i = w.indexOf(x, i + 1)) { if (/^[EB]$|^Gr$|^G-$/.test(x) && /\p{L}$/u.test(w.slice(0, i))) continue; const u = w.slice(0, i) + y + w.slice(i + x.length); if (out.has(u)) continue; const f = freq.get(letters(u)) || 0; if (sound(u) || (!odd(u) && f >= 3)) out.set(u, plain && n < PLAIN ? f * 3 : f); if (depth) from(u, depth - 1, plain && n < PLAIN); } };
+    from(t, letters(t).length > 3 ? 1 : 0, true);
+    const own = freq.get(letters(t)) || 0, [best] = [...out].sort((x, y) => y[1] - x[1]);
+    return best && best[1] > (FALSE.test(letters(t)) ? 0 : own < 3 ? own : 3 * own) ? best[0] : null;
+  };
+  const pick = (a, b, c) => {
+    const [t, how] = choose(a, b, c), spaced = [b, c].find(x => x && x.includes(' ') && letters(x) === letters(t));
+    if (sound(t) || !letters(t)) return [t, how];
+    if (spaced && !t.includes(' ') && knows(spaced)) return [dress(spaced, [spaced]), 'known'];
+    const m = letters(t).length > 1 ? mend(t) : null;
+    return m ? [m, 'mended'] : [t, how];
+  };
+  // (letters this OCR takes for one another set alike, to tell a misreading of a word from the word beside it)
+  const oc = t => letters(t).toLowerCase().replace(/l[il]|ii/g, 'h').replace(/m/g, 'nn').replace(/w/g, 'vv').replace(/[li1tj]/g, 'l').replace(/[ceo]/g, 'o');
+  const alike = (a, t) => letters(a).length < 3 || far(oc(a), oc(t)) <= 0.5;
+  const choose = (a, b, c) => {
+    const all = [a, b, c], L = all.map(letters);
+    let how = 'open', best = null;
+    const pair = L[0] && (L[0] === L[1] || L[0] === L[2]) ? 0 : L[1] && L[1] === L[2] ? 1 : -1;
+    if (pair >= 0) {
+      best = all[pair]; how = pair ? 'two' : 'same';
+      const third = all.find((t, i) => L[i] && L[i] !== L[pair]);
+      if (!sound(best) && third && sound(third) && L[pair].length > 2 && lev(letters(third), L[pair]) <= Math.max(1, Math.floor(L[pair].length / 5)) && (freq.get(letters(third)) || 0) > (freq.get(L[pair]) || 0)) { best = third; how = 'third'; }
+    } else {
+      // (a figure the scan reads whole is the scan's: the witnesses, the poorer OCR, misread them)
+      if (/^\W*\d[\d.,/]*(?:st|nd|rd|th|d)?\W*$/.test(a)) return [a, 'known'];
+      const good = all.filter(sound).filter(t => letters(t).length > 1 || !all.some(u => letters(u).length > 2)).filter(t => alike(a, t));
+      if (good.length) { good.sort((x, y) => (freq.get(letters(y)) || 0) - (freq.get(letters(x)) || 0)); best = good[0]; how = 'known'; } else {
+        const v = L[0] && chars(...all); if (v && sound(v)) { best = v; how = 'letters'; } else {
+          // no reading is a word of the shelf's: the commonest in this book, where it stands three times or more
+          const own = all.filter(t => t && !odd(t) && !t.includes(' ')).sort((x, y) => (freq.get(letters(y)) || 0) - (freq.get(letters(x)) || 0))[0];
+          if (own && freq.get(letters(own)) >= 3) { best = own; how = 'book'; } else best = v && !odd(v) ? v : all.find(t => t && !odd(t)) || a;
+        }
+      }
+    }
+    return [dress(best, all), how];
+  };
+  const S = v => (typeof v === 'string' ? v : v?.two ? v.two : '');
+  for (let i = 0; i < T.length; i++) {
+    const x = T[i], b = R1.at[i], c = R2.at[i], a = x.t;
+    if (x.mark || x.done) continue;
+    const y = T[i + 1];
+    // two of the scan's words that a witness reads as one
+    if ((b?.two || c?.two) && y && y.blk === x.blk && !y.mark) {
+      const one = [b?.two, c?.two].filter(Boolean), joined = one.length === 2 ? pick('', ...one)[0] : one[0], both = `${a} ${y.t}`;
+      if (one.length === 2 || (!sound(both) && sound(joined)) || (letters(a).length === 1 && !/^[aAIO]$/.test(letters(a)) && sound(joined))) {
+        log.push(`${where(x)}: joined "${both}" → "${joined}"`); x.t = joined; y.t = ''; y.gone = true; y.done = true; stats.witness += 2; continue;
+      }
+    }
+    const [sb, sc] = [S(b), S(c)];
+    if (!letters(sb) && !letters(sc)) {
+      if (!letters(a)) { if (!/^[—–-]+$/.test(a)) { x.gone = true; stats.gone++; } continue; }
+      if (b?.second || c?.second) { stats.same++; continue; }
+      if (!sound(a) && mend(a)) { x.t = mend(a); log.push(`${where(x)}: mended "${a}" → "${x.t}" (alone)`); } else if (sound(a)) { stats.left++; log.push(`${where(x)}: ALONE "${a}" (after "${T[i - 1]?.t}")`); } else { x.gone = true; stats.gone++; log.push(`${where(x)}: dropped "${a}" (after "${T[i - 1]?.t}")`); }
+      continue;
+    }
+    const [t, how] = pick(a, sb, sc);
+    if (how === 'same' && norm(t) === norm(a)) { stats.same++; x.t = t; continue; }
+    if (how === 'open') { stats.left++; log.push(`${where(x)}: OPEN "${a}" → "${t}" ("${sb}" / "${sc}") after "${T[i - 1]?.t}"`); } else { stats.witness++; if (how !== 'same' && how !== 'two') log.push(`${where(x)}: ${how} "${a}" → "${t}" ("${sb}" / "${sc}")`); }
+    x.t = t;
+  }
+  // words both witnesses have between two of the scan's and the scan lost
+  for (const [i, e1] of R1.extra) {
+    const e2 = R2.extra.get(i), x = T[i], y = T[i + 1];
+    if (!e2 || !x || !y) continue;
+    const got = []; let from = 0;
+    for (const w of e1) { const k = e2.findIndex((v, j) => j >= from && letters(v) && letters(v) === letters(w)); if (k >= 0) { got.push(dress(w, [w, e2[k]])); from = k + 1; } }
+    if (!got.length) { if (e1.join('').length > 3 && e2.join('').length > 3) log.push(`${where(x)}: LOST? after "${x.t}" ("${e1.join(' ')}" / "${e2.join(' ')}")`); continue; }
+    log.push(`${where(x)}: filled "${got.join(' ')}" after "${x.t}" ("${e1.join(' ')}" / "${e2.join(' ')}")${x.blk === y.blk ? '' : ' AT A BREAK'}`);
+    if (x.blk === y.blk) { x.t = `${x.t} ${got.join(' ')}`; stats.witness += got.length; }
+  }
+  return stats;
+}
+
 /** The candidates for a page's note marks among its text's tokens, in reading order: [{ tok, strong, cut }] where cut is
     the token as it stands without its mark ('' for a mark on its own). */
 function markCandidates(toks) {
@@ -820,7 +1011,7 @@ export function letterMarks(toks, known, hinted = false, wFor = new Map()) {
 
 /** The text of a scan with no transcription (see above): { text, problems, stats }. `known(word)` says whether the shelf
     has a word; `restart(heading)` whether a heading opens a chapter (where the notes' numbers start again at 1). */
-export function ocrText(pages, s, { witness = null, known = () => false, restart = () => true, log = [], raw = false, marksWitness = null } = {}) {
+export function ocrText(pages, s, { witness = null, known = () => false, restart = () => true, log = [], raw = false, marksWitness = null, three = null } = {}) {
   const problems = [];
   const ranges = s.pages.split(',').map(r => r.split('-').map(Number));
   // (lettered, with `marksWitness`: the witness's tokens as its own scan lays them out, in the same order; a mark the
@@ -834,6 +1025,13 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
   }
   const laid = ocrPages(pages, ranges, { cut: s.cut, furniture: s.furniture || [], scribbles: s.scribbles, columns: s.columns, lettered: s.lettered, headLine: s.headLine, capsLine: s.capsLine, signature: s.signature });
   if (!raw) for (const pg of laid) for (const d of pg.dropped) log.push(`p${pg.p}: furniture "${d}"`);
+  // (`openings`, by page: a division's opening as the copies read it, `head` its number and title, `dates` its date
+  // lines: they stand for the page's first `n` lines, and are no part of the vote; no other line is then a heading, and
+  // one set in, the last of a summary, runs on from the line above it where that ends in no stop)
+  if (s.openings) for (const pg of laid) {
+    const o = s.openings[pg.p]; if (o) { pg.opening = o; pg.body = pg.body.slice(o.n); }
+    for (const l of pg.body) if (l.kind === 'center') { l.kind = 'text'; l.run = true; }
+  }
   // (lettered: a note's letter the OCR misread, set right by the letters before and after it, which run a, b, c …)
   if (s.lettered) {
     const all = laid.flatMap(pg => pg.notes.filter(n => !n.cont)), succ = c => (c === 'z' ? 'a' : String.fromCharCode(c.charCodeAt(0) + 1));
@@ -859,6 +1057,11 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
   for (const pg of laid) {
     const pageToks = [];
     const texts = pg.body.filter(l => l.kind === 'text');
+    if (pg.opening) {
+      blocks.push({ kind: 'h', page: pg.p, lines: [...pg.opening.head], toks: [], at: 0 });
+      for (const t of pg.opening.dates) blocks.push({ kind: 'p', page: pg.p, right: true, toks: t.split(' ').map(w => ({ i: serial++, t: w, c: 100, p: pg.p, fixed: true })) });
+      cur = null; prevShort = true;
+    }
     pg.body.forEach((l, i) => {
       if (l.kind === 'center') {
         const prev = pg.body[i - 1];
@@ -887,7 +1090,7 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
       }
       const next = texts[texts.indexOf(l) + 1];
       const indented = l.ind - (next && next.y - l.y < 2 * pg.pitch ? Math.max(0, next.ind) : 0) > 0.025 * l.W;
-      if (l.kind === 'right' || !cur || cur.kind !== 'p' || indented || prevShort) blocks.push((cur = { kind: 'p', page: pg.p, toks: [], right: l.kind === 'right' }));
+      if (l.kind === 'right' || !cur || cur.kind !== 'p' || ((indented || prevShort) && !(l.run && !/[.!?:;"”\])}]$/.test(cur.toks.at(-1)?.t || '.')))) blocks.push((cur = { kind: 'p', page: pg.p, toks: [], right: l.kind === 'right' }));
       const n0 = cur.toks.length;
       append(cur, l, pg.p);
       pageToks.push(...cur.toks.slice(n0));
@@ -980,9 +1183,11 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
   if (raw) return blocks.flatMap(b => b.toks);
   // the witness puts the scan's misreadings right
   blocks.forEach((b, i) => b.toks.forEach(x => { x.blk = i; }));
-  const stream = blocks.flatMap(b => b.toks).filter(x => !x.markOnly && x.t);
+  const stream = blocks.flatMap(b => b.toks).filter(x => !x.markOnly && x.t && !x.fixed);
   let stats = null;
-  if (witness) stats = checkAgainst(stream, witness, known, log, { fill: Boolean(s.fill), trustScan: Boolean(s.trustScan) });
+  // (`three`, the sources of two witnesses: the three readings put to the vote)
+  if (three) stats = voteThree(stream, three[0], three[1], known, laid.flatMap(pg => pg.dropped), log);
+  else if (witness) stats = checkAgainst(stream, witness, known, log, { fill: Boolean(s.fill), trustScan: Boolean(s.trustScan) });
   // the text
   const lines = [];
   const push = (...ls) => lines.push(...ls, '');
@@ -1115,6 +1320,8 @@ async function scanAlone(entry, { log = [] } = {}) {
   const iaFile = (id, name, ext) => `https://archive.org/download/${id}/${encodeURIComponent(name ?? id)}${ext}`;
   const hocr = await fetchTo(iaFile(s.id, s.file, '_hocr.html'), join(CACHE, `${s.id}_hocr.html`));
   const src = s.witness ? await fetchTo(iaFile(s.witness, s.witnessFile, '_djvu.txt'), join(CACHE, `${s.witness}_djvu.txt`)) : null;
+  // (`second`: another copy, a second witness; the three readings are then put to the vote, voteThree)
+  const src2 = s.second ? await fetchTo(iaFile(s.second, s.secondFile, '_djvu.txt'), join(CACHE, `${s.second}_djvu.txt`)) : null;
   const vocab = shelfWords(entry.slug);
   const known = w => { const k = letters(w); return k.length > 0 && !/\d/.test(k) && vocab.has(k); };
   // the headings that open a chapter, where the notes are numbered from 1 again
@@ -1123,8 +1330,33 @@ async function scanAlone(entry, { log = [] } = {}) {
   const restart = h => (s.restart ? s.restart.test(h) : heads.some(re => re.test(h)));
   // (`witnessPages`, lettered: the witness's own scan read too, those pages of it, for the marks the scan lost)
   const marksWitness = s.witnessPages ? ocrText(readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))), { ...s, pages: s.witnessPages, marks: null }, { raw: true, known }) : null;
-  const { text: raw, problems, stats } = ocrText(readHocr(hocr), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness });
+  const { text: raw, problems, stats } = ocrText(readHocr(hocr), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness, three: src2 && [src, src2] });
   let text = raw;
+  // (`runOn`: a paragraph the layout parted from its own beginning, a page's turn or a line set in, joins it again: one
+  // that opens in a small letter after one with no stop at its end, or that closes a bracket the one before opened; a
+  // word broken at the join made whole, or its first half dropped where the witnesses gave the second the whole word)
+  if (s.runOn) {
+    const out = [], heads2 = p => /^[CLXVI]+\n/.test(p) || /^ \[/.test(p);
+    for (const p of text.split(/\n\s*\n/)) {
+      const prev = out.at(-1), small = /^[“‘(\[]?\p{Ll}/u.test(p), ends = q => /[.!?:;,—”’)\]…][”’]?$/.test(q);
+      const open = q => (q.match(/\[/g) || []).length > (q.match(/\]/g) || []).length;
+      const joins = prev && !heads2(prev) && !heads2(p) && ((small && (!ends(prev) || /,$/.test(prev))) || (open(prev) && !open(p) && /^[^[]*\]/.test(p) && (small || !ends(prev) || p.length < 60)));
+      if (!joins) { out.push(p); continue; }
+      const m = prev.match(/^([\s\S]*?)([\p{L}]+)-$/u);
+      out[out.length - 1] = !m ? `${prev} ${p}` : p.toLowerCase().startsWith(m[2].toLowerCase()) ? m[1] + p : prev.slice(0, -1) + p;
+    }
+    text = out.join('\n\n');
+  }
+  // (`respell`: [misread, right], a word the OCR misreads set right wherever it stands as a whole word, as the page
+  // image has it: names no vocabulary holds, French and German with their accents)
+  const LN = '[\\p{L}\\p{N}]', missing = [];
+  for (const [bad, good] of s.respell || []) {
+    const re = new RegExp((/^[\p{L}\p{N}]/u.test(bad) ? `(?<!${LN})` : '') + bad.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + (/[\p{L}\p{N}]$/u.test(bad) ? `(?!${LN})` : ''), 'gu');
+    let hit = false;
+    text = text.replace(re, () => { hit = true; return good; });
+    if (!hit) missing.push(bad);
+  }
+  if (missing.length) throw new Error(`respell: not in the text: ${missing.join(' | ')}`);
   // the fix list: [find, replace, count = 1], find a string or (for a misreading the OCR makes throughout, its
   // quotation marks) a regexp with no groups, replace a string
   for (const [find, replace, count = 1] of s.fix || []) {

@@ -1,0 +1,310 @@
+{
+ "slug": "eastern-question",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "marx-may-1861",
+   "place": "front",
+   "file": "File:Karl Marx, May 1861.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx,_May_1861.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Karl_Marx%2C_May_1861.jpg/500px-Karl_Marx%2C_May_1861.jpg",
+   "width": 500,
+   "height": 802,
+   "title": "Karl Marx, May 1861",
+   "author": "Richard Beard",
+   "date": "Taken in May 1861.",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Richard Beard",
+     "year": 1885,
+     "source": "https://www.wikidata.org/wiki/Q7324041"
+    }
+   ],
+   "bytes": 130304,
+   "read": "2026-12-25",
+   "alt": "Karl Marx standing with his hands on the back of a chair and his hat on its seat, photographed in London by Richard Beard in May 1861",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     48,
+     60,
+     1.05
+    ],
+    "to": [
+     48,
+     26,
+     1.2
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "oltenitza-lanzedelly",
+   "place": {
+    "chapters": [
+     34,
+     34
+    ]
+   },
+   "file": "File:Schlacht bei Oltenitza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schlacht_bei_Oltenitza.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Schlacht_bei_Oltenitza.jpg/500px-Schlacht_bei_Oltenitza.jpg",
+   "width": 500,
+   "height": 383,
+   "title": "Schlacht bei Oltenitza",
+   "author": "Karl Lanzedelly",
+   "date": "1853",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Karl Lanzedelly",
+     "year": 1865,
+     "source": "https://www.wikidata.org/wiki/Q36187327"
+    }
+   ],
+   "bytes": 87987,
+   "read": "2026-12-25",
+   "alt": "The battle of Oltenitza, 4 November 1853: Turkish infantry with fixed bayonets driving back the Russians, the Danube behind them, in a lithograph of 1853 by Karl Lanzedelly",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     55,
+     1.06
+    ],
+    "to": [
+     66,
+     50,
+     1.17
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "sinope-aivazovsky",
+   "place": {
+    "chapters": [
+     36,
+     36
+    ]
+   },
+   "file": "File:Battle of Sinop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Sinop.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Battle_of_Sinop.jpg/500px-Battle_of_Sinop.jpg",
+   "width": 500,
+   "height": 339,
+   "title": "The Battle of Sinop on 18 November 1853 (Night after Battle).",
+   "author": "Ivan Aivazovsky",
+   "date": "1853",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Ivan Aivazovsky",
+     "year": 1900,
+     "source": "https://www.wikidata.org/wiki/Q181568"
+    }
+   ],
+   "bytes": 36329,
+   "read": "2026-12-25",
+   "alt": "The night after the battle of Sinope, 30 November 1853: Turkish ships burning in the harbour while the Russian squadron lies at anchor on the left, painted by Ivan Aivazovsky in 1853",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     26,
+     62,
+     1.05
+    ],
+    "to": [
+     70,
+     60,
+     1.16
+    ],
+    "seconds": 28
+   }
+  },
+  {
+   "id": "saint-arnaud-pierson",
+   "place": {
+    "chapters": [
+     67,
+     67
+    ]
+   },
+   "file": "File:Leroy de Saint-Arnaud - photo Pierson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leroy_de_Saint-Arnaud_-_photo_Pierson.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Leroy_de_Saint-Arnaud_-_photo_Pierson.jpg/500px-Leroy_de_Saint-Arnaud_-_photo_Pierson.jpg",
+   "width": 500,
+   "height": 757,
+   "title": "Leroy de Saint-Arnaud - photo Pierson",
+   "author": "Pierre-Louis Pierson",
+   "date": "19 th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Pierre-Louis Pierson",
+     "year": 1913,
+     "source": "https://www.wikidata.org/wiki/Q3383295"
+    }
+   ],
+   "bytes": 76255,
+   "read": "2026-12-25",
+   "alt": "Leroy de Saint-Arnaud in full dress uniform with a sash and orders, his plumed hat under his arm: a photograph by Pierre-Louis Pierson",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     48,
+     60,
+     1.05
+    ],
+    "to": [
+     48,
+     24,
+     1.18
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "bomarsund-morel-fatio",
+   "place": {
+    "chapters": [
+     82,
+     82
+    ]
+   },
+   "file": "File:Escadre franco-anglaise devant Bomarsund.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Escadre_franco-anglaise_devant_Bomarsund.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Escadre_franco-anglaise_devant_Bomarsund.jpg/500px-Escadre_franco-anglaise_devant_Bomarsund.jpg",
+   "width": 500,
+   "height": 297,
+   "title": "French: Escadre franco-anglaise devant Bomarsund, 1854",
+   "author": "Antoine Léon Morel-Fatio",
+   "date": "1854",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Antoine Léon Morel-Fatio",
+     "year": 1871,
+     "source": "https://www.wikidata.org/wiki/Q3271211"
+    }
+   ],
+   "bytes": 41302,
+   "read": "2026-12-25",
+   "alt": "The French and English squadron at anchor before Bomarsund in 1854, a schooner and a rowing boat under the rocks of the shore, painted by Antoine Léon Morel-Fatio",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     28,
+     62,
+     1.05
+    ],
+    "to": [
+     70,
+     62,
+     1.16
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "malakoff-yvon",
+   "place": {
+    "chapters": [
+     105,
+     105
+    ]
+   },
+   "file": "File:Assaut français sur la courtine de Malakoff le 8 septembre 1855.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Assaut_fran%C3%A7ais_sur_la_courtine_de_Malakoff_le_8_septembre_1855.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Assaut_fran%C3%A7ais_sur_la_courtine_de_Malakoff_le_8_septembre_1855.jpg/500px-Assaut_fran%C3%A7ais_sur_la_courtine_de_Malakoff_le_8_septembre_1855.jpg",
+   "width": 500,
+   "height": 330,
+   "title": "La Courtine de Malakoff, 8 septembre 1855",
+   "author": "Adolphe Yvon",
+   "date": "between 1856 and 1859",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Adolphe Yvon",
+     "year": 1893,
+     "source": "https://www.wikidata.org/wiki/Q365891"
+    }
+   ],
+   "bytes": 52917,
+   "read": "2026-12-25",
+   "alt": "The French attack on the curtain of the Malakoff, 8 September 1855: General Bosquet, wounded, is laid on a stretcher among his officers while the columns of the Guard press on, painted by Adolphe Yvon",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     70,
+     55,
+     1.05
+    ],
+    "to": [
+     40,
+     64,
+     1.18
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "capitulation-of-kars-barker",
+   "place": {
+    "chapters": [
+     113,
+     113
+    ]
+   },
+   "file": "File:Thomas Jones Barker The Capitulation of Kars 1855.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Jones_Barker_The_Capitulation_of_Kars_1855.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Thomas_Jones_Barker_The_Capitulation_of_Kars_1855.jpg/500px-Thomas_Jones_Barker_The_Capitulation_of_Kars_1855.jpg",
+   "width": 500,
+   "height": 280,
+   "title": "The Capitulation of Kars, Crimean War, 28 November 1855",
+   "author": "Thomas Jones Barker",
+   "date": "circa 1860",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Jones Barker",
+     "year": 1882,
+     "source": "https://www.wikidata.org/wiki/Q1550144"
+    }
+   ],
+   "bytes": 50487,
+   "read": "2026-12-25",
+   "alt": "The capitulation of Kars, November 1855: General Williams on horseback in the snow among the townspeople, the fortress on its hill behind, painted by Thomas Jones Barker",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     60,
+     1.05
+    ],
+    "to": [
+     66,
+     56,
+     1.18
+    ],
+    "seconds": 28
+   }
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "slug": "british-expedition-to-the-crimea",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "russell-fenton",
+   "place": "front",
+   "file": "File:Williamhowardrussell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Williamhowardrussell.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Williamhowardrussell.jpg/500px-Williamhowardrussell.jpg",
+   "width": 500,
+   "height": 641,
+   "title": "Williamhowardrussell",
+   "author": "Roger Fenton",
+   "date": "1855",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Roger Fenton",
+     "year": 1869,
+     "source": "https://www.wikidata.org/wiki/Q345666"
+    }
+   ],
+   "bytes": 98728,
+   "read": "2026-12-25",
+   "alt": "William Howard Russell of The Times in the Crimea in 1855, seated in a peaked cap, a frock coat and riding boots, photographed by Roger Fenton",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     65,
+     1.05
+    ],
+    "to": [
+     50,
+     32,
+     1.18
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "alma-lami",
+   "place": {
+    "chapters": [
+     204,
+     204
+    ]
+   },
+   "file": "File:La bataille de l'Alma, le 20 septembre 1854.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_bataille_de_l%27Alma,_le_20_septembre_1854.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/La_bataille_de_l%27Alma%2C_le_20_septembre_1854.jpg/500px-La_bataille_de_l%27Alma%2C_le_20_septembre_1854.jpg",
+   "width": 500,
+   "height": 284,
+   "title": "La bataille de l'Alma, le 20 septembre 1854",
+   "author": "Eugène Lami",
+   "date": "1855",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Eugène Lami",
+     "year": 1890,
+     "source": "https://www.wikidata.org/wiki/Q1355256"
+    }
+   ],
+   "bytes": 34185,
+   "read": "2026-12-25",
+   "alt": "The battle of the Alma, 20 September 1854: British infantry on the left, French officers on horseback on the right and the smoke of the guns along the heights, painted by Eugène Lami in 1855",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     60,
+     1.05
+    ],
+    "to": [
+     70,
+     60,
+     1.16
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "charge-light-brigade-woodville",
+   "place": {
+    "chapters": [
+     302,
+     302
+    ]
+   },
+   "file": "File:Charge of the Light Brigade, Balaclava, 25 October 1854.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charge_of_the_Light_Brigade,_Balaclava,_25_October_1854.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Charge_of_the_Light_Brigade%2C_Balaclava%2C_25_October_1854.jpg/500px-Charge_of_the_Light_Brigade%2C_Balaclava%2C_25_October_1854.jpg",
+   "width": 500,
+   "height": 294,
+   "title": "Charge of the Light Brigade, Balaclava, 25 October 1854",
+   "author": "Richard Caton Woodville Jr.",
+   "date": "1894-01-01",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Richard Caton Woodville Jr.",
+     "year": 1927,
+     "source": "https://www.wikidata.org/wiki/Q13599544"
+    }
+   ],
+   "bytes": 70651,
+   "read": "2026-12-25",
+   "alt": "The charge of the Light Brigade at Balaklava, 25 October 1854: lancers and light dragoons at the gallop with sabres drawn, as Richard Caton Woodville painted it forty years later",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     28,
+     50,
+     1.05
+    ],
+    "to": [
+     68,
+     52,
+     1.16
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "balaklava-harbour-fenton",
+   "place": {
+    "chapters": [
+     501,
+     501
+    ]
+   },
+   "file": "File:Fenton-Balaklava-harbor.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenton-Balaklava-harbor.jpeg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Fenton-Balaklava-harbor.jpeg/500px-Fenton-Balaklava-harbor.jpeg",
+   "width": 500,
+   "height": 405,
+   "title": "Fenton-Balaklava-harbor",
+   "author": "Roger Fenton (1819–1869)",
+   "date": "1855",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Roger Fenton",
+     "year": 1869,
+     "source": "https://www.wikidata.org/wiki/Q345666"
+    }
+   ],
+   "bytes": 98642,
+   "read": "2026-12-25",
+   "alt": "The cattle pier in Balaklava harbour in 1855, with horses in a pen, piles of baskets and a three-masted ship under the bare hill, photographed by Roger Fenton",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     68,
+     1.06
+    ],
+    "to": [
+     66,
+     45,
+     1.16
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "valley-shadow-death-fenton",
+   "place": {
+    "chapters": [
+     503,
+     503
+    ]
+   },
+   "file": "File:Valley of the Shadow of Death.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valley_of_the_Shadow_of_Death.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Valley_of_the_Shadow_of_Death.jpg/500px-Valley_of_the_Shadow_of_Death.jpg",
+   "width": 500,
+   "height": 397,
+   "title": "Valley of the Shadow of Death",
+   "author": "Roger Fenton",
+   "date": "1855-04-23",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Roger Fenton",
+     "year": 1869,
+     "source": "https://www.wikidata.org/wiki/Q345666"
+    }
+   ],
+   "bytes": 63135,
+   "read": "2026-12-25",
+   "alt": "The ravine before Sebastopol called the Valley of the Shadow of Death, its road and ditch strewn with cannonballs, photographed by Roger Fenton on 23 April 1855",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     60,
+     78,
+     1.05
+    ],
+    "to": [
+     40,
+     50,
+     1.16
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "malakoff-simpson",
+   "place": {
+    "chapters": [
+     706,
+     706
+    ]
+   },
+   "file": "File:William Simpson - Attack on the Malakoff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Simpson_-_Attack_on_the_Malakoff.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/William_Simpson_-_Attack_on_the_Malakoff.jpg/500px-William_Simpson_-_Attack_on_the_Malakoff.jpg",
+   "width": 500,
+   "height": 359,
+   "title": "William Simpson - Attack on the Malakoff",
+   "author": "William Simpson, artist (1823-1899) E[dmond]. Morin, lithographer (1824 - 1882), working for \"Day & Son, lithrs. to the Queen\" Published by: Paul & Dominic Colnaghi & Co., 13 & 14 Pall Mall East, publishers to Her Majesty Paris : Goupil & Cie. Leipzig: Otto Weigel",
+   "date": "1855-10-22",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Simpson",
+     "year": 1899,
+     "source": "https://www.wikidata.org/wiki/Q2095810"
+    }
+   ],
+   "bytes": 70754,
+   "read": "2026-12-25",
+   "alt": "French infantry and Zouaves storming the Malakoff and raising the tricolour on its parapet, September 1855: a lithograph after William Simpson published on 22 October 1855",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     34,
+     62,
+     1.08
+    ],
+    "to": [
+     62,
+     36,
+     1.2
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

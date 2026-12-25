@@ -729,6 +729,15 @@ const STATED = {
   'democracy-in-america-1': { n: range(0, 19), notes: 293, verse: 0, words: [184200, 185200] },
   'democracy-in-america-2': { n: [0, ...range(101, 121), ...range(201, 220), ...range(301, 326), ...range(401, 408), 500], books: 4, notes: 38, verse: 0, words: [133400, 134400] },
   'old-regime-and-the-revolution': { n: [0, 1, ...range(101, 105), ...range(201, 220), 299, 300, ...range(301, 307), 400], books: 3, notes: 141, unmarked: 1, verse: 0, words: [136500, 137500] },
+  // Marx's Eighteenth Brumaire in De Leon's translation (step 8, 25 December 2026): De Leon's preface (0), seven chapters.
+  'eighteenth-brumaire': { n: range(0, 7), notes: 36, verse: 0, words: [40000, 40800] },
+  // Russell's British Expedition to the Crimea (step 8, 25 December 2026): the notice of 1858 (0), the preface of 1876 (1),
+  // nine books of chapters and the appendix's fifteen documents (1001 to 1015).
+  'british-expedition-to-the-crimea': { n: [0, 1, ...range(101, 107), ...range(201, 205), ...range(301, 304), ...range(401, 407), ...range(501, 505), 601, 602, ...range(701, 708), ...range(801, 805), ...range(901, 908), ...range(1001, 1015)], books: 9, notes: 36, verse: 30, words: [286000, 287500] },
+  // Marx's Eastern Question, his Tribune articles of 1853 to 1856 (step 8, 25 December 2026): the editors' introduction
+  // (0) and the 113 numbered letters and articles.
+  // (chapter CI's note, that the article is not by Marx, is set on the chapter's numeral: unmarked in the text)
+  'eastern-question': { n: range(0, 113), notes: 8, unmarked: 1, verse: 2, words: [201000, 202000] },
   'economic-consequences-of-the-peace': { n: range(0, 7), notes: 170, verse: 21, words: [69400, 70300] },
   'what-is-property': { n: range(0, 6), notes: 79, verse: 4, words: [151900, 153300] },
   // The three of 16 December 2026. Burke's letter undivided in the edition but for twelve rows of asterisks, so its
@@ -1092,7 +1101,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and step 8's card 7.1 and Bagehot (24 December 2026): Montesquieu's Spirit of Laws in two volumes, Bagehot's English
   // Constitution.
   // and step 8's cards 9.3 to 9.5 (25 December 2026): Kropotkin's Conquest of Bread, Bakunin's God and the State and the Fabian Essays in Socialism.
-  assert.equal(files.length, 113);
+  // and, on 25 December 2026, Marx's Eighteenth Brumaire of Louis Bonaparte, Russell's British Expedition to the Crimea and
+  // Marx's Eastern Question.
+  assert.equal(files.length, 116);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1146,6 +1157,12 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('democracy-in-america-2', 408, /^Before I close forever the theme that has detained me so long/, /to prosperity or to wretchedness\.$/);
   ends('old-regime-and-the-revolution', 101, /^Nothing is better fitted to give a lesson in modesty/, /render them unintelligible to later generations\.$/);
   ends('old-regime-and-the-revolution', 307, /^Two questions had thus far divided all classes/, /to heights which no other people will ever reach\.$/);
+  ends('eighteenth-brumaire', 1, /^Hegel says somewhere that all great historic facts/, /into the Tuileries as the “Savior of Society\.”$/);
+  ends('eighteenth-brumaire', 7, /^The Social Republic appeared as a mere phrase/, /replaced by one of first Napoleon in imperial robes\.$/);
+  ends('british-expedition-to-the-crimea', 101, /^The causes of the last war with Russia, overwhelmed by verbiage/, /as joyously responded to from those on board\.$/);
+  ends('british-expedition-to-the-crimea', 908, /^The departure of General della Marmora and the Sardinian Staff/, /as find favour in military circles\.$/);
+  ends('eastern-question', 1, /^London, March 22, 1853$/, /burn the inhabitants, and carry off the cattle\.$/);
+  ends('eastern-question', 113, /^The People’s Paper, April 26, 1856$/, /taking to task the Danaids for not filling the sieve\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);

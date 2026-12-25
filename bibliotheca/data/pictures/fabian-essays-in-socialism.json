@@ -1,0 +1,91 @@
+{
+ "slug": "fabian-essays-in-socialism",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "fabian-essays-title-page-1889",
+   "place": "front",
+   "file": "File:Fabian essays in socialism. By G. Bernard Shaw (and others) ... Edited by G. Bernard Shaw (IA fabianessaysinso00fabirich).pdf",
+   "leaf": 9,
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_essays_in_socialism._By_G._Bernard_Shaw_(and_others)_..._Edited_by_G._Bernard_Shaw_(IA_fabianessaysinso00fabirich).pdf",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Fabian_essays_in_socialism._By_G._Bernard_Shaw_%28and_others%29_..._Edited_by_G._Bernard_Shaw_%28IA_fabianessaysinso00fabirich%29.pdf/page9-500px-Fabian_essays_in_socialism._By_G._Bernard_Shaw_%28and_others%29_..._Edited_by_G._Bernard_Shaw_%28IA_fabianessaysinso00fabirich%29.pdf.jpg",
+   "width": 500,
+   "height": 858,
+   "title": "Fabian essays in socialism. By G. Bernard Shaw [and others] ... Edited by G. Bernard Shaw",
+   "author": "Fabian Society (Great Britain) Shaw, Bernard, 1856-1950, ed Webb, Sidney, 1859-1947 Clarke, William, M.A., Cambridge Olivier, Sydney Haldane Olivier, Baron, 1859-1943 Besant, Annie Wood, 1847-1933 Wallas, Graham, 1858-1932 Bland, Hubert, 1856-1914",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Shaw",
+     "year": 1950,
+     "source": "https://www.wikidata.org/wiki/Q19185"
+    }
+   ],
+   "bytes": 43722,
+   "read": "2026-12-25",
+   "alt": "Title page of the first edition of Fabian Essays in Socialism, edited by G. Bernard Shaw, London, 1889",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     15,
+     1.04
+    ],
+    "to": [
+     50,
+     40,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "annie-besant-ritchie",
+   "place": {
+    "chapters": [
+     8,
+     8
+    ]
+   },
+   "file": "File:Annie Besant, by Ritchie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Annie_Besant,_by_Ritchie.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Annie_Besant%2C_by_Ritchie.jpg/500px-Annie_Besant%2C_by_Ritchie.jpg",
+   "width": 500,
+   "height": 758,
+   "title": "Annie Besant, by Ritchie",
+   "author": "Alexander Hay Ritchie",
+   "date": "circa 1870",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Alexander Hay Ritchie",
+     "year": 1895,
+     "source": "https://www.wikidata.org/wiki/Q2833128"
+    }
+   ],
+   "bytes": 139078,
+   "read": "2026-12-25",
+   "alt": "Annie Besant, the author of this essay, as a young woman: an engraving by A. H. Ritchie, about 1870",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     48,
+     45,
+     1.04
+    ],
+    "to": [
+     48,
+     32,
+     1.15
+    ],
+    "seconds": 23
+   }
+  }
+ ]
+}

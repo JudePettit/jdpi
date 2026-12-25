@@ -1403,6 +1403,362 @@ export const SHELF = [
       ...untag('States', 'King’s', 'Trent', 'CAN', 'paper', 'Imperialism', 'social democracy'),
     },
   },
+  /* Peter Kropotkin's Conquest of Bread (La Conquête du pain, Paris 1892), in the unsigned English translation of 1906 with
+     the author's preface of January 1913, as the Vanguard Press reprinted it (New York, 1926): Project Gutenberg eBook
+     #23428. Step 8, the ready list's card 9.4 (25 December 2026). */
+  {
+    slug: 'conquest-of-bread',
+    title: 'The Conquest of Bread',
+    // Peter Kropotkin: Wikidata Q5752, born 9 December 1842 (27 November, Old Style), died 8 February 1921, read through the
+    // cast's client 25 December 2026; the Gutenberg page of the eBook gives "Kropotkin, Petr Alekseevich, kniaz, 1842-1921",
+    // and English Wikipedia (Peter Kropotkin, revision 1388286677) the same days (both read the same day).
+    author: { name: 'Peter Kropotkin', qid: 'Q5752', born: 1842, died: 1921 },
+    // The translation is unsigned: the Vanguard Press's title page (the Gutenberg file), the title page of the London edition
+    // of 1913 (Chapman and Hall, the scan archive.org/details/conquestofbread00kropuoft), the Gutenberg record and
+    // Wikisource's page of the author (Author:Peter Alexeivitch Kropotkin, revision 16419739) name no translator (all read
+    // 25 December 2026); one note of his ("Trans.", Chapter IV) is unsigned too. So none is named here (the basis).
+    translator: null,
+    // The work: Wikidata Q3141640, published 1892; English Wikipedia (The Conquest of Bread, revision 1386980830): "an 1892
+    // book", "published as a book in France in 1892 and in England in 1906" (read 25 December 2026). Its era is the time the
+    // book speaks of as its own: from the Commune of 1871, whose lessons it draws, to the preface of January 1913.
+    work: { qid: 'Q3141640', written: 1892, published: 1892 },
+    era: [1871, 1913],
+    gutenberg: 23428,
+    published: 1926,
+    edition: 'the unsigned English translation of 1906 with the author’s preface of January 1913 (New York: Vanguard Press, 1926)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Peter Kropotkin died on 8 February 1921 (Wikidata Q5752; Project Gutenberg, eBook #23428, gives 1842–1921; both read 25 '
+        + 'December 2026), so his term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) '
+        + 'ended on 31 December 1991. The English translation is unsigned: neither the Vanguard Press’s printing of 1926 nor the London '
+        + 'edition of 1913 (Chapman and Hall) names a translator; a work of unknown authorship is protected for 70 years from its '
+        + 'publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)), and the '
+        + 'translation came out in 1906 (Wikisource, Author:Peter Alexeivitch Kropotkin; English Wikipedia, The Conquest of Bread), so its '
+        + 'term ended on 31 December 1976. This printing is of 1926, and every work published before 1931 is in the public domain in the '
+        + 'United States. The publisher’s two paragraphs on the author and the book are left out. The Project Gutenberg licence allows the '
+        + 'text to be used freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-25',
+    },
+    // No position: the site's Politics course names Kropotkin among the anarchists of its unit on the far left, by Mutual Aid
+    // (1902), and does not name this book (fe/learning/politics.md, read 25 December 2026); no source read for this entry
+    // places the book on the line from left to right. So the row has no `positions` and shows "Not placed by any source
+    // yet", as Keynes's Economic Consequences does: `positionNone` ("No position applies") would be untrue of a book of
+    // political argument.
+    //
+    // The author's preface (chapter 0) and the seventeen chapters, each with its title in the block after its number, their
+    // sections' numerals kept as paragraphs. The title page, the publisher's two paragraphs ("The Man", "The Book") and the
+    // contents go (`start`), and the half-title before Chapter I (`drop`). The thirteen notes are numbered through the book
+    // and listed under "FOOTNOTE:" at the chapters' ends (`notes`: 'end'). The contents' "Notes, p. 213" are the last two of
+    // them (12, the books the reader is sent to, and 13, the figures on the Seine): the London edition of 1913 prints the
+    // same two, "(1)" and "(2)", as the "NOTES" at its close (its page 297), so nothing is missing. Note 10 stands on the title of Chapter XVI,
+    // and is set first in that chapter; note 13's table, which the file sets a line a paragraph, is one block again (`fix`).
+    layout: {
+      start: /^PREFACE$/,
+      fix: [
+        ['THE DECENTRALIZATION OF INDUSTRY[10]\n', 'THE DECENTRALIZATION OF INDUSTRY\n\n[10] A fuller development of these ideas will be found in my book, _Fields, Factories, and Workshops_, published by Messrs. Thomas Nelson and Sons in their popular series in 1912.\n'],
+        ['FOOTNOTE:\n\n[10] A fuller development of these ideas will be found in my book,\n_Fields, Factories, and Workshops_, published by Messrs. Thomas Nelson\nand Sons in their popular series in 1912.\n', ''],
+        ['                DEPARTMENTS OF SEINE AND SEINE-ET-OISE\n\n     Number of inhabitants in 1889                          3,900,000\n\n     Area in acres                                          1,507,300\n\n     Average number of inhabitants per acre                       2.6\n\n     Areas to be cultivated to feed the inhabitants (in acres):--\n\n     Corn and Cereals                                         494,000\n\n     Natural and artificial meadows                           494,000\n\n     Vegetables and fruit                       from 17,300 to 25,000\n\n     Leaving a balance for houses, roads, parks, forests      494,000\n\n     Quantity of annual work necessary to improve and cultivate\n       the above surfaces in five-hour workdays:--\n\n     Cereals (culture and crop)                            15,000,000\n\n     Meadows, milk, rearing of cattle                      10,000,000\n\n     Market-gardening culture, high-class fruit            33,000,000\n\n     Extras                                                12,000,000\n                                                           ----------\n      Total                                                70,000,000',
+          '                DEPARTMENTS OF SEINE AND SEINE-ET-OISE\n     Number of inhabitants in 1889                          3,900,000\n     Area in acres                                          1,507,300\n     Average number of inhabitants per acre                       2.6\n     Areas to be cultivated to feed the inhabitants (in acres):--\n     Corn and Cereals                                         494,000\n     Natural and artificial meadows                           494,000\n     Vegetables and fruit                       from 17,300 to 25,000\n     Leaving a balance for houses, roads, parks, forests      494,000\n     Quantity of annual work necessary to improve and cultivate\n       the above surfaces in five-hour workdays:--\n     Cereals (culture and crop)                            15,000,000\n     Meadows, milk, rearing of cattle                      10,000,000\n     Market-gardening culture, high-class fruit            33,000,000\n     Extras                                                12,000,000\n                                                           ----------\n      Total                                                70,000,000'],
+      ],
+      drop: [/^THE CONQUEST OF BREAD$/],
+      sections: [{ heading: /^PREFACE$/, n: 0, title: 'Preface' }],
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, title: 'next', count: 17 },
+      notes: 'end', verse: false, tables: 'rows',
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      Darwin: 'Q1035', Bismarck: 'Q8442', 'Thomas Nelson': 'Q2648991', Séguin: 'Q732114', Lyons: 'Q456', 'Saint Simon': 'Q82934', Owen: 'Q179374',
+      Marx: 'Q9061', 'L’Ange': 'Q131304837', Buonarroti: 'Q471346', Godwin: 'Q188569', Pecqueur: 'Q1031841', Vidal: 'Q16637168', 'Lorenz Stein': 'Q61956',
+      Thiers: 'Q5738', Robespierre: 'Q44197', Michelet: 'Q310791', Mendeléeff: 'Q9106', Playfair: 'Q333737', Joule: 'Q8962', Lyell: 'Q5333', Mayer: 'Q57171',
+      Grove: 'Q561117', Watt: 'Q9041', Stephenson: 'Q133614', Jacquard: 'Q310833', Maury: 'Q114385', Zola: 'Q504', Morris: 'Q182589', Ricardo: 'Q160270',
+      Pasteur: 'Q529', Laplace: 'Q44481', Grönlund: 'Q6500620', Carlyle: 'Q151403', Velasquez: 'Q297', Balzac: 'Q9711', Mouchot: 'Q713092',
+      Risler: 'Q53441548', Lecouteux: 'Q16631506', Barral: 'Q680944', Gutenberg: 'Q8958', Rothschild: 'Q159386', Vanderbilt: 'Q284829', Bâle: 'Q78',
+      Coblentz: 'Q3104', Newcastle: 'Q1425428', Soho: 'Q2297915', Prado: 'Q160112', Fabians: 'Q192186', Vendées: 'Q8628', Kriegerbund: 'Q1205038',
+      Acropolis: 'Q131013', Congo: 'Q3503', 'J. B. Say': 'Q13513', 'great dockers’ strike': 'Q6670334', 'Frankfort Treaty': 'Q158021', 'De Paepe': 'Q1150699',
+      'St. Gothard Tunnel': 'Q688618', 'Great Consolidated Trades’ Union': 'Q5594825', 'Champs Elysées': 'Q550', 'Feast of the Federation': 'Q143866',
+      'White Terror': 'Q5454077', 'Lifeboat Association': 'Q2166873', 'Young Icaria': 'Q1500327', Anama: 'Q453554', phalansteries: 'Q204767',
+      Possibilists: 'Q2032009', Leverdays: 'Q19561790', Thomases: 'Q3159435', Fream: 'Q18762123', Utopian: 'Q131156',
+      // the states of the author's own time; the France, Germany and Egypt of an earlier time stay plain
+      France: 'Q70802', ...at('France', null, 'c00-p01', 'c00-p07', 'c00-p08', 'c00-p10#1', 'c00-p10#2', 'c00-p17', 'c02-p35', 'c04-p53', 'c05-p03',
+        'c05-p33', 'c05-p87#1', 'c05-p87#2', 'c05-p87#3', 'c05-p102', 'c05-p131', 'c16-p03', 'c16-p04#1', 'c17-p94', 'c17-p105', 'c17-p106'),
+      Germany: 'Q43287', ...at('Germany', null, 'c00-p10', 'c16-p06#2'), Italy: 'Q172579', Austria: 'Q28513', Russia: 'Q34266', England: 'Q21',
+      Britain: 'Q174193', 'Great Britain': 'Q174193', ...at('Great Britain', 'Q23666', 'c17-p13#1', 'c17-p13#2'), India: 'Q129286', 'British India': 'Q129286',
+      Egypt: 'Q127861', ...at('Egypt', 'Q11768', 'c05-p29'), Turkey: 'Q12560', Poland: 'Q221457', Holland: 'Q55',
+      ...at('Rome', 'Q1747689', 'c05-p29'), ...at('Rome', 'Q220', 'c11-p11'),
+      // the French republics by their dates, the revolutions and the communes by their places
+      Republic: null, ...at('Republic', 'Q58326', 'c00-p13#1', 'c00-p13#2', 'c02-p34', 'c05-p15'), ...at('Republic', 'Q58296', 'c05-p04'),
+      'Revolution of 1848': 'Q622774', 'Revolution of February, 1848': 'Q622774', 'Revolution of July, 1830': 'Q214028', 'June insurrection': 'Q671542',
+      'Revolution of the 18th of March at Berlin': 'Q3699',
+      ...at('Commune', 'Q133132', 'c05-p04', 'c05-p15', 'c05-p16', 'c06-p09#1', 'c06-p09#2', 'c13-p41#1', 'c13-p41#2', 'c13-p41#3', 'c13-p41#4'),
+      ...at('Paris Commune', null, 'c04-p56'),
+      'Franco-German war': 'Q46083', 'war of 1870': 'Q46083', 'Napoleonic wars': 'Q78994', 'Napoleonian coup d’êtat': 'Q1315743',
+      ...at('Napoleon III', 'Q7721', 'c05-p29', 'c17-p77'), ...at('Napoleon', 'Q7721', 'c11-p55'),
+      Convention: 'Q219825', 'National Convention': 'Q219825', ...at('Mountain', 'Q820122', 'c05-p08'), Blanquists: 'Q881698',
+      'International Working-men’s Association': 'Q183725', ...at('International', 'Q183725', 'c00-p17'), 'International Postal Union': 'Q17495',
+      Hansa: 'Q42908', Hanseatic: 'Q42908', 'Academy of Sciences of France': 'Q188771', 'Academy of St. Petersburg': 'Q4345832',
+      'Thousand and One Nights': 'Q8258', Anarchy: 'Q6199', 'Communistic Anarchy': 'Q188670', 'Anarchist Communism': 'Q188670',
+      'anarchist Communism': 'Q188670', 'anarchist communism': 'Q188670',
+      ...untag('Conservatives', 'African', 'paper', 'CAN'),
+      'St. Simon': 'Q82934', 'Scilly Isles': 'Q180209', 'La Bruyère': 'Q314975',
+      phalanstery: 'Q204767',
+      America: 'Q30', 'Nicholas I': 'Q130734', ...at('Smith', 'Q9381', 'c15-p02#2', 'c15-p03'), 'Provisional Government': null,
+      'siege of Paris': 'Q690489', 'siege of 1871': 'Q690489',
+      // whole names the Master Index has no entry for, so that no part of them is linked
+      ...untag('National Library of Paris', 'Zoological Society of Bombay', 'Commencement of the Revolution', 'One-day Revolution'),
+    },
+  },
+  /* Mikhail Bakunin's God and the State (Dieu et l'État, Geneva 1882), a fragment its author left unfinished, with the
+     preface of its first editors, Carlo Cafiero and Élisée Reclus, in Benjamin R. Tucker's English, as the Mother Earth
+     Publishing Association printed it in New York: Project Gutenberg eBook #36568. Step 8, the ready list's card 9.5
+     (25 December 2026). */
+  {
+    slug: 'god-and-the-state',
+    title: 'God and the State',
+    // Mikhail Bakunin: Wikidata Q27645, born 30 May 1814, died 1 July 1876 (Wikidata gives 13 June, Old Style), read through
+    // the cast's client 25 December 2026; the Gutenberg page of the eBook gives "Bakunin, Mikhail Aleksandrovich, 1814-1876",
+    // and English Wikipedia (Mikhail Bakunin, revision 1390968991) the same years (both read the same day). The title page
+    // calls him Michael Bakunin.
+    author: { name: 'Mikhail Bakunin', qid: 'Q27645', born: 1814, died: 1876 },
+    // The Gutenberg file and its title page name no translator: English Wikipedia (God and the State, revision 1384288015)
+    // and English Wikisource (God and the State; read 25 December 2026) name Benjamin R. Tucker as the translator of the
+    // edition Mother Earth printed.
+    translator: { name: 'Benjamin R. Tucker', died: 1939 },
+    editors: [{ name: 'Carlo Cafiero', died: 1892, role: 'the preface to the first French edition' }, { name: 'Élisée Reclus', died: 1905, role: 'the preface to the first French edition' }],
+    // The work: Wikidata Q1369908, published 1882; French Wikipedia (Dieu et l'État, read 25 December 2026): written after the
+    // rising at Lyon of September 1870 for The Knouto-Germanic Empire and the Social Revolution ("texte de 1871"), and
+    // published by Cafiero and Reclus in 1882, six years after its author's death. Its era runs from 1789, whose Revolution
+    // and the reaction after it the last pages follow, to the editors' preface of 1882.
+    work: { qid: 'Q1369908', written: 1871, published: 1882 },
+    era: [1789, 1882],
+    gutenberg: 36568,
+    // The title page is undated: English Wikisource and English Wikipedia date the edition 1916, and the publisher's own
+    // back pages offer the "April, 1916 issue" of Mother Earth.
+    published: 1916,
+    edition: 'an unfinished fragment, with the preface of its first editors, in Benjamin R. Tucker’s translation (New York: Mother Earth Publishing Association, 1916; the title page is undated)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Mikhail Bakunin died on 1 July 1876, Carlo Cafiero and Élisée Reclus, who edited the fragment and signed its preface, on 17 '
+        + 'July 1892 and 4 July 1905, and Benjamin R. Tucker, the translator, on 22 June 1939 (English Wikipedia’s articles on the '
+        + 'four; Wikidata Q27645, Q563138, Q20951 and Q505871; Project Gutenberg, eBook #36568, gives Bakunin 1814–1876; all read 25 '
+        + 'December 2026), so the last term in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; '
+        + 'CDPA s.12) ended on 31 December 2009. The French text came out in 1882 and this translation in 1916 (English Wikisource, God '
+        + 'and the State), and every work published before 1931 is in the public domain in the United States. The Project Gutenberg '
+        + 'licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-25',
+    },
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'a criticism of Christianity and of technocracy from a materialist, anarchist and individualist perspective', source: { name: 'English Wikipedia, God and the State', url: 'https://en.wikipedia.org/wiki/God_and_the_State', read: '2026-12-25', locator: 'the lead (the work criticises Christianity and the then-burgeoning technocracy movement from a materialist, anarchist and individualist perspective; revision 1384288015)' } },
+    },
+    // No position: the site's Politics course names Bakunin among the anarchists of its unit on the far left and does not
+    // name this book (fe/learning/politics.md, read 25 December 2026); no source read for this entry places the book on the
+    // line from left to right. So the row has no `positions` and shows "Not placed by any source yet", as The Conquest of
+    // Bread does.
+    //
+    // The editors' preface (chapter 0) and the memoir, which has no chapters in this edition: one chapter under its own title
+    // (Wikisource's four chapters are not the book's). The text breaks off as the manuscript does. The title pages go
+    // (`start`), and all after the notes: the publisher's advertisements and the transcriber's note (`end`, the row of stars
+    // after note 11; the rows inside the memoir, which mark its breaks, are set nearer the margin and go by `drop`). The
+    // eleven notes are listed under "FOOTNOTES:" at the end (`notes`: 'end'): notes 5 and 6, on the pages the manuscript
+    // lacks, are not Bakunin's own.
+    layout: {
+      start: /^Preface to the First French Edition$/,
+      end: /^ {20}\*(?: +\*){4}$/,
+      fix: [['Carlo Cafiero.\n                                                  Elisee Reclus.', 'Carlo Cafiero.\n\n                                                  Elisee Reclus.']],
+      drop: [/^\*(\s+\*)+$/],
+      sections: [
+        { heading: /^Preface to the First French Edition$/, n: 0, title: 'Preface to the First French Edition' },
+        { heading: /^GOD AND THE STATE$/, n: 1, title: 'God and the State' },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'end', verse: false,
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      Mazzini: 'Q187336', Robespierre: 'Q44197', Rousseau: 'Q6527', Galileo: 'Q307', Lamartine: 'Q188697', Dante: 'Q1067', Pascal: 'Q1290',
+      Tertullianus: 'Q174929', 'Stuart Mill': 'Q50020', 'William I': 'Q150652', 'King William': 'Q150652', Bismarck: 'Q8442', Moltke: 'Q44205',
+      'Generals Manteuffel': 'Q63558', Werder: 'Q64634', 'Madame Eugenie': 'Q157130', Rouher: 'Q3060162', Fleury: 'Q322676', Girardins: 'Q286644',
+      Duvernois: 'Q2980607', Veuillots: 'Q2404639', Leverriers: 'Q104154', Guizots: 'Q157324', Thiers: 'Q5738', 'Jules Favres': 'Q923619',
+      Pelletans: 'Q764156', 'Jules Simons': 'Q548532', Mouravieffs: 'Q1392270', Bergs: 'Q571572', Tropmanns: 'Q327381', Grant: 'Q34836', Courier: 'Q1393399',
+      Beranger: 'Q324998', Michelet: 'Q310791', 'Royer-Collard': 'Q965524', Tiecks: 'Q57239', Werners: 'Q139557', Schelling: 'Q60070', Schellings: 'Q60070',
+      Fichte: 'Q102585', Luther: 'Q9554', Mahomet: 'Q9458', Vanini: 'Q553128', 'Saint John': 'Q44015', Bonaparte: 'Q517', 'Bonaparte I': 'Q517',
+      'Doctor Faust': 'Q332885', 'Holy Ghost': 'Q37302', Epicureans: 'Q179541', Skeptics: 'Q1395219', 'Protestant Methodists': 'Q33203',
+      Concordat: 'Q1428015', Temps: 'Q639137', 'Supreme Being': 'Q1277069', University: 'Q3551587', 'first Council': 'Q133331', Restoration: 'Q207162',
+      'throne of July': 'Q58202', Alexander: 'Q8409',
+      // the states of the author's own time (the fragment is of 1871, after the war); an earlier or a later Germany, France
+      // and Italy stay plain, and so does the India of the Buddhists
+      ...at('France', 'Q71092', 'c01-p101#1', 'c01-p101#2'), ...at('France', 'Q70802', 'c01-p36', 'c01-p101#3', 'c01-p101#4'),
+      Germany: 'Q43287', ...at('Germany', null, 'c00-p03', 'c01-p165', 'c01-p189', 'c01-p192#1', 'c01-p192#2'),
+      Italy: 'Q172579', ...at('Italy', null, 'c01-p95', 'c01-p192'), Russia: 'Q34266', 'empire of all the Russias': 'Q34266', England: 'Q21',
+      Poland: 'Q221457', America: 'Q30', ...at('Greece', 'Q11772', 'c01-p164#1', 'c01-p164#2'), ...at('Holland', 'Q170072', 'c01-p192'),
+      ...at('Rome', 'Q1747689', 'c01-p95'), 'Church of Rome': 'Q9592', ...at('Rome', 'Q9592', 'c01-p204#2'), 'Roman Church': 'Q9592',
+      // the common word "States" is no country here, except in the whole name
+      ...at('States', null, 'c00-p06', 'c01-p100', 'c01-p202#1', 'c01-p202#3'),
+      'Napoleon Thirds': 'Q7721', 'Napoleon III': 'Q7721', 'William Firsts': 'Q150652',
+      ...at('Republic', null, 'c01-p89'), ...at('Republic', 'Q58296', 'c01-p189'),
+      'revolution of 1789': 'Q6534', 'revolution of 1793': 'Q6534', ...at('Revolution', 'Q6534', 'c01-p189', 'c01-p192#1'), 'revolution of July': 'Q214028',
+      ...at('Supreme Being', null, 'c01-p189#1'),
+      // the Christ who is science, by the text's own figure
+      ...at('Christ', null, 'c01-p77#1', 'c01-p77#2', 'c01-p77#5'),
+      // the German socialists, by their doctrine
+      'Social Democrats': 'Q121254',
+      // the Christian doctrine, not the nuclear test of 1945 (the lake's bare word)
+      Trinity: 'Q37090', romanticism: 'Q37068', 'romantic school': 'Q37068',
+      ...at('Byron', 'Q5679', 'c01-p196'), ...at('Cousin', 'Q434346', 'c01-p208', 'c01-p210'),
+      ...untag('Schlegels', 'Cassagnacs', 'Anarchists'),
+    },
+  },
+  /* Fabian Essays in Socialism (London 1889), eight essays by seven members of the Fabian Society, edited by one of them,
+     G. Bernard Shaw, in the American printing of 1911 with Shaw's preface of 1908 and William Clarke's essay on the
+     Society: Project Gutenberg eBook #69088. Step 8, the ready list's card 9.3 (25 December 2026). */
+  {
+    slug: 'fabian-essays-in-socialism',
+    title: 'Fabian Essays in Socialism',
+    // Seven authors: the contract has one, so Shaw, who edited the volume and wrote two of its essays and the prefaces,
+    // stands as the author, and the other six with the editors, their parts named, as in The Federalist. Shaw: Wikidata
+    // Q19185, born 26 July 1856, died 2 November 1950, read through the cast's client 25 December 2026; the Gutenberg page
+    // of the eBook gives "Shaw, Bernard, 1856-1950" and the years of the other six (Bland's birth as 1856, Wikidata's and
+    // English Wikipedia's 1855; no year of birth is given here).
+    author: { name: 'G. Bernard Shaw', qid: 'Q19185', born: 1856, died: 1950 },
+    translator: null,
+    editors: [
+      { name: 'Sidney Webb', died: 1947, role: 'co-author (Historic)' },
+      { name: 'William Clarke', died: 1901, role: 'co-author (Industrial; The Fabian Society)' },
+      { name: 'Sydney Olivier', died: 1943, role: 'co-author (Moral)' },
+      { name: 'Annie Besant', died: 1933, role: 'co-author (Industry under Socialism)' },
+      { name: 'Graham Wallas', died: 1932, role: 'co-author (Property under Socialism)' },
+      { name: 'Hubert Bland', died: 1914, role: 'co-author (The Outlook)' },
+    ],
+    // The work: Wikidata Q52839522, begun 1889; English Wikipedia (George Bernard Shaw, revision 1392742093): published in
+    // 1889, edited by Shaw, "who also provided two of the essays"; the essays' own preface is dated December 1889. Clarke's
+    // essay on the Society is of 1894, written for the American edition (English Wikipedia, William Clarke (Fabian),
+    // revision 1360800610). The era is the time the essays follow as their own, from the inventions of the 1760s, with which
+    // the third begins its history of industry, to the preface of May 1908.
+    work: { qid: 'Q52839522', written: 1889, published: 1889 },
+    era: [1760, 1908],
+    gutenberg: 69088,
+    published: 1911,
+    edition: 'the American printing of 1911 (Boston: The Ball Publishing Co.), with Shaw’s preface of 1908 and William Clarke’s essay on the Fabian Society; not the first printing (London, 1889)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'The seven authors died on 8 May 1901 (William Clarke), 14 April 1914 (Hubert Bland), 9 August 1932 (Graham Wallas), 20 '
+        + 'September 1933 (Annie Besant), 15 February 1943 (Sydney Olivier), 13 October 1947 (Sidney Webb) and 2 November 1950 (G. '
+        + 'Bernard Shaw), as English Wikipedia’s articles on them give the days; Wikidata gives the same for all but Clarke, and '
+        + 'Project Gutenberg, eBook #69088, the same years for all seven (all read 25 December 2026). So the last term in Ireland and the '
+        + 'UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12), Shaw’s, ended on 31 December 2020. The essays '
+        + 'came out in 1889, Shaw’s second preface in 1908 and this printing in 1911, and every work published before 1931 is in the '
+        + 'public domain in the United States. The Project Gutenberg licence allows the text to be used freely once its header, footer and '
+        + 'licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-25',
+    },
+    // No position: the site's Politics course names neither the book nor its authors (fe/learning, searched 25 December 2026),
+    // and no source read for this entry places the book on the line from left to right. So the row has no `positions` and
+    // shows "Not placed by any source yet", as The Conquest of Bread does.
+    //
+    // Eleven pieces in the volume's order, each under its own heading, its author's line the first paragraph: the preface of
+    // 1908 (chapter 0), Clarke's essay on the Society (1), the preface of 1889 (2) and the eight essays (3 to 10), whose
+    // three groups ("The Basis of Socialism", "The Organization of Society", "The Transition to Social Democracy") stand in
+    // the titles before their own. The title page and the contents go (`start`), the half-titles (`drop`) and the index
+    // (`end`), whose page numbers mean nothing here. The hundred and two notes are numbered through the book and listed under
+    // "FOOTNOTES:" at the essays' ends (`notes`: 'end'); note 73 stands on the title of "Transition", and is set first in it.
+    layout: {
+      start: /^THE FABIAN SOCIETY AND ITS WORK\.$/,
+      end: /^INDEX\.$/,
+      fix: [
+        ['TRANSITION.[73]\n\nBY G. BERNARD SHAW.\n', 'TRANSITION.\n\n[73] An address delivered on the 7th September, 1888, to the Economic\nSection of the British Association at Bath.\n\nBY G. BERNARD SHAW.\n'],
+        ['FOOTNOTES:\n\n[73] An address delivered on the 7th September, 1888, to the Economic\nSection of the British Association at Bath.\n\n', 'FOOTNOTES:\n\n'],
+      ],
+      drop: [/^THE FABIAN SOCIETY AND ITS WORK\.$/, /^THE FABIAN ESSAYS\.$/, /^THE BASIS OF SOCIALISM\.$/, /^THE ORGANIZATION OF SOCIETY\.$/, /^THE TRANSITION TO SOCIAL DEMOCRACY\.$/, /^\*(\s+\*)+$/],
+      sections: [
+        { heading: /^PREFACE TO THE 1908 EDITION$/, n: 0, title: 'Preface to the 1908 Edition' },
+        { heading: /^THE FABIAN SOCIETY\.$/, n: 1, title: 'The Fabian Society' },
+        { heading: /^PREFACE\.$/, n: 2, title: 'Preface' },
+        { heading: /^ECONOMIC\.$/, n: 3, title: 'The Basis of Socialism: Economic' },
+        { heading: /^HISTORIC\.$/, n: 4, title: 'The Basis of Socialism: Historic' },
+        { heading: /^INDUSTRIAL\.$/, n: 5, title: 'The Basis of Socialism: Industrial' },
+        { heading: /^MORAL\.$/, n: 6, title: 'The Basis of Socialism: Moral' },
+        { heading: /^PROPERTY UNDER SOCIALISM\.$/, n: 7, title: 'The Organization of Society: Property under Socialism' },
+        { heading: /^INDUSTRY UNDER SOCIALISM\.$/, n: 8, title: 'The Organization of Society: Industry under Socialism' },
+        { heading: /^TRANSITION\.$/, n: 9, title: 'The Transition to Social Democracy: Transition' },
+        { heading: /^THE OUTLOOK\.$/, n: 10, title: 'The Transition to Social Democracy: The Outlook' },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'end',
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      Fabians: 'Q192186', 'Fabian Societies': 'Q192186', 'Fabian Essays': 'Q52839522', Fabius: 'Q274545', 'Quinctus Fabius Maximus': 'Q274545',
+      Austin: 'Q60837', Carlyle: 'Q151403', 'St. Simon': 'Q82934', Clarke: 'Q26832569', Owen: 'Q179374', 'Mrs. Sidney Webb': 'Q242666', Webb: 'Q332442',
+      'General Walker': 'Q324031', 'Lambeth Episcopal Conference': 'Q1167252', Cromwell: 'Q44279', 'Morse Stephen': 'Q5628433',
+      'revolt of the American colonies': 'Q192769', 'last war': 'Q46083', 'Chinese policy in 1857': 'Q418151', 'aggression in Egypt in 1882': 'Q616939',
+      'Fall of the Bastille': 'Q6539', '10th of August': 'Q1154330', '18th Brumaire': 'Q620965', 'Great Rebellion': 'Q80330',
+      'Whig Treason of 1688': 'Q189508', 'Denshawai atrocity': 'Q578368', 'Whig Bill of 1832': 'Q1619120', '1867 Household Suffrage': 'Q1318051',
+      'Repeal of the Test and Corporation Acts': 'Q7396942', 'Municipal Corporations Act of 1835': 'Q4256081', 'Morals and Health Act': 'Q16983634',
+      'Cotton Mills Act': 'Q17511379', 'Mining Act': 'Q6864530', 'Liberal Unionists': 'Q1754707', 'Home Rule': 'Q7467819', 'Christian Socialist': 'Q739609',
+      'Guild of St. Matthew': 'Q19873768', 'Democratic Federation': 'Q1304246', 'Chartist Movement': 'Q193974', 'Rochdale Pioneers': 'Q1686026',
+      Icaria: 'Q7773128', Progressives: 'Q7248783', 'Miss Willard': 'Q450197', 'Professor Shuttleworth': 'Q95994372', 'D. G. Ritchie': 'Q3703192',
+      'Mr. Ritchie': 'Q669029', Davidson: 'Q3525030', Gronlund: 'Q6500620', Newman: 'Q780899', Hyndman: 'Q548271', Bellamy: 'Q455776',
+      'Dream of John Ball': 'Q4656587', Morris: 'Q182589', Furnival: 'Q591177', Donisthorpe: 'Q1584954', Haldene: 'Q334078', Schloss: 'Q18527607',
+      Schopenhauer: 'Q38193', Marx: 'Q9061', 'Ferdinand Lasselle': 'Q75784', Bebel: 'Q76520', Schaeffle: 'Q70650', Pearson: 'Q5078965', Astor: 'Q326229',
+      Bax: 'Q1356254', Tolstoi: 'Q7243', Whitman: 'Q81438', Arnold: 'Q271032', Zola: 'Q504', Ibsen: 'Q36661', Richter: 'Q366147', 'Sara Bernhardt': 'Q4605',
+      Stevenson: 'Q1512', Tennyson: 'Q173869', Shelley: 'Q93343', 'Count Cenci': 'Q3749769', Bunyan: 'Q108206', Coleridge: 'Q82409', Macaulay: 'Q315989',
+      Maurice: 'Q961022', Kingsley: 'Q353238', Paley: 'Q433739', Ricardo: 'Q160270', 'Professor Marshall': 'Q13529', 'Professor Sidgwick': 'Q433076',
+      Sedgwick: 'Q433076', 'Professor Huxley': 'Q184366', 'Professor Cairnes': 'Q324037', 'Professor Seeley': 'Q3182374', 'Professor Stuart': 'Q6143811',
+      Bain: 'Q384882', Fawcett: 'Q334057', Foxwell: 'Q5734114', Seligman: 'Q2743673', Lloyd: 'Q9287822', Giffen: 'Q961773', Mulhall: 'Q4310063',
+      Molesworth: 'Q8016040', Clifford: 'Q17308892', Walford: 'Q5171469', Lecky: 'Q725927', Bryce: 'Q336497', Buckle: 'Q435699', 'Von Plener': 'Q324918',
+      Kropotkin: 'Q5752', Comte: 'Q12718', 'Comte de Paris': 'Q354477', Spencer: 'Q144535', Bentham: 'Q60887', Godwin: 'Q188569', Rousseau: 'Q6527',
+      Hume: 'Q37160', Babœuf: 'Q189714', Godin: 'Q1386939', Leclaire: 'Q3047701', Villiers: 'Q5081574', Roebuck: 'Q6219504', Grote: 'Q1364848',
+      Chalmers: 'Q563069', 'Fergus O’Connor': 'Q337488', Oastler: 'Q7328152', 'Thomas Sadler': 'Q4404612', Sadler: 'Q4404612', Fielden: 'Q4484367',
+      'Lord Althorp': 'Q386213', Althorp: 'Q386213', 'Lord Ashley': 'Q333294', 'Lord Shaftesbury': 'Q333294', Hobhouse: 'Q332595',
+      'Lord Hobhouse': 'Q4799091', Pitt: 'Q128902', Walpole: 'Q104190', Disraeli: 'Q82006', Cobden: 'Q333072', Castlereagh: 'Q333050',
+      'Lord Sidmouth': 'Q312577', 'Lord Salisbury': 'Q243705', Chamberlain: 'Q315999', Goschen: 'Q333749', 'Lord Bramwell': 'Q5537210',
+      'Lord Clanricarde': 'Q5927716', 'Duke of Argyle': 'Q335300', 'Duke of Bedford': 'Q31178', 'Duke of Westminster': 'Q333256', 'O’Brien': 'Q246726',
+      Burns: 'Q337515', Bradlaugh: 'Q387458', 'Canon Furse': 'Q27489511', 'Lady Janetta Manners': 'Q16185701', Drake: 'Q36517', Clive: 'Q162296',
+      Newcomen: 'Q193042', Watt: 'Q9041', Hargreaves: 'Q140696', Crompton: 'Q140692', Kay: 'Q140683', 'Kaye of Bury': 'Q140683', Arkwright: 'Q294153',
+      Cartwright: 'Q455166', Nasmyth: 'Q240633', Siemens: 'Q62377', Emin: 'Q60271', Stanley: 'Q171421', Bartelott: 'Q1285985', Rockefeller: 'Q160278',
+      Flagler: 'Q746530', Gould: 'Q709595', Secretan: 'Q3060168', 'Joseph the Seconds': 'Q76555', 'Marquis de Gallifet': 'Q700951', Thiers: 'Q5738',
+      Lincoln: 'Q91', 'King Canute': 'Q134128', Agincourt: 'Q188495', Frankenstein: 'Q150827', Gradgrinds: 'Q5591890', Murdstones: 'Q5344551',
+      'Man versus the State': 'Q10381595', 'Condition of the English Working Classes': 'Q339624', 'Revue Socialiste': 'Q16652650', Temps: 'Q639137',
+      'Glyn Mills': 'Q5572821', Baring: 'Q790455', Cunard: 'Q730587', Orient: 'Q1763600', 'New River': 'Q113357423', Newcastle: 'Q1425428',
+      Dakota: 'Q1117425', 'Mississippi Valley': 'Q1497', 'St. Paul’s Cathedral': 'Q173882', 'Local Government Bill': 'Q6664051', 'Laisser Faire': 'Q171990',
+      'Laisser-faire': 'Q171990', 'Stanley Jevons': 'Q312546', Tocqueville: 'Q140694',
+      // the states of the authors' own time; an older France, India or Egypt stays plain
+      ...at('France', 'Q70802', 'c01-p07', 'c01-p16', 'c01-p26', 'c05-p23', 'c05-p27#1', 'c05-p27#2', 'c05-p27#3', 'c05-p36', 'c05-p54', 'c07-p16', 'c07-p20'),
+      Germany: 'Q43287', ...at('India', 'Q129286', 'c05-p10', 'c05-p13', 'c05-p14#1', 'c05-p14#2'),
+      ...at('Egypt', 'Q127861', 'c00-p06', 'c05-p13', 'c05-p27#2'), Italy: 'Q172579', Russia: 'Q34266', England: 'Q21', 'Great Britain': 'Q174193',
+      America: 'Q30', 'American Republic': 'Q30', 'Federal Republic of Europe': null, 'Republican State of New York': 'Q1384',
+      ...at('Washington', 'Q61', 'c01-p25', 'c05-p11'), ...at('Washington', 'Q23', 'c05-p06'),
+      'Mr. Cleveland': 'Q35171', ...at('Parliament', null, 'c04-n41', 'c10-p04'), 'Parliament Street': null,
+      // the councils in general, but the London one where the text means it
+      ...at('Republic', null, 'c07-p08'), Utopia: 'Q404158', ...at('Utopia', 'Q131156', 'c08-p02'),
+      // the first man, once in a lecture's title and once as Shaw's figure; elsewhere the "Adam" is his invented colonist
+      Adam: null, ...at('Adam', 'Q70899', 'c01-p14', 'c03-p03#1'),
+      // the party of America only where the text means it
+      ...untag('Democrat', 'Democrats'), ...at('Democrat', 'Q29552', 'c05-p21'),
+      'Social Democrats': 'Q121254', 'Social Democrat': 'Q121254', 'Social Democracy': 'Q121254', 'Social-Democracy': 'Q121254',
+      ...at('Radicals', 'Q1687668', 'c05-p20', 'c05-p21'), Radicalism: 'Q913401',
+      // common words, not Paine's books, the city, the company or the assembly
+      ...untag('Social Revolution', 'Common Sense', 'Rights of Man', 'King’s', 'Dead Sea', 'New Hampshire'), ...at('Jerusalem', null, 'c08-p02'),
+      ...at('Commune', null, 'c08-p06', 'c08-p13#1', 'c08-p13#2', 'c08-p14', 'c08-p31'), 'Reform Bill': 'Q1619120',
+      // the material only; elsewhere an essay read or a newspaper
+      paper: null, ...at('paper', 'Q11472', 'c01-p25', 'c04-p57', 'c05-p11'),
+      // the states in general, not those of America
+      ...at('States', null, 'c00-p05', 'c07-p16', 'c09-p17#1', 'c09-p17#2', 'c09-p47'),
+      // Gronlund's and Bryce's books and a common noun, not Cromwell's state; the sheep dealer, not the later politician; an adjective; a book's title
+      // Pieces of a longer name whose place is a term (the Gladstone Cabinet, the Council Chamber of Windsor Castle, East London): the cast has
+      // the whole name unresolved, Wikidata having no item of it, and the piece alone names nothing.
+      ...untag('Cabinet', 'Central Manufacturing Company', 'Charter', 'Coal Company', 'Council Chamber', 'East', 'Economic Section', 'Executive Committee',
+        'Executive Council', 'Federal Republic', 'Legislatures', 'President of the Economic Section', 'Professor', 'Siberian', 'State Legislature'),
+      ...untag('Commonwealth', 'nucleus', 'John Healey', 'African', 'History of Agriculture'),
+      'massacre of Glencoe': 'Q1254804', 'fall of the Bastille': 'Q6539', 'Manchester school': 'Q1888807',
+      // by the shelf and not by the cast: the lake holds the poet, and a feed of his would take Seneca from other books
+      Shakespeare: 'Q692',
+    },
+  },
   {
     slug: 'peloponnesian-war',
     title: 'The History of the Peloponnesian War',
@@ -16412,6 +16768,28 @@ const DEATH_SOURCES = {
   // Step 8, the ready list's card 2.4 (24 December 2026).
   'Walter Bagehot': 'Wikidata Q369022, date of death (P570) 24 March 1877; Project Gutenberg, eBook #4351, gives "Bagehot, Walter, '
     + '1826-1877"; both read 24 December 2026',
+  'Peter Kropotkin': 'Wikidata Q5752, date of death (P570) 8 February 1921; Project Gutenberg, eBook #23428, gives "Kropotkin, Petr '
+    + 'Alekseevich, kniaz, 1842-1921"; both read 25 December 2026',
+  'Mikhail Bakunin': 'Wikidata Q27645, date of death (P570) 13 June 1876, Old Style; English Wikipedia, Mikhail Bakunin (revision '
+    + '1390968991), gives 1 July 1876, and Project Gutenberg, eBook #36568, "Bakunin, Mikhail Aleksandrovich, 1814-1876"; all read 25 December 2026',
+  'G. Bernard Shaw': 'Wikidata Q19185, date of death (P570) 2 November 1950; English Wikipedia, George Bernard Shaw (revision 1392742093), '
+    + 'gives the same day; both read 25 December 2026',
+  'Sidney Webb': 'Wikidata Q332442, date of death (P570) 13 October 1947; English Wikipedia, Sidney Webb, 1st Baron Passfield (revision '
+    + '1384116374), gives the same day; both read 25 December 2026',
+  'William Clarke': 'Wikidata Q26832569 gives 1901 (the year only); English Wikipedia, William Clarke (Fabian) (revision 1360800610), 8 May 1901; Project Gutenberg, eBook #69088, '
+    + 'gives "Clarke, William, 1852-1901"; both read 25 December 2026',
+  'Sydney Olivier': 'Wikidata Q1810503, date of death (P570) 15 February 1943; English Wikipedia, Sydney Olivier, 1st Baron Olivier '
+    + '(revision 1378231266), gives the same day; both read 25 December 2026',
+  'Annie Besant': 'Wikidata Q464318, date of death (P570) 20 September 1933; English Wikipedia, Annie Besant (revision 1393071292), gives '
+    + 'the same day; both read 25 December 2026',
+  'Graham Wallas': 'Wikidata Q2551919, date of death (P570) 9 August 1932; English Wikipedia, Graham Wallas (revision 1386361698), gives '
+    + 'the same day; both read 25 December 2026',
+  'Hubert Bland': 'Wikidata Q3141942, date of death (P570) 14 April 1914; English Wikipedia, Hubert Bland (revision 1354577609), gives the '
+    + 'same day; both read 25 December 2026',
+  'Carlo Cafiero': 'Wikidata Q563138, date of death (P570) 17 July 1892; English Wikipedia, Carlo Cafiero (revision 1388306072), gives '
+    + 'the same day; both read 25 December 2026',
+  'Élisée Reclus': 'Wikidata Q20951, date of death (P570) 4 July 1905; English Wikipedia, Élisée Reclus (revision 1378872190), gives '
+    + 'the same day; both read 25 December 2026',
   'Edward Gibbon': wd('Q161841', 1794),
   'H. H. Milman': wd('Q4269655', 1868),
   'François Guizot': wd('Q157324', 1874),

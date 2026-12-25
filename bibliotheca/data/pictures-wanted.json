@@ -73,6 +73,37 @@
           "motion": { "kind": "pan", "from": [25, 50, 1.06], "to": [75, 50, 1.16], "seconds": 28 } }
       ]
     },
+    "conquest-of-bread": {
+      "pictures": [
+        { "id": "kropotkin-nadar", "place": "front", "file": "File:Atelier Nadar - Pierre Kropotkine.jpg", "basis": "pd-art",
+          "alt": "Peter Kropotkin, bald and in small round spectacles, his great beard spread over a dark coat: a photograph from the Nadar studio",
+          "died": [{ "name": "Nadar", "year": 1910, "source": "https://www.wikidata.org/wiki/Q40116" }],
+          "motion": { "kind": "pan", "from": [50, 40, 1.04], "to": [50, 30, 1.14], "seconds": 24 } },
+        { "id": "travaux-du-champ-de-mars-1790", "place": { "chapters": [17, 17] }, "file": "File:Révolution française Travaux du Champ-de-Mars pour la Fête de la Fédération du 14 juillet 1790. 7ème arrondissement, G.28138.jpg", "basis": "cc",
+          "alt": "Men and women with barrows, baskets and a loaded cart levelling the Champ de Mars for the feast of 14 July 1790: an etching by Jules de Goncourt",
+          "motion": { "kind": "pan", "from": [30, 45, 1.06], "to": [65, 55, 1.16], "seconds": 26 } }
+      ]
+    },
+    "god-and-the-state": {
+      "pictures": [
+        { "id": "bakunin-nadar-1862", "place": "front", "file": "File:Mikhail Bakunin 1862 - Nadar.jpg", "basis": "pd-art",
+          "alt": "Mikhail Bakunin, broad and bearded in a dark coat, leaning on a fluted column with his cane in his hand: a photograph by Nadar, 1862",
+          "died": [{ "name": "Nadar", "year": 1910, "source": "https://www.wikidata.org/wiki/Q40116" }],
+          "motion": { "kind": "pan", "from": [50, 45, 1.04], "to": [50, 28, 1.14], "seconds": 24 } }
+      ]
+    },
+    "fabian-essays-in-socialism": {
+      "pictures": [
+        { "id": "fabian-essays-title-page-1889", "place": "front", "file": "File:Fabian essays in socialism. By G. Bernard Shaw (and others) ... Edited by G. Bernard Shaw (IA fabianessaysinso00fabirich).pdf", "leaf": 9, "basis": "pd-art",
+          "alt": "Title page of the first edition of Fabian Essays in Socialism, edited by G. Bernard Shaw, London, 1889",
+          "died": [{ "name": "Shaw", "year": 1950, "source": "https://www.wikidata.org/wiki/Q19185" }],
+          "motion": { "kind": "pan", "from": [50, 15, 1.04], "to": [50, 40, 1.12], "seconds": 26 } },
+        { "id": "annie-besant-ritchie", "place": { "chapters": [8, 8] }, "file": "File:Annie Besant, by Ritchie.jpg", "basis": "pd-art",
+          "alt": "Annie Besant, the author of this essay, as a young woman: an engraving by A. H. Ritchie, about 1870",
+          "died": [{ "name": "Alexander Hay Ritchie", "year": 1895, "source": "https://www.wikidata.org/wiki/Q2833128" }],
+          "motion": { "kind": "pan", "from": [48, 45, 1.04], "to": [48, 32, 1.15], "seconds": 23 } }
+      ]
+    },
     "peloponnesian-war": {
       "pictures": [
         { "id": "thucydides-plut-69-2", "place": "front", "file": "File:Thucydides, Florence, Plut. 69.2.jpg", "basis": "pd-art",

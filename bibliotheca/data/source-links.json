@@ -491,6 +491,191 @@
    "entry": true
   },
   {
+   "work": "conquest-of-bread",
+   "wq": "Q3141640",
+   "part": null,
+   "subject": {
+    "q": "Q5752",
+    "label": "Peter Kropotkin",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The preface speaks in the first person of the ideas the author has endeavoured to express in this book, and looks back over the years since he wrote it.",
+   "source": [
+    {
+     "book": "conquest-of-bread",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "conquest-of-bread",
+   "wq": "Q3141640",
+   "part": null,
+   "subject": {
+    "q": "Q188670",
+    "label": "anarcho-communism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "In the chapter on Anarchist Communism the author argues in his own voice for a communism without government, which he sets apart from Fourier’s and from that of the German State Socialists.",
+   "source": [
+    {
+     "book": "conquest-of-bread",
+     "ch": 3
+    }
+   ],
+   "confidence": "high",
+   "why": "The book is its author’s own statement of the doctrine, chapter by chapter.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "god-and-the-state",
+   "wq": "Q1369908",
+   "part": null,
+   "subject": {
+    "q": "Q27645",
+    "label": "Mikhail Bakunin",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The memoir argues in its author’s own voice from first to last, and the editors’ preface presents it as a fragment of a letter or report of his.",
+   "source": [
+    {
+     "book": "god-and-the-state",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own work, left unfinished and published after his death.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "god-and-the-state",
+   "wq": "Q1369908",
+   "part": null,
+   "subject": {
+    "q": "Q7066",
+    "label": "atheism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The author argues that if God exists man is a slave, and that if God really existed it would be necessary to abolish him.",
+   "source": [
+    {
+     "book": "god-and-the-state",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The memoir is an argued statement of the idea by one who holds it.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "god-and-the-state",
+   "wq": "Q1369908",
+   "part": null,
+   "subject": {
+    "q": "Q6199",
+    "label": "anarchism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The author rejects all legislation and all privileged, licensed, official and legal authority, even from universal suffrage, and says that in this sense he and his friends are really Anarchists.",
+   "source": [
+    {
+     "book": "god-and-the-state",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The memoir states the doctrine in the voice of one of its founders.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "fabian-essays-in-socialism",
+   "wq": "Q52839522",
+   "part": null,
+   "subject": {
+    "q": "Q19185",
+    "label": "George Bernard Shaw",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The title page names Shaw as the editor and as the writer of the new preface, and two of the essays bear his name, the one on the economic basis of socialism and the one on the transition to social democracy.",
+   "source": [
+    {
+     "book": "fabian-essays-in-socialism",
+     "ch": 0
+    },
+    {
+     "book": "fabian-essays-in-socialism",
+     "ch": 3
+    },
+    {
+     "book": "fabian-essays-in-socialism",
+     "ch": 9
+    }
+   ],
+   "confidence": "high",
+   "why": "His own work as editor and as one of the seven essayists.",
+   "note": "The other essays are by Sidney Webb, William Clarke, Sydney Olivier, Annie Besant, Graham Wallas and Hubert Bland.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "fabian-essays-in-socialism",
+   "wq": "Q52839522",
+   "part": null,
+   "subject": {
+    "q": "Q7272",
+    "label": "socialism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The preface says that the writers are all Social Democrats with a common conviction that the organization of industry and the material of production must belong to a State identified with the whole people, and the essays argue for it.",
+   "source": [
+    {
+     "book": "fabian-essays-in-socialism",
+     "ch": 2
+    },
+    {
+     "book": "fabian-essays-in-socialism",
+     "ch": 3
+    },
+    {
+     "book": "fabian-essays-in-socialism",
+     "ch": 8
+    }
+   ],
+   "confidence": "high",
+   "why": "The book is an argued statement of the idea by seven people who held it.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
    "work": "peloponnesian-war",
    "wq": "Q639493",
    "part": null,

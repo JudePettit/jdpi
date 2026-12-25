@@ -1,0 +1,839 @@
+The Conquest of Bread: the cast — 493 names the lake does not know, seen at least once (Wikidata: 0 requests, 4003 answers from the cache)
+  resolved 298 into 290 records: 215 auto (fed to the lake), 75 review (fed once a human flips them); 187 unresolved; 8 skipped by the overrides
+  threshold 0.75; 228 overrides; era 1871–1913, names bound to 1913 (1892 for a name only a note uses)
+
+Auto: fed to the lake: 215
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.91  Q90        place        300 BC–     Paris (73)                                      Paris — capital and most populous city in France
+  0.79  Q10931     null                     revolution (57)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.85  Q46        place                    Europe (36)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.73  Q6821213   null                     wages (29)                                      wage — distribution of a security paid by an employer to an employee
+  0.78  Q170924    null                     interest (25)                                   interest — fee paid by a debtor to a creditor for borrowed capital
+  0.61  Q241588    null                     middle-class (24)                               middle class — class of people in the middle of a societal hierarchy
+  0.75  Q10953913  null                     luxury (23)                                     luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.89  Q84        place        47–         London (22)                                     London — capital and largest city of England and the United Kingdom
+  0.71  Q86757     null                     expropriation (19)                              expropriation — seizure of private property without full compensation under government authority
+  0.88  Q555911    organisation             private property (19)                           private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.78  Q43637     null                     monopoly (18)                                   monopoly — market structure with a single firm dominating the market
+  0.54  Q456       place                    Lyons (17)                                      Lyon — city of France
+  0.76  Q8161      null                     taxes (15)                                      tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.53  Q260747    null                     instruments of production (13)                  means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.63  Q8432      null                     civilization (9)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.70  Q8463      null                     slavery (9)                                     slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.68  Q9061      person       1818–1883   Marx (8)                                        Karl Marx — German-born philosopher (1818–1883)
+  0.51  Q159386    organisation             Rothschild (8) + Rothschilds                    Rothschild family — family descending from Mayer Amschel Rothschild
+  0.90  Q64        polity       1244–       Berlin (7)                                      Berlin — federated state, capital and largest city of Germany
+  0.54  Q773009    null                     equality (7)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.73  Q168247    null                     famine (7)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.60  Q785       null         1651–       Jersey (7)                                      Jersey — British Crown dependency in the Channel Islands
+  0.42  Q175490    null                     cost of production (6)                          production costs
+  0.80  Q7178      organisation 1863–       Red Cross (6)                                   International Red Cross and Red Crescent Movement — international humanitarian movement
+  0.88  Q179374    person       1771–1858   Robert Owen (6) + Owen                          Robert Owen — Welsh textile manufacturer and social reformer (1771–1858)
+  0.67  Q103350    null                     serfdom (6)                                     serfdom — status of many peasants under feudalism
+  0.81  Q15        place                    Africa (5)                                      Africa — continent
+  0.58  Q476300    null                     competition (5)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.73  Q181707    person       1772–1837   Fourier (5)                                     Charles Fourier — French utopian socialist and philosopher (1772–1837)
+  0.82  Q18125     polity       1301–       Manchester (5)                                  Manchester — city in Greater Manchester, England
+  0.81  Q656       place        1703–       Petersburg (5)                                  Saint Petersburg — federal city and former capital of Russia
+  0.72  Q49776     null                     strike (5)                                      strike — work stoppage caused by the mass refusal of employees to work
+  0.70  Q332425    null                     surplus value (5)                               surplus value — central concept in Karl Marx's theory of value and critique of political economy
+  0.51  Q20773771  null                     apprenticeship (4)                              apprenticeship — learning through work that leads to a credential that is recognized by a relevant
+  0.63  Q1117368   null                     common property (4)                             common ownership — economic arrangement
+  0.62  Q1035      person       1809–1882   Darwin (4)                                      Charles Darwin — English naturalist and biologist (1809–1882)
+  0.80  Q179885    organisation 1789–1794   Jacobins (4)                                    Jacobins — political club during the French Revolution
+  0.69  Q5749      person       1809–1865   Proudhon (4)                                    Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.53  Q188759    null                     Representative Government (4)                   representative democracy — democracy where citizens elect a small set of people to represent them 
+  0.77  Q30974     place                    Rouen (4)                                       Rouen — commune in Seine-Maritime, France
+  0.76  Q1471      place                    Seine (4)                                       Seine — river in France
+  0.66  Q979470    null         1790–1968   Seine-et-Oise (4)                               Seine-et-Oise — former French department (1790-1968)
+  0.48  Q131156    null                     Utopian (4)                                     utopia — community or society possessing highly desirable or perfect qualities
+  0.81  Q1152      place        –2015       Auvergne (3)                                    Auvergne — cultural and historical region of France
+  0.44  Q78        place                    Bâle (3)                                        Basel — city on the Rhine in Switzerland
+  0.60  Q8442      person       1815–1898   Bismarck (3)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.84  Q355112    person       1811–1882   Louis Blanc (3)                                 Louis Blanc — French politician and historian (1811-1882)
+  0.53  Q23482     place        600 BC–     Marseilles (3)                                  Marseille — French city and commune
+  0.76  Q192062    person       1617–1682   Murillo (3)                                     Bartolomé Esteban Murillo — Spanish Baroque painter (1617–1682)
+  0.42  Q204767    null                     phalansteries (3)                               phalanstère — building designed for a self-contained utopian community
+  0.46  Q132603    null                     proletarians (3)                                proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.83  Q584       place                    Rhine (3)                                       Rhine — river in Western Europe to the North Sea
+  0.71  Q160270    person       1772–1823   Ricardo (3)                                     David Ricardo — British banker, classical economist and politician (1772-1823)
+  0.38  Q2648991   null         1798–       Thomas Nelson (3)                               Thomas Nelson (publisher) — Scottish publishing firm, now part of HarperCollins
+  0.71  Q284829    organisation             Vanderbilts (3) + Vanderbilt                    Vanderbilt family — prominent American family
+  0.64  Q671348    place                    Worthing (3)                                    Worthing — town in West Sussex, England
+  0.69  Q48        place                    Asia (2)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.68  Q189714    person       1760–1797   Babeuf (2)                                      François-Noël Babeuf — French political agitator and journalist (1760-1797)
+  0.53  Q680944    person       1819–1884   Barral (2)                                      Jean-Augustin Barral — French agronomist and balloonist (1819–1884)
+  0.86  Q1479      place        500 BC–     Bordeaux (2)                                    Bordeaux — city and commune in Gironde, New Aquitaine, France
+  0.66  Q471346    person       1761–1837   Buonarroti (2)                                  Philippe Buonarroti — Italian utopian socialist, writer, agitator, and freemason (1761-1837)
+  0.69  Q18869     place                    Caucasus (2)                                    Caucasus — region spanning Europe and Asia
+  0.77  Q217925    place                    Champ de Mars (2)                               Champ de Mars — large public green space in Paris, France
+  0.38  Q4227971   null                     collective property (2)                         collective ownership — ownership of means of production by all members of a group
+  0.83  Q724922    organisation 1793–1795   Committee of Public Safety (2)                  Committee of Public Safety — organization
+  0.67  Q2628355   person       1808–1893   Considérant (2)                                 Victor Prosper Considerant — French utopian Socialist (1808–1893)
+  0.63  Q1935127   null                     exchange value (2)                              exchange value — attribute of a commodity
+  0.51  Q1794      place        100–        Frankfort (2)                                   Frankfurt — most populated city of Hesse, Germany
+  0.83  Q207776    organisation 1792–1793   Girondists (2)                                  Girondists — political faction
+  0.34  Q5594825   null                     Great Consolidated Trades’ Union (2)            Grand National Consolidated Trades Union — former trade union of the United Kingdom
+  0.36  Q6670334   null         1889–       great dockers’ strike (2)                       London Dock Strike of 1889 — industrial dispute in the Port of London
+  0.42  Q170161    null         1100–       guilds (2)                                      guild — association of persons in feudal Europe who oversee the practice of their craft/trade in a
+  0.72  Q8962      person       1818–1889   Joule (2)                                       James Prescott Joule — English physicist and brewer (1818–1889)
+  0.59  Q2166873   place        1824–       Lifeboat Association (2)                        Royal National Lifeboat Institution — maritime rescue organization in the UK, Ireland, Channel Isl
+  0.67  Q649       place                    Moscow (2)                                      Moscow — capital and most populous city of Russia
+  0.41  Q844212    null                     Mutualist (2)                                   mutualism — anarchist school of thought and socialist economic theory
+  0.79  Q40285     place                    New Guinea (2)                                  New Guinea — island in the Pacific Ocean
+  0.66  Q17946     null                     public opinion (2)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.67  Q43109     null                     Referendum (2)                                  referendum — direct and universal vote in which an entire electorate is invited to vote on a parti
+  0.65  Q44197     person       1758–1794   Robespierre (2)                                 Maximilien Robespierre — French revolutionary, lawyer and politician (1758–1794)
+  0.46  Q82934     person       1760–1825   Saint Simon (2)                                 Claude Henri de Rouvroy, comte de Saint-Simon — French early socialist theorist (1760-1825)
+  0.53  Q133614    person       1781–1848   Stephenson (2)                                  George Stephenson — English civil and mechanical engineer and the "Father of Railways" (1781–1848)
+  0.74  Q5489      place                    Troyes (2)                                      Troyes — commune in Aube, France
+  0.60  Q297       person       1599–1660   Velasquez (2)                                   Diego Velázquez — Spanish painter (1599–1660)
+  0.74  Q621       place        1624–       Versailles (2)                                  Versailles — French city and commune in Yvelines, in Île-de-France
+  0.47  Q16637168  person       1812–1872   Vidal (2)                                       François Vidal — French politician
+  0.82  Q1741      polity       100 BC–     Vienna (2)                                      Vienna — capital of and state in Austria
+  0.32  Q949973    null                     wage-work (2)                                   wage labor — relationship where a worker sells labour to an employer
+  0.66  Q9041      person       1736–1819   Watt (2)                                        James Watt — British engineer (1736–1819)
+  0.80  Q27496     place                    Western Europe (2)                              Western Europe — western part of the European continent
+  0.83  Q220198    organisation 1826–       Zoological Society of London (2)                Zoological Society of London — English charity devoted to animal conservation
+  0.67  Q131013    place        500 BC–     Acropolis (1)                                   Acropolis of Athens — ancient citadel above the city of Athens
+  0.33  Q453554    null                     Anama (1)                                       Amana Colonies — intentional community in Iowa, USA
+  0.74  Q151985    place                    Ardennes (1)                                    Ardennes — low mountain range in Belgium, France, Luxembourg and Germany
+  0.61  Q545       place                    Baltic (1)                                      Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.55  Q9711      person       1799–1850   Balzac (1)                                      Honoré de Balzac — French novelist and playwright (1799–1850)
+  0.64  Q42585     polity       1198–1918   Bohemia (1)                                     Kingdom of Bohemia — monarchy in Central Europe, predecessor of modern Czechia
+  0.82  Q1156      polity       1507–       Bombay (1)                                      Mumbai — capital city in Maharashtra, India
+  0.66  Q22905     polity                   Bradford (1)                                    Bradford — city and largest settlement in the City of Bradford district, Yorkshire, England
+  0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.62  Q6454      place                    Calais (1)                                      Calais — commune in Pas-de-Calais, France
+  0.54  Q1348      polity                   Calcutta (1)                                    Kolkata — capital city of West Bengal, India
+  0.53  Q151403    person       1795–1881   Carlyle (1)                                     Thomas Carlyle — Scottish essayist, historian and philosopher (1795–1881)
+  0.54  Q550       null         1670–       Champs Elysées (1)                              avenue des Champs-Élysées — avenue in Paris, France
+  0.81  Q1297      place        1837–       Chicago (1)                                     Chicago — city and county seat of Cook County, and largest city in State of Illinois, United State
+  0.79  Q748895    polity       1155–       Cinque Ports (1)                                Cinque Ports — five coastal towns in Kent, Sussex and Essex, England
+  0.40  Q3104      place                    Coblentz (1)                                    Koblenz — German city on the banks of the Rhine and of the Moselle
+  0.68  Q278020    person       1749–1796   Collot d’Herbois (1)                            Jean-Marie Collot d'Herbois — French actor and writer (1749-1796)
+  0.69  Q365       place                    Cologne (1)                                     Cologne — most populous city in North Rhine-Westphalia, Germany
+  0.63  Q66086     null                     Communion (1)                                   communion — Christian rite observed by consuming bread and wine
+  0.61  Q3503      place                    Congo (1)                                       Congo River — river in central Africa
+  0.57  Q580750    null                     conscription (1)                                conscription — compulsory enlistment into national or military service
+  0.73  Q16869     place        330–1922    Constantinople (1)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.76  Q184623    person       1759–1794   Danton (1)                                      Georges Danton — French revolutionary (1759–1794)
+  0.68  Q1150699   person       1841–1890   De Paepe (1)                                    César De Paepe — Belgian doctor (1841–1890)
+  0.61  Q207449    null                     Division of Labour (1)                          division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.79  Q188161    polity       1800–1945   Dutch Indies (1)                                Dutch East Indies — Dutch colony in Southeast Asia and Oceania (1800–1949)
+  0.76  Q27468     place                    Eastern Europe (1)                              Eastern Europe — eastern part of Europe
+  0.80  Q23436     polity       601–        Edinburgh (1)                                   Edinburgh — capital city of Scotland, United Kingdom
+  0.54  Q34787     person       1820–1895   Engels (1)                                      Friedrich Engels — German philosopher, sociologist and economist (1820–1895)
+  0.56  Q5378358   null                     English Revolution (1)                          English Revolution
+  0.71  Q1347643   place                    Epping forest (1)                               Epping Forest — royal forest in England
+  0.23  Q192186    null         1884–       Fabians (1)                                     Fabian Society — British socialist organisation founded in 1884
+  0.61  Q42225     place                    Far East (1)                                    Far East — geographical region located at the easternmost point of the Asian continent
+  0.36  Q143866    null         1790–       Feast of the Federation (1)                     Fête de la Fédération — 1790 national holiday festival in France
+  0.55  Q216958    person       1759–1820   Fouché (1)                                      Joseph Fouché — French statesman (1759-1820)
+  0.38  Q158021    null         1871–       Frankfort Treaty (1)                            Treaty of Frankfurt — 1871 peace treaty ending the Franco-Prussian War
+  0.57  Q18762123  person       1854–1906   Fream (1)                                       William Fream — English agriculturist and writer
+  0.74  Q221968    place                    Gennevilliers (1)                               Gennevilliers — commune in Hauts-de-Seine, France
+  0.49  Q188569    person       1756–1836   Godwin (1)                                      William Godwin — English journalist, political philosopher and novelist (1756–1836)
+  0.49  Q6500620   person       1846–1899   Grönlund (1)                                    Laurence Gronlund — United States socialist (1846-1899)
+  0.49  Q561117    person       1811–1896   Grove (1)                                       William Robert Grove — British judge and chemist (1811–1896)
+  0.64  Q379699    person       1845–1922   Guesde (1)                                      Jules Guesde — French socialist journalist and politician (1845–1922)
+  0.79  Q124535    person       1826–1910   Gustave Moynier (1)                             Gustave Moynier — Swiss jurist, co-founder and president of the International Committee of the Red
+  0.56  Q8958      person       1400–1468   Gutenberg (1)                                   Johannes Gutenberg — German inventor and craftsman (1400-1468)
+  0.77  Q1474268   organisation 1790–1794   Hébertists (1)                                  Hébertists — political faction during the French Revolution
+  0.75  Q3410      polity                   Hertfordshire (1)                               Hertfordshire — non-metropolitan and ceremonial county in England
+  0.77  Q5451      place                    Himalayas (1)                                   Himalayas — mountain range in Asia
+  0.77  Q640968    place        1357–       Hôtel de Ville (1)                              Hôtel de Ville, Paris — town hall of Paris, France
+  0.73  Q184366    person       1825–1895   Huxley (1)                                      Thomas Henry Huxley — British biologist and comparative anatomist (1825–1895)
+  0.85  Q1204      polity       1818–       Illinois (1)                                    Illinois — state of the United States of America
+  0.54  Q10534945  null         1801–1879   India Museum (1)                                India Museum — museum in London, England, UK (1801-1879)
+  0.77  Q1239      place                    Indian Ocean (1)                                Indian Ocean — ocean bounded by Africa, Asia, Australia, and Antarctica
+  0.57  Q13513     person       1767–1832   J. B. Say (1)                                   Jean-Baptiste Say — French economist and businessman (1767–1832)
+  0.55  Q310833    person       1752–1834   Jacquard (1)                                    Joseph Marie Jacquard — French inventor
+  0.59  Q1205038   organisation 1873–1934   Kriegerbund (1)                                 Deutscher Krieger-Bund
+  0.37  Q131304837 person       1743–1793   L’Ange (1)                                      François-Joseph L'Ange — a utopian socialist during the French Revolution of the late 18th century
+  0.43  Q314975    person       1645–1696   La Bruyère (1)                                  Jean de La Bruyère — 17th-century French writer and philosopher (1645–1696)
+  0.72  Q6403      place                    Lake Leman (1)                                  Lake Geneva — lake in Switzerland and France
+  0.66  Q44481     person       1749–1827   Laplace (1)                                     Pierre-Simon Laplace — French mathematician and astronomer (1749–1827)
+  0.61  Q75784     person       1825–1864   Lassalle (1)                                    Ferdinand Lassalle — German jurist and socialist (1825–1864)
+  0.47  Q16631506  person       1819–1893   Lecouteux (1)                                   Édouard Lecouteux — French agronomist in the 19th century
+  0.77  Q2079      place                    Leipzig (1)                                     Leipzig — largest city in Saxony, Germany
+  0.54  Q19561790  person       1835–1890   Leverdays (1)                                   Émile Leverdays — French politician, sociologist and draughtsperson (1835-1890)
+  0.69  Q648       place                    Lille (1)                                       Lille — city and commune in Nord, Hauts-de-France, Northern France
+  0.77  Q286107    person       1801–1881   Littré (1)                                      Émile Littré — French lexicographer and philosopher (1801-1881)
+  0.85  Q24826     place        1207–       Liverpool (1)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.71  Q61956     person       1815–1890   Lorenz Stein (1)                                Lorenz von Stein — German legal scholar (1815-1890)
+  0.62  Q7771      person       1773–1850   Louis Philippe (1)                              Louis-Philippe I — King of the French from 1830 to 1848 (1773-1850)
+  0.78  Q19675     organisation 1793–       Louvre (1)                                      Louvre Museum — art and archeology museum in Paris, France
+  0.56  Q5333      person       1797–1875   Lyell (1)                                       Charles Lyell — British geologist (1797–1875)
+  0.65  Q13526     person       1766–1834   Malthus (1)                                     Thomas Robert Malthus — British political economist (1766–1834)
+  0.49  Q114385    person       1807–1873   Maury (1)                                       Matthew Fontaine Maury — United States Navy officer
+  0.52  Q57171     person       1814–1878   Mayer (1)                                       Robert Mayer — German physicist (1814-1878)
+  0.62  Q9106      person       1834–1907   Mendeléeff (1)                                  Dmitri Mendeleev — Russian chemist (1834–1907)
+  0.56  Q310791    person       1798–1874   Michelet (1)                                    Jules Michelet — French historian; popularized the historical concept of the Renaissance
+  0.76  Q660553    person       1796–1884   Mignet (1)                                      François Mignet — French historian and journalist (1796-1884)
+  0.77  Q490       polity       600 BC–     Milan (1)                                       Milan — Italian commune and capital city of Lombardy
+  0.52  Q182589    person       1834–1896   Morris (1)                                      William Morris — textile designer, artist, writer, printer (1834–1896)
+  0.49  Q713092    person       1825–1912   Mouchot (1)                                     Augustin Mouchot — French inventor and solar power pioneer (1825–1912)
+  0.64  Q2634      place                    Naples (1)                                      Naples — capital city of Campania, Italy
+  0.53  Q1425428   place        200–        Newcastle (1)                                   Newcastle upon Tyne — city in Tyne and Wear, England, UK
+  0.76  Q41262     polity       600–        Nottingham (1)                                  Nottingham — city in Nottinghamshire, England, UK
+  0.70  Q552       place                    Oder (1)                                        Oder — river in Central Europe flowing from the Czech Republic and along the Poland–Germany border
+  0.69  Q529       person       1822–1895   Pasteur (1)                                     Louis Pasteur — French chemist and microbiologist (1822–1895)
+  0.78  Q138391    polity       1792–       Paterson (1)                                    Paterson — city in and the county seat of Passaic County, New Jersey, United States
+  0.62  Q1031841   person       1801–1887   Pecqueur (1)                                    Constantin Pecqueur — French academic and politician (1801-1887)
+  0.64  Q34417     person       1527–1598   Philip II (1)                                   Philip II of Spain — King of Spain, Portugal, Naples and Sicily; King consort of England, lived 15
+  0.46  Q333737    person       1818–1898   Playfair (1)                                    Lyon Playfair, 1st Baron Playfair — British politician and chemist (1818–1898)
+  0.55  Q2032009   organisation 1882–       Possibilists (1)                                Possibilism — reformist wing of the French SFIO
+  0.55  Q160112    organisation 1819–       Prado (1)                                       Museo del Prado — Spanish national art museum in Madrid, Spain
+  0.83  Q5597      person       1483–1520   Raphael (1)                                     Raphael — Italian painter and architect (1483–1520)
+  0.43  Q53441548  person       1828–1905   Risler (1)                                      Eugène Risler — (1828-1905)
+  0.52  Q63695     person       1805–1875   Rodbertus (1)                                   Johann Karl Rodbertus — economist from Germany (1805-1875)
+  0.74  Q162314    place                    Roman law (1)                                   Roman law — legal system of ancient Rome and later the Roman and Byzantine Empire
+  0.68  Q42716     place                    Saint-Etienne (1)                               Saint-Étienne — commune in Loire, France
+  0.80  Q62        polity       1776–       San Francisco (1)                               San Francisco — city and county in California, United States
+  0.71  Q192626    place                    Sandwich Islands (1)                            Hawaiian Islands — archipelago in the Pacific Ocean
+  0.77  Q21195     place                    Scandinavia (1)                                 Scandinavia — region in Northern Europe
+  0.52  Q180209    place                    Scilly Isles (1)                                Isles of Scilly — archipelago and local government district off the south-westernmost point of mai
+  0.49  Q732114    person       1786–1875   Séguin (1)                                      Marc Seguin — French engineer
+  0.47  Q103960    null                     Semiramis (1)                                   Semiramis — legendary queen
+  0.64  Q206493    place                    Sèvres (1)                                      Sèvres — commune in Hauts-de-Seine, France
+  0.56  Q124073    person       1773–1842   Sismondi (1)                                    Jean Charles Léonard de Sismondi — Swiss economist and historian (1773-1842)
+  0.25  Q2297915   null                     Soho (1)                                        Soho Manufactory — Early factory
+  0.37  Q688618    null         1882–       St. Gothard Tunnel (1)                          Gotthard Tunnel — railway tunnel in Switzerland
+  0.81  Q1754      place        1187–       Stockholm (1)                                   Stockholm — capital and largest city of Sweden
+  0.65  Q899       null                     Suez Canal (1)                                  Suez Canal — artificial sea-level waterway in Egypt
+  0.57  Q2575868   null                     theory of value (1)                             theory of value — economics
+  0.52  Q5738      person       1797–1877   Thiers (1)                                      Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.54  Q3159435   person       1809–1871   Thomases (1)                                    Jacques Léon Clément-Thomas — French general (1809–1871)
+  0.57  Q622778    place                    Tonkin (1)                                      Tonkin — northern part of Vietnam, to the west of the Gulf of Tonkin
+  0.43  Q49780     null                     Trade-unionism (1)                              trade unionism — part of the workers movement to protect and gain rights through collective organi
+  0.64  Q35600     place                    Urals (1)                                       Ural Mountains — mountain range in Eurasia
+  0.60  Q1497178   null                     use value (1)                                   use value — utility of consuming a good
+  0.45  Q12771     null         1803–       Vaud (1)                                        Canton of Vaud — canton of Switzerland
+  0.53  Q8628      war          1793–1796   Vendées (1)                                     War in the Vendée — 1793–1796 set of battles between the French revolutionaries and the royalists
+  0.66  Q270       place                    Warsaw (1)                                      Warsaw — capital and largest city of Poland
+  0.74  Q1650      place                    Weser (1)                                       Weser — river in north-western Germany
+  0.49  Q5454077   null                     White Terror (1)                                First White Terror — counter-revolution in France in 1795
+  0.75  Q9125      place                    Winterthur (1)                                  Winterthur — city in the canton of Zürich, Switzerland
+  0.84  Q6610      place        1632–       Yakutsk (1)                                     Yakutsk — city in eastern Russia, capital of the Republic of Sakha (Yakutia)
+  0.34  Q1500327   null                     Young Icaria (1)                                Icarians — French-based utopian socialist movement in the US
+  0.69  Q504       person       1840–1902   Zola (1)                                        Émile Zola — French novelist, journalist, playwright, and poet (1840–1902)
+  0.85  Q72        place        200–        Zurich (1)                                      Zurich — most populous city in Switzerland and capital of the canton of Zurich
+
+Review: not fed until a human flips them (overrides): 75
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.60  Q34640     place                    English (28)                                    English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+        the name is one word of its name; undated; 130 sitelinks; 28 mentions; next: Q2017605 English; held: Q2017605 English is close behind
+  0.61  Q46        place                    European (17)                                   Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 17 mentions; next: Q1286 Alps; held: Q1286 Alps is close behind
+  0.71  Q34266     polity       1721–1917   Russian (15)                                    Russian Empire — former empire in Eurasia and North America (1721–1917)
+        the name is one word of its name; 1721–1917, in the era 1871–1913; 156 sitelinks; 15 mentions; next: Q649 Moscow; held: Q649 Moscow is close behind
+  0.68  Q141817    polity                   American (11) + Americans                       German Americans — ethnic group; Americans of German birth or descent
+        the name is one word of its name; undated; 31 sitelinks; 9 mentions; no other candidate; held: a one-word name for an item known to 31 sites; also as Americans (2)
+  0.65  Q1973      place        1871–       British (5)                                     British Columbia — province of Canada
+        the name is one word of its name; 1871–, in the era 1871–1913; 177 sitelinks; 5 mentions; next: Q6373 British Museum; held: Q6373 British Museum is close behind
+  0.63  Q106683343 work         1882–       Englishmen (5)                                  Englishmen in the Alps — painting by Jaroslav Věšín
+        the name is one word of its name; 1882, in the era; 0 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.71  Q648716    organisation 1848–       Hungarian (5) + National Assembly               National Assembly — parliament of Hungary
+        the name is its label; 1848–, in the era 1871–1913; 45 sitelinks; 2 mentions; next: Q920222 National Assembly of Serbia; held: Q920222 National Assembly of Serbia is close behind; also as National Assembly (2)
+  0.64  Q656       place        1703–       St (5)                                          Saint Petersburg — federal city and former capital of Russia
+        the name is one word of its name; 1703–, in the era 1871–1913; 273 sitelinks; 5 mentions; next: Q9200 Paul the Apostle; held: Q9200 Paul the Apostle is close behind
+  0.62  Q188161    polity       1800–1945   Dutch (4) + Indies                              Dutch East Indies — Dutch colony in Southeast Asia and Oceania (1800–1949)
+        the name is one word of its name; 1800–1945, in the era 1871–1913; 83 sitelinks; 3 mentions; next: Q115148 Dutchess County; also as Indies (1)
+  0.65  Q129286    polity       1858–1947   Hindoo (4)                                      British Raj — British colonial rule on the Indian subcontinent (1858–1947)
+        only the start of its name matches; 1858–1947, in the era 1871–1913; 109 sitelinks; 4 mentions; next: Q4200881 Hinduism of Pakistan; held: only the start of its name matches
+  0.73  Q7137461   organisation 1877–2013   Parisian (4)                                    Parisian — defunct American department store chain
+        the name is its label; 1877–2013, in the era 1871–1913; 3 sitelinks; 4 mentions; next: Q29932625 Parisian; held: a one-word name for an item known to 3 sites
+  0.59  Q173959    organisation 970–        Egyptian (3)                                    Al-Azhar University — public university in Cairo, Egypt
+        the name is one word of its name; 970–, in the era 1871–1913; 88 sitelinks; 3 mentions; next: Q180568 Egyptian Empire; held: Q180568 Egyptian Empire is close behind
+  0.70  Q9129      organisation             Greek (3)                                       Greek — Indo-European language
+        the name is its label; undated; 266 sitelinks; 3 mentions; next: Q41 Greece; held: Q41 Greece is close behind
+  0.53  Q1415      polity       1816–       Indian (3)                                      Indiana — state of the United States of America
+        only the start of its name matches; 1816–, in the era 1871–1913; 228 sitelinks; 3 mentions; next: Q129286 British Raj; held: only the start of its name matches; Q129286 British Raj is close behind
+  0.74  Q116476883 person       1787–1861   October (3)                                     October — enslaved boy on Unity Valley Pen, Jamaica, manumitted and removed to Philadelphia in 179
+        the name is its label; 1787–1861, before the era; 0 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.72  Q1286      place                    Alpine (2) + Alps                               Alps — major mountain range system in central Europe
+        the name is its label; undated; 215 sitelinks; 1 mention; next: Q452375 ALPS; also as Alps (1)
+  0.57  Q84        place        47–         August (2)                                      London — capital and largest city of England and the United Kingdom
+        only the start of its name matches; 47–, in the era 1871–1913; 357 sitelinks; 2 mentions; next: Q76351 August Grisebach; held: only the start of its name matches
+  0.54  Q177076    polity       1 BC–461    Caucasian (2)                                   Caucasian Albania — historical state in the Caucasus region
+        the name is one word of its name; 1 BC–461, before the era; 61 sitelinks; 2 mentions; next: Q382116 Caucasian War; held: Q382116 Caucasian War is close behind
+  0.61  Q865       polity       1912–       Chinese (2)                                     Taiwan — country in East Asia
+        the name is one word of its name; 1912–, in the era 1871–1913; 317 sitelinks; 2 mentions; next: Q8733 Qing dynasty; held: Q8733 Qing dynasty is close behind
+  0.60  Q160422    person       1883–1931   Christian (2)                                   Theo van Doesburg — Dutch architect, painter, draughtsman and writer (1883–1931)
+        the name is one word of its name; 1883–1931, in the era 1871–1913; 60 sitelinks; 2 mentions; next: Q76349 Christian Gottfried Daniel Nees von Esenbeck
+  0.64  Q2415      place        1641–       Christians (2)                                  Kristiansand Municipality — municipality of Agder county in Southern Norway
+        only the start of its name matches; 1641–, in the era 1871–1913; 89 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.65  Q188497    organisation             Corps (2)                                       corps — military unit size designation
+        the name is its label; undated; 64 sitelinks; 2 mentions; next: Q1060535 Corps; held: Q1060535 Corps is close behind
+  0.64  Q661677    place                    Dives (2)                                       Dives — commune in Oise, France
+        the name is its label; undated; 38 sitelinks; 2 mentions; next: Q118784 Dives; held: Q118784 Dives is close behind; a one-word name for an item known to 38 sites
+  0.60  Q77        polity       1825–       Eastern (2)                                     Uruguay — sovereign state in South America
+        the name is one word of its name; 1825–, in the era 1871–1913; 325 sitelinks; 2 mentions; next: Q12544 Byzantine Empire; held: Q12544 Byzantine Empire is close behind
+  0.66  Q766166    person       1885–1978   Grant (2)                                       Duncan Grant — British artist (1885-1978)
+        the name is one of its aliases; 1885–1978, in the era 1871–1913; 22 sitelinks; 2 mentions; next: Q217434 Grant Wood; held: Q217434 Grant Wood is close behind; a one-word name for an item known to 22 sites
+  0.68  Q179885    organisation 1789–1794   Jacobin (2)                                     Jacobins — political club during the French Revolution
+        the name is one word of its name; 1789–1794, before the era; 65 sitelinks; 2 mentions; next: Q109295978 Jacobina Sophia Psilanderhielm von Seulenberg
+  0.69  Q16973     place        1874–       Kropotkin (2) + Kropotkine                      Kropotkin — town in Krasnodar Krai, Russia
+        the name is its label; 1874–, in the era 1871–1913; 49 sitelinks; 1 mention; next: Q5752 Peter Kropotkin; held: Q5752 Peter Kropotkin is close behind; also as Kropotkine (1)
+  0.72  Q19814     organisation             Latin (2)                                       Romance langages — group of Indo-European languages, direct descendants of Vulgar Latin
+        the name is one of its aliases; undated; 161 sitelinks; 2 mentions; next: Q597526 Latin Church
+  0.49  Q132959    place                    Negro (2)                                       sub-Saharan Africa — area of the continent of Africa that lies south of the Sahara Desert
+        the name is one word of its name; undated; 92 sitelinks; 2 mentions; next: Q118771 Rio Negro; held: Q118771 Rio Negro is close behind
+  0.71  Q202458    place        1234–       Roman (2)                                       Roman — city in Neamț County, Romania
+        the name is its label; 1234–, in the era 1871–1913; 51 sitelinks; 2 mentions; next: Q9592 Catholic Church; held: Q9592 Catholic Church is close behind
+  0.66  Q1371109   place                    Stock Exchange (2)                              Palácio da Bolsa — building in Porto, Porto District, Portugal
+        the name’s words are in its name; undated; 21 sitelinks; 2 mentions; no other candidate
+  0.74  Q119156418 work         1905–       Swedes (2)                                      Swedes — painting by David Murray (1849–1933), Royal Academy of Arts
+        the name is its label; 1905, in the era; 0 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 0 sites
+  0.49  Q2871421   person       1855–1912   Toubeau (2)                                     Auguste Toubeau — Belgian politician (1855-1912)
+        the name is one word of its name; 1855–1912, in the era 1871–1913; 1 sitelinks; 2 mentions; next: Q113884581 François Toubeau; held: a one-word name for an item known to 1 sites
+  0.68  Q640968    place        1357–       Town Hall (2)                                   Hôtel de Ville, Paris — town hall of Paris, France
+        the name’s words are in its name; 1357–, in the era 1871–1913; 38 sitelinks; 2 mentions; next: Q27989639 town hall
+  0.71  Q1810731   place        1749–       Union (2)                                       Union — county seat of Union County, South Carolina
+        the name is its label; 1749–, in the era 1871–1913; 36 sitelinks; 2 mentions; next: Q649 Moscow; held: Q649 Moscow is close behind; a one-word name for an item known to 36 sites
+  0.42  Q359266    place                    Admiralty (1)                                   Admiralty Island — island in Hoonah–Angoon Census Area, Alaska, United States
+        the name is one word of its name; undated; 29 sitelinks; 1 mention; next: Q359194 Admiralty Mountains; held: Q359194 Admiralty Mountains is close behind; a one-word name for an item known to 29 sites
+  0.58  Q6172      place        1867–       Ah (1)                                          Ähtäri — town in the region of Southern Ostrobothnia in Finland
+        only the start of its name matches; 1867–, in the era 1871–1913; 42 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.52  Q143487    place                    Arabs (1)                                       Arab world — geocultural region in Asia and Africa
+        only the start of its name matches; undated; 107 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.46  Q46197     polity                   Ascension (1)                                   Ascension Island — equatorial island in the Atlantic Ocean, a British overseas territory belonging
+        the name is one word of its name; undated; 102 sitelinks; 1 mention; next: Q2990967 Ascensión Municipality; held: Q2990967 Ascensión Municipality is close behind
+  0.67  Q252949    polity       1887–       BRIGHTON (1)                                    Brighton — city in and county seat of Adams County, Colorado, United States
+        the name is its label; 1887–, in the era 1871–1913; 53 sitelinks; 1 mention; next: Q131491 Brighton; held: Q131491 Brighton is close behind
+  0.67  Q12544     polity       395–1453    Byzantine (1)                                   Byzantine Empire — Roman Empire during Late Antiquity and the Middle Ages
+        the name is one word of its name; 395–1453, before the era; 192 sitelinks; 1 mention; no other candidate
+  0.66  Q190644    organisation 1868–       Central Committee (1)                           Central Committee of German Catholics — voluntary association
+        the name’s words are in its name; 1868–, in the era 1871–1913; 5 sitelinks; 1 mention; no other candidate
+  0.79  Q2273431   place        1908–       Cochrane (1)                                    Cochrane — town in Ontario, Canada
+        the name is its label; 1908–, in the era 1871–1913; 24 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 24 sites
+  0.66  Q779       polity       1788–       Constitution (1)                                Connecticut — state of the United States of America
+        the name is one word of its name; 1788–, in the era 1871–1913; 225 sitelinks; 1 mention; next: Q11206 constitutional law
+  0.68  Q927021    place        1741–       Epping (1)                                      Epping — town in the U.S. state of New Hampshire
+        the name is its label; 1741–, in the era 1871–1913; 30 sitelinks; 1 mention; next: Q22944 Epping; held: a one-word name for an item known to 30 sites
+  0.57  Q727497    work         1214–       Faits (1)                                       Faits des Romains — Old French Roman history compilation
+        the name is one word of its name; 1214, before the era; 5 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 5 sites
+  0.59  Q1950513   organisation 1852–       Flemish (1)                                     Royal Flemish Theatre — Brussels theatre company and building
+        the name is one word of its name; 1852–, in the era 1871–1913; 5 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 5 sites
+  0.58  Q181707    person       1772–1837   Fourierism (1)                                  Charles Fourier — French utopian socialist and philosopher (1772–1837)
+        only the start of its name matches; 1772–1837, before the era; 77 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.52  Q1314431   person       700–727     Fridays (1)                                     Fritheswith — Mercian princess and abbess; patron saint of Oxford
+        only the start of its name matches; 700–727, before the era; 11 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 11 sites
+  0.66  Q34274     work                     Gospel (1)                                      Gospel — book which describes the life and teachings of Jesus
+        the name is its label; undated; 166 sitelinks; 1 mention; next: Q39939 Gospel of Luke
+  0.54  Q154338    person       1480–1528   Gothard (1)                                     Matthias Grünewald — German Renaissance painter (c.1480–1528)
+        only the start of its name matches; 1480–1528, before the era; 52 sitelinks; 1 mention; next: Q12314150 Gothard Albert Braem; held: only the start of its name matches
+  0.65  Q203304    place                    Greater Capital (1)                             Capital Region — in Iceland, the capital Reykjavik and surrounding municipalities
+        the name’s words are in its name; undated; 60 sitelinks; 1 mention; no other candidate
+  0.68  Q436844    person       1841–1927   Guillaumin (1)                                  Armand Guillaumin — French painter (1841-1927)
+        the name is one of its aliases; 1841–1927, in the era 1871–1913; 39 sitelinks; 1 mention; next: Q2847911 André Guillaumin; held: a one-word name for an item known to 39 sites
+  0.76  Q349566    organisation 1826–       Hachette (1)                                    Hachette — French publisher
+        the name is its label; 1826–, in the era 1871–1913; 31 sitelinks; 1 mention; next: Q1567078 Hachette Book Group; held: a one-word name for an item known to 31 sites
+  0.61  Q2583513   place                    Hallett (1)                                     Hallett — human settlement in Pawnee County, Oklahoma, United States of America
+        the name is its label; undated; 32 sitelinks; 1 mention; next: Q429358 Hallettsville; held: a one-word name for an item known to 32 sites
+  0.65  Q44015     person       11–99       John (1)                                        John the Apostle — apostle of Jesus; son of Zebedee and Salome, brother of James; traditionally id
+        the name is one of its aliases; 11–99, before the era; 104 sitelinks; 1 mention; next: Q328804 John the Evangelist; held: Q328804 John the Evangelist is close behind
+  0.45  Q104443830 work         1870–       La Croix Rouge (1)                              Q104443830 — painting by Pierre-Cécile Puvis de Chavannes
+        only the start of its name matches; 1870, before the era; 0 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.47  Q911673    organisation 1724–1968   Messrs (1)                                      Longman — British publishing company (est. 1724, London)
+        only the start of its name matches; 1724–1968, in the era 1871–1913; 23 sitelinks; 1 mention; next: Q6236227 John Greenwood; held: only the start of its name matches; a one-word name for an item known to 23 sites
+  0.70  Q128321    polity       1881–       Midland (1)                                     Midland — city in and county seat of Midland County, Texas, United States
+        the name is its label; 1881–, in the era 1871–1913; 57 sitelinks; 1 mention; next: Q1931996 Midland
+  0.48  Q314548    person       1592–1656   Monsieur (1)                                    Gerard van Honthorst — Dutch Golden Age painter (1592-1656)
+        the name is one word of its name; 1592–1656, before the era; 43 sitelinks; 1 mention; next: Q49898 Hyacinthe Rigaud; held: Q49898 Hyacinthe Rigaud is close behind
+  0.59  Q112340483 work         1882–       Negroes (1)                                     Combat de nègres pendant la nuit — painting by Paul Bilhaud
+        the name is one word of its name; 1882, in the era; 4 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 4 sites
+  0.68  Q194705    person                   Oracle (1)                                      Barbara Gordon — DC Comics character
+        the name is one of its aliases; undated; 26 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 26 sites
+  0.50  Q55197374  person       1434–       Paepe (1)                                       Paep Thoon — 15th-century Leuven folk figure and jester
+        only the start of its name matches; 1434–1524, before the era; 4 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 4 sites
+  0.70  Q9200      person       5–66        Paul (1)                                        Paul the Apostle — Early Christian apostle and missionary (c. AD 5 – c. 64/65)
+        the name is one of its aliases; 5–66, before the era; 197 sitelinks; 1 mention; next: Q35548 Paul Cézanne
+  0.51  Q1400      polity       1787–       Pen (1)                                         Pennsylvania — state of the United States of America
+        only the start of its name matches; 1787–, in the era 1871–1913; 236 sitelinks; 1 mention; next: Q49117 University of Pennsylvania; held: only the start of its name matches
+  0.71  Q146491    place                    Penal Law (1)                                   criminal law — body of law that relates to crime
+        the name is one of its aliases; undated; 96 sitelinks; 1 mention; next: Q1516444 history of Ireland from 1536 to 1691
+  0.57  Q3382024   work         1825–       Physiologie (1)                                 Physiology of taste — essay by Anthelme Brillat-Savarin
+        the name is one word of its name; 1825, before the era; 5 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 5 sites
+  0.74  Q18383     polity       1636–       Providence (1)                                  Providence — capital city of the U.S. state of Rhode Island and seat of Providence County
+        the name is its label; 1636–, in the era 1871–1913; 135 sitelinks; 1 mention; next: Q1387 Rhode Island
+  0.53  Q706042    organisation 1701–1919   Prussian (1)                                    Prussian Army — army of the Kingdom of Prussia that lasted from 1701 to 1919
+        the name is one word of its name; 1701–1919, in the era 1871–1913; 30 sitelinks; 1 mention; next: Q683873 Prussian state railways; held: a one-word name for an item known to 30 sites
+  0.37  Q525425    place                    Rath (1)                                        Rathenow — town in Havelland District, Brandenburg state, Germany
+        only the start of its name matches; undated; 53 sitelinks; 1 mention; next: Q8224 Rathen; held: only the start of its name matches; Q8224 Rathen is close behind
+  0.49  Q168082    organisation 1868–       Royal (1)                                       Hungarian State Railways — national railway operator in Hungary
+        the name is one word of its name; 1868–, in the era 1871–1913; 31 sitelinks; 1 mention; next: Q706042 Prussian Army; held: Q706042 Prussian Army is close behind; a one-word name for an item known to 31 sites
+  0.70  Q33923     person       1 BC–65     Simon (1)                                       Saint Peter — apostle of Jesus Christ
+        the name is one of its aliases; 1 BC–65, before the era; 155 sitelinks; 1 mention; next: Q44481 Pierre-Simon Laplace
+  0.58  Q1100103   place                    Trans (1)                                       Trans — commune in Mayenne, France
+        the name is its label; undated; 35 sitelinks; 1 mention; next: Q609905 Trans-sur-Erdre; held: Q609905 Trans-sur-Erdre is close behind; a one-word name for an item known to 35 sites
+  0.69  Q12560     polity       1302–1922   Turkish (1)                                     Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+        the name is one word of its name; 1302–1922, in the era 1871–1913; 213 sitelinks; 1 mention; no other candidate
+  0.54  Q49767     person       1768–1848   Vicomte (1)                                     François-Auguste-René de Chateaubriand — French writer, politician and historian (1768–1848)
+        the name is one word of its name; 1768–1848, before the era; 96 sitelinks; 1 mention; next: Q303216 Henri de la Tour d'Auvergne, Vicomte de Turenne
+
+Book-only names: 76, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Lyons": 'Q456', // Lyon (in the shelf)
+  "Marx": 'Q9061', // Karl Marx (in the shelf)
+  "Rothschild": 'Q159386', // Rothschild family (in the shelf)
+  "Owen": 'Q179374', // Robert Owen (in the shelf)
+  "Darwin": 'Q1035', // Charles Darwin (in the shelf)
+  "Utopian": 'Q131156', // utopia (in the shelf)
+  "Bâle": 'Q78', // Basel (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "phalansteries": 'Q204767', // phalanstère (in the shelf)
+  "Ricardo": 'Q160270', // David Ricardo (in the shelf)
+  "Thomas Nelson": 'Q2648991', // Thomas Nelson (publisher) (in the shelf)
+  "Vanderbilt": 'Q284829', // Vanderbilt family (in the shelf)
+  "Barral": 'Q680944', // Jean-Augustin Barral (in the shelf)
+  "Buonarroti": 'Q471346', // Philippe Buonarroti (in the shelf)
+  "Great Consolidated Trades’ Union": 'Q5594825', // Grand National Consolidated Trades Union (in the shelf)
+  "great dockers’ strike": 'Q6670334', // London Dock Strike of 1889 (in the shelf)
+  "Joule": 'Q8962', // James Prescott Joule (in the shelf)
+  "Lifeboat Association": 'Q2166873', // Royal National Lifeboat Institution (in the shelf)
+  "Robespierre": 'Q44197', // Maximilien Robespierre (in the shelf)
+  "Saint Simon": 'Q82934', // Claude Henri de Rouvroy, comte de Saint-Simon (in the shelf)
+  "Stephenson": 'Q133614', // George Stephenson (in the shelf)
+  "Velasquez": 'Q297', // Diego Velázquez (in the shelf)
+  "Vidal": 'Q16637168', // François Vidal (in the shelf)
+  "Watt": 'Q9041', // James Watt (in the shelf)
+  "Acropolis": 'Q131013', // Acropolis of Athens (in the shelf)
+  "Anama": 'Q453554', // Amana Colonies (in the shelf)
+  "Balzac": 'Q9711', // Honoré de Balzac (in the shelf)
+  "Carlyle": 'Q151403', // Thomas Carlyle (in the shelf)
+  "Champs Elysées": 'Q550', // avenue des Champs-Élysées (in the shelf)
+  "Coblentz": 'Q3104', // Koblenz (in the shelf)
+  "Congo": 'Q3503', // Congo River (in the shelf)
+  "De Paepe": 'Q1150699', // César De Paepe (in the shelf)
+  "Fabians": 'Q192186', // Fabian Society (in the shelf)
+  "Feast of the Federation": 'Q143866', // Fête de la Fédération (in the shelf)
+  "Frankfort Treaty": 'Q158021', // Treaty of Frankfurt (in the shelf)
+  "Fream": 'Q18762123', // William Fream (in the shelf)
+  "Godwin": 'Q188569', // William Godwin (in the shelf)
+  "Grönlund": 'Q6500620', // Laurence Gronlund (in the shelf)
+  "Grove": 'Q561117', // William Robert Grove (in the shelf)
+  "Gutenberg": 'Q8958', // Johannes Gutenberg (in the shelf)
+  "J. B. Say": 'Q13513', // Jean-Baptiste Say (in the shelf)
+  "Jacquard": 'Q310833', // Joseph Marie Jacquard (in the shelf)
+  "Kriegerbund": 'Q1205038', // Deutscher Krieger-Bund (in the shelf)
+  "L’Ange": 'Q131304837', // François-Joseph L'Ange (in the shelf)
+  "Laplace": 'Q44481', // Pierre-Simon Laplace (in the shelf)
+  "Lecouteux": 'Q16631506', // Édouard Lecouteux (in the shelf)
+  "Leverdays": 'Q19561790', // Émile Leverdays (in the shelf)
+  "Lorenz Stein": 'Q61956', // Lorenz von Stein (in the shelf)
+  "Lyell": 'Q5333', // Charles Lyell (in the shelf)
+  "Maury": 'Q114385', // Matthew Fontaine Maury (in the shelf)
+  "Mayer": 'Q57171', // Robert Mayer (in the shelf)
+  "Mendeléeff": 'Q9106', // Dmitri Mendeleev (in the shelf)
+  "Michelet": 'Q310791', // Jules Michelet (in the shelf)
+  "Morris": 'Q182589', // William Morris (in the shelf)
+  "Mouchot": 'Q713092', // Augustin Mouchot (in the shelf)
+  "Newcastle": 'Q1425428', // Newcastle upon Tyne (in the shelf)
+  "Pasteur": 'Q529', // Louis Pasteur (in the shelf)
+  "Pecqueur": 'Q1031841', // Constantin Pecqueur (in the shelf)
+  "Playfair": 'Q333737', // Lyon Playfair, 1st Baron Playfair (in the shelf)
+  "Possibilists": 'Q2032009', // Possibilism (in the shelf)
+  "Prado": 'Q160112', // Museo del Prado (in the shelf)
+  "Risler": 'Q53441548', // Eugène Risler (in the shelf)
+  "Scilly Isles": 'Q180209', // Isles of Scilly (in the shelf)
+  "Séguin": 'Q732114', // Marc Seguin (in the shelf)
+  "Soho": 'Q2297915', // Soho Manufactory (in the shelf)
+  "St. Gothard Tunnel": 'Q688618', // Gotthard Tunnel (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+  "Thomases": 'Q3159435', // Jacques Léon Clément-Thomas (in the shelf)
+  "Vendées": 'Q8628', // War in the Vendée (in the shelf)
+  "White Terror": 'Q5454077', // First White Terror (in the shelf)
+  "Young Icaria": 'Q1500327', // Icarians (in the shelf)
+  "Zola": 'Q504', // Émile Zola (in the shelf)
+  None proposed for 4, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "instruments of production" (Q260747 means of production): the idea, by the book’s words “instruments of production”, “means of production” (ideas.mjs), 25 December 2026
+    "cost of production" (Q175490 production costs): the idea, by the book’s words “cost of production” (ideas.mjs), 25 December 2026
+    "collective property" (Q4227971 collective ownership): the idea, by the book’s words “collective property” (ideas.mjs), 25 December 2026
+    "guilds" (Q170161 guild): the idea, by the book’s words “guilds” (ideas.mjs), 25 December 2026
+
+Skipped by the overrides: 8
+  "French" (23) → Q30971 French Polynesia: the people or an adjective, not French Polynesia (25 December 2026)
+  "German" (15) → Q141817 German Americans: the people or an adjective, not the war of 1870 (25 December 2026)
+  "Ponce" (5) → Q864024 Ponce: the gardener of the rue de Vaugirard whom the chapter describes (“M. Ponce”), not the city in Puerto Rico; no item found (25 December 2026)
+  "Duke" (2) → Q40531 John Wayne: a title (“the Duke”), not John Wayne (25 December 2026)
+  "Eugène Simon" (1) → Q741948 Eugène Simon: the consul who wrote La Cité chinoise, not the entomologist; no item found (25 December 2026)
+  "Lazarus" (1) → Q539890 Lazarus of Bethany: the poor man of the parable (“Lazarus at the gate”), not Lazarus of Bethany (25 December 2026)
+  "Oh" (1) → Q1397 Ohio: an interjection, not Ohio (25 December 2026)
+  "Wealth of Nations" (1) → Q233562 The Wealth of Nations: a phrase of the sentence, not Smith’s book (25 December 2026)
+
+Unresolved: 187
+  "Social Revolution" (14): no candidate fits: Q30601436 Socialist Revolutionary Party (undated and little known (2 sitelinks): a namesake); Q139723188 Social Revolutions in the Modern World (undated and little known (0 sitelinks): a namesake)
+        c02-p45: …f the future. The right to well-being is the [Social Revolution], the right to work means nothing but the Tre…
+  "Political Economy" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p05: …ore the study of this essential basis of all [Political Economy], the study of the most favourable conditions…
+  "Collectivism" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p10: … Pecqueur, developed in detail the system of [Collectivism], which the former wanted the National Assemb…
+  "Italian" (6): no candidate fits: Q38 Italy (first dated 1946, after 1913); Q214195 Italian National Institute of Statistics (first dated 1926, after 1913)
+        c02-p10: …an gold mines, and so make Egyptian fellahs, [Italian] emigrants, and Chinese coolies their wage-sl…
+  "April" (4): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1913); Q2858967 April (first dated 1996, after 1913)
+        c06-p10: …he remission of rents due up to the first of [April] only![5] After that, rent had to be paid, th…
+  "Europeans" (4): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1913); Q110723730 Europeans Throughout The World (first dated 1984, after 1913)
+        c11-p04: Three hundred and fifty million [Europeans] love or hate one another, work, or live on t…
+  "January" (4): no candidate fits: Q223786 January Jones (first dated 1978, after 1913); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p24: [January], 1913.
+  "Parisians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p41: …d, consumption having increased, one million [Parisians] working for exportation purposes having been…
+  "Utopia" (3): no candidate fits: Q21042749 Utopia (undated and little known (1 sitelinks): a namesake); Q745835 Utopia (dated 2003, after 1913)
+        c10-p14: …erial organization Fourier’s dream was not a [Utopia].
+  "Great Consolidated Trades" (2): Wikidata has no item of that name
+        c00-p09: …r dividends more communist colonies; and the [Great Consolidated Trades]’ Union was founded—the forerunner of both th…
+  "Italians" (2): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c03-p05: The [Italians] who died of cholera while making the Suez Ca…
+  "Japanese" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p55: …ies. Dutch, Italians, Swedes, Belgians, even [Japanese] and Chinese agreed remarkably well. They dis…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c02-p42: …to the middle classes, till one fine day, in [June], 1848, four months after the overthrow of th…
+  "Organization of Labour" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p10: …tate interference. Louis Blanc published his [Organization of Labour], which became later on the programme of Lass…
+  "RIGHT TO WELL-BEING" (2): Wikidata has no item of that name
+        c01-p40: …sult of his labour.” What we proclaim is THE [RIGHT TO WELL-BEING]: WELL-BEING FOR ALL!
+  "Scotch" (2): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1913); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c17-p12: …y. Market-gardeners of Paris, Troyes, Rouen, [Scotch] and English gardeners, Flemish and Lombardia…
+  "Spanish" (2): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1913); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1913)
+        c05-p112: …f Russian wheat, Italian or Indian rice, and [Spanish] or Hungarian wines abound in the markets of …
+  "Utopians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p24: That we are [Utopians] is well known. So Utopian are we that we go …
+  "Acts of Parliament" (1): no candidate fits: Q4677781 Acts of Parliament Numbering and Citation Act 1962 (undated and little known (2 sitelinks): a namesake); Q19028944 Acts of Parliament (Expiration) Act 1808 (undated and little known (1 sitelinks): a namesake); Q106178895 Acts of Parliament (Mistaken References) Act 1830 (undated and little known (0 sitelinks): a namesake)
+        c02-p40: This cannot be brought about by [Acts of Parliament], but only by taking immediate and effective …
+  "Aeroplane Corps" (1): Wikidata has no item of that name
+        c11-p63: …o study in detail the mountain passages, the [Aeroplane Corps] of France, the three hundred thousand Britis…
+  "All the Revolution" (1): Wikidata has no item of that name
+        c05-p22: …l, and that with this watchword of Bread for [All the Revolution] will triumph.
+  "Anarchist Commune" (1): Wikidata has no item of that name
+        c17-p37: …ed this stage. But let Parisians proclaim an [Anarchist Commune], and they will of necessity come to it, beca…
+  "Anarchist-Communist" (1): no candidate fits: Q28687502 Japanese Anarchist Communist Party (undated and little known (2 sitelinks): a namesake); Q4751654 Anarchist Communist Youth Association of Narva (first dated 1917, after 1913)
+        c12-p04: It is of an [Anarchist-Communist] society we are about to speak, a society tha…
+  "Anglo-Saxons" (1): no candidate fits: Q133540293 Anglo-Saxons, Onward! A Romance of the Future (undated and little known (0 sitelinks): a namesake); Q60024856 Anglo-Saxons in a Frankish World 690-900. By James. T.Palmer. Turnhout: Brepols. 2009. x + 324 pp. €70. ISBN 978 2 503 51911 1 (dated 2012, after 1913)
+        c10-p21: …nderstood). They prefer isolated apartments, [Anglo-Saxons] even going as far as to prefer houses of fro…
+  "Atlantic" (1): no candidate fits: Q4628 Faroe Islands (first dated 1948, after 1913)
+        c03-p29: …, which was created on the other side of the [Atlantic] by the malcontents from the Old world.
+  "Belgians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p55: … all nationalities. Dutch, Italians, Swedes, [Belgians], even Japanese and Chinese agreed remarkably…
+  "Berlin Library" (1): Wikidata has no item of that name
+        c03-p19: …is, but, say, into the British Museum or the [Berlin Library]—the librarian does not ask what services you…
+  "Bicyclists" (1): no candidate fits: Q77508432 Bicyclists (undated and little known (0 sitelinks): a namesake); Q117864413 Bicyclists' Stopping Behaviors: An Observational Study of Bicyclists' Patterns and Practices (first dated 2015, after 1913)
+        c11-p63: …he appeals made to the commercial fleet, the [Bicyclists]’ Corps, and the new organizations of private…
+  "British National Artillery Association" (1): Wikidata has no item of that name
+        c11-p63: …ree hundred thousand British volunteers, the [British National Artillery Association], and the Society, now in course of organizat…
+  "British State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p50: …than the French factories, and less than the [British State] factories.
+  "Bumbledom" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p54: … superior it is to the official ineptness of [Bumbledom].
+  "Canal Navigation" (1): Wikidata has no item of that name
+        c11-p37: …upreme Head Councillor of the General States [Canal Navigation]), with a number of gold stripes on his sleev…
+  "Candles" (1): no candidate fits: Q2614456 Candleston Castle (undated and little known (10 sitelinks): a namesake); Q5031991 Candles (dated 2011, after 1913)
+        c10-p35: [Candles], lamps, and even gas have had their day. The…
+  "Caucasian Administration" (1): Wikidata has no item of that name
+        c16-p26: …became a great centre of the silk trade. The [Caucasian Administration] engaged women from Marseilles and workmen fr…
+  "Chinamen" (1): no candidate fits: Q141886277 Chinamen (undated and little known (0 sitelinks): a namesake); Q21966327 Chinamens Hill (undated and little known (1 sitelinks): a namesake); Q21969371 Chinamens Hill (undated and little known (1 sitelinks): a namesake)
+        c11-p58: …tee that Englishmen and Japanese, Swedes and [Chinamen], bestirred themselves to send help to the wo…
+  "Collectivism of Pecqueur" (1): Wikidata has no item of that name
+        c00-p15: …lism of Considérant and Louis Blanc, and the [Collectivism of Pecqueur],—France made a further step forward.
+  "Collectivist Revolution" (1): Wikidata has no item of that name
+        c13-p13: …tches, or half an hour of tobacco. After the [Collectivist Revolution], instead of saying “twopence worth of soap,”…
+  "Commissioner of Public Safety" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p32: …ety,” “Mayor,” “Governor of the Town Hall,” “[Commissioner of Public Safety],” and what not. Elected or acclaimed, they w…
+  "Communal Councils" (1): Wikidata has no item of that name
+        c02-p32: …cclaimed, they will assemble in Boards or in [Communal Councils], where men of ten or twenty different school…
+  "Commune of Paris" (1): Wikidata has no item of that name
+        c05-p125: …ts command, the agriculture of the anarchist [Commune of Paris] would be a very different thing from the rud…
+  "Communist Revolution" (1): no candidate fits: Q5154478 Communist Revolution Committee for the Formation of the Marxist–Leninist Party (undated and little known (1 sitelinks): a namesake); Q5154485 Communist Revolutionary Party (undated and little known (4 sitelinks): a namesake); Q1778910 Popular Socialist Party (first dated 1925, after 1913)
+        c05-p89: … those who lag behind? Must we wait till the [Communist Revolution] is ripe in all civilized countries? Clearly …
+  "Communists of Anama" (1): Wikidata has no item of that name
+        c10-n23: …ording to the attractions of the moment. The [Communists of Anama] have each their house and dine at home, whil…
+  "Communists of Young Icaria" (1): Wikidata has no item of that name
+        c10-n23: [8] It seems that the [Communists of Young Icaria] had understood the importance of a free choi…
+  "Dantonists" (1): Wikidata has no item of that name
+        c05-p48: …esh upon him, still called “Anarchists.” The [Dantonists] soon followed them; and when the party of Ro…
+  "Department of Seine-et-Oise" (1): Wikidata has no item of that name
+        c08-p27: …y of industries—Paris, for example, with the [Department of Seine-et-Oise]. Suppose that in this society all children l…
+  "Dictionary of Agriculture" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p62: …do it so well (so Barral teaches us, in his “[Dictionary of Agriculture],” in an article on market-gardeners) that in…
+  "Divine Right of Property" (1): Wikidata has no item of that name
+        c04-p55: …al expropriation. Once the principle of the “[Divine Right of Property]” is shaken, no amount of theorizing will pre…
+  "Don’t" (1): no candidate fits: Q22686 Donald Trump (first dated 1946, after 1913); Q3036861 Don’t Nod (first dated 2008, after 1913); Q558149 Don Taylor (first dated 1920, after 1913)
+        c00-p01: …ay is still the realization of your schemes. [Don’t] you think that there is some fundamental err…
+  "Doubtless" (1): no candidate fits: Q5300198 Doubtless River (undated and little known (6 sitelinks): a namesake); Q110093273 Doubtless (undated and little known (0 sitelinks): a namesake); Q33591391 Taipā Bay (undated and little known (1 sitelinks): a namesake)
+        c02-p30: [Doubtless] there will be acts of vengeance. The Watrins…
+  "Economic Means" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p62: …e Study of the Needs of Humanity, and of the [Economic Means] to satisfy them.”
+  "Economics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p03: …iated by Malthus—that Oracle of middle-class [Economics]—the productive powers of the human race incr…
+  "Effete" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p26: [Effete] and powerless, attacked on all sides, the ol…
+  "English Constitution" (1): no candidate fits: Q142151917 John Rayner (undated and little known (1 sitelinks): a namesake); Q110527463 English Constitution Party (first dated 2021, after 1913)
+        c02-p35: … the Jacobins to discuss his treatise on the [English Constitution]. While the worker was suffering in 1848 from…
+  "English Journal of Horticulture" (1): Wikidata has no item of that name
+        c17-p81: …” wrote a practical gardener, editor of the “[English Journal of Horticulture]” in the Nineteenth Century. Prices speak elo…
+  "English Lifeboat Association" (1): Wikidata has no item of that name
+        c11-p40: …e of those we may with right be proud of—the [English Lifeboat Association].
+  "Equality of Wages" (1): Wikidata has no item of that name
+        c13-p15: …ot make this distinction. They proclaim the “[Equality of Wages].” The doctor, the schoolmaster, and the prof…
+  "European Central Government of Railways" (1): Wikidata has no item of that name
+        c11-p16: …ng in this organization is, that there is no [European Central Government of Railways]! Nothing! No minister of railways, no dictat…
+  "Extras" (1): no candidate fits: Q5422251 Extras (dated 2007, after 1913)
+        c17-v88: …ture, high-class fruit            33,000,000 [Extras]                                             …
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p32: …, when the national workshops were opened on [February] 27, the unemployed of Paris numbered only 8,…
+  "Federated Union" (1): Wikidata has no item of that name
+        c00-p20: …ailway-net could be much better handled by a [Federated Union] of railway employés, than by a State organiz…
+  "Federates" (1): Wikidata has no item of that name
+        c13-p41: …he Commune Council 12s. 6d. a day, while the [Federates] on the ramparts received only 1s. 3d., this …
+  "Fellow of the Zoological Society" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p43: …ty than to put the cabalistic letters F.Z.S ([Fellow of the Zoological Society]) on their cards. In a word, what is needed i…
+  "FOR ALL" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p40: …claim is THE RIGHT TO WELL-BEING: WELL-BEING [FOR ALL]!
+  "Fourierist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p14: …roduction themselves. The French idea of the [Fourierist] and Mutualist “Association” thus joined hand…
+  "Fourierist Considérant" (1): Wikidata has no item of that name
+        c00-p10: In France, the [Fourierist Considérant] issued his remarkable manifesto, which conta…
+  "Free Agreement" (1): Wikidata has no item of that name
+        c03-p39: …his more at length in the chapter devoted to [Free Agreement]. Suffice it to mention that the facts are so…
+  "French Assembly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p40: … would mean imitating those gentlemen of the [French Assembly] who proclaimed on August 4th, 1789, the abol…
+  "French Jura" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p28: …a, in the United States. Switzerland and the [French Jura] have no longer a clockwork monopoly; watches…
+  "French Marxist" (1): no candidate fits: Q3117408 French Marxist-Leninist Communist League (first dated 1969, after 1913)
+        c13-p15: Some other collectivists, such as the [French Marxist], Guesde, do not make this distinction. They …
+  "French Prisons" (1): Wikidata has no item of that name
+        c12-n72: [9] Kropotkin: In Russian and [French Prisons]. London, 1887.
+  "French Revolutions" (1): no candidate fits: Q141424092 French Revolutions (undated and little known (1 sitelinks): a namesake)
+        c00-p01: …ls were revived during the great English and [French Revolutions]; and finally, quite lately, in 1848, a revol…
+  "French Socialists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p27: The early English and [French Socialists] have shown long since how English legislatio…
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c11-p55: …iene of their hospitals. And there is many a [Frenchman] who still speaks with deep gratitude of the …
+  "Frenchmen" (1): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c16-p04: …ds of these goods are fabrics. The number of [Frenchmen] working for export or living by their foreig…
+  "Gaoler" (1): no candidate fits: Q63535033 Gaoler (undated and little known (0 sitelinks): a namesake)
+        c12-p43: …the State, the Penal Law, the Judge, and the [Gaoler].
+  "Georgians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p26: …m Marseilles and workmen from Lyons to teach [Georgians] the perfected rearing of silk-worms, and the…
+  "German State Socialists" (1): Wikidata has no item of that name
+        c03-p27: …f Fourier and the Phalansteriens, nor of the [German State Socialists]. It is Anarchist Communism, Communism withou…
+  "Gorgeous" (1): no candidate fits: Q11303784 Gorgeous (first dated 1978, after 1913); Q5586243 Gorgeous (dated 2010, after 1913); Q61782024 Gorgeousleigh Chaotic (first dated 1978, after 1913)
+        c06-p37: … ease in an empty mansion? Besides, good Sir [Gorgeous] would probably hasten to do it of his own ac…
+  "Gorgeous Midas" (1): Wikidata has no item of that name
+        c06-p37: …ttle ones languishing in a garret, while Sir [Gorgeous Midas] sat at his ease in an empty mansion? Besides…
+  "Gothard Tunnel" (1): Wikidata has no item of that name
+        c03-p05: … the Suez Canal, or of anchylosis in the St. [Gothard Tunnel], and the Americans mowed down by shot and sh…
+  "Governor of the Town Hall" (1): Wikidata has no item of that name
+        c02-p32: …nt,” “Committee of Public Safety,” “Mayor,” “[Governor of the Town Hall],” “Commissioner of Public Safety,” and what …
+  "Great Mission of the State" (1): Wikidata has no item of that name
+        c11-p62: …in spite of military organization being the “[Great Mission of the State],” success in this branch is the more certain…
+  "Great Misunderstood" (1): Wikidata has no item of that name
+        c05-p54: …t it. Speak of the organizing genius of the “[Great Misunderstood],” the people, to those who have seen it in P…
+  "Guild of Miners" (1): Wikidata has no item of that name
+        c13-p18: …nd cheques of one hour each, received by the [Guild of Miners], would be divided among their members accord…
+  "Heads of Departments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p63: …work in society, nevertheless the Ministers, [Heads of Departments], factory owners, traders, bankers, etc., sub…
+  "Icarians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-n23: …y. Communion is still a vestige of it. Young [Icarians] had given up this religious tradition. They …
+  "Imbued" (1): Wikidata has no item of that name
+        c05-p04: …3, Labour in 1848, the Free Commune in 1871. [Imbued] with Jacobin ideas, this Government occupied…
+  "International Department" (1): no candidate fits: Q4288528 International Department of the Central Committee of the Communist Party of the Soviet Union (first dated 1943, after 1913)
+        c11-p24: …ailways successfully without establishing an [International Department],—societies of working men will be able to do…
+  "International Directing Committee" (1): Wikidata has no item of that name
+        c11-p58: In any case, it was not by the order of an [International Directing Committee] that Englishmen and Japanese, Swedes and Chi…
+  "International Mail" (1): no candidate fits: Q3788624 IMARS (first dated 2005, after 1913)
+        c11-p27: …bsidized lines, companies which received the [International Mail] monopoly, everything was brought into play t…
+  "Jack-in-office" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p34: …n of the new Government, down to the meanest [Jack-in-office] received their salary regularly.
+  "Jacks-of-all-trades" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p45: … longer elect an international parliament of [Jacks-of-all-trades]. They proceed in a different way. Where it i…
+  "Jacobin Republic" (1): Wikidata has no item of that name
+        c05-p86: …mpire. Its advanced parties see visions of a [Jacobin Republic] like that of 1848, and of the organization o…
+  "Jacobin Utopias" (1): Wikidata has no item of that name
+        c05-p101: We have already had too much of [Jacobin Utopias]! Let us see if some other form of organizati…
+  "Jacobinists" (1): Wikidata has no item of that name
+        c11-p58: …e another by the hair as was foreseen by the [Jacobinists] of all nations; they all set to work without…
+  "La Cité Chinoise" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-n20: …e et extensive,” by Lecouteux, Paris, 1883. “[La Cité Chinoise],” by Eugène Simon. “Le dictionnaire d’agricu…
+  "La Culture" (1): no candidate fits: Q81081849 La Culture du refus de l'ennemi (undated and little known (0 sitelinks): a namesake)
+        c17-n20: … prove what can be obtained from the soil.) “[La Culture] maraîchere,” by M. Ponce, Paris, 1869. “Le P…
+  "La Répartition" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-n20: [12] Consult “[La Répartition] métrique des impôts,” by A. Toubeau, two vol…
+  "Labour Parties" (1): Wikidata has no item of that name
+        c00-p09: …Union was founded—the forerunner of both the [Labour Parties] of our days and the International Working-me…
+  "Lighthouses" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p43: …ething to diminish the number of casualties. [Lighthouses], signals, charts, meteorological warnings ha…
+  "Lombardian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p12: …n, Scotch and English gardeners, Flemish and [Lombardian] farmers, peasants of Jersey, Guernsey, and f…
+  "Maintenance of Railways" (1): Wikidata has no item of that name
+        c02-n07: …,530 workers engaged in the Construction and [Maintenance of Railways], their aggregate production reaching the val…
+  "Mayor" (1): no candidate fits: Q111457123 Mayor (undated and little known (0 sitelinks): a namesake)
+        c02-p32: … Government,” “Committee of Public Safety,” “[Mayor],” “Governor of the Town Hall,” “Commissioner…
+  "Military Alliance" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p61: At one of the last congresses of the [Military Alliance] (Kriegerbund), delegates from 2,452 federate…
+  "Military Games" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p61: …ut there are besides very numerous Shooting, [Military Games], Strategical Games, Topographical Studies So…
+  "Ministry of European" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p24: … well, and even better, without nominating a [Ministry of European] railways.
+  "Monday" (1): no candidate fits: Q93969529 Monday (first dated 2002, after 1913)
+        c12-p36: …lf among the twenty or thirty who call every [Monday] asking us for work, he is sure to be receive…
+  "Mutualism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p10: …roudhon worked out his idea of Anarchism and [Mutualism], without State interference. Louis Blanc pub…
+  "Napoleonic State" (1): Wikidata has no item of that name
+        c11-p55: …sts; and whereas the salaried doctors of the [Napoleonic State] fled with their staff when the Prussians app…
+  "National Kitchens" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p72: …ord—would like no doubt to start a regime of [National Kitchens] and “Spartan Broth.” They would point out th…
+  "National Lifeboat Association" (1): Wikidata has no item of that name
+        c11-p51: …place in a district, these committees of the [National Lifeboat Association] do not, as such, take part in the deliberati…
+  "New Revolution" (1): no candidate fits: Q1932620 New Revolutionary Alternative (first dated 1996, after 1913)
+        c06-p09: …oldly on the abolition of rent. And when the [New Revolution] comes, it will be the first question with wh…
+  "Nineteenth Century" (1): no candidate fits: Q80587764 Nineteenth century New Zealand artists: a guide and handbook (dated 1980, after 1913)
+        c17-p81: …the “English Journal of Horticulture” in the [Nineteenth Century]. Prices speak eloquently for themselves, as …
+  "No-State" (1): no candidate fits: Q4751640 anarchism in Israel (undated and little known (9 sitelinks): a namesake)
+        c00-p06: …mon, and Robert Owen, as well as Godwin (the [No-State] Socialism)—came forward; while the secret co…
+  "Ober Haupt General Staats Canal Navigation" (1): Wikidata has no item of that name
+        c11-p37: … annex Holland to Germany, and to appoint an [Ober Haupt General Staats Canal Navigation]’s Rath (Supreme Head Councillor of the Gener…
+  "Obstruction" (1): no candidate fits: Q80174269 Obstruction (first dated 1920, after 1913)
+        c11-p36: …his empty barge to leave room for newcomers. [Obstruction] was thus avoided, even though the competitio…
+  "Opportunist Chamber of Deputies" (1): Wikidata has no item of that name
+        c13-p41: …ier, Government and governed. Coming from an [Opportunist Chamber of Deputies], such a decision would have appeared admirab…
+  "Owenites" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p14: … agreed with the British trade-unionists and [Owenites], when they met in 1862 and 1864, at London, …
+  "Paris-Belfort" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p17: …if the Petersburg-Warsaw Company and that of [Paris-Belfort] can act in harmony, without giving themselve…
+  "Patagonian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p10: …ommunity—in Turkish or Egyptian bonds, or in [Patagonian] gold mines, and so make Egyptian fellahs, It…
+  "Petersburg-Warsaw Company" (1): Wikidata has no item of that name
+        c11-p17: … of railways, not agree likewise? And if the [Petersburg-Warsaw Company] and that of Paris-Belfort can act in harmony…
+  "Phalansterians" (1): Wikidata has no item of that name
+        c10-p19: … will not come about in the way dreamt of by [Phalansterians], nor in the manner often imagined by authori…
+  "Phalansteriens" (1): Wikidata has no item of that name
+        c03-p27: … is neither the Communism of Fourier and the [Phalansteriens], nor of the German State Socialists. It is A…
+  "Pharaohs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p29: …when we have the time-honoured method of the [Pharaohs] at our disposal?
+  "Physiology of Society" (1): Wikidata has no item of that name
+        c14-p06: …e of human energy”. Its true name should be, [Physiology of Society]. It constitutes a parallel science to the ph…
+  "Polyakoffs" (1): Wikidata has no item of that name
+        c11-p23: …y which has anointed the Vanderbilts and the [Polyakoffs], the directors of the P.L.M., the C.P.R., th…
+  "Potager Gressent" (1): Wikidata has no item of that name
+        c17-n20: …e maraîchere,” by M. Ponce, Paris, 1869. “Le [Potager Gressent],” Paris, 1885, an excellent practical work. …
+  "PRODUCING THE GREATEST AMOUNT OF GOODS NECESSARY TO THE WELL-BEING OF ALL" (1): Wikidata has no item of that name
+        c08-p09: …other workers are exploited. It is a case of [PRODUCING THE GREATEST AMOUNT OF GOODS NECESSARY TO THE WELL-BEING OF ALL], WITH THE LEAST POSSIBLE WASTE OF HUMAN ENER…
+  "Provisionary Government" (1): Wikidata has no item of that name
+        c06-p13: …mong the middle class elements, of which the [Provisionary Government] will be composed? If it were so, the people …
+  "Prussians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p55: …oleonic State fled with their staff when the [Prussians] approached, the Red Cross volunteers continu…
+  "Pullman City" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p08: …h as are built in England, in Belgium, or in [Pullman City], or else an equivalent set of rooms. A certa…
+  "Radical" (1): no candidate fits: Q117493879 Radical (undated and little known (0 sitelinks): a namesake)
+        c01-p33: … such conditions freedom is a vain word. The [Radical] begins by demanding a greater extension of p…
+  "Report of the Association" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p46: …not submitted to the Admiralty. We read in a [Report of the Association]: “As it is of importance that life-boatmen s…
+  "Revolution of February" (1): Wikidata has no item of that name
+        c00-p13: But then came the [Revolution of February], 1848, the middle-class Republic, and—with i…
+  "Revolution of July" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: In fact, it was only after the [Revolution of July], 1830, in France, and the Reform movement of…
+  "Rhine of Lake Leman" (1): Wikidata has no item of that name
+        c17-p80: …care given to the vine on the borders of the [Rhine of Lake Leman], the terraces constructed stone upon stone o…
+  "RIGHT TO LIVE" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p38: …le or incapable, has, before everything, THE [RIGHT TO LIVE], and that society is bound to share amongst …
+  "Rothamstead" (1): Wikidata has no item of that name
+        c17-p29: …s been done for forty years in succession at [Rothamstead], in Hertfordshire.
+  "Rothamstead Experiments" (1): Wikidata has no item of that name
+        c17-n20: …culture,” by Barral (Hachette, editor). “The [Rothamstead Experiments],” by Wm. Fream, London, 1888—culture without…
+  "Russian Commune" (1): no candidate fits: Q131361753 Russian commune (first dated 2020, after 1913)
+        c06-p39: …lds change hands under the management of the [Russian Commune] than where personal property holds sway, and…
+  "Russian Government" (1): no candidate fits: Q4377076 Russian government prize for science and technology (undated and little known (3 sitelinks): a namesake)
+        c13-p40: … the Revolution. It would mean imitating the [Russian Government], which proclaimed, at the time of the emanci…
+  "Russian Tsar" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p11: …ap and regulate the hours of the trains. The [Russian Tsar] Nicholas I. dreamt of such a power. When he …
+  "Science of Social Physiology" (1): Wikidata has no item of that name
+        c14-p15: … of Political Economy becoming a science—the [Science of Social Physiology].
+  "SEINE AND SEINE-ET-OISE" (1): Wikidata has no item of that name
+        c17-v88:            DEPARTMENTS OF [SEINE AND SEINE-ET-OISE] Number of inhabitants in 1889               …
+  "Shilling Library" (1): Wikidata has no item of that name
+        c17-n19: …ublished by Thomas Nelson and Sons in their “[Shilling Library].”
+  "Shortsighted" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p07: … in Africa, but also in London and in Paris. [Shortsighted] people in France may cry out against the Fra…
+  "Social Problems" (1): no candidate fits: Q77213128 Social problems and the city : a geographic view : inaugural lecture delivered at the College on 27 October 1981 (undated and little known (0 sitelinks): a namesake)
+        c04-p28: …tates are (as Henry George has shown in his “[Social Problems]”) the result of knavery on a large scale, as…
+  "Socialist Press" (1): Wikidata has no item of that name
+        c09-p32: …ing in this direction is done already in the [Socialist Press], which offers us examples of manual and inte…
+  "Solanóy Gorodók" (1): Wikidata has no item of that name
+        c09-p47: …o be found. And yet again, this is no dream. [Solanóy Gorodók], in Petersburg, has already partially realiz…
+  "Spartan Broth" (1): Wikidata has no item of that name
+        c05-p72: … to start a regime of National Kitchens and “[Spartan Broth].” They would point out the advantages thereb…
+  "Starting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p08: …struments of labour as a common inheritance. [Starting] from this principle, such a society would fi…
+  "State of Europe" (1): Wikidata has no item of that name
+        c05-p83: … before we proceed further, to glance at the [State of Europe], and, without pretending to prophesy, we may…
+  "State Ordnance Works" (1): Wikidata has no item of that name
+        c02-n07: …nches of different industries, including the [State Ordnance Works], and 241,530 workers engaged in the Construc…
+  "State-aided Capitalist Society" (1): Wikidata has no item of that name
+        c13-p48: …to secure to himself, the whole history of a [State-aided Capitalist Society] was as good as written; it was contained in …
+  "State-approved" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p53: …erally believed, at any rate it is taught in [State-approved] schools, that commerce only keeps to its eng…
+  "State-loving Socialists" (1): Wikidata has no item of that name
+        c11-p32: …ow often have we not read in the writings of [State-loving Socialists]: “Who, then, will undertake the regulation o…
+  "Statists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p20: …trong, the poor by the rich. This is why the [Statists] will not fail to tell us with their wonted l…
+  "Stone Age" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p51: …mean believing ourselves to be living in the [Stone Age], whereas we are living in an age of steel.
+  "Strategic" (1): no candidate fits: Q18691599 military installation (undated and little known (4 sitelinks): a namesake)
+        c11-p27: …y. Railway legislation did exactly the same. [Strategic] lines, subsidized lines, companies which rec…
+  "Strategical Games" (1): Wikidata has no item of that name
+        c11-p61: …ides very numerous Shooting, Military Games, [Strategical Games], Topographical Studies Societies—these are t…
+  "Strictly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p06: …producers to forty-five million inhabitants. [Strictly] speaking the creators of the goods exported …
+  "Study of the Needs of Humanity" (1): Wikidata has no item of that name
+        c04-p62: …e name—a science which might be called: “The [Study of the Needs of Humanity], and of the Economic Means to satisfy them.”
+  "Summing" (1): no candidate fits: Q7637734 Summing the Approach (dated 1999, after 1892)
+        c17-n87: [13] [Summing] up the figures given on agriculture, figures…
+  "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1913); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c05-p106: …ountry folk workaday clothes and clothes for [Sunday] too, instead of costly evening dresses for t…
+  "Sundays" (1): no candidate fits: Q3357257 Sundays River (undated and little known (15 sitelinks): a namesake); Q124329480 Sundays (dated 2023, after 1913)
+        c12-p09: …ancipation by celebrating Fridays as well as [Sundays], has taken up work with an eagerness proport…
+  "Sundry Events" (1): Wikidata has no item of that name
+        c11-p03: …ost nothing! Even where there is a heading, “[Sundry Events]” (Faits divers, a favorite column in the Fre…
+  "Supreme Head Councillor of the General" (1): Wikidata has no item of that name
+        c11-p37: …aupt General Staats Canal Navigation’s Rath ([Supreme Head Councillor of the General] States Canal Navigation), with a number of g…
+  "Talking Shops" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p21: …lass ideas admire their own rhetoric in the “[Talking Shops],” and “practical people” are engaged in endl…
+  "Thence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p68: The State will dole out charity. [Thence] to the English poor-law and the workhouse is…
+  "Topographical Studies Societies" (1): Wikidata has no item of that name
+        c11-p61: …Shooting, Military Games, Strategical Games, [Topographical Studies Societies]—these are the workshops in which the technic…
+  "Translating" (1): no candidate fits: Q139853536 Translating Buddhist Medicine in Medieval China (undated and little known (0 sitelinks): a namesake); Q139724638 Translating in Linguistically Diverse Societies (dated 2016, after 1913)
+        c17-p82: [Translating] these facts into communist language, we may …
+  "Travelling" (1): no candidate fits: Q17515972 Travelling (first dated 2004, after 1913)
+        c16-p06: [Travelling] eastwards, industry has reached Germany. Fif…
+  "Treadmill of Commercialism" (1): Wikidata has no item of that name
+        c02-p45: …ion, the right to work means nothing but the [Treadmill of Commercialism]. It is high time for the worker to assert hi…
+  "Treasury" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p44: …he millions of public money flowing into the [Treasury] would not suffice for paying wages to the mi…
+  "Turin Exhibition" (1): Wikidata has no item of that name
+        c16-p13: …reading also to the southern peninsulas. The [Turin Exhibition] of 1884 already demonstrated the progress ma…
+  "Undisturbed" (1): no candidate fits: Q119711768 Undisturbed (undated and little known (0 sitelinks): a namesake); Q127587057 Undisturbed Growth (first dated 2002, after 1913)
+        c05-p92: …ld go on living on the Individualist system. [Undisturbed] by visits of the bailiff or the tax-collecto…
+  "Unhappily" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p25: [Unhappily]—we know it all too well—the poor quarters of…
+  "United Empire" (1): no candidate fits: Q123421221 United Empire of Earth (undated and little known (0 sitelinks): a namesake); Q123421269 United Empire of Earth Navy (undated and little known (0 sitelinks): a namesake); Q137711068 United Empire Loyalists' Association of Canada (first dated 1914, after 1913)
+        c05-p86: …emembered, is still realizing its dream of a [United Empire]. Its advanced parties see visions of a Jacob…
+  "Unskilled" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p42: …urer and of the man who has learned a craft. [Unskilled] labour in the eyes of the collectivist is si…
+  "Utopias" (1): no candidate fits: Q121535182 Utopías (undated and little known (2 sitelinks): a namesake); Q105516044 Utopiastadt (undated and little known (3 sitelinks): a namesake); Q126094023 Utopías del 68. De París y Praga a China y México (undated and little known (0 sitelinks): a namesake)
+        c13-p05: …ation of minorities, and other parliamentary [Utopias]. In a word, they strive to find what is not …
+  "Ventilators" (1): no candidate fits: Q64513647 Ventilators (first dated 1948, after 1913)
+        c10-p13: …ic cable put into motion at the pit’s mouth. [Ventilators] will be always working, and there will never…
+  "Volunteer Topographers" (1): Wikidata has no item of that name
+        c11-p63: …rther prove our assertion let us mention the [Volunteer Topographers]’ Corps of Switzerland who study in detail th…
+  "Watrins" (1): no candidate fits: Q2271919 Q2271919 (undated and little known (2 sitelinks): a namesake)
+        c02-p30: …ubtless there will be acts of vengeance. The [Watrins] and the Thomases will pay the penalty of the…
+  "Whenever European" (1): Wikidata has no item of that name
+        c03-p29: …o another marked tendency of human progress. [Whenever European] societies have developed up to a certain poi…
+  "WITH THE LEAST POSSIBLE WASTE OF HUMAN ENERGY" (1): Wikidata has no item of that name
+        c08-p09: …OF GOODS NECESSARY TO THE WELL-BEING OF ALL, [WITH THE LEAST POSSIBLE WASTE OF HUMAN ENERGY].
+  "Wm" (1): no candidate fits: Q180 Wikimedia Foundation (first dated 2003, after 1892); Q21077 Warner Music Group (first dated 1958, after 1892)
+        c17-n20: …, editor). “The Rothamstead Experiments,” by [Wm]. Fream, London, 1888—culture without manure,…
+  "Zoology" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p16: …er, analogous to the descriptive chapters of [Zoology] and Botany. But if this chapter were written…

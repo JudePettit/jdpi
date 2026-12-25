@@ -1,0 +1,355 @@
+God and the State: the cast — 229 names the lake does not know, seen at least once (Wikidata: 0 requests, 2127 answers from the cache)
+  resolved 141 into 134 records: 131 auto (fed to the lake), 3 review (fed once a human flips them); 53 unresolved; 35 skipped by the overrides
+  threshold 0.75; 147 overrides; era 1789–1882, names bound to 1882 (1882 for a name only a note uses)
+
+Auto: fed to the lake: 131
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q8463      null                     slavery (23)                                    slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.78  Q52090     null                     bourgeoisie (17)                                bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.75  Q380351    null                     emancipation (13)                               emancipation — effort to procure economic and social rights, political rights or equality
+  0.71  Q766677    null                     Jehovah (10)                                    Yahweh — national god of ancient Israel and Judah kingdoms, god of monotheistic Judaism and Abraha
+  0.62  Q35277     null                     metaphysics (10)                                metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
+  0.90  Q302       person       7 BC–30     Christ (9)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.77  Q8432      null                     civilization (9)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.56  Q773009    null                     equality (9)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.76  Q10931     null                     revolution (9)                                  revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.73  Q34178     null                     theology (9)                                    theology — study of the nature of deities and religious beliefs
+  0.87  Q187336    person       1805–1872   Mazzini (8) + Giuseppe Mazzini                  Giuseppe Mazzini — Italian nationalist activist, politician, journalist and philosopher
+  0.62  Q132603    null                     proletariat (8)                                 proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.86  Q123432    polity                   aristocracy (7)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.88  Q46        place                    Europe (7)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.66  Q12964976  null                     individuality (6)                               individuality — characteristic that contributes to the differentiation or distinction of someone o
+  0.76  Q49767     person       1768–1848   Chateaubriand (5)                               François-Auguste-René de Chateaubriand — French writer, politician and historian (1768–1848)
+  0.70  Q7325      null                     Jews (5)                                        Jewish people — ethnoreligious group and nation from the Levant
+  0.84  Q134737    polity                   nobility (5)                                    nobility — official privileged social class
+  0.77  Q44197     person       1758–1794   Robespierre (5)                                 Maximilien Robespierre — French revolutionary, lawyer and politician (1758–1794)
+  0.67  Q150652    person       1797–1888   William I (5) + King William                    Wilhelm I — 19th-century German Emperor and King of Prussia (1797–1888)
+  0.87  Q23540     organisation 1517–       Protestants (4) + Protestant Churches           Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.60  Q6527      person       1712–1778   Rousseau (4)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.79  Q87        polity       331 BC–     Alexandria (3)                                  Alexandria — port city on the Mediterranean coast of Egypt
+  0.68  Q179352    null                     despotism (3)                                   despotism — form of government
+  0.70  Q9476      null                     free will (3)                                   free will — ability of agents to be the ultimate source or originator of their choices, free from 
+  0.59  Q186350    null                     God the Father (3)                              God the Father — in Christianity, the first of the three persons of the Trinity, who begets the So
+  0.86  Q36380     organisation 1540–       Jesuits (3)                                     Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.63  Q9312      person       1724–1804   Kant (3)                                        Immanuel Kant — German philosopher (1724-1804)
+  0.55  Q46999986  null                     martyrdom (3)                                   martyrdom — death inflicted due to a person's faith
+  0.45  Q162145    null         245–529     neo-Platonists (3)                              Neoplatonism — strand of Platonic philosophy that emerged in the 3rd century AD
+  0.70  Q35230     null                     Satan (3)                                       Satan — entity in the Abrahamic religions that tells others to do sinful actions
+  0.43  Q1277069   null         1794–       Supreme Being (3)                               Cult of the Supreme Being — state religion during the French Revolution
+  0.67  Q319891    null                     universal suffrage (3)                          universal suffrage — political concept, the right to vote for all adult citizens
+  0.86  Q70899     person       –3074 BC    Adam (2)                                        Adam — first man according to the Abrahamic creation and religions such as Judaism, Christianity a
+  0.53  Q324998    person       1780–1857   Beranger (2)                                    Pierre-Jean de Béranger — French poet and chansonnier (1780-1857)
+  0.59  Q517       person       1769–1821   Bonaparte (2) + Bonaparte I                     Napoleon — French military leader, French Emperor 1804–1814 and again in 1815 (1769–1821)
+  0.67  Q1393399   person       1772–1825   Courier (2)                                     Paul Louis Courier — French Hellenist and political writer (1772–1825)
+  0.83  Q184623    person       1759–1794   Danton (2)                                      Georges Danton — French revolutionary (1759–1794)
+  0.60  Q9191      person       1596–1650   Descartes (2)                                   René Descartes — French philosopher, mathematician, and scientist (1596–1650)
+  0.55  Q839452    null                     divine right (2)                                divine right of kings — political and religious doctrine of the legitimacy of monarchs
+  0.79  Q830183    person       3760 BC–    Eve (2)                                         Eve — the first woman in the story of Genesis
+  0.71  Q307       person       1564–1642   Galileo (2)                                     Galileo Galilei — Italian polymath (1564–1642)
+  0.84  Q539       person       1807–1882   Garibaldi (2)                                   Giuseppe Garibaldi — Italian general, patriot and republican (1807–1882)
+  0.66  Q157324    person       1787–1874   Guizot (2) + Guizots                            François Guizot — French historian, orator and statesman (1787–1874)
+  0.58  Q188697    person       1790–1869   Lamartine (2)                                   Alphonse de Lamartine — French author, poet and statesman (1790-1869)
+  0.60  Q310791    person       1798–1874   Michelet (2)                                    Jules Michelet — French historian; popularized the historical concept of the Renaissance
+  0.84  Q9077      person       1393 BC–1273 BC Moses (2)                                       Moses — Abrahamic prophet said to have led the Israelites out of Egypt
+  0.53  Q184186    null                     original sin (2)                                original sin — Christian belief in the state of sin in which humanity has existed since the fall o
+  0.70  Q9200      person       5–66        Paul (2) + Saint Paul                           Paul the Apostle — Early Christian apostle and missionary (c. AD 5 – c. 64/65)
+  0.68  Q9163      null                     polytheism (2)                                  polytheism — worship of or belief in multiple deities
+  0.68  Q551735    person       1803–1875   Quinet (2)                                      Edgar Quinet — French writer (1803-1875)
+  0.80  Q9592      organisation 1–          Roman Church (2)                                Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+  0.61  Q60070     person       1775–1854   Schelling (2) + Schellings                      Friedrich Wilhelm Joseph Schelling — German philosopher (1775–1854)
+  0.71  Q35802     person       1632–1677   Spinoza (2)                                     Benedictus de Spinoza — Dutch philosopher (1632–1677)
+  0.79  Q50020     person       1806–1873   Stuart Mill (2)                                 John Stuart Mill — British philosopher and political economist (1806–1873)
+  0.80  Q8409      person       356 BC–323 BC Alexander (1)                                   Alexander the Great — king of Macedonia and conqueror of Achaemenid Persia (356–323 BC)
+  0.59  Q81518     person       1811–1888   Bazaine (1)                                     François Achille Bazaine — French general (1811-1888)
+  0.74  Q123089    person       1767–1830   Benjamin Constant (1)                           Benjamin Constant — French-Swiss politician, writer on politics and religion (1767-2011)
+  0.43  Q571572    person       1794–1874   Bergs (1)                                       Friedrich Wilhelm Rembert von Berg — Baltic German aristocrat and Russian statesman (1794-1874)
+  0.79  Q64        polity       1244–       Berlin (1)                                      Berlin — federated state, capital and largest city of Germany
+  0.77  Q70        place        1191–       Berne (1)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.54  Q8442      person       1815–1898   Bismarck (1)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.79  Q563138    person       1846–1892   Carlo Cafiero (1)                               Carlo Cafiero — Italian anarchist (1846-1892)
+  0.43  Q1428015   null         1801–1905   Concordat (1)                                   Concordat of 1801 — peace treaty
+  0.82  Q8413      person       272–337     Constantine the Great (1)                       Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
+  0.67  Q619       person       1473–1543   Copernicus (1)                                  Nicolaus Copernicus — Polish mathematician and astronomer (1473-1543)
+  0.56  Q1067      person       1265–1321   Dante (1)                                       Dante Alighieri — Florentine poet, writer, and philosopher (c. 1265–1321)
+  0.27  Q2565164   null         1789–1944   Debats (1)                                      Journal des débats — French daily (1789-1944)
+  0.59  Q448       person       1713–1784   Diderot (1)                                     Denis Diderot — French Enlightenment philosopher writer and encyclopædist (1713–1784)
+  0.52  Q866338    null                     divine providence (1)                           divine providence — God's intervention in the Universe
+  0.44  Q332885    person       –1540       Doctor Faust (1)                                Faust — protagonist of a classic German legend
+  0.78  Q1731      place        1206–       Dresden (1)                                     Dresden — capital city of the Free State of Saxony in Germany
+  0.46  Q2980607   person       1836–1879   Duvernois (1)                                   Clément Duvernois — French politician
+  0.61  Q192068    null                     eclecticism (1)                                 eclecticism — conceptual approach
+  0.81  Q20951     person       1830–1905   Elisee Reclus (1)                               Élisée Reclus — French geographer and writer (1830–1905)
+  0.39  Q179541    null         307 BC–     Epicureans (1)                                  Epicureanism — philosophical movement developed by Epicurus
+  0.65  Q102585    person       1762–1814   Fichte (1)                                      Johann Gottlieb Fichte — German philosopher (1762–1814)
+  0.58  Q133331    organisation 325–325     first Council (1)                               First Council of Nicaea — council of Christian bishops in Nicaea, 325
+  0.45  Q322676    person       1815–1884   Fleury (1)                                      Émile Félix Fleury — French diplomat (1815-1884)
+  0.56  Q63558     person       1809–1885   Generals Manteuffel (1)                         Edwin Freiherr von Manteuffel — German general (1809–1885)
+  0.57  Q286644    person       1802–1881   Girardins (1)                                   Émile de Girardin — French politician and journalist (1802-1881)
+  0.62  Q193373    null                     Gordian knot (1)                                Gordian knot — knot in Greek mythology, used as a metaphor for difficult problems with little or n
+  0.60  Q34836     person       1822–1885   Grant (1)                                       Ulysses S. Grant — president of the United States from 1869 to 1877
+  0.73  Q133063    person       1020–1085   Gregory VII (1)                                 Gregory VII — Pope of the Catholic Church from 1073 to 1085
+  0.79  Q1474268   organisation 1790–1794   Hebertists (1)                                  Hébertists — political faction during the French Revolution
+  0.40  Q160598    null                     heresies (1)                                    heresy — belief or theory that is strongly at variance with established beliefs or customs
+  0.26  Q37302     null                     Holy Ghost (1)                                  Holy Spirit — conception of God, or an attribute thereof, in various religions
+  0.62  Q840665    null                     idolatry (1)                                    idolatry — idol worship
+  0.56  Q16847489  null                     infallibility (1)                               infallibility — inability to be wrong; exact correctness for sure
+  0.82  Q309854    person       1753–1821   Joseph de Maistre (1)                           Joseph de Maistre — Savoyard philosopher, writer, lawyer, and diplomat (1753-1821)
+  0.56  Q923619    person       1809–1880   Jules Favres (1)                                Jules Favre — French politician and lawyer (1809-1880)
+  0.57  Q548532    person       1814–1896   Jules Simons (1)                                Jules Simon — French politician (1814-1896)
+  0.59  Q104154    person       1811–1877   Leverriers (1)                                  Urbain Le Verrier — French astronomer (1811-1877)
+  0.78  Q355112    person       1811–1882   Louis Blanc (1)                                 Louis Blanc — French politician and historian (1811-1882)
+  0.57  Q9554      person       1483–1546   Luther (1)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.63  Q211326    person       800 BC–730 BC Lycurgus (1)                                    Lycurgus of Sparta — legislator of Sparta
+  0.79  Q123041    person       1766–1817   Madame de Stael (1)                             Germaine de Staël — Genevan-French author (1766-1817)
+  0.48  Q157130    person       1826–1920   Madame Eugenie (1)                              Eugénie de Montijo — Empress consort of the French from 1853 to 1870 (1826–1920)
+  0.45  Q9458      person       571–632     Mahomet (1)                                     Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.62  Q241588    null                     middle class (1)                                middle class — class of people in the middle of a societal hierarchy
+  0.53  Q44205     person       1800–1891   Moltke (1)                                      Helmuth von Moltke the Elder — German Field Marshal (1800–1891)
+  0.56  Q1392270   person       1796–1866   Mouravieffs (1)                                 Mikhail Muravyov-Vilensky — Russian imperial statesmen (1796-1866)
+  0.84  Q60684     person       1772–1801   Novalis (1)                                     Novalis — German poet and writer (1772-1801)
+  0.67  Q1290      person       1623–1662   Pascal (1)                                      Blaise Pascal — French mathematician, physicist, inventor, writer, and Christian philosopher (1623
+  0.54  Q764156    person       1813–1884   Pelletans (1)                                   Eugène Pelletan — French politician (1813-1884)
+  0.47  Q851824    null                     persecution (1)                                 persecution — systematic mistreatment of an individual or group by another individual or group
+  0.79  Q271949    person                   Procrustes (1)                                  Procrustes — son of Poseidon in Greek mythology
+  0.52  Q33203     organisation             Protestant Methodists (1)                       Methodism — group of historically related denominations of Protestant Christianity
+  0.64  Q5749      person       1809–1865   Proudhon (1)                                    Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.51  Q207162    polity       1815–1830   Restoration (1)                                 Bourbon Restoration in France — period of French history, 1814–1830
+  0.61  Q3060162   person       1814–1884   Rouher (1)                                      Eugène Rouher — French politician (1814-1884)
+  0.63  Q965524    person       1763–1845   Royer-Collard (1)                               Pierre Paul Royer-Collard — French academic (1763-1845)
+  0.57  Q44015     person       11–99       Saint John (1)                                  John the Apostle — apostle of Jesus; son of Zebedee and Salome, brother of James; traditionally id
+  0.67  Q44269     person       250–350     Saint Nicholas (1)                              Saint Nicholas — 4th-century Christian bishop and saint
+  0.75  Q33923     person       1 BC–65     Saint Peter (1)                                 Saint Peter — apostle of Jesus Christ
+  0.71  Q5428      place                    Siberia (1)                                     Siberia — geographical region of Russia comprising North Asia
+  0.78  Q102561    person                   Sisyphus (1)                                    Sisyphus — king of Ephyra in Greek mythology
+  0.40  Q1395219   null                     Skeptics (1)                                    skepticism — questioning attitude or doubt toward knowledge claims that are seen as mere belief or
+  0.71  Q133337    person       638 BC–558 BC Solon (1)                                       Solon — Athenian legislator
+  0.41  Q639137    null         1861–1942   Temps (1)                                       Le Temps — French newspaper (1861-1942)
+  0.59  Q174929    person       150–220     Tertullianus (1)                                Tertullian — Roman Christian theologian and writer (c. 155 – c. 220)
+  0.52  Q5738      person       1797–1877   Thiers (1)                                      Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.59  Q58202     polity       1830–1848   throne of July (1)                              July Monarchy — kingdom governing France, 1830–1848
+  0.59  Q57239     person       1773–1853   Tiecks (1)                                      Ludwig Tieck — German poet, writer, and critic (1773–1853)
+  0.53  Q327381    person       1849–1870   Tropmanns (1)                                   Jean-Baptiste Troppmann — French spree killer (1849-1870)
+  0.27  Q3551587   null         1806–       University (1)                                  University of France — former university in France
+  0.47  Q553128    person       1585–1619   Vanini (1)                                      Giulio Cesare Vanini — Italian philosopher
+  0.56  Q2404639   person       1813–1883   Veuillots (1)                                   Louis Veuillot — French journalist (1813-1883)
+  0.61  Q318337    person       1790–1870   Villemain (1)                                   Abel-François Villemain — French politician and writer (1790-1870)
+  0.48  Q64634     person       1808–1887   Werder (1)                                      August von Werder — Prussian general (1808-1887)
+  0.45  Q139557    person       1768–1823   Werners (1)                                     Zacharias Werner — German poet, dramatist and priest
+
+Review: not fed until a human flips them (overrides): 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.89  Q23540     organisation 1517–       Protestant (8)                                  Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+        the name is one of its aliases; 1517–, in the era 1789–1882; 183 sitelinks; 8 mentions; next: Q682443 Episcopal Church; held: the book's longer names give "Protestant" to Q23540 Protestantism (Protestant Churches) and Q33203 Methodism (Protestant Methodists)
+  0.64  Q9592      organisation 1–          Apostolic (2)                                   Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+        the name is one word of its name; 1–, in the era 1789–1882; 207 sitelinks; 2 mentions; next: Q145093 Apostolic Palace
+  0.66  Q58202     polity       1830–1848   July (1)                                        July Monarchy — kingdom governing France, 1830–1848
+        the name is one word of its name; 1830–1848, in the era 1789–1882; 55 sitelinks; 1 mention; no other candidate
+
+Book-only names: 61, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Mazzini": 'Q187336', // Giuseppe Mazzini (in the shelf)
+  "Robespierre": 'Q44197', // Maximilien Robespierre (in the shelf)
+  "William I": 'Q150652', // Wilhelm I (in the shelf)
+  "King William": 'Q150652', // Wilhelm I (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Supreme Being": 'Q1277069', // Cult of the Supreme Being (in the shelf)
+  "Beranger": 'Q324998', // Pierre-Jean de Béranger (in the shelf)
+  "Bonaparte": 'Q517', // Napoleon (in the shelf)
+  "Bonaparte I": 'Q517', // Napoleon (in the shelf)
+  "Courier": 'Q1393399', // Paul Louis Courier (in the shelf)
+  "Galileo": 'Q307', // Galileo Galilei (in the shelf)
+  "Guizots": 'Q157324', // François Guizot (in the shelf)
+  "Lamartine": 'Q188697', // Alphonse de Lamartine (in the shelf)
+  "Michelet": 'Q310791', // Jules Michelet (in the shelf)
+  "Schelling": 'Q60070', // Friedrich Wilhelm Joseph Schelling (in the shelf)
+  "Schellings": 'Q60070', // Friedrich Wilhelm Joseph Schelling (in the shelf)
+  "Stuart Mill": 'Q50020', // John Stuart Mill (in the shelf)
+  "Alexander": 'Q8409', // Alexander the Great (in the shelf)
+  "Bergs": 'Q571572', // Friedrich Wilhelm Rembert von Berg (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Concordat": 'Q1428015', // Concordat of 1801 (in the shelf)
+  "Dante": 'Q1067', // Dante Alighieri (in the shelf)
+  "Doctor Faust": 'Q332885', // Faust (in the shelf)
+  "Duvernois": 'Q2980607', // Clément Duvernois (in the shelf)
+  "Epicureans": 'Q179541', // Epicureanism (in the shelf)
+  "Fichte": 'Q102585', // Johann Gottlieb Fichte (in the shelf)
+  "first Council": 'Q133331', // First Council of Nicaea (in the shelf)
+  "Fleury": 'Q322676', // Émile Félix Fleury (in the shelf)
+  "Generals Manteuffel": 'Q63558', // Edwin Freiherr von Manteuffel (in the shelf)
+  "Girardins": 'Q286644', // Émile de Girardin (in the shelf)
+  "Grant": 'Q34836', // Ulysses S. Grant (in the shelf)
+  "Holy Ghost": 'Q37302', // Holy Spirit (in the shelf)
+  "Jules Favres": 'Q923619', // Jules Favre (in the shelf)
+  "Jules Simons": 'Q548532', // Jules Simon (in the shelf)
+  "Leverriers": 'Q104154', // Urbain Le Verrier (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "Madame Eugenie": 'Q157130', // Eugénie de Montijo (in the shelf)
+  "Mahomet": 'Q9458', // Muhammad (in the shelf)
+  "Moltke": 'Q44205', // Helmuth von Moltke the Elder (in the shelf)
+  "Mouravieffs": 'Q1392270', // Mikhail Muravyov-Vilensky (in the shelf)
+  "Pascal": 'Q1290', // Blaise Pascal (in the shelf)
+  "Pelletans": 'Q764156', // Eugène Pelletan (in the shelf)
+  "Protestant Methodists": 'Q33203', // Methodism (in the shelf)
+  "Restoration": 'Q207162', // Bourbon Restoration in France (in the shelf)
+  "Rouher": 'Q3060162', // Eugène Rouher (in the shelf)
+  "Royer-Collard": 'Q965524', // Pierre Paul Royer-Collard (in the shelf)
+  "Saint John": 'Q44015', // John the Apostle (in the shelf)
+  "Skeptics": 'Q1395219', // skepticism (in the shelf)
+  "Temps": 'Q639137', // Le Temps (in the shelf)
+  "Tertullianus": 'Q174929', // Tertullian (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+  "throne of July": 'Q58202', // July Monarchy (in the shelf)
+  "Tiecks": 'Q57239', // Ludwig Tieck (in the shelf)
+  "Tropmanns": 'Q327381', // Jean-Baptiste Troppmann (in the shelf)
+  "University": 'Q3551587', // University of France (in the shelf)
+  "Vanini": 'Q553128', // Giulio Cesare Vanini (in the shelf)
+  "Veuillots": 'Q2404639', // Louis Veuillot (in the shelf)
+  "Werder": 'Q64634', // August von Werder (in the shelf)
+  "Werners": 'Q139557', // Zacharias Werner (in the shelf)
+  None proposed for 2, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "divine right" (Q839452 divine right of kings): the idea, by the book’s words “divine right” (ideas.mjs), 25 December 2026
+    "heresies" (Q160598 heresy): the idea, by the book’s words “heresies” (ideas.mjs), 25 December 2026
+
+Skipped by the overrides: 35
+  "Christian" (19) → Q23540 Protestantism: an adjective (25 December 2026)
+  "Greek" (9) → Q9129 Greek: the people or an adjective (25 December 2026)
+  "French" (8) → Q30971 French Polynesia: the people or an adjective, not French Polynesia (25 December 2026)
+  "Orient" (6) → Q1916168 Orient: the East in general (25 December 2026)
+  "Catholic" (5) → Q9592 Catholic Church: an adjective (25 December 2026)
+  "Roman" (5) → Q202458 Roman: an adjective (25 December 2026)
+  "German" (4) → Q150652 Wilhelm I: the people or an adjective (25 December 2026)
+  "James" (4) → Q43999 Saint James the Elder: any man (“Peter or James”), not the apostle (25 December 2026)
+  "Peter" (4) → Q33923 Saint Peter: any man (“Peter or James”); the apostle is tagged as Saint Peter (25 December 2026)
+  "Romans" (4) → Q48203 Epistle to the Romans: the people, not the Epistle (25 December 2026)
+  "Oriental" (3) → Q77 Uruguay: an adjective, not Uruguay (25 December 2026)
+  "Russian" (3) → Q34266 Russian Empire: an adjective (25 December 2026)
+  "Christian Christ" (2) → Q1079181 Christian Christophersen Sehested: two words of the sentence; Christ is tagged by its place (25 December 2026)
+  "Christians" (2) → Q2415 Kristiansand Municipality: the faithful, not the Norwegian city (25 December 2026)
+  "Czar" (2) → Q16869 Constantinople: the title (25 December 2026)
+  "Lord" (2) → Q5679 Lord Byron: a title of God, not Byron (25 December 2026)
+  "Adams" (1) → Q1853362 Arthur Adams: the plural of Adam (“our Adams and our Eves”) (25 December 2026)
+  "Ah" (1) → Q6172 Ähtäri: an interjection (25 December 2026)
+  "Alexanders" (1) → Q241455 The Battle of Alexander at Issus: the emperors of Russia of the name, more than one (25 December 2026)
+  "Beneficial" (1) → Q4887418 Beneficial Bank: an adjective (25 December 2026)
+  "Christian Churches" (1) → Q34651 Christian Church: the churches in general (25 December 2026)
+  "Divinities" (1) → Q78852280 Divinities of the Planets and Constellations: a common noun (25 December 2026)
+  "Dumas" (1) → Q38337 Alexandre Dumas: which Dumas of the Second Empire’s “journalists and savants” is meant, the chemist and senator or a writer, the text does not say (25 December 2026)
+  "English" (1) → Q34640 English Channel: an adjective (25 December 2026)
+  "European" (1) → Q46 Europe: an adjective (25 December 2026)
+  "Eves" (1) → Q664998 Evessen: the plural of Eve (25 December 2026)
+  "Gospel" (1) → Q34274 Gospel: the message preached, not a book (25 December 2026)
+  "Indian" (1) → Q1415 Indiana: an adjective, not the State (25 December 2026)
+  "Messrs" (1) → Q911673 Longman: a title (25 December 2026)
+  "Pardon" (1) → Q7136595 Pardon Tillinghast: a common noun (25 December 2026)
+  "Per" (1) → Q419 Peru: the first letters of “Perhaps” and the Latin “per contra”, not Peru (25 December 2026)
+  "Pietri" (1) → Q3903654 Pietro da Pietri: which of the brothers Pietri, both prefects of police under Napoleon III, the text does not say (25 December 2026)
+  "Pomeranian" (1) → Q2471586 Pomeranian War: an adjective (25 December 2026)
+  "Provided" (1) → Q109768710 Provided Gaskill: a common word (25 December 2026)
+  "Wagner" (1) → Q1511 Richard Wagner: Faust’s pupil in the legend, not the composer; no entry of his own (25 December 2026)
+
+Unresolved: 53
+  "Greeks" (4): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c01-p164: …ization of Jehovah, that was realized by the [Greeks] long before the conquest of their country by…
+  "Italian" (4): no candidate fits: Q38 Italy (first dated 1946, after 1882); Q214195 Italian National Institute of Statistics (first dated 1926, after 1882)
+        c00-p03: …ts published by him, in Russian, French, and [Italian], however important they may be, and however …
+  "Appendix" (3): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c01-n18: …” because, as I believe I have proved in the [Appendix] alluded to, this mystery has been and still …
+  "Credo" (2): no candidate fits: Q118848340 Credo (undated and little known (0 sitelinks): a namesake)
+        c01-p19: …ch sum up the very quintessence of theology: [Credo] quia absurdum. Then all discussion ceases, a…
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p36: …y, as well as in face of the exploits of the [Germans] conquering France, which now furnish so stri…
+  "God of the Jews" (2): Wikidata has no item of that name
+        c01-p171: …h, and cruel person of Jehovah, the national [God of the Jews]. But the Jews, in spite of that exclusive na…
+  "Revolutionary Socialists" (2): no candidate fits: Q7318862 Revolutionary Socialists (first dated 1995, after 1882); Q12336267 Revolutionary Socialists (first dated 2009, after 1882); Q1685199 Revolutionary Socialists of Austria (first dated 1934, after 1882)
+        c01-p35: To us materialists and [Revolutionary Socialists], there is nothing astonishing or terrifying …
+  "Voltairean" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p193: …of the first Bonaparte, and, although always [Voltairean], did not view with displeasure the Concordat…
+  "Whence" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p36: …e conquest and realization of human liberty. [Whence] it results that the antiquity of a belief, o…
+  "Achieve" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n90: …uthority and influence beneficent and human? [Achieve] the social revolution. Make all needs really…
+  "Atheist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n28: …glish, and in England to proclaim oneself an [Atheist] is to ostracise oneself, even at this late d…
+  "Atheistic" (1): no candidate fits: Q21656277 Atheistic Dictionary (dated 1983, after 1882)
+        c01-n28: …pite of its numerous reservations, is really [Atheistic]; second, that Mr. Stuart Mill is English, an…
+  "Behold" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …bidden fruit, God himself said (see Bible): “[Behold], the man is become as one of the gods, to kn…
+  "Caesarian" (1): no candidate fits: Q5763780 Caesarians (undated and little known (2 sitelinks): a namesake); Q112059570 Caesarian Conflict: Portrayals of Julius Caesar in Narratives of Civil War (first dated 2012, after 1882)
+        c01-p96: …berty and humanity? It is the triumph of the [Caesarian] or Roman principle.
+  "Caesars" (1): no candidate fits: Q105724045 Caesares (undated and little known (0 sitelinks): a namesake)
+        c01-p95: …s. And its last word? The omnipotence of the [Caesars]. Which means the degradation and enslavement…
+  "Cannibalism" (1): no candidate fits: Q10874223 Chinese cannibalism (undated and little known (6 sitelinks): a namesake); Q104638048 Cannibalism (first dated 1951, after 1882); Q102185617 Cannibalism of the Praying Mantis of Lautreamont (first dated 1934, after 1882)
+        c01-p33: …ore ancient and more universal than slavery? [Cannibalism] perhaps. From the origin of historic society…
+  "Councils" (1): no candidate fits: Q1658219 Councils of Sens (undated and little known (5 sitelinks): a namesake); Q106409125 Councils of Conciliation Act 1867 (undated and little known (0 sitelinks): a namesake); Q109614313 majlis of Saudi Arabia (undated and little known (0 sitelinks): a namesake)
+        c01-p184: …of theological and literary works and in the [Councils], principally by the converted neo-Platonists…
+  "Dio" (1): no candidate fits: Q2794881 Dio (first dated 1988, after 1882)
+        c01-p87: …versal consent expressed by popular suffrage—[Dio] e Popolo—such as these should be called to t…
+  "Divine Being" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p156: …storic evolution, are confounded in a single [Divine Being], pure, eternal, absolute Spirit, creator and…
+  "Ferdinands of Austria" (1): Wikidata has no item of that name
+        c01-p06: …poleon Thirds, of the William Firsts, of the [Ferdinands of Austria], and of the Alexanders of all the Russias.
+  "Generous" (1): no candidate fits: Q59680503 Nicholas Generous (undated and little known (0 sitelinks): a namesake)
+        c01-p27: …zini, Michelet, Quinet, John Stuart Mill.[2] [Generous] and strong souls, great hearts, great minds,…
+  "German Communists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p157: … another in our doctrinaire materialists—the [German Communists]. They have found no way to shake off the rel…
+  "German God" (1): no candidate fits: Q85859220 German Godlyuk (first dated 1992, after 1882)
+        c01-p162: …s of the empire of all the Russias; like the [German God], whom the pietists and the German generals, …
+  "God of Moses" (1): Wikidata has no item of that name
+        c01-p160: …lpable. Jehovah himself, their sole God, the [God of Moses] and the prophets, was still an extremely nat…
+  "God of the Christians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p172: …was born the spiritualistic—but not spirited—[God of the Christians]. The neo-Platonists of Alexandria are known …
+  "Gordian" (1): no candidate fits: Q1537910 Gordian Maugg (first dated 1966, after 1882); Q1537921 Gordian Troeller (first dated 1917, after 1882); Q104639028 Gordian Troeller (undated and little known (0 sitelinks): a namesake)
+        c00-p06: …y of Alexander in cutting with his sword the [Gordian] knot; they will not lift the blade of Charle…
+  "Greeks of Alexandria" (1): Wikidata has no item of that name
+        c01-p168: …sence, but in its real aspect. After him the [Greeks of Alexandria] established the first school of the positive…
+  "Hegelian" (1): no candidate fits: Q142294151 Hegelianism and Personality (dated 1887, after 1882)
+        c01-p210: …eas of Plato, and covered up with a layer of [Hegelian] immanence, accompanied, of course, by an ign…
+  "Jehovah of the Jews" (1): Wikidata has no item of that name
+        c01-p162: …cal ideas in order to spiritualize the gross [Jehovah of the Jews].
+  "Jesuitesses" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p101: … the Dumas; the black phalanx of Jesuits and [Jesuitesses] in every garb; the whole upper and middle bo…
+  "Jewish" (1): no candidate fits: Q666186 Jewish Telegraphic Agency (first dated 1917, after 1882)
+        c01-p160: … have seen how much this transition cost the [Jewish] people, constituting, so to speak, its entir…
+  "Jewish God" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p160: …gation of the existence of earlier gods. The [Jewish God] did not deny the existence of these rivals; …
+  "Knouto-Germanic" (1): Wikidata has no item of that name
+        c01-p203: …f State speaks of God, be he William I., the [Knouto-Germanic] emperor, or Grant, the president of the grea…
+  "London I" (1): no candidate fits: Q2065666 University of the Arts London (first dated 1986, after 1882)
+        c01-n88: [3] In [London I] once heard M. Louis Blanc express almost the…
+  "Ludwig Feuerbach" (1): Wikidata has no item of that name
+        c01-p165: …reat minds who had never heard of each other—[Ludwig Feuerbach], the disciple and demolisher of Hegel, in Ge…
+  "Multiply" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p118: …ed with it, is necessarily infinitely small. [Multiply] milliards of milliards by milliards of milli…
+  "Occidental" (1): no candidate fits: Q13867 Occidental Mindoro (first dated 1950, after 1882); Q1346110 Occidental College (first dated 1887, after 1882); Q77871348 Occidental (first dated 1960, after 1882)
+        c01-p186: …e belief became the ideal basis of the whole [Occidental] and Oriental civilization of Europe; it pene…
+  "Popolo" (1): no candidate fits: Q22698849 Popolo (undated and little known (1 sitelinks): a namesake)
+        c01-p87: … consent expressed by popular suffrage—Dio e [Popolo]—such as these should be called to the govern…
+  "Protestant God" (1): Wikidata has no item of that name
+        c01-p98: …erocious and ingenuous representative of the [Protestant God], Messrs. Bismarck and Moltke, Generals Mante…
+  "Prussians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p108: …olute misery by the regular looting of these [Prussians] of thought, the theologians and metaphysicia…
+  "Redemption" (1): no candidate fits: Q18371806 Redemption (dated 2008, after 1882); Q80098794 Redemption (dated 2003, after 1882)
+        c01-p06: …ed by men. That is called the mystery of the [Redemption], the basis of all the Christian religions. S…
+  "Russian God" (1): Wikidata has no item of that name
+        c01-p162: …reover, he was only a national God, like the [Russian God] worshipped by the German generals, subjects …
+  "Russias" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …of Austria, and of the Alexanders of all the [Russias].
+  "Scotch" (1): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1882); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c01-p210: …philosophers, Descartes and Pascal, Kant and [Scotch] psychologists, all this a superstructure on …
+  "Social Revolution" (1): no candidate fits: Q30601436 Socialist Revolutionary Party (undated and little known (2 sitelinks): a namesake); Q139723188 Social Revolutions in the Modern World (undated and little known (0 sitelinks): a namesake)
+        c01-p40: …I have already said, there is but one remedy—[Social Revolution].
+  "Socialists" (1): no candidate fits: Q752521 Socialist Party of Serbia (first dated 1990, after 1882); Q110780090 Revolutionary Socialist Party (first dated 2022, after 1882); Q2055003 Socialists' Party of Catalonia (first dated 1978, after 1882)
+        c01-p25: … In public life these are known as bourgeois [Socialists].
+  "Starting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p106: …ial, the negation must be necessarily ideal. [Starting] from the totality of the real world, or from…
+  "Supposing" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p04: …st science with the government of societies. [Supposing] even that it were possible to recognize, ami…
+  "Thence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p74: …ot be equal to a comprehension of the whole. [Thence] results, for science as well as for industry…
+  "Weighted" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p20: …the essential conditions of their own power. [Weighted] down by their daily labor, deprived of leisu…
+  "William Firsts" (1): Wikidata has no item of that name
+        c01-p06: …he government of the Napoleon Thirds, of the [William Firsts], of the Ferdinands of Austria, and of the Al…
+  "Witness" (1): no candidate fits: Q1340584 Witness (first dated 1992, after 1882); Q77251818 Witness (undated and little known (0 sitelinks): a namesake); Q134694495 Witness (dated 1986, after 1882)
+        c01-p70: … sort of political aristocracy or oligarchy. [Witness] the United States of America and Switzerland…
+  "Word of God" (1): no candidate fits: Q8034334 Word of God (first dated 1967, after 1882)
+        c01-p99: …into which it penetrates in company with the [Word of God], but rather the exploitation of those countr…

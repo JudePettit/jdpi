@@ -59,6 +59,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['anarchy'] },
     'decline-and-fall-6': { words: ['anarchy'] },
     'economic-consequences-of-the-peace': { at: { anarchy: 'c07-p06' } },
+    'fabian-essays-in-socialism': { words: ['anarchy'] },
     'leviathan': { words: ['anarchy'] },
     'spirit-of-laws-1': { words: ['anarchy'] },
     'spirit-of-laws-2': { words: ['anarchy'] },
@@ -83,6 +84,7 @@ export const IDEAS = [
     'what-is-property': { at: { apotheosis: 'c05-p24' } },
   } },
   { q: 'Q20773771', idea: 'apprenticeship', books: {
+    'conquest-of-bread': { words: ['apprenticeship'] },
     'reflections-on-violence': { words: ['apprenticeship'] },
     'wealth-of-nations-1': { words: ['apprenticeships', 'apprenticeship'] },
     'wealth-of-nations-2': { words: ['apprenticeship'] },
@@ -100,6 +102,8 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['aristocracy'] },
     'decline-and-fall-5': { words: ['aristocracy'] },
     'decline-and-fall-6': { words: ['aristocracy'] },
+    'fabian-essays-in-socialism': { words: ['aristocracy', 'aristocracies'] },
+    'god-and-the-state': { words: ['aristocracy'] },
     'leviathan': { words: ['aristocracy', 'aristocracie'] },
     'english-constitution': { words: ['aristocracy', 'aristocracies'] },
     'spirit-of-laws-1': { words: ['aristocracy', 'aristocracies', 'aristocratic government'] },
@@ -239,7 +243,9 @@ export const IDEAS = [
   { q: 'Q52090', idea: 'bourgeoisie', books: {
     'communist-manifesto': { words: ['bourgeoisie'] },
     'economic-consequences-of-the-peace': { at: { bourgeoisie: 'c06-p14' } },
+    'fabian-essays-in-socialism': { words: ['bourgeoisie'] },
     'free-trade': { words: ['bourgeoisie'] },
+    'god-and-the-state': { words: ['bourgeoisie'] },
     'junius-pamphlet': { words: ['bourgeoisie'] },
     'old-regime-and-the-revolution': { words: ['bourgeoisie'] },
     'socialism-utopian-and-scientific': { words: ['bourgeoisie'] },
@@ -261,6 +267,7 @@ export const IDEAS = [
   { q: 'Q420062', idea: 'capital accumulation', books: {
     'capital-and-interest': { words: ['accumulation of capital', 'formation of capital'], at: { 'accumulation of stock': 'c603-p39' } },
     'economic-consequences-of-the-peace': { at: { 'accumulation of capital': 'c02-p27' } },
+    'fabian-essays-in-socialism': { words: ['accumulation of capital'] },
     'natural-value': { at: { 'formation of capital': 'c411-p06' } },
     'positive-theory-of-capital': { words: ['accumulation of capital', 'formation of capital'] },
     'principles-of-political-economy-and-taxation': { words: ['accumulations of capital', 'accumulation of capital'] },
@@ -290,6 +297,7 @@ export const IDEAS = [
   } },
   // The Junius Pamphlet (20 December 2026): capitalism, whose world policy the book holds to blame for the war.
   { q: 'Q6206', idea: 'capitalism', books: {
+    'fabian-essays-in-socialism': { words: ['capitalism', 'Capitalism'] },
     'junius-pamphlet': { words: ['capitalism'] },
   } },
   { q: 'Q826716', idea: 'catastrophism', books: {
@@ -378,6 +386,7 @@ export const IDEAS = [
   { q: 'Q8432', idea: 'civilization', books: {
     'capital-and-interest': { words: ['civilisation'] },
     'communist-manifesto': { words: ['civilization'] },
+    'conquest-of-bread': { words: ['civilization'] },
     'decline-and-fall-1': { words: ['civilization', 'civilisation'] },
     'decline-and-fall-3': { at: { civilization: 'c38-n185' } },
     'decline-and-fall-4': { words: ['civilization'] },
@@ -385,6 +394,8 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['civilization'] },
     'economic-consequences-of-the-peace': { words: ['civilization'] },
     'essay-on-the-principle-of-population': { words: ['civilization'] },
+    'fabian-essays-in-socialism': { words: ['civilization', 'civilisation'] },
+    'god-and-the-state': { words: ['civilization'] },
     'natural-value': { words: ['civilisation'] },
     'on-liberty': { words: ['civilisation'] },
     'representative-government': { words: ['civilization'] },
@@ -399,9 +410,12 @@ export const IDEAS = [
   } },
   { q: 'Q1744607', idea: 'class struggle', books: {
     'communist-manifesto': { words: ['class struggles', 'class struggle'] },
+    'fabian-essays-in-socialism': { words: ['class struggle'] },
     'junius-pamphlet': { words: ['class struggles', 'class struggle'] },
   } },
   { q: 'Q4227971', idea: 'collective ownership', books: {
+    'conquest-of-bread': { words: ['collective property'] },
+    'fabian-essays-in-socialism': { words: ['collective property'] },
     'what-is-property': { words: ['collective property'] },
   } },
   { q: 'Q1761621', idea: 'command of the sea', books: {
@@ -412,8 +426,11 @@ export const IDEAS = [
   } },
   { q: 'Q1117368', idea: 'common ownership', books: {
     'communist-manifesto': { words: ['common ownership', 'common property'] },
+    'conquest-of-bread': { words: ['common ownership', 'common property'] },
+    'fabian-essays-in-socialism': { words: ['common property'] },
   } },
   { q: 'Q66086', idea: 'communion', books: {
+    'conquest-of-bread': { at: { Communion: 'c10-n23' }, off: ['communion'] },
     'decline-and-fall-2': { off: ['communion'], at: { Eucharist: 'c21-p10' } },
     'decline-and-fall-3': { off: ['communion'], at: { eucharist: 'c27-p124' } },
     'decline-and-fall-4': { off: ['communion'], at: { Eucharist: 'c47-p152' } },
@@ -424,8 +441,10 @@ export const IDEAS = [
   { q: 'Q476300', idea: 'competition', books: {
     'capital-and-interest': { words: ['competition'], not: { Competition: 'c702-n19' } },
     'communist-manifesto': { words: ['competition'] },
+    'conquest-of-bread': { at: { competition: 'c08-p06 c11-p36 c16-p07 c17-p101' }, off: ['competition'] },
     'economic-consequences-of-the-peace': { words: ['competition'] },
     'essay-on-the-principle-of-population': { words: ['competition'] },
+    'fabian-essays-in-socialism': { words: ['competition'] },
     'free-trade': { words: ['competition'] },
     'karl-marx-and-the-close-of-his-system': { words: ['competition'], not: { competition: 'c00-p25' } },
     'natural-value': { words: ['competition'], not: { competition: 'c105-p02 c402-p12 c411-p01 c411-p03 c603-p05' } },
@@ -458,6 +477,7 @@ export const IDEAS = [
     'what-is-property': { words: ['confiscation'] },
   } },
   { q: 'Q580750', idea: 'conscription', books: {
+    'conquest-of-bread': { at: { conscription: 'c02-p04' } },
     'democracy-in-america-1': { words: ['conscription'] },
     'old-regime-and-the-revolution': { words: ['conscription'] },
     'on-war': { at: { conscription: 'c504-p42' } },
@@ -506,6 +526,8 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['despotism'] },
     'decline-and-fall-6': { words: ['despotism'] },
     'english-constitution': { words: ['despotism'] },
+    'fabian-essays-in-socialism': { words: ['despotism'] },
+    'god-and-the-state': { words: ['despotism', 'despotisms'] },
     'on-liberty': { words: ['despotism'] },
     'second-treatise-of-government': { words: ['despotical power'] },
     'discourses-on-livy': { words: ['despotism'] },
@@ -551,6 +573,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['providence'] },
     'decline-and-fall-6': { words: ['providence'], at: { 'divine Providence': 'c62-p23' }, not: { providence: 'c68-p28' } },
     'essay-on-the-principle-of-population': { words: ['providence'] },
+    'god-and-the-state': { words: ['divine providence', 'divine Providence'] },
     'reflections-on-the-revolution-in-france': { words: ['providence'], not: { providence: 'c11-p60 c12-p02 c12-p08' } },
     'the-federalist': { words: ['providence'] },
     'theory-of-moral-sentiments': { words: ['providence'] },
@@ -558,6 +581,8 @@ export const IDEAS = [
   { q: 'Q839452', idea: 'divine right of kings', books: {
     'decline-and-fall-2': { at: { 'divine right': 'c20-n31' } },
     'decline-and-fall-6': { at: { 'divine right': 'c64-p04' } },
+    'fabian-essays-in-socialism': { words: ['divine right'] },
+    'god-and-the-state': { at: { 'divine right': 'c00-p06' } },
     'reflections-on-violence': { at: { 'divine right': 'c107-p93' } },
     'rights-of-man': { words: ['Divine Right'] },
     'what-is-property': { words: ['divine right'] },
@@ -565,8 +590,10 @@ export const IDEAS = [
   { q: 'Q207449', idea: 'division of labour', books: {
     'capital-and-interest': { words: ['division of labour'] },
     'communist-manifesto': { words: ['division of labor'] },
+    'conquest-of-bread': { words: ['division of labour'] },
     'decline-and-fall-4': { at: { 'division of labor': 'c40-p71' } },
     'essay-on-the-principle-of-population': { words: ['divisions of labour'] },
+    'fabian-essays-in-socialism': { words: ['division of labor'] },
     'free-trade': { words: ['division of labor'] },
     'natural-value': { words: ['division of labour'] },
     'origin-of-species': { words: ['division of labour'] },
@@ -607,6 +634,7 @@ export const IDEAS = [
   } },
   { q: 'Q192068', idea: 'eclecticism', books: {
     'capital-and-interest': { words: ['eclecticism', 'eclectics', 'eclectic'] },
+    'god-and-the-state': { words: ['eclecticism'] },
     'positive-theory-of-capital': { words: ['eclectic'] },
     'theory-of-moral-sentiments': { words: ['Eclectics'] },
     'what-is-property': { words: ['eclecticism', 'eclectics', 'eclectic'] },
@@ -622,6 +650,7 @@ export const IDEAS = [
   } },
   { q: 'Q264259', idea: 'economic rent', books: {
     'capital-and-interest': { words: ['rent of land', 'land rent', 'land-rent'], at: { 'theory of rent': 'c602-p18' } },
+    'fabian-essays-in-socialism': { words: ['economic rent', 'rent of land', 'ground rents'] },
     'karl-marx-and-the-close-of-his-system': { at: { 'ground rents': 'c04-p11' } },
     'natural-value': { words: ['rent of land', 'land rent'] },
     'positive-theory-of-capital': { words: ['rent of land', 'land rent'] },
@@ -631,12 +660,15 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['rent of land', 'ground-rents', 'ground-rent', 'land rent'], at: { 'land-rent': 'c407-p191' } },
   } },
   { q: 'Q2251551', idea: 'effective demand', books: {
+    'fabian-essays-in-socialism': { words: ['effective demand'] },
     'principles-of-political-economy-and-taxation': { words: ['effectual demand'] },
     'wealth-of-nations-1': { words: ['effectual demand'] },
     'wealth-of-nations-2': { words: ['effectual demand'] },
   } },
   { q: 'Q380351', idea: 'emancipation', books: {
     'communist-manifesto': { words: ['emancipation'] },
+    'fabian-essays-in-socialism': { words: ['emancipation'] },
+    'god-and-the-state': { words: ['emancipation'] },
     'reflections-on-violence': { words: ['emancipation'] },
     'what-is-property': { words: ['emancipation'], not: { emancipation: 'c03-p13' } },
   } },
@@ -662,12 +694,15 @@ export const IDEAS = [
   { q: 'Q773009', idea: 'equality', books: {
     'common-sense': { words: ['equality'] },
     'communist-manifesto': { at: { equality: 'c03-p34' } },
+    'conquest-of-bread': { words: ['equality'] },
     'decline-and-fall-1': { off: ['equality'], at: { equality: 'c15-p86 c15-p172 c15-p179' } },
     'decline-and-fall-2': { off: ['equality'], at: { equality: 'c21-p197' } },
     'decline-and-fall-4': { off: ['equality'], at: { equality: 'c42-p54 c42-n55 c44-p133' } },
     'decline-and-fall-5': { off: ['equality'], at: { equality: 'c51-p286' } },
     'economic-consequences-of-the-peace': { off: ['equality'], at: { equality: 'c03-p39' } },
     'essay-on-the-principle-of-population': { words: ['equality'] },
+    'fabian-essays-in-socialism': { words: ['equality'] },
+    'god-and-the-state': { words: ['equality'] },
     'natural-value': { off: ['equality'], at: { equality: 'c207-p03' } },
     'on-liberty': { words: ['equality'] },
     'second-treatise-of-government': { words: ['equality'], not: { equality: 'c08-p16 c08-p19' } },
@@ -691,6 +726,7 @@ export const IDEAS = [
     'decline-and-fall-5': { at: { Eutychian: 'c57-p40' } },
   } },
   { q: 'Q1063', idea: 'evolution', books: {
+    'fabian-essays-in-socialism': { words: ['evolution'] },
     'origin-of-species': { words: ['evolution'] },
   } },
   { q: 'Q328293', idea: 'ex post facto law', books: {
@@ -699,8 +735,10 @@ export const IDEAS = [
   { q: 'Q1935127', idea: 'exchange value', books: {
     'capital-and-interest': { words: ['value in exchange', 'exchange values', 'exchange value'], at: { 'exchangeable value': 'c104-p15' } },
     'communist-manifesto': { at: { 'exchange value': 'c01-p18' } },
+    'conquest-of-bread': { words: ['exchange value'] },
     'economic-consequences-of-the-peace': { words: ['exchange value'], at: { 'value in exchange': 'c04-p110' } },
     'essay-on-the-principle-of-population': { words: ['exchangeable value'] },
+    'fabian-essays-in-socialism': { words: ['exchange value', 'exchange values'] },
     'karl-marx-and-the-close-of-his-system': { words: ['exchange values', 'exchange value'], at: { 'value in exchange': 'c05-p26' } },
     'natural-value': { words: ['exchange value'] },
     'origin-of-money': { at: { 'exchange value': 'c08-p05' } },
@@ -747,7 +785,9 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['bounties upon the exportation', 'bounty upon the exportation', 'bounties upon exportation', 'bounty upon exportation', 'bounties', 'bounty'], not: { bounty: 'c401-p30#1 c401-p30#2 c402-p18 c406-p32 c407-p153#1 c407-p153#2 c407-p153#3 c501-p179 c503-p02#1 c503-p02#2 c503-p65', bounties: 'c407-p04' } },
   } },
   { q: 'Q86757', idea: 'expropriation', books: {
+    'conquest-of-bread': { words: ['expropriation'] },
     'economic-consequences-of-the-peace': { words: ['expropriation'] },
+    'fabian-essays-in-socialism': { words: ['expropriation'] },
     'reflections-on-violence': { words: ['expropriation'] },
     'what-is-property': { words: ['expropriation'] },
   } },
@@ -756,6 +796,7 @@ export const IDEAS = [
   } },
   { q: 'Q168247', idea: 'famine', books: {
     'communist-manifesto': { at: { famine: 'c01-p31' } },
+    'conquest-of-bread': { at: { famine: 'c02-p35 c02-p43 c05-p07 c05-p102 c05-p109 c05-p131', Famine: 'c05-p07' } },
     'decline-and-fall-1': { words: ['famine'], at: { famines: 'c02-p134' } },
     'decline-and-fall-2': { words: ['famine'] },
     'decline-and-fall-3': { words: ['famine'] },
@@ -790,6 +831,7 @@ export const IDEAS = [
   { q: 'Q11071039', idea: 'Fee tail', books: {
     'decline-and-fall-1': { at: { entails: 'c06-p178' } },
     'decline-and-fall-4': { at: { entails: 'c44-p204' } },
+    'fabian-essays-in-socialism': { words: ['entail'] },
     'reflections-on-the-revolution-in-france': { at: { entail: 'c10-p08' } },
     'wealth-of-nations-1': { words: ['entails', 'entail'] },
   } },
@@ -804,6 +846,7 @@ export const IDEAS = [
     'democracy-in-america-1': { words: ['feudal system'] },
     'democracy-in-america-2': { words: ['feudal system'] },
     'economic-consequences-of-the-peace': { at: { feudalism: 'c07-p65' } },
+    'fabian-essays-in-socialism': { words: ['feudalism', 'feudal system'] },
     'natural-value': { at: { feudal: 'c207-p03' } },
     'old-regime-and-the-revolution': { words: ['feudal system', 'feudalism'] },
     'on-liberty': { at: { feudality: 'c03-p15' } },
@@ -835,6 +878,7 @@ export const IDEAS = [
     'decline-and-fall-1': { at: { 'free-will': 'c09-p73' } },
     'decline-and-fall-3': { at: { 'freedom of the will': 'c37-p117', 'free will': 'c33-p36' } },
     'decline-and-fall-4': { at: { 'free will': 'c39-p131' } },
+    'god-and-the-state': { words: ['free will'], not: { 'free will': 'c01-p98' } },
     'leviathan': { words: ['free will', 'free-will'] },
     'the-prince': { words: ['free will'] },
     'what-is-property': { words: ['free-will'] },
@@ -896,6 +940,7 @@ export const IDEAS = [
   } },
   { q: 'Q3024789', idea: 'government debt', books: {
     'economic-consequences-of-the-peace': { words: ['national debt', 'public debt'], at: { 'public debts': 'c04-p36' } },
+    'fabian-essays-in-socialism': { words: ['national debt'] },
     'principles-of-political-economy-and-taxation': { words: ['national debt'] },
     'protection-or-free-trade': { words: ['public debts', 'public debt'] },
     'reflections-on-the-revolution-in-france': { words: ['public debts'], at: { 'national debt': 'c10-p68', 'public debt': 'c10-p48' } },
@@ -907,6 +952,7 @@ export const IDEAS = [
   } },
   { q: 'Q170161', idea: 'guild', books: {
     'communist-manifesto': { words: ['guilds', 'guild'] },
+    'conquest-of-bread': { at: { guilds: 'c03-p29 c11-p36' } },
     'old-regime-and-the-revolution': { words: ['guilds'] },
     'on-war': { at: { guild: 'c305-p03' } },
     'reflections-on-violence': { at: { guild: 'c104-p20' } },
@@ -931,6 +977,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['heresies', 'heresy'] },
     'decline-and-fall-5': { words: ['heresies', 'heresy'] },
     'decline-and-fall-6': { words: ['heresies', 'heresy'] },
+    'god-and-the-state': { words: ['heresies'] },
     'leviathan': { words: ['haeresies', 'haeresie'] },
     'on-liberty': { at: { heresy: 'c02-p25' } },
     'reflections-on-the-revolution-in-france': { at: { heresies: 'c11-p103' } },
@@ -991,6 +1038,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['idolatry'] },
     'decline-and-fall-5': { words: ['idolatry'], at: { Idolatry: 'c49-p101' } },
     'decline-and-fall-6': { words: ['idolatry'] },
+    'god-and-the-state': { words: ['idolatry'] },
     'leviathan': { words: ['idolatry'] },
     'spirit-of-laws-2': { words: ['idolatry'] },
     'reflections-on-violence': { words: ['idolatry'] },
@@ -1016,6 +1064,8 @@ export const IDEAS = [
   } },
   { q: 'Q12964976', idea: 'individuality', books: {
     'communist-manifesto': { words: ['individuality'] },
+    'fabian-essays-in-socialism': { words: ['individuality'] },
+    'god-and-the-state': { words: ['individuality'] },
     'on-liberty': { words: ['individuality'] },
   } },
   { q: 'Q44777', idea: 'indulgence', books: {
@@ -1025,6 +1075,7 @@ export const IDEAS = [
   { q: 'Q16847489', idea: 'infallibility', books: {
     'decline-and-fall-1': { at: { infallibility: 'c15-n112' } },
     'decline-and-fall-4': { at: { infallibility: 'c47-n89' } },
+    'god-and-the-state': { words: ['infallibility'] },
     'on-liberty': { words: ['infallibility'] },
     'reflections-on-the-revolution-in-france': { at: { infallibility: 'c09-p13' } },
     'what-is-property': { words: ['infallibility'] },
@@ -1052,6 +1103,7 @@ export const IDEAS = [
   } },
   { q: 'Q170924', idea: 'interest', books: {
     'capital-and-interest': { words: ['interest'], not: { interest: 'c101-p04#5 c101-p29#1 c101-p32 c102-p32#3 c102-p35 c102-p44#5 c102-p60#5 c102-p94#4 c102-p112#2 c104-p04#2 c104-n05#1 c104-n05#2 c104-n05#3 c104-p26#1 c104-p32 c105-p02#2 c201-p02 c203-p44 c203-p80 c203-n147#2 c302-p18 c307-p04 c309-p11#4 c501-n46 c602-n41 c800-p14#3 c501-p22#2 c501-p22#3 c702-n04', Interest: 'c601-n08' } },
+    'conquest-of-bread': { at: { interest: 'c04-p56 c14-p24 c15-p05 c17-p22' }, off: ['interest'] },
     'decline-and-fall-1': { off: ['interest'], at: { interest: 'c06-p120' } },
     'decline-and-fall-2': { off: ['interest'], at: { interest: 'c17-p236#1' } },
     'decline-and-fall-3': { off: ['interest'], at: { interest: 'c31-n38' } },
@@ -1082,11 +1134,13 @@ export const IDEAS = [
     'on-war': { words: ['interior lines'] },
   } },
   { q: 'Q282825', idea: 'Iron law of wages', books: {
+    'fabian-essays-in-socialism': { words: ['iron law of wages', 'iron law'] },
     'natural-value': { words: ['iron law'] },
     'positive-theory-of-capital': { at: { 'iron law of wages': 'c105-p34', 'Iron Law': 'c00-p40' } },
   } },
   { q: 'Q134161', idea: 'joint-stock company', books: {
     'communist-manifesto': { at: { 'joint-stock companies': 'c03-n13' } },
+    'fabian-essays-in-socialism': { words: ['joint-stock company', 'joint-stock companies'] },
     'karl-marx-and-the-close-of-his-system': { at: { 'joint stock companies': 'c00-p12', 'joint stock company': 'c02-p11' } },
     'on-liberty': { at: { 'joint-stock companies': 'c05-p20', 'joint stock companies': 'c05-p13' } },
     'wealth-of-nations-2': { words: ['joint-stock companies', 'joint-stock company'], at: { 'joint stock company': 'c405-p35' } },
@@ -1109,6 +1163,7 @@ export const IDEAS = [
   } },
   { q: 'Q178790', idea: 'labor union', books: {
     'communist-manifesto': { words: ["trades' unions"] },
+    'fabian-essays-in-socialism': { words: ['Trades Unions', 'Trade Unions'] },
     'on-liberty': { at: { 'trades unions': 'c00-p20' } },
     'positive-theory-of-capital': { at: { 'Trade Unions': 'c00-p27' } },
     'protection-or-free-trade': { words: ['trades unions', 'trade unions'] },
@@ -1164,6 +1219,7 @@ export const IDEAS = [
     'decline-and-fall-2': { words: ['logos'] },
   } },
   { q: 'Q10953913', idea: 'luxury', books: {
+    'conquest-of-bread': { words: ['luxuries', 'luxury'] },
     'discourses-on-livy': { words: ['luxury'] },
     'essay-on-the-principle-of-population': { words: ['luxuries', 'luxury'] },
     'principles-of-political-economy-and-taxation': { words: ['luxuries', 'luxury'] },
@@ -1204,6 +1260,7 @@ export const IDEAS = [
     'spirit-of-laws-2': { words: ['manumission', 'manumissions'] },
   } },
   { q: 'Q842271', idea: 'marginal utility', books: {
+    'fabian-essays-in-socialism': { words: ['marginal utility', 'final utility'] },
     'natural-value': { words: ['marginal utility'], at: { 'marginal utilities': 'c308-n05' } },
     'positive-theory-of-capital': { words: ['marginal utilities', 'marginal utility', 'final utility'] },
   } },
@@ -1211,6 +1268,7 @@ export const IDEAS = [
     'capital-and-interest': { words: ['market prices', 'market price'] },
     'decline-and-fall-4': { words: ['market price'] },
     'essay-on-the-principle-of-population': { words: ['market price'] },
+    'fabian-essays-in-socialism': { words: ['market price'] },
     'karl-marx-and-the-close-of-his-system': { words: ['market prices'], at: { 'market price': 'c02-p14' } },
     'natural-value': { words: ['market price'] },
     'positive-theory-of-capital': { words: ['market prices', 'market price'] },
@@ -1226,6 +1284,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['martyrdom'] },
     'decline-and-fall-5': { words: ['martyrdom'] },
     'decline-and-fall-6': { words: ['martyrdom'] },
+    'god-and-the-state': { at: { martyrdom: 'c01-p99 c01-p173' }, off: ['martyrdom'] },
     'on-liberty': { at: { martyrdom: 'c02-p17' } },
     'reflections-on-the-revolution-in-france': { at: { martyrdom: 'c10-p68' } },
     'reflections-on-violence': { words: ['martyrdom'] },
@@ -1234,6 +1293,8 @@ export const IDEAS = [
   { q: 'Q260747', idea: 'means of production', books: {
     'capital-and-interest': { words: ['instruments of production', 'means of production'] },
     'communist-manifesto': { words: ['instruments of production', 'means of production'] },
+    'conquest-of-bread': { words: ['instruments of production', 'means of production'] },
+    'fabian-essays-in-socialism': { words: ['means of production', 'instruments of production'] },
     'karl-marx-and-the-close-of-his-system': { words: ['means of production'] },
     'natural-value': { words: ['means of production'], at: { 'instruments of production': 'c302-p09' } },
     'positive-theory-of-capital': { words: ['instruments of production', 'means of production'] },
@@ -1253,6 +1314,7 @@ export const IDEAS = [
     'what-is-property': { at: { 'instrument of commerce': 'c06-p60' } },
   } },
   { q: 'Q162527', idea: 'mercantilism', books: {
+    'fabian-essays-in-socialism': { words: ['mercantile system'] },
     'protection-or-free-trade': { words: ['mercantile system'] },
   } },
   { q: 'Q35277', idea: 'metaphysics', books: {
@@ -1261,6 +1323,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['metaphysics'] },
     'decline-and-fall-5': { at: { metaphysics: 'c52-p78' } },
     'decline-and-fall-6': { at: { metaphysics: 'c66-p130' } },
+    'god-and-the-state': { words: ['metaphysics'] },
     'karl-marx-and-the-close-of-his-system': { at: { metaphysics: 'c00-p06' } },
     'leviathan': { at: { Metaphysiques: 'c46-p26#1 c46-p26#2 c46-p28 c46-p51 c47-p45' } },
     'on-liberty': { words: ['metaphysics'] },
@@ -1276,7 +1339,10 @@ export const IDEAS = [
   } },
   { q: 'Q241588', idea: 'middle class', books: {
     'communist-manifesto': { words: ['middle class'] },
+    'conquest-of-bread': { words: ['middle classes', 'middle class', 'middle-class'] },
     'decline-and-fall-4': { at: { 'middle class': 'c44-p133' } },
+    'fabian-essays-in-socialism': { words: ['middle class', 'middle classes'] },
+    'god-and-the-state': { words: ['middle class'] },
     'natural-value': { words: ['middle classes'] },
     'on-liberty': { words: ['middle class'], at: { 'middle classes': 'c02-p23' } },
     'representative-government': { words: ['middle classes', 'middle class'] },
@@ -1290,6 +1356,7 @@ export const IDEAS = [
   } },
   // The Junius Pamphlet (20 December 2026): militarism, named 25 times.
   { q: 'Q177266', idea: 'militarism', books: {
+    'fabian-essays-in-socialism': { words: ['militarism'] },
     'junius-pamphlet': { words: ['militarism'] },
   } },
   { q: 'Q2088231', idea: 'military reserve', books: {
@@ -1348,11 +1415,13 @@ export const IDEAS = [
   { q: 'Q43637', idea: 'monopoly', books: {
     'capital-and-interest': { words: ['monopoly'], not: { monopoly: 'c00-p49' } },
     'communist-manifesto': { at: { monopoly: 'c02-p77' } },
+    'conquest-of-bread': { words: ['monopoly'] },
     'decline-and-fall-1': { at: { monopoly: 'c04-p42' } },
     'decline-and-fall-2': { words: ['monopoly'], not: { monopoly: 'c24-n123' } },
     'decline-and-fall-4': { words: ['monopolies', 'monopoly'], not: { monopoly: 'c44-p81 c44-n84 c44-p188' } },
     'decline-and-fall-5': { words: ['monopoly'] },
     'economic-consequences-of-the-peace': { at: { monopolies: 'c02-p04' } },
+    'fabian-essays-in-socialism': { words: ['monopoly', 'monopolies'] },
     'karl-marx-and-the-close-of-his-system': { words: ['monopoly'] },
     'natural-value': { words: ['monopolies', 'monopoly'] },
     'positive-theory-of-capital': { words: ['monopoly'], not: { monopoly: 'c01-p04' } },
@@ -1383,6 +1452,7 @@ export const IDEAS = [
     'on-war': { words: ['mountain warfare'] },
   } },
   { q: 'Q844212', idea: 'mutualism', books: {
+    'conquest-of-bread': { words: ['mutualism', 'mutualist'] },
     'what-is-property': { at: { MUTUALISM: 'c00-p85' } },
   } },
   { q: 'Q12827256', idea: 'myth', books: {
@@ -1410,6 +1480,7 @@ export const IDEAS = [
     'common-sense': { words: ['natural rights'] },
     'decline-and-fall-1': { at: { 'natural rights': 'c13-p27', 'natural right': 'c07-p01' } },
     'decline-and-fall-4': { at: { 'natural rights': 'c39-p109', 'natural right': 'c44-p283' } },
+    'fabian-essays-in-socialism': { words: ['natural rights'] },
     'leviathan': { words: ['right of nature'] },
     'natural-value': { at: { 'Natural Rights': 'c510-p08' } },
     'protection-or-free-trade': { words: ['natural rights', 'natural right'] },
@@ -1421,6 +1492,7 @@ export const IDEAS = [
     'what-is-property': { words: ['natural rights', 'natural right'] },
   } },
   { q: 'Q43478', idea: 'natural selection', books: {
+    'fabian-essays-in-socialism': { words: ['natural selection'] },
     'origin-of-species': { words: ['natural selection'] },
   } },
   { q: 'Q841440', idea: 'naturalization', books: {
@@ -1431,6 +1503,7 @@ export const IDEAS = [
   } },
   // Smith's "later Platonists", the Eclectics after the age of Augustus, Part VI (24 December 2026).
   { q: 'Q162145', idea: 'Neoplatonism', books: {
+    'god-and-the-state': { words: ['neo-Platonists'] },
     'theory-of-moral-sentiments': { words: ['Platonists'] },
   } },
   { q: 'Q168414', idea: 'Nestorianism', books: {
@@ -1451,6 +1524,7 @@ export const IDEAS = [
     'decline-and-fall-6': { off: ['nobility'], at: { nobility: 'c61-p97#1 c70-p57' } },
     'discourses-on-livy': { words: ['nobility'], not: { nobility: 'c127-p01 c327-p02' } },
     'english-constitution': { words: ['nobility'] },
+    'god-and-the-state': { words: ['nobility'] },
     'reflections-on-the-revolution-in-france': { words: ['nobility'], not: { nobility: 'c10-p22', Nobility: 'c10-p102' } },
     'reflections-on-violence': { off: ['nobility'], at: { nobility: 'c102-p28 c800-p09' } },
     'rights-of-man': { words: ['nobility'] },
@@ -1472,6 +1546,7 @@ export const IDEAS = [
   } },
   { q: 'Q79751', idea: 'oligarchy', books: {
     'decline-and-fall-1': { at: { oligarchies: 'c02-n30' } },
+    'fabian-essays-in-socialism': { words: ['oligarchy'] },
     'on-liberty': { at: { oligarchical: 'c00-p20' } },
     'representative-government': { words: ['oligarchy'] },
     'peloponnesian-war': { words: ['oligarchical', 'oligarchies', 'oligarchy'] },
@@ -1502,6 +1577,7 @@ export const IDEAS = [
     'decline-and-fall-3': { at: { 'original sin': 'c33-p36' } },
     'decline-and-fall-5': { at: { 'original sin': 'c54-p41' } },
     'essay-on-the-principle-of-population': { words: ['original sin'] },
+    'god-and-the-state': { words: ['original sin'] },
     'reflections-on-violence': { words: ['original sin'] },
   } },
   { q: 'Q186240', idea: 'ostracism', books: {
@@ -1560,6 +1636,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['patriotism'] },
     'decline-and-fall-6': { words: ['patriotism'] },
     'economic-consequences-of-the-peace': { at: { patriotism: 'c05-p46' } },
+    'fabian-essays-in-socialism': { words: ['patriotism'] },
     'on-war': { words: ['patriotism'] },
     'peloponnesian-war': { words: ['patriotism'] },
     'reflections-on-the-revolution-in-france': { words: ['patriotism'] },
@@ -1575,6 +1652,7 @@ export const IDEAS = [
   } },
   { q: 'Q836994', idea: 'pauperism', books: {
     'communist-manifesto': { at: { pauperism: 'c01-p56' } },
+    'fabian-essays-in-socialism': { words: ['pauperism'] },
     'on-liberty': { at: { pauperism: 'c05-p23' } },
     'protection-or-free-trade': { words: ['pauperism'] },
     'what-is-property': { words: ['pauperism'] },
@@ -1598,6 +1676,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['persecutions', 'persecution'] },
     'decline-and-fall-5': { words: ['persecution'], at: { persecutions: 'c49-n31' } },
     'decline-and-fall-6': { words: ['persecution'], at: { persecutions: 'c64-n11' } },
+    'god-and-the-state': { words: ['persecution'] },
     'on-liberty': { words: ['persecutions', 'persecution'] },
     'reflections-on-the-revolution-in-france': { words: ['persecutions', 'persecution'], not: { 'persécutions': 'c10-n128' } },
     'reflections-on-violence': { words: ['persecutions', 'persecution'] },
@@ -1672,6 +1751,7 @@ export const IDEAS = [
     'decline-and-fall-3': { words: ['polytheism'] },
     'decline-and-fall-5': { words: ['polytheism'] },
     'decline-and-fall-6': { at: { polytheism: 'c63-p57' } },
+    'god-and-the-state': { words: ['polytheism'] },
   } },
   { q: 'Q285950', idea: 'popular sovereignty', books: {
     'decline-and-fall-1': { at: { 'sovereignty of the people': 'c02-p105' } },
@@ -1701,6 +1781,7 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['right of primogeniture'] },
     'democracy-in-america-1': { words: ['right of primogeniture', 'law of primogeniture', 'primogeniture'] },
     'essay-on-the-principle-of-population': { words: ['right of primogeniture', 'primogeniture'] },
+    'fabian-essays-in-socialism': { words: ['primogeniture'] },
     'old-regime-and-the-revolution': { words: ['right of primogeniture', 'primogeniture'] },
     'rights-of-man': { words: ['primogeniture'] },
     'spirit-of-laws-1': { words: ['right of primogeniture', 'primogeniture'] },
@@ -1712,6 +1793,7 @@ export const IDEAS = [
   { q: 'Q555911', idea: 'private property', books: {
     'capital-and-interest': { words: ['private property'] },
     'communist-manifesto': { words: ['private property'] },
+    'conquest-of-bread': { words: ['private property'] },
     'decline-and-fall-1': { words: ['private property'] },
     'decline-and-fall-2': { words: ['private property'] },
     'decline-and-fall-3': { words: ['private property'] },
@@ -1719,6 +1801,7 @@ export const IDEAS = [
     'decline-and-fall-6': { at: { 'private property': 'c71-p76' } },
     'economic-consequences-of-the-peace': { words: ['private property'] },
     'essay-on-the-principle-of-population': { words: ['administration of property'] },
+    'fabian-essays-in-socialism': { words: ['private property', 'Private Property'] },
     'natural-value': { words: ['private property'] },
     'on-liberty': { at: { 'private property': 'c03-p01' } },
     'peloponnesian-war': { words: ['private property'] },
@@ -1732,6 +1815,8 @@ export const IDEAS = [
   { q: 'Q175490', idea: 'production costs', books: {
     'capital-and-interest': { words: ['costs of production', 'cost of production', 'production costs'] },
     'communist-manifesto': { words: ['cost of production'] },
+    'conquest-of-bread': { words: ['cost of production'] },
+    'fabian-essays-in-socialism': { words: ['cost of production', 'costs of production'] },
     'karl-marx-and-the-close-of-his-system': { words: ['costs of production', 'cost of production'] },
     'natural-value': { words: ['costs of production', 'cost of production'], at: { 'production costs': 'c602-p07' } },
     'positive-theory-of-capital': { words: ['costs of production'], at: { 'cost of production': 'c305-p11', 'production costs': 'c310-p11' } },
@@ -1756,8 +1841,11 @@ export const IDEAS = [
   } },
   { q: 'Q132603', idea: 'proletariat', books: {
     'communist-manifesto': { words: ['proletarians', 'proletariat', 'proletarian'] },
+    'conquest-of-bread': { words: ['proletarians', 'proletariat', 'proletarian'] },
     'economic-consequences-of-the-peace': { at: { proletariat: 'c06-p14' } },
+    'fabian-essays-in-socialism': { words: ['proletariat', 'proletarians'] },
     'free-trade': { words: ['proletarians', 'proletariat'] },
+    'god-and-the-state': { words: ['proletariat'] },
     'junius-pamphlet': { words: ['proletarians', 'proletariat'] },
     'reflections-on-violence': { words: ['proletarians', 'proletariat', 'proletarian'] },
     'socialism-utopian-and-scientific': { words: ['proletariat'] },
@@ -1766,6 +1854,7 @@ export const IDEAS = [
   // Marx's Free Trade (20 December 2026): "protection" in Engels's preface is the policy throughout ("Free Trade or
   // Protection", "protection to home industry"), and the lake's protectionism has it for a name.
   { q: 'Q179073', idea: 'protectionism', books: {
+    'fabian-essays-in-socialism': { at: { Protection: 'c05-p23#1 c05-p23#2 c05-p23#3' }, off: ['protection'] },
     'free-trade': { words: ['protection', 'protectionist'] },
     'protection-or-free-trade': { words: ['protectionism', 'protection', 'protectionist'] },
   } },
@@ -1777,6 +1866,7 @@ export const IDEAS = [
   } },
   { q: 'Q17946', idea: 'public opinion', books: {
     'capital-and-interest': { words: ['public opinion'] },
+    'conquest-of-bread': { words: ['public opinion'] },
     'decline-and-fall-1': { words: ['public opinion'] },
     'decline-and-fall-2': { words: ['public opinion'] },
     'decline-and-fall-3': { words: ['public opinion'] },
@@ -1785,6 +1875,7 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['public opinion'] },
     'economic-consequences-of-the-peace': { words: ['public opinion'] },
     'english-constitution': { words: ['public opinion'] },
+    'fabian-essays-in-socialism': { words: ['public opinion'] },
     'on-liberty': { words: ['public opinion'] },
     'representative-government': { words: ['public opinion'] },
     'democracy-in-america-1': { words: ['public opinion'] },
@@ -1817,6 +1908,7 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['rate of profit'] },
   } },
   { q: 'Q43109', idea: 'referendum', books: {
+    'conquest-of-bread': { words: ['referendum'] },
     'economic-consequences-of-the-peace': { words: ['plebiscite'] },
     'the-federalist': { at: { referendum: 'c20-p21' } },
   } },
@@ -1836,6 +1928,8 @@ export const IDEAS = [
   } },
   { q: 'Q188759', idea: 'representative democracy', books: {
     'communist-manifesto': { at: { 'representative government': 'c03-p34' } },
+    'conquest-of-bread': { words: ['representative government'] },
+    'fabian-essays-in-socialism': { words: ['representative government'] },
     'representative-government': { words: ['representative democracy', 'representative governments', 'representative government'] },
     'rights-of-man': { words: ['representative system', 'representative government'] },
     'the-federalist': { words: ['representative republic'], at: { 'representative government': 'c63-p17' } },
@@ -1866,8 +1960,11 @@ export const IDEAS = [
   } },
   { q: 'Q10931', idea: 'revolution', books: {
     'communist-manifesto': { words: ['revolutions', 'revolution'], not: { revolution: 'c00-p02 c00-p03 c00-p12 c02-p11 c03-p03', Revolution: 'c04-p02' } },
+    'conquest-of-bread': { words: ['revolutions', 'revolution'], not: { revolution: 'c15-p10', Revolution: 'c00-p08 c00-p13 c04-p02 c05-p26#2 c05-n91#2', Revolutions: 'c16-p45' }, as: { 'Q6534': { Revolution: 'c00-p06 c02-p35#1 c02-p35#2 c05-p87#2 c05-p102#2 c05-p118 c07-p07 c13-p40#2 c16-p04' } } },
     'economic-consequences-of-the-peace': { words: ['revolution'], at: { revolutions: 'c07-p94' } },
     'english-constitution': { words: ['revolution', 'revolutions'], not: { Revolution: 'c03-p12#1 c03-p12#2 c04-p43' } },
+    'fabian-essays-in-socialism': { at: { revolution: 'c00-p02 c04-n08 c09-p30' }, off: ['revolution', 'revolutions'] },
+    'god-and-the-state': { at: { revolution: 'c00-p06 c01-p199', revolutions: 'c00-p05' }, off: ['revolution', 'revolutions'] },
     'on-liberty': { words: ['revolution'], not: { revolution: 'c00-p11' } },
     'peloponnesian-war': { words: ['revolution'], at: { revolutions: 'c01-p13' } },
     'reflections-on-violence': { words: ['revolutions', 'revolution'], not: { 'révolution': 'c107-n08', revolutions: 'c104-p141' } },
@@ -1890,6 +1987,7 @@ export const IDEAS = [
     'decline-and-fall-1': { at: { 'right of property': 'c02-n98' } },
     'decline-and-fall-4': { words: ['right of property'], at: { 'rights of property': 'c43-p89' } },
     'decline-and-fall-6': { at: { 'right of property': 'c68-p100' } },
+    'fabian-essays-in-socialism': { words: ['rights of property'] },
     'positive-theory-of-capital': { at: { 'rights of property': 'c601-p16', 'right of property': 'c610-p11' } },
     'reflections-on-the-revolution-in-france': { at: { 'rights of property': 'c10-p31' } },
     'the-federalist': { words: ['rights of property'] },
@@ -1897,10 +1995,12 @@ export const IDEAS = [
   } },
   { q: 'Q162314', idea: 'Roman law', books: {
     'capital-and-interest': { words: ['roman law'] },
+    'conquest-of-bread': { words: ['Roman law'] },
     'decline-and-fall-1': { words: ['roman jurisprudence', 'roman laws', 'roman law'] },
     'decline-and-fall-2': { words: ['roman jurisprudence', 'roman laws', 'roman law'] },
     'decline-and-fall-3': { words: ['roman jurisprudence', 'roman laws', 'roman law'] },
     'decline-and-fall-4': { words: ['roman jurisprudence', 'roman laws', 'roman law'] },
+    'fabian-essays-in-socialism': { words: ['Roman law'] },
     'old-regime-and-the-revolution': { words: ['Roman law'] },
     'reflections-on-violence': { at: { 'Roman law': 'c01-p31' } },
     'spirit-of-laws-1': { words: ['Roman law', 'Roman laws'] },
@@ -1960,6 +2060,7 @@ export const IDEAS = [
   } },
   { q: 'Q103350', idea: 'serfdom', books: {
     'communist-manifesto': { words: ['serfs', 'serf'], at: { serfdom: 'c01-p56' } },
+    'conquest-of-bread': { words: ['serfdom'] },
     'magna-carta': { words: ['villein'] }, // a villein amerced saving his wainage (chapter 20)
     'old-regime-and-the-revolution': { words: ['serfdom'] },
     'protection-or-free-trade': { words: ['serfdom'] },
@@ -1991,6 +2092,7 @@ export const IDEAS = [
   { q: 'Q8463', idea: 'slavery', books: {
     'capital-and-interest': { words: ['slavery'] },
     'communist-manifesto': { off: ['slavery'] },
+    'conquest-of-bread': { at: { slavery: 'c03-p05 c04-p52 c07-p09 c12-p16 c12-p45' }, off: ['slavery'] },
     'decline-and-fall-1': { words: ['slavery'], not: { slavery: 'c01-p10 c01-p113 c03-p53 c03-p96 c03-p101 c06-p20 c07-p02 c07-p80 c13-p27' } },
     'decline-and-fall-2': { words: ['slavery'], not: { slavery: 'c17-p50 c23-p05 c23-p70 c26-n22' } },
     'decline-and-fall-3': { words: ['slavery'], not: { slavery: 'c37-p39' } },
@@ -1999,7 +2101,9 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['domestic slavery', 'slavery'], not: { slavery: 'c67-p49 c70-p126' } },
     'emancipation-proclamation': { words: ['slaves'] }, // "all persons held as slaves" (c01-p04, c01-p08): the condition the proclamation ends
     'english-constitution': { words: ['slavery'] },
+    'fabian-essays-in-socialism': { words: ['slavery'] },
     'gettysburg-and-second-inaugural': { words: ['slavery'] },
+    'god-and-the-state': { words: ['slavery'], not: { slavery: 'c01-p60#1 c01-p60#2' } },
     'natural-value': { at: { slavery: 'c00-p44' } },
     'on-liberty': { words: ['slavery'], not: { slavery: 'c02-p25' } },
     'second-treatise-of-government': { words: ['slavery'] },
@@ -2061,6 +2165,7 @@ export const IDEAS = [
     'decline-and-fall-1': { words: ['established religion'] },
     'decline-and-fall-2': { words: ['established religion'] },
     'decline-and-fall-3': { at: { 'established religion': 'c37-p117' } },
+    'fabian-essays-in-socialism': { words: ['State Church'] },
     'reflections-on-the-revolution-in-france': { words: ['church establishment'], at: { 'religious establishments': 'c10-p02', 'religious establishment': 'c10-p03', 'Church establishments': 'c08-p21', 'established church': 'c09-p20' } },
     'reflections-on-violence': { at: { 'Established Church': 'c106-p155' } },
     'wealth-of-nations-2': { words: ['established church'] },
@@ -2070,6 +2175,7 @@ export const IDEAS = [
     'decline-and-fall-3': { at: { 'state of nature': 'c38-n240' } },
     'decline-and-fall-4': { at: { 'state of nature': 'c44-p188' } },
     'decline-and-fall-5': { at: { 'state of nature': 'c50-p153' } },
+    'fabian-essays-in-socialism': { words: ['state of nature'] },
     'leviathan': { words: ['condition of meer nature', 'naturall condition'] },
     'natural-value': { at: { 'state of nature': 'c510-p08' } },
     'reflections-on-violence': { at: { 'state of nature': 'c103-p32' } },
@@ -2084,10 +2190,13 @@ export const IDEAS = [
     'theory-of-moral-sentiments': { words: ['stoical philosophy', 'stoics'] },
   } },
   { q: 'Q49776', idea: 'strike', books: {
+    'conquest-of-bread': { at: { strike: 'c11-p23' }, off: ['strike'] },
+    'fabian-essays-in-socialism': { at: { strike: 'c01-p29 c05-p04 c05-p32' }, off: ['strike', 'strikes'] },
     'reflections-on-violence': { words: ['strikes', 'strike'], not: { strikes: 'c800-p02#2 c800-p06', strike: 'c104-p90 c104-p97' } },
   } },
   { q: 'Q3510630', idea: 'struggle for existence', books: {
     'essay-on-the-principle-of-population': { words: ['struggle for existence'] },
+    'fabian-essays-in-socialism': { words: ['struggle for existence'] },
     'origin-of-species': { words: ['struggle for existence', 'struggle for life'] },
     'protection-or-free-trade': { words: ['struggle for existence'] },
   } },
@@ -2109,6 +2218,7 @@ export const IDEAS = [
   } },
   { q: 'Q4445093', idea: 'suffrage', books: {
     'english-constitution': { words: ['suffrage'] },
+    'fabian-essays-in-socialism': { words: ['suffrage'] },
     'reflections-on-violence': { words: ['suffrage'] },
     'representative-government': { words: ['suffrage'] },
     'spirit-of-laws-1': { words: ['suffrage', 'suffrages'] },
@@ -2147,6 +2257,7 @@ export const IDEAS = [
   } },
   { q: 'Q166656', idea: 'supply and demand', books: {
     'capital-and-interest': { words: ['supply and demand', 'demand and supply'], at: { 'supply and the demand': 'c203-p36' } },
+    'fabian-essays-in-socialism': { words: ['supply and demand'] },
     'karl-marx-and-the-close-of-his-system': { words: ['supply and demand', 'demand and supply'] },
     'natural-value': { words: ['supply and demand', 'demand and supply'] },
     'origin-of-money': { at: { 'supply and demand': 'c03-p01' } },
@@ -2156,6 +2267,8 @@ export const IDEAS = [
   } },
   { q: 'Q332425', idea: 'surplus value', books: {
     'capital-and-interest': { words: ['surplus value'], at: { 'surplus values': 'c800-p18' } },
+    'conquest-of-bread': { words: ['surplus value', 'surplus-value'] },
+    'fabian-essays-in-socialism': { words: ['surplus value'] },
     'karl-marx-and-the-close-of-his-system': { words: ['surplus value'], at: { 'surplus values': 'c01-p19' } },
     'natural-value': { words: ['surplus value'] },
     'positive-theory-of-capital': { words: ['surplus value'], at: { 'surplus values': 'c610-p10' } },
@@ -2163,6 +2276,7 @@ export const IDEAS = [
     'socialism-utopian-and-scientific': { words: ['surplus-value'] },
   } },
   { q: 'Q721322', idea: 'survival of the fittest', books: {
+    'fabian-essays-in-socialism': { words: ['survival of the fittest'] },
     'origin-of-species': { words: ['survival of the fittest'] },
   } },
   { q: 'Q52389', idea: 'tariff', books: {
@@ -2177,10 +2291,12 @@ export const IDEAS = [
     'wealth-of-nations-2': { off: ['tariff'], at: { tariff: 'c402-p38 c502-p227#1 c502-p227#2' } },
   } },
   { q: 'Q8161', idea: 'tax', books: {
+    'conquest-of-bread': { words: ['taxation', 'taxes', 'tax'] },
     'constitution-of-the-empire-of-japan': { words: ['taxes'] },
     'economic-consequences-of-the-peace': { words: ['taxation'] },
     'english-constitution': { words: ['taxation'] },
     'essay-on-the-principle-of-population': { words: ['taxes'] },
+    'fabian-essays-in-socialism': { words: ['taxation'] },
     'natural-value': { words: ['taxation'], off: ['tax'] },
     'on-liberty': { words: ['taxation'], off: ['tax'] },
     'second-treatise-of-government': { at: { taxes: 'c11-p13 c11-p18' } },
@@ -2205,6 +2321,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['theology'] },
     'decline-and-fall-6': { words: ['theology'] },
     'economic-consequences-of-the-peace': { at: { theology: 'c06-p02' } },
+    'god-and-the-state': { words: ['theology'] },
     'on-liberty': { at: { theology: 'c02-p15' } },
     'on-war': { words: ['theology'] },
     'reflections-on-violence': { words: ['theology'] },
@@ -2213,6 +2330,8 @@ export const IDEAS = [
   } },
   { q: 'Q2575868', idea: 'theory of value', books: {
     'capital-and-interest': { words: ['theory of value', 'value theory'] },
+    'conquest-of-bread': { words: ['theory of value'] },
+    'fabian-essays-in-socialism': { words: ['theory of value', 'value theory'] },
     'karl-marx-and-the-close-of-his-system': { words: ['theory of value'], at: { 'theories of value': 'c03-p09' } },
     'natural-value': { words: ['theories of value', 'theory of value', 'value theory'] },
     'positive-theory-of-capital': { words: ['theory of value', 'value theory'] },
@@ -2251,6 +2370,8 @@ export const IDEAS = [
     'spirit-of-laws-2': { words: ['torture'] },
   } },
   { q: 'Q49780', idea: 'trade unionism', books: {
+    'conquest-of-bread': { at: { 'Trade-unionism': 'c00-p21' } },
+    'fabian-essays-in-socialism': { words: ['Trade Unionism'] },
     'protection-or-free-trade': { words: ['trades unionism'] },
     'reflections-on-violence': { words: ['trades unionism', 'trade unionism', 'syndicalism'] },
   } },
@@ -2307,6 +2428,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['tyranny'] },
     'decline-and-fall-6': { words: ['tyranny'] },
     'economic-consequences-of-the-peace': { words: ['tyranny'] },
+    'fabian-essays-in-socialism': { words: ['tyranny'] },
     'leviathan': { words: ['tyranny'] },
     'english-constitution': { words: ['tyranny'] },
     'spirit-of-laws-1': { words: ['tyranny'] },
@@ -2350,6 +2472,7 @@ export const IDEAS = [
   } },
   { q: 'Q319891', idea: 'universal suffrage', books: {
     'english-constitution': { words: ['universal suffrage'] },
+    'god-and-the-state': { words: ['universal suffrage', 'popular suffrage'] },
     'protection-or-free-trade': { words: ['universal suffrage'] },
     'reflections-on-violence': { words: ['universal suffrage'] },
     'representative-government': { words: ['universal suffrage'] },
@@ -2361,6 +2484,7 @@ export const IDEAS = [
   } },
   { q: 'Q1497178', idea: 'use value', books: {
     'capital-and-interest': { words: ['use values', 'use value'], at: { 'value in use': 'c603-p04' } },
+    'conquest-of-bread': { words: ['use value', 'value in use'] },
     'karl-marx-and-the-close-of-his-system': { words: ['values in use', 'value in use'], at: { 'use value': 'c04-p34' } },
     'natural-value': { words: ['value in use', 'use value'] },
     'origin-of-money': { words: ['value in use'] },
@@ -2389,6 +2513,7 @@ export const IDEAS = [
     'what-is-property': { words: ['usury'] },
   } },
   { q: 'Q160590', idea: 'utilitarianism', books: {
+    'fabian-essays-in-socialism': { words: ['Utilitarianism'] },
     'reflections-on-violence': { at: { 'utilitarian morality': 'c106-p140' } },
   } },
   { q: 'Q466707', idea: 'utility', books: {
@@ -2399,7 +2524,9 @@ export const IDEAS = [
   } },
   { q: 'Q131156', idea: 'utopia', books: {
     'communist-manifesto': { words: ['utopian'], at: { Utopias: 'c03-p63', Utopia: 'c03-n64' } },
+    'conquest-of-bread': { words: ['utopias', 'utopian', 'utopians', 'utopia'] },
     'economic-consequences-of-the-peace': { at: { Utopian: 'c05-p90', Utopia: 'c02-p02' } },
+    'fabian-essays-in-socialism': { words: ['Utopias'] },
     'reflections-on-violence': { words: ['utopias', 'utopian', 'utopia'] },
     'wealth-of-nations-2': { off: ['utopia'], at: { Utopia: 'c503-p72' } },
     'what-is-property': { words: ['utopias', 'utopia'] },
@@ -2422,8 +2549,10 @@ export const IDEAS = [
   { q: 'Q6821213', idea: 'wage', books: {
     'capital-and-interest': { words: ['wages of labour', 'rate of wages', 'wages', 'wage'], off: ['wage fund'], not: { wage: 'c105-p16' } },
     'communist-manifesto': { words: ['wages', 'wage'], at: { 'rate of wages': 'c01-p42' } },
+    'conquest-of-bread': { words: ['wages', 'wage'] },
     'economic-consequences-of-the-peace': { at: { wages: 'c06-p23' } },
     'essay-on-the-principle-of-population': { words: ['wages'] },
+    'fabian-essays-in-socialism': { words: ['wages'] },
     'karl-marx-and-the-close-of-his-system': { words: ['wages of labour', 'rate of wages', 'wages'], at: { wage: 'c03-p68' } },
     'natural-value': { words: ['wages of labour', 'wages', 'wage'], off: ['wage fund'], at: { 'rate of wages': 'c308-p01' } },
     'positive-theory-of-capital': { words: ['wages of labour', 'rate of wages', 'wages', 'wage'], off: ['wage fund'] },
@@ -2437,12 +2566,15 @@ export const IDEAS = [
   { q: 'Q949973', idea: 'wage labor', books: {
     'capital-and-interest': { at: { 'wage-labour': 'c105-p16' } },
     'communist-manifesto': { words: ['wage labor', 'wage-labor'] },
+    'conquest-of-bread': { words: ['wage labour', 'wage-work'] },
+    'fabian-essays-in-socialism': { words: ['wage labor'] },
     'free-trade': { words: ['wages-labor'] },
     'positive-theory-of-capital': { at: { 'wage labour': 'c702-p12' } },
   } },
   { q: 'Q191159', idea: 'working class', books: {
     'communist-manifesto': { words: ['working class'], at: { 'working classes': 'c00-p07' } },
     'economic-consequences-of-the-peace': { words: ['laboring classes'] },
+    'fabian-essays-in-socialism': { words: ['working class', 'working classes'] },
     'free-trade': { words: ['working class'] },
     'on-liberty': { words: ['labouring classes'], not: { 'Labouring Classes': 'c00-p15' } },
     'representative-government': { words: ['working classes'] },

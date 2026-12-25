@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:05:37.829Z",
+ "generated": "2026-12-25T09:37:32.710Z",
  "books": [
   {
    "slug": "the-prince",
@@ -129,6 +129,71 @@
    "terms": 1369,
    "generated": "2026-12-25T02:05:36.843Z",
    "positionNone": "applies-none"
+  },
+  {
+   "slug": "conquest-of-bread",
+   "title": "The Conquest of Bread",
+   "shelf": "books",
+   "author": "Peter Kropotkin",
+   "translator": null,
+   "year": 1892,
+   "era": [
+    1871,
+    1913
+   ],
+   "words": 73067,
+   "chapters": 18,
+   "paragraphs": 954,
+   "terms": 1438,
+   "generated": "2026-12-25T09:37:17.814Z"
+  },
+  {
+   "slug": "god-and-the-state",
+   "title": "God and the State",
+   "shelf": "books",
+   "author": "Mikhail Bakunin",
+   "translator": "Benjamin R. Tucker",
+   "year": 1882,
+   "era": [
+    1789,
+    1882
+   ],
+   "words": 28776,
+   "chapters": 2,
+   "paragraphs": 218,
+   "terms": 610,
+   "generated": "2026-12-25T09:37:21.977Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a criticism of Christianity and of technocracy from a materialist, anarchist and individualist perspective",
+     "source": {
+      "name": "English Wikipedia, God and the State",
+      "url": "https://en.wikipedia.org/wiki/God_and_the_State",
+      "read": "2026-12-25",
+      "locator": "the lead (the work criticises Christianity and the then-burgeoning technocracy movement from a materialist, anarchist and individualist perspective; revision 1384288015)"
+     }
+    }
+   }
+  },
+  {
+   "slug": "fabian-essays-in-socialism",
+   "title": "Fabian Essays in Socialism",
+   "shelf": "books",
+   "author": "G. Bernard Shaw, Sidney Webb, William Clarke, Sydney Olivier, Annie Besant, Graham Wallas and Hubert Bland",
+   "translator": null,
+   "year": 1889,
+   "era": [
+    1760,
+    1908
+   ],
+   "words": 92139,
+   "chapters": 11,
+   "paragraphs": 472,
+   "terms": 2294,
+   "generated": "2026-12-25T09:37:31.013Z"
   },
   {
    "slug": "peloponnesian-war",

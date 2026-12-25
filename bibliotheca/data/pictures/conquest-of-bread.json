@@ -1,0 +1,83 @@
+{
+ "slug": "conquest-of-bread",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "kropotkin-nadar",
+   "place": "front",
+   "file": "File:Atelier Nadar - Pierre Kropotkine.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Pierre_Kropotkine.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Atelier_Nadar_-_Pierre_Kropotkine.jpg/500px-Atelier_Nadar_-_Pierre_Kropotkine.jpg",
+   "width": 500,
+   "height": 776,
+   "title": "Atelier Nadar - Pierre Kropotkine",
+   "author": "Nadar",
+   "date": "before 1910",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Nadar",
+     "year": 1910,
+     "source": "https://www.wikidata.org/wiki/Q40116"
+    }
+   ],
+   "bytes": 81614,
+   "read": "2026-12-25",
+   "alt": "Peter Kropotkin, bald and in small round spectacles, his great beard spread over a dark coat: a photograph from the Nadar studio",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     40,
+     1.04
+    ],
+    "to": [
+     50,
+     30,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "travaux-du-champ-de-mars-1790",
+   "place": {
+    "chapters": [
+     17,
+     17
+    ]
+   },
+   "file": "File:Révolution française Travaux du Champ-de-Mars pour la Fête de la Fédération du 14 juillet 1790. 7ème arrondissement, G.28138.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9volution_fran%C3%A7aise_Travaux_du_Champ-de-Mars_pour_la_F%C3%AAte_de_la_F%C3%A9d%C3%A9ration_du_14_juillet_1790._7%C3%A8me_arrondissement,_G.28138.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/R%C3%A9volution_fran%C3%A7aise_Travaux_du_Champ-de-Mars_pour_la_F%C3%AAte_de_la_F%C3%A9d%C3%A9ration_du_14_juillet_1790._7%C3%A8me_arrondissement%2C_G.28138.jpg/500px-R%C3%A9volution_fran%C3%A7aise_Travaux_du_Champ-de-Mars_pour_la_F%C3%AAte_de_la_F%C3%A9d%C3%A9ration_du_14_juillet_1790._7%C3%A8me_arrondissement%2C_G.28138.jpg",
+   "width": 500,
+   "height": 398,
+   "title": "Révolution française Travaux du Champ-de-Mars pour la Fête de la Fédération du 14 juillet 1790. 7ème arrondissement, G.28138",
+   "author": "Goncourt, Jules de (Paris, 17–12–1830 - 20–06–1870), graveur",
+   "date": "En 1869",
+   "licence": "CC0",
+   "licenceUrl": null,
+   "basis": "cc",
+   "bytes": 70572,
+   "read": "2026-12-25",
+   "alt": "Men and women with barrows, baskets and a loaded cart levelling the Champ de Mars for the feast of 14 July 1790: an etching by Jules de Goncourt",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     45,
+     1.06
+    ],
+    "to": [
+     65,
+     55,
+     1.16
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

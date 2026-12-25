@@ -117,7 +117,8 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // And, since step 8 (24 December 2026), Tocqueville's Democracy in America in its two parts and the Old Regime.
 // And, since step 8's card 7.1 and Bagehot (24 December 2026), both volumes of Montesquieu's Spirit of Laws and Bagehot's
 // English Constitution.
-const ON_BOOKS = 95;
+// And, since step 8's cards 9.3 to 9.5 (25 December 2026), Kropotkin's Conquest of Bread, Bakunin's God and the State and the Fabian Essays in Socialism.
+const ON_BOOKS = 98;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -212,7 +213,10 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
   // Step 8's card 7.1 (24 December 2026): both volumes of The Spirit of Laws, for its Books on climate and on slavery,
   // with the class English Wikipedia's article on the book gives its theory.
   const CLIMATE = 'a theory that climate and geography shape the spirit of a people and its laws';
-  const CONTEXTED = { 'spirit-of-laws-1': CLIMATE, 'spirit-of-laws-2': CLIMATE, 'essay-on-the-principle-of-population': 'an argument for the gradual abolition of the poor laws',
+  // Step 8's card 9.5 (25 December 2026): God and the State, in the words of English Wikipedia's article on it.
+  const CONTEXTED = { 'spirit-of-laws-1': CLIMATE, 'spirit-of-laws-2': CLIMATE,
+    'god-and-the-state': 'a criticism of Christianity and of technocracy from a materialist, anarchist and individualist perspective',
+    'essay-on-the-principle-of-population': 'an argument for the gradual abolition of the poor laws',
     'democracy-in-america-1': 'the present and probable future condition of the three races which inhabit the territory of the United States',
     'passing-of-the-great-race': 'scientific racism', 'rising-tide-of-color': 'racialist geopolitics',
     'brown-v-board-of-education': 'racial segregation in public schools', 'dred-scott-v-sandford': 'the denial of citizenship to Black Americans',

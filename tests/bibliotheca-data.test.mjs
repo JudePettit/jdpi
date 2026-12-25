@@ -654,6 +654,17 @@ const STATED = {
   // Bagehot's English Constitution, the second edition of 1872 as Gutenberg gives it, with Gutenberg's numbers: No. I the
   // introduction to the second edition, Nos. II to IX the essays (1 to 9); the author's thirteen bracketed notes.
   'english-constitution': { n: range(1, 9), notes: 13, unmarked: 0, verse: 0, words: [96700, 97700] },
+  // Step 8's card 9.4 (25 December 2026): Kropotkin's Conquest of Bread from Gutenberg #23428, the preface of 1913 (0) and
+  // Chapters I to XVII; thirteen footnotes, the one on Chapter XVI's title set first in that chapter (its mark goes with the
+  // title, so it is the unmarked one), and note 13 in two blocks about its little table of yields, which is verse.
+  'conquest-of-bread': { n: range(0, 17), notes: 14, unmarked: 1, verse: 1, words: [72700, 73500] },
+  // Card 9.5 (the same day): Bakunin's God and the State from Gutenberg #36568, the editors' preface (0) and the unfinished
+  // memoir, which has no chapters (1), with its eleven footnotes.
+  'god-and-the-state': { n: [0, 1], notes: 11, unmarked: 0, verse: 0, words: [28500, 29100] },
+  // Card 9.3 (the same day): the Fabian Essays in Socialism from Gutenberg #69088, Shaw's preface of 1908 (0), Clarke's
+  // The Fabian Society (1), the preface of 1889 (2) and the eight essays (3 to 10); 102 footnotes, the one on the title of
+  // Shaw's Transition set first in that chapter (its mark goes with the title), and the verse that ends Clarke's essay.
+  'fabian-essays-in-socialism': { n: range(0, 10), notes: 102, unmarked: 1, verse: 1, words: [91700, 92600] },
   'peloponnesian-war': { n: range(1, 26), books: 8, notes: 0, verse: 0, words: [203000, 205000] },
   'origin-of-species': { n: range(0, 15), notes: 3, verse: 0, words: [195000, 197000] },
   'wealth-of-nations-1': { n: [0, ...range(101, 111), ...range(200, 205), ...range(301, 304)], books: 3, notes: 0, verse: 14, words: [161500, 163000] },
@@ -1002,7 +1013,8 @@ test('built: every book on the shelf follows the data contract, with the chapter
         if (p.kind === 'verse') { assert.ok(p.text.includes('\n') || /\S {3,}\S/.test(p.text), at(`${p.id} keeps its lines`)); verse++; }
         if (p.kind === 'para') assert.ok(!p.text.includes('\n'), at(`${p.id} is one paragraph`));
         // No Gutenberg boilerplate, no note label left in the text, and the typography set.
-        assert.doesNotMatch(p.text, /gutenberg|\*\*\* ?(START|END)|™|\(return\)/i, at(`${p.id}: no boilerplate`));
+        // (Kropotkin names the printer himself: "the art of printing, that has so little progressed since Gutenberg")
+        assert.doesNotMatch(e.slug === 'conquest-of-bread' && p.id === 'c09-p24' ? p.text.replace('progressed since Gutenberg,', '') : p.text, /gutenberg|\*\*\* ?(START|END)|™|\(return\)/i, at(`${p.id}: no boilerplate`));
         // (a paper's "_" is its own, an address's or a variable's name, v2x_polyarchy: not a mark of italics, which a
         // Gutenberg text sets with it; paper.mjs keeps it and sets the typography outside addresses)
         assert.doesNotMatch(e.paper ? p.text.replace(/https?:\/\/\S+|www\.\S+/g, '') : p.text, e.paper ? /"|(^|\s)'/ : /_|"|(^|\s)'/, at(`${p.id}: typography set`));
@@ -1079,7 +1091,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and step 8's Tocqueville (24 December 2026): Democracy in America in its two parts, the Old Regime and the Revolution.
   // and step 8's card 7.1 and Bagehot (24 December 2026): Montesquieu's Spirit of Laws in two volumes, Bagehot's English
   // Constitution.
-  assert.equal(files.length, 110);
+  // and step 8's cards 9.3 to 9.5 (25 December 2026): Kropotkin's Conquest of Bread, Bakunin's God and the State and the Fabian Essays in Socialism.
+  assert.equal(files.length, 113);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

@@ -1,0 +1,1637 @@
+Fabian Essays in Socialism: the cast — 1093 names the lake does not know, seen at least once (Wikidata: 0 requests, 8799 answers from the cache)
+  resolved 567 into 525 records: 525 auto (fed to the lake), 0 review (fed once a human flips them); 354 unresolved; 172 skipped by the overrides
+  threshold 0.75; 644 overrides; era 1760–1908, names bound to 1908 (1889 for a name only a note uses)
+
+Auto: fed to the lake: 525
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.89  Q84        place        47–         London (58) + LONDON                            London — capital and largest city of England and the United Kingdom
+  0.64  Q476300    null                     competition (42)                                competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.73  Q6821213   null                     wages (37)                                      wage — distribution of a security paid by an employer to an employee
+  0.76  Q192186    null         1884–       Fabian Society (33) + Fabians, Fabian Societie  Fabian Society — British socialist organisation founded in 1884
+  0.80  Q1063      null                     evolution (30)                                  evolution — change in heritable characteristics of biological populations over successive generati
+  0.80  Q6206      null                     capitalism (27)                                 capitalism — economic system in which individuals or firms can acquire and own the means of produc
+  0.62  Q30        polity       1776–       America (26) + American Republic                United States — country located primarily in North America
+  0.66  Q10931     null                     revolution (26)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.78  Q43637     null                     monopoly (25)                                   monopoly — market structure with a single firm dominating the market
+  0.66  Q132603    null                     proletariat (23)                                proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.75  Q23077     polity                   Lancashire (22)                                 Lancashire — ceremonial county in North-West England, United Kingdom
+  0.74  Q1935127   null                     exchange value (18)                             exchange value — attribute of a commodity
+  0.76  Q8161      null                     taxation (18)                                   tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.75  Q264259    null                     economic rent (17)                              economic rent — any payment to an owner or factor of production in excess of the costs needed to b
+  0.85  Q46        place                    Europe (16)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.94  Q11010     organisation 1801–       Parliament (15)                                 Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.47  Q175490    null                     cost of production (14)                         production costs
+  0.88  Q18125     polity       1301–       Manchester (14)                                 Manchester — city in Greater Manchester, England
+  0.76  Q11005     null         1801–       House of Commons (13)                           House of Commons — lower house in the Parliament of the United Kingdom
+  0.75  Q260747    null                     means of production (12)                        means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.92  Q179374    person       1771–1858   Owen (12) + Robert Owen                         Robert Owen — Welsh textile manufacturer and social reformer (1771–1858)
+  0.75  Q241588    null                     middle class (11)                               middle class — class of people in the middle of a societal hierarchy
+  0.71  Q8463      null                     slavery (11)                                    slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.80  Q160270    person       1772–1823   Ricardo (10)                                    David Ricardo — British banker, classical economist and politician (1772-1823)
+  0.55  Q4445093   null                     suffrage (10)                                   suffrage — right to take part in public elections
+  0.75  Q31895     null                     anarchy (9)                                     anarchy — society without a publicly enforced government or violently enforced political authority
+  0.79  Q46083     war          1870–1871   German (9) + last war                           Franco-Prussian War — 1870–1871 military conflict of the Second French Empire versus Prussia and i
+  0.76  Q8432      null                     civilization (8)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.55  Q773009    null                     equality (8)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.67  Q86757     null                     expropriation (8)                               expropriation — seizure of private property without full compensation under government authority
+  0.75  Q37739     null                     feudalism (8)                                   feudalism — combination of legal and military customs and form of government in medieval Europe
+  0.68  Q9061      person       1818–1883   Marx (8)                                        Karl Marx — German-born philosopher (1818–1883)
+  0.85  Q1384      polity       1788–       New York (8)                                    New York — state of the United States of America
+  0.87  Q90        place        300 BC–     Paris (8)                                       Paris — capital and most populous city in France
+  0.63  Q60887     person       1749–1832   Bentham (7)                                     Jeremy Bentham — British philosopher, jurist, and social reformer (1748–1832)
+  0.81  Q2256      polity       601–        Birmingham (7)                                  Birmingham — large city in the West Midlands region of England; classed as the 'second city' of th
+  0.61  Q353238    person       1819–1875   Kingsley (7)                                    Charles Kingsley — British clergyman, historian and novelist (1819–1875)
+  0.51  Q333294    person       1801–1885   Lord Ashley (7) + Lord Shaftesbury              Anthony Ashley-Cooper, 7th Earl of Shaftesbury — British politician (1801-1885)
+  0.73  Q17946     null                     public opinion (7)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.68  Q3510630   null                     struggle for existence (7)                      struggle for existence — concept
+  0.76  Q499956    organisation 1678–1834   Tories (7)                                      Tories — British political party (1678–1834), precursor of the modern Conservative Party
+  0.79  Q108700    organisation 1678–1859   Whigs (7)                                       Whigs — historic liberal political party in the United Kingdom (1678-1859)
+  0.67  Q26832569  person       1852–1901   William Clarke (7) + WILLIAM CLARKE, Clarke     William Clarke — English journalist and socialist
+  0.74  Q2269      null         1760–1820   industrial revolution (6)                       Industrial Revolution — transition to new manufacturing processes in Europe and the United States,
+  0.58  Q171990    null                     Laisser Faire (6) + Laisser-faire, Laissez-fai  laissez faire — abstention by governments from interfering in the workings of the free market
+  0.80  Q181875    person       1788–1850   Peel (6) + Robert Peel                          Robert Peel — Former Prime Minister of the United Kingdom (1788–1850)
+  0.84  Q332442    person       1859–1947   Sidney Webb (6) + SIDNEY WEBB, Webb             Sidney Webb — English socialist economist (1859–1947)
+  0.49  Q191159    null                     working classes (6)                             working class — social class composed of members of the society employed in lower tier jobs
+  0.84  Q123432    polity                   aristocracy (5)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.89  Q1297      place        1837–       Chicago (5)                                     Chicago — city and county seat of Cook County, and largest city in State of Illinois, United State
+  0.84  Q12718     person       1798–1857   Comte (5) + Auguste Comte                       Auguste Comte — French philosopher, mathematician and sociologist (1798–1857)
+  0.72  Q52839522  work         1889–       Fabian Essays (5)                               Fabian Essays in Socialism — collection of essays by the so-called “Fabian Socialists”
+  0.91  Q19185     person       1856–1950   George Bernard Shaw (5) + BERNARD SHAW          George Bernard Shaw — Irish playwright, critic, and polemicist (1856–1950)
+  0.88  Q333519    person       1838–1923   John Morley (5)                                 John Morley — British statesman, writer and journalist (1838–1923)
+  0.59  Q5752      person       1842–1921   Kropotkin (5) + Prince Kropotkin                Peter Kropotkin — Russian revolutionary socialist and philosopher (1842–1921)
+  0.82  Q75784     person       1825–1864   Lassalle (5) + Ferdinand Lassalle, Ferdinand L  Ferdinand Lassalle — German jurist and socialist (1825–1864)
+  0.64  Q681925    null                     Poor Law (5)                                    English Poor Laws — Laws regarding poverty in England, 16th–19th century
+  0.85  Q375791    organisation 1870–1911   Standard Oil Trust (5) + Standard Oil Company   Standard Oil — defunct American oil company (1870–1911)
+  0.72  Q49776     null                     strike (5)                                      strike — work stoppage caused by the mass refusal of employees to work
+  0.70  Q22082330  null                     tyranny (5)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.88  Q81438     person       1819–1892   Whitman (5) + Walt Whitman                      Walt Whitman — American poet, essayist and journalist (1819–1892)
+  0.77  Q15        place                    Africa (4)                                      Africa — continent
+  0.77  Q60837     person       1790–1859   Austin (4) + John Austin                        John Austin — English legal philosopher (1790–1859)
+  0.90  Q1865480   place        1370–1789   Bastille (4)                                    Bastille — former fortress in Paris, France
+  0.81  Q11568     place        1869–       Darwin (4)                                      Darwin — capital city of the Northern Territory, Australia, and the surrounding area
+  0.65  Q207449    null                     division of labor (4)                           division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.87  Q455       work         1768–       Encyclopædia Britannica (4)                     Encyclopædia Britannica — general knowledge English-language encyclopaedia, first published in Sco
+  0.76  Q274545    person       –203 BC     Fabius (4) + Cunctator, Quinctus Fabius Maximu  Quintus Fabius Maximus Verrucosus — Roman statesman and general (c. 280 – 203 BC)
+  0.45  Q842271    null                     final utility (4)                               marginal utility — change in satisfaction resulting from an increase or decrease in consumption of
+  0.71  Q548271    person       1842–1921   Hyndman (4)                                     Henry Hyndman — English writer and politician (1842–1921)
+  0.54  Q134161    null                     joint-stock company (4)                         joint-stock company — business entity which is owned by shareholders
+  0.79  Q39121     place                    Leeds (4)                                       Leeds — city in West Yorkshire, England, United Kingdom
+  0.59  Q4799091   person       1819–1904   Lord Hobhouse (4)                               Arthur Hobhouse, 1st Baron Hobhouse — English lawyer and judge (1819-1904)
+  0.55  Q961022    person       1805–1872   Maurice (4)                                     Frederick Denison Maurice — English theologian, religious author and Christian Socialist (1805-187
+  0.83  Q79751     polity                   oligarchy (4)                                   oligarchy — power structure in which power rests with a small number of people
+  0.54  Q98        null                     Pacific (4)                                     Pacific Ocean — ocean between Asia, Australia and the Americas
+  0.59  Q128902    person       1759–1806   Pitt (4)                                        William Pitt the Younger — British statesman (1759–1806)
+  0.81  Q555911    organisation             Private Property (4)                            private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.64  Q433076    person       1838–1900   Professor Sidgwick (4) + Sedgwick               Henry Sidgwick — English philosopher (1838–1900)
+  0.51  Q179073    null                     Protection (4)                                  protectionism — economic policy of regulating trade between states through government regulations
+  0.54  Q1619120   polity       1832–       Reform Bill (4) + Whig Bill of 1832             Representation of the People Act 1832 — UK law reforming the electoral system of England and Wales
+  0.76  Q123397    work         379 BC–     Republic (4)                                    The Republic — philosophical work written by Plato
+  0.60  Q144535    person       1820–1903   Spencer (4)                                     Herbert Spencer — English philosopher and political theorist (1820–1903)
+  0.65  Q129143    null         1840–       Trafalgar Square (4)                            Trafalgar Square — public space and tourist attraction in central London
+  0.72  Q22905     polity                   Bradford (3)                                    Bradford — city and largest settlement in the City of Bradford district, Yorkshire, England
+  0.80  Q387458    person       1833–1891   Bradlaugh (3) + Charles Bradlaugh               Charles Bradlaugh — British freethinker and politician (1833–1891)
+  0.86  Q99        polity       1850–       California (3)                                  California — state of the United States of America
+  0.59  Q151403    person       1795–1881   Carlyle (3)                                     Thomas Carlyle — Scottish essayist, historian and philosopher (1795–1881)
+  0.70  Q333050    person       1769–1822   Castlereagh (3)                                 Robert Stewart, Viscount Castlereagh — British politician (1769–1822)
+  0.51  Q193974    null                     Chartism (3) + Chartist Movement, Chartists     Chartism — British political movement
+  0.29  Q739609    null                     Christian Socialist (3)                         Christian socialism — religious and political philosophy that blends Christianity and socialism
+  0.71  Q1304246   organisation 1881–1911   Democratic Federation (3) + Social Democratic   Social Democratic Federation — socialist party in the United Kingdom, precursor of the British Soc
+  0.68  Q179352    null                     despotism (3)                                   despotism — form of government
+  0.72  Q181707    person       1772–1837   Fourier (3)                                     Charles Fourier — French utopian socialist and philosopher (1772–1837)
+  0.70  Q4093      place                    Glasgow (3)                                     Glasgow — city in Scotland, United Kingdom
+  0.55  Q6500620   person       1846–1899   Gronlund (3)                                    Laurence Gronlund — United States socialist (1846-1899)
+  0.70  Q140696    person       1720–1778   Hargreaves (3)                                  James Hargreaves — English cotton weaver; inventor of the spinning jenny
+  0.75  Q332595    person       1786–1869   Hobhouse (3) + John Cam Hobhouse                John Hobhouse, 1st Baron Broughton — British politician (1786–1869)
+  0.68  Q11007     null         1801–       House of Lords (3)                              House of Lords — upper house in the Parliament of the United Kingdom
+  0.65  Q1688053   polity                   Jeshurun (3)                                    Jeshurun — poetic name for Israel used in the Hebrew Bible
+  0.72  Q312546    person       1835–1882   Jevons (3) + Stanley Jevons                     William Stanley Jevons — English economist and logician
+  0.63  Q725927    person       1838–1903   Lecky (3)                                       William Edward Hartpole Lecky — Irish politician (1838-1903)
+  0.51  Q9287822   person       1847–1903   Lloyd (3)                                       Henry Demarest Lloyd — American journalist (1847–1903)
+  0.60  Q13362637  null                     Local Government Board (3)                      Local Government Board — United Kingdom legislation
+  0.79  Q739384    polity       1889–1965   London County Council (3)                       London County Council — county council for the County of London
+  0.73  Q13526     person       1766–1834   Malthus (3)                                     Thomas Robert Malthus — British political economist (1766–1834)
+  0.64  Q180107    null                     market price (3)                                market price — economic price for which a good or service is offered in the marketplace
+  0.85  Q271032    person       1822–1888   Matthew Arnold (3) + Arnold                     Matthew Arnold — British poet and cultural critic (1822–1888)
+  0.58  Q182589    person       1834–1896   Morris (3)                                      William Morris — textile designer, artist, writer, printer (1834–1896)
+  0.60  Q669029    person       1838–1906   Mr. Ritchie (3)                                 Charles Ritchie, 1st Baron Ritchie of Dundee — British politician (1838–1906)
+  0.69  Q43478     null                     natural selection (3)                           natural selection — differential survival and reproduction of individuals in nature due to differe
+  0.84  Q1397      polity       1803–       Ohio (3)                                        Ohio — state of the United States of America
+  0.81  Q174807    place                    Old World (3)                                   Old World — collectively Africa, Asia and Europe
+  0.84  Q1400      polity       1787–       Pennsylvania (3)                                Pennsylvania — state of the United States of America
+  0.60  Q204767    null                     Phalanstery (3) + Phalanstère                   phalanstère — building designed for a self-contained utopian community
+  0.86  Q2896920   work         1879–       Progress and Poverty (3)                        Progress and Poverty — non-fiction work by Henry George
+  0.89  Q5597      person       1483–1520   Raphael (3)                                     Raphael — Italian painter and architect (1483–1520)
+  0.43  Q11917765  null                     rights of property (3)                          right to property — the human right to own property
+  0.82  Q961773    person       1837–1910   Robert Giffen (3) + Giffen                      Robert Giffen — British statistician (1837-1910)
+  0.64  Q3060168   person       1836–1899   Secretan (3) + Eugène Secretan                  Eugène Secrétan — French industrialist and art collector (1836-1899)
+  0.69  Q166656    null                     supply and demand (3)                           supply and demand — economic model of price determination in microeconomics
+  0.58  Q5738      person       1797–1877   Thiers (3)                                      Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.78  Q140694    person       1805–1859   Tocqueville (3)                                 Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+  0.66  Q549761    polity                   Warwick (3)                                     Warwick — county town of Warwickshire, England
+  0.79  Q460735    place                    West End (3)                                    West End — district of Central and West London
+  0.82  Q27496     place                    Western Europe (3)                              Western Europe — western part of the European continent
+  0.65  Q189960    place                    Westminster (3)                                 Westminster — area of the City of Westminster in the London Region in England
+  0.70  Q775821    person       1827–1904   William Harcourt (3)                            William Vernon Harcourt — British politician (1827–1904)
+  0.47  Q386213    person       1782–1845   Althorp (2) + Lord Althorp                      John Spencer, 3rd Earl Spencer — British politician (1782-1845)
+  0.84  Q11698     work         1787–       American Constitution (2)                       United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.82  Q464318    person       1847–1933   ANNIE BESANT (2) + Besant                       Annie Besant — British socialist, theosophist, women's rights activist, writer and orator (1847-19
+  0.54  Q294153    person       1732–1792   Arkwright (2)                                   Richard Arkwright — textile entrepreneur; developer of the spinning frame (known as the water fram
+  0.69  Q48        place                    Asia (2)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.65  Q97        null                     Atlantic (2)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.79  Q1356254   person       1854–1926   Bax (2) + Ernest Belfort Bax                    Ernest Belfort Bax — British barrister and journalist (1854–1926)
+  0.75  Q41890     place                    Bayswater (2)                                   Bayswater — area in London, England
+  0.69  Q455776    person       1850–1898   Bellamy (2)                                     Edward Bellamy — American author and socialist (1850–1898)
+  0.85  Q1156      polity       1507–       Bombay (2)                                      Mumbai — capital city in Maharashtra, India
+  0.67  Q52090     null                     bourgeoisie (2)                                 bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.59  Q918782    null         1831–       British Association (2)                         British Science Association — British learned society
+  0.67  Q327       polity                   Brittany (2)                                    Brittany — cultural area located in northwestern France
+  0.72  Q337515    person       1858–1943   Burns (2) + John Burns                          John Burns — English trade unionist and politician (1858–1943)
+  0.63  Q428286    null         1800–1900   Catholic Emancipation (2)                       Catholic Emancipation — 1700s–1800s reduction in anti-Catholic discrimination in the UK and Irelan
+  0.54  Q315999    person       1836–1914   Chamberlain (2)                                 Joseph Chamberlain — British politician (1836-1914)
+  0.87  Q82708     polity       1534–       Church of England (2)                           Church of England — Christian church in England and the Mother Church of the worldwide Anglican Co
+  0.78  Q37320     polity       1796–       Cleveland (2)                                   Cleveland — city in and county seat of Cuyahoga County, Ohio, United States
+  0.54  Q162296    person       1725–1774   Clive (2)                                       Robert Clive — British military officer and East India Company official (1725-1774)
+  0.53  Q333072    person       1804–1865   Cobden (2)                                      Richard Cobden — British Radical and Liberal statesman and manufacturer (1804-1865)
+  0.38  Q4227971   null                     collective property (2)                         collective ownership — ownership of means of production by all members of a group
+  0.59  Q1117368   null                     common property (2)                             common ownership — economic arrangement
+  0.65  Q140692    person       1753–1827   Crompton (2)                                    Samuel Crompton — British inventor, pioneer of the spinning industry (1753-1827)
+  0.57  Q3703192   person       1853–1903   D. G. Ritchie (2)                               David George Ritchie — British philosopher (1853-1903)
+  0.61  Q3525030   person       1840–1900   Davidson (2) + Thomas Davidson                  Thomas Davidson — Scottish-American philosopher and lecturer (1840-1900)
+  0.49  Q127912    null         1776–       Declaration of Independence (2)                 United States Declaration of Independence — 1776 assertion of colonial America's independence from
+  0.80  Q1393      polity       1787–       Delaware (2)                                    Delaware — state of the United States of America
+  0.60  Q335300    person       1823–1900   Duke of Argyle (2)                              George Campbell, 8th Duke of Argyll — Scottish peer, Liberal politician and writer on science, rel
+  0.84  Q23436     polity       601–        Edinburgh (2)                                   Edinburgh — capital city of Scotland, United Kingdom
+  0.58  Q380351    null                     emancipation (2)                                emancipation — effort to procure economic and social rights, political rights or equality
+  0.58  Q34787     person       1820–1895   Engels (2)                                      Friedrich Engels — German philosopher, sociologist and economist (1820–1895)
+  0.57  Q11071039  null                     entail (2)                                      Fee tail — form of trust in English common law
+  0.43  Q6539      null         1789–       Fall of the Bastille (2)                        Storming of the Bastille — 1789 part of the French Revolution
+  0.76  Q160852    person       1809–1898   Gladstone (2)                                   William Ewart Gladstone — British Liberal prime minister (1809–1898)
+  0.68  Q709595    person       1836–1892   Gould (2) + Jay Gould                           Jay Gould — American railroad magnate and financier (1836-1892)
+  0.74  Q1195523   person       1822–1888   Henry Maine (2)                                 Henry James Sumner Maine — British jurist and historian (1822–1888)
+  0.39  Q7467819   null                     Home Rule (2)                                   Irish Home Rule movement — movement that campaigned for self-government for Ireland within the Uni
+  0.71  Q3141942   person       1855–1914   Hubert Bland (2) + HUBERT BLAND                 Hubert Bland — British socialist (1855-1914)
+  0.49  Q7773128   work         1840–       Icaria (2)                                      The Voyage to Icaria — 1840 novel by Étienne Cabet
+  0.60  Q12964976  null                     individuality (2)                               individuality — characteristic that contributes to the differentiation or distinction of someone o
+  0.85  Q271666    person       1773–1836   James Mill (2)                                  James Mill — Scottish historian, economist, political theorist and philosopher (1773-1836)
+  0.57  Q140683    person       1704–1779   Kay (2) + Kaye of Bury                          John Kay — British inventor
+  0.69  Q6542184   organisation             Liberty and Property Defence League (2)         Liberty and Property Defence League — Former British advocacy organisation
+  0.89  Q24826     place        1207–       Liverpool (2)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.48  Q6664051   polity       1888–       Local Government Bill (2)                       Local Government Act 1888 — United Kingdom legislation establishing county councils in England & W
+  0.82  Q1305106   work         1888–       Looking Backward (2)                            Looking Backward — novel by Edward Bellamy
+  0.41  Q5537210   person       1808–1892   Lord Bramwell (2)                               George Bramwell, 1st Baron Bramwell — English judge (1808-1892)
+  0.48  Q243705    person       1830–1903   Lord Salisbury (2)                              Robert Gascoyne-Cecil, 3rd Marquess of Salisbury — British politician and prime minister (1830-190
+  0.52  Q747233    null                     Mammon (2)                                      Mammon — wealth or an entity that promises wealth
+  0.45  Q16983634  polity       1802–       Morals and Health Act (2)                       Health and Morals of Apprentices Act 1802 — 1802 United Kingdom of Great Britain and Ireland Act o
+  0.62  Q242666    person       1858–1943   Mrs. Sidney Webb (2)                            Beatrice Webb — English sociologist, economist, socialist, and social reformer (1858–1943)
+  0.56  Q6978102   null         1883–1960   National Review (2)                             National Review — British monthly magazine (1883-1950)
+  0.79  Q127834    place                    New World (2)                                   New World — Collective term for the Americas and Oceania
+  0.72  Q7328152   person       1789–1861   Oastler (2) + Richard Oastler                   Richard Oastler — Nineteenth century labour reformer (1789-1861)
+  0.53  Q433739    person       1743–1805   Paley (2)                                       William Paley — Christian apologist, natural theologian, utilitarian; (1743-1805)
+  0.57  Q7210236   null         1886–       Political Science Quarterly (2)                 Political Science Quarterly — journal
+  0.80  Q920355    organisation 1883–       Primrose League (2)                             Primrose League — political party
+  0.67  Q5946782   work         1848–       Principles of Political Economy (2)             Principles of Political Economy — non-fiction work by John Stuart Mill
+  0.64  Q184366    person       1825–1895   Professor Huxley (2)                            Thomas Henry Huxley — British biologist and comparative anatomist (1825–1895)
+  0.67  Q5749      person       1809–1865   Proudhon (2)                                    Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.73  Q1686026   organisation 1844–1991   Rochdale Pioneers (2)                           Rochdale Society of Equitable Pioneers — consumer co-operative
+  0.60  Q160278    person       1839–1937   Rockefeller (2)                                 John D. Rockefeller — American industrialist and philanthropist (1839–1937)
+  0.51  Q4404612   person       1780–1835   Sadler (2) + Thomas Sadler                      Michael Thomas Sadler — British politician (1780-1835)
+  0.67  Q35230     null                     Satan (2)                                       Satan — entity in the Abrahamic religions that tells others to do sinful actions
+  0.59  Q7426743   null         1855–1938   Saturday Review (2)                             Saturday Review — British weekly magazine (1855–1938)
+  0.70  Q7550857   work                     Social Statics (2)                              Social Statics — book by Herbert Spencer
+  0.86  Q1456      polity       1788–       South Carolina (2)                              South Carolina — state of the United States of America
+  0.55  Q82934     person       1760–1825   St. Simon (2)                                   Claude Henri de Rouvroy, comte de Saint-Simon — French early socialist theorist (1760-1825)
+  0.76  Q19686     place                    Thames (2)                                      River Thames — river in southern England
+  0.77  Q17252     place                    Thibet (2)                                      Tibet — plateau region in west China
+  0.73  Q7243      person       1828–1910   Tolstoi (2)                                     Leo Tolstoy — Russian author (1828–1910)
+  0.59  Q622778    place                    Tonquin (2)                                     Tonkin — northern part of Vietnam, to the west of the Gulf of Tonkin
+  0.44  Q178790    null                     Trades Unions (2)                               labor union — organization of workers with common goals
+  0.83  Q404158    work         1516–       Utopia (2)                                      Utopia — 1516 book by Thomas More
+  0.44  Q131156    null                     Utopias (2)                                     utopia — community or society possessing highly desirable or perfect qualities
+  0.71  Q324918    person       1841–1923   Von Plener (2)                                  Ernst von Plener — Austrian politician, Minister of Finance 1893-1895
+  0.83  Q660917    person       1845–1915   Walter Crane (2)                                Walter Crane — English artist and book illustrator (1845–1915)
+  0.77  Q42462     polity       71–         York (2)                                        York — city in North Yorkshire, England, United Kingdom
+  0.37  Q1154330   null         1792–       10th of August (1)                              10 August insurrection — insurrection and its outcome in French Revolution
+  0.46  Q1318051   polity       1867–       1867 Household Suffrage (1)                     Reform Act 1867 — United Kingdom legislation
+  0.58  Q620965    null         1799–1799   18th Brumaire (1)                               coup of 18 Brumaire — 1799 coup in Revolutionary France that brought Napoleon to power
+  0.37  Q420062    null                     accumulation of capital (1)                     capital accumulation — gathering or amassing of objects of value; the increase in wealth through c
+  0.81  Q5112      place        1836–       Adelaide (1)                                    Adelaide — capital city of South Australia
+  0.56  Q616939    war          1882–1882   aggression in Egypt in 1882 (1)                 Anglo-Egyptian War — 1882 armed conflict in Egypt
+  0.42  Q188495    battle       1415–       Agincourt (1)                                   Battle of Agincourt — 1415 English victory in the Hundred Years' War
+  0.43  Q209515    null                     Aladdin (1)                                     Aladdin and the Wonderful Lamp — Middle Eastern folk tale; one of the best-known tales associated 
+  0.65  Q15975427  person       1857–1936   Alfred Hayes (1)                                Alfred Hayes — British poet and author
+  0.79  Q464096    organisation 1885–       American Economic Association (1)               American Economic Association — learned society in the field of economics
+  0.58  Q574598    organisation 1838–       Anti-Corn Law (1)                               Anti-Corn Law League — former political movement in Great Britain
+  0.65  Q537152    person       1852–1883   Arnold Toynbee (1)                              Arnold Toynbee — British economic historian (1852–1883)
+  0.83  Q19008     person       1848–1930   Arthur Balfour (1)                              Arthur Balfour — British Prime Minister, Conservative politician, and statesman (1848-1930)
+  0.47  Q326229    person       1848–1919   Astor (1)                                       William Waldorf Astor, 1st Viscount Astor — American politician (1848-1919)
+  0.44  Q189714    person       1760–1797   Babœuf (1)                                      François-Noël Babeuf — French political agitator and journalist (1760-1797)
+  0.50  Q1530      place        762–        Bagdad (1)                                      Baghdad — capital city of Iraq
+  0.53  Q384882    person       1818–1903   Bain (1)                                        Alexander Bain — Scottish philosopher and educationalist (1818–1903)
+  0.49  Q790455    organisation 1762–1995   Baring (1)                                      Barings Bank — English merchant bank
+  0.52  Q1285985   person       1859–1888   Bartelott (1)                                   Edmund Musgrave Barttelot — British Army officer (1859–1888)
+  0.77  Q22889     polity       43–         Bath (1)                                        Bath — city in Somerset, England, United Kingdom
+  0.66  Q76520     person       1840–1913   Bebel (1)                                       August Bebel — German social democrat politician (1840–1913)
+  0.55  Q831377    null         1247–       Bedlam (1)                                      Bethlem Royal Hospital — psychiatric hospital in London
+  0.77  Q3595574   person       1860–1943   Ben Tillett (1)                                 Ben Tillett — British politician (1860-1943)
+  0.57  Q5361726   person       1844–1917   Benjamin Andrews (1)                            Elisha Andrews — American economist and educator (1844–1917)
+  0.78  Q505871    person       1854–1939   Benjamin Tucker (1)                             Benjamin Tucker — American journalist and anarchist (1854-1939)
+  0.79  Q64        polity       1244–       Berlin (1)                                      Berlin — federated state, capital and largest city of Germany
+  0.67  Q188313    polity                   Blackburn (1)                                   Blackburn — town in Lancashire, England, UK
+  0.65  Q150120    place                    Bloomsbury (1)                                  Bloomsbury — district in London
+  0.62  Q184579    place                    Bolton (1)                                      Bolton — town in Greater Manchester, in the North West of England
+  0.81  Q100       polity       1630–       Boston (1)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.73  Q23154     polity       1155–       Bristol (1)                                     Bristol — city in South West England, United Kingdom
+  0.57  Q3555387   null                     Broad Church (1)                                broad church — latitudarian churchmanship in Anglicanism, particularly in the Church of England
+  0.58  Q928662    null         1841–       Brook Farm (1)                                  Brook Farm — intentional community
+  0.72  Q233265    person       1812–1889   Browning (1)                                    Robert Browning — English poet and playwright (1812–1889)
+  0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.64  Q336497    person       1838–1922   Bryce (1)                                       James Bryce, 1st Viscount Bryce — British academic (1838-1922)
+  0.65  Q435699    person       1821–1862   Buckle (1)                                      Henry Thomas Buckle — English historian (1821–1862)
+  0.51  Q108206    person       1628–1688   Bunyan (1)                                      John Bunyan — English writer and preacher (1628–1688)
+  0.77  Q289478    person       1788–1856   Cabet (1)                                       Étienne Cabet — French philosopher (1788–1856)
+  0.76  Q85        place        969–        Cairo (1)                                       Cairo — capital city of Egypt
+  0.49  Q27489511  person       1821–1900   Canon Furse (1)                                 Charles Wellington Furse — English cleric, Archdeacon of Westminster
+  0.49  Q455166    person       1743–1823   Cartwright (1)                                  Edmund Cartwright — British inventor
+  0.76  Q27433     place                    Central Africa (1)                              Central Africa — core region of the African continent
+  0.48  Q563069    person       1780–1847   Chalmers (1)                                    Thomas Chalmers — Scottish mathematician and leader of the Free Church of Scotlandl (1780-1847)
+  0.71  Q338114    person       1843–1911   Charles Dilke (1)                               Sir Charles Dilke, 2nd Baronet — British politician (1843-1911)
+  0.57  Q122553    person       1630–1685   Charles II (1)                                  Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.81  Q438131    person       1749–1806   Charles James Fox (1)                           Charles James Fox — British Whig statesman (1749–1806)
+  0.58  Q1068693   null                     Cheapside (1)                                   Cheapside — street in the City of London
+  0.59  Q418151    war          1856–1860   Chinese policy in 1857 (1)                      Second Opium War — 1856–1860 war between British–French forces and China
+  0.53  Q5110151   null                     Christian Social Union (1)                      Christian Social Union — Anglican social gospel organisation
+  0.62  Q1744607   null                     class struggle (1)                              class struggle — political, economic and social struggle between classes with conflicting interest
+  0.41  Q17308892  person       1828–1904   Clifford (1)                                    Frederick Clifford — British journalist
+  0.63  Q1104283   place                    Coalbrookdale (1)                               Coalbrookdale — village in Telford and Wrekin, Shropshire, England
+  0.54  Q5138848   null         1866–       Cobden Club (1)                                 Cobden Club — society and publishing imprint
+  0.57  Q82409     person       1772–1834   Coleridge (1)                                   Samuel Taylor Coleridge — English poet, literary critic and philosopher (1772–1834)
+  0.57  Q354477    person       1838–1894   Comte de Paris (1)                              Prince Philippe, Count of Paris — head of the house of Orléans (1838-1894)
+  0.56  Q339624    work         1845–       Condition of the English Working Classes (1)    The Condition of the Working Class in England in 1844 — non-fiction work by Friedrich Engels
+  0.54  Q7727452   null         1866–2013   Contemporary Review (1)                         The Contemporary Review — British biannual, formerly quarterly, magazine
+  0.73  Q466039    place                    Continental Europe (1)                          continental Europe — continent of Europe, excluding European islands
+  0.72  Q1133144   polity                   Corn Laws (1)                                   Corn Laws — 19th-century trade restrictions on imported food and grain in the United Kingdom
+  0.56  Q1094147   organisation 1191–       Corporation of London (1)                       City of London Corporation — municipal corporation of City of London
+  0.55  Q17511379  polity       1819–       Cotton Mills Act (1)                            Cotton Mills and Factories Act 1819 — 1819 United Kingdom of Great Britain and Ireland Act of Parl
+  0.35  Q3749769   person       1549–1598   Count Cenci (1)                                 Francesco Cenci — Italian nobleman and murder victim
+  0.53  Q2993469   null         1783–       Countess of Huntingdon’s Connexion (1)          Countess of Huntingdon's Connexion — Welsh Christian denomination, 1783-
+  0.73  Q55019     place                    Covent Garden (1)                               Covent Garden — district in London, England
+  0.51  Q44279     person       1599–1658   Cromwell (1)                                    Oliver Cromwell — English military and political leader (1599–1658)
+  0.30  Q730587    null         1840–       Cunard (1)                                      Cunard Line — British cruise line
+  0.57  Q2605160   null         1846–1930   Daily News (1)                                  The Daily News — national daily newspaper in the United Kingdom (1846-1930)
+  0.49  Q1117425   place        1861–1889   Dakota (1)                                      Dakota Territory — territory of the US between 1861–1889
+  0.50  Q375044    null         1825–       Darlington Railway (1)                          Stockton and Darlington Railway — English railway company, 1825 to 1863
+  0.78  Q317160    person       1785–1859   De Quincey (1)                                  Thomas De Quincey — British author (1785–1859)
+  0.27  Q2565164   null         1789–1944   Débats (1)                                      Journal des débats — French daily (1789-1944)
+  0.35  Q578368    null                     Denshawai atrocity (1)                          Denshawai Incident — 1906 confrontation between British military officers and Egyptian civilians i
+  0.77  Q5686      person       1812–1870   Dickens (1)                                     Charles Dickens — English novelist and social critic (1812–1870)
+  0.56  Q82006     person       1804–1881   Disraeli (1)                                    Benjamin Disraeli — British statesman (1804–1881)
+  0.52  Q839452    null                     divine right (1)                                divine right of kings — political and religious doctrine of the legitimacy of monarchs
+  0.48  Q1584954   person       1847–1914   Donisthorpe (1)                                 Wordsworth Donisthorpe — anarchist and inventor (1847–1914)
+  0.61  Q192687    null         1680–       Downing Street (1)                              Downing Street — street in London, England
+  0.53  Q36517     person       1540–1596   Drake (1)                                       Francis Drake — English sailor and privateer (c. 1540 – 1596)
+  0.66  Q4656587   work         1888–       Dream of John Ball (1)                          A Dream of John Ball — novel by William Morris
+  0.67  Q31178     person       1819–1891   Duke of Bedford (1)                             Francis Russell, 9th Duke of Bedford — British politician and agriculturalist (1819–1891)
+  0.69  Q333256    person       1825–1899   Duke of Westminster (1)                         Hugh Grosvenor, 1st Duke of Westminster — English landowner, politician, and racehorse owner (1825
+  0.57  Q739700    null                     East End (1)                                    East End of London — area of London, England
+  0.58  Q2251551   null                     effective demand (1)                            effective demand — demand in a constrained marketplace
+  0.59  Q60271     person       1840–1892   Emin (1)                                        Emin Paşa — German physician, traveller and Turkish-Egyptian colonial governor (1840-1892)
+  0.46  Q334057    person       1833–1884   Fawcett (1)                                     Henry Fawcett — British academic, politician and economist (1833–1884)
+  0.42  Q337488    person       1794–1855   Fergus O’Connor (1)                             Feargus O'Connor — Irish politician (1794-1855)
+  0.50  Q4484367   person       1784–1849   Fielden (1)                                     John Fielden — British politician; (1784-1849)
+  0.61  Q109858    null         1811–       Fifth Avenue (1)                                Fifth Avenue — north-south avenue in Manhattan, New York
+  0.48  Q746530    person       1830–1913   Flagler (1)                                     Henry Morrison Flagler — American entrepreneur (1830-1913)
+  0.59  Q5734114   person       1849–1936   Foxwell (1)                                     Herbert Foxwell — English economist (1849–1936)
+  0.54  Q150827    work         1816–       Frankenstein (1)                                Frankenstein; or, The Modern Prometheus — 1818 novel by Mary Shelley
+  0.77  Q347222    person       1831–1923   Frederic Harrison (1)                           Frederic Harrison — British historian (1831-1923)
+  0.61  Q33550     person       1712–1786   Frederic the Great (1)                          Frederick II of Prussia — King of Prussia from 1740 to 1786 (1712-1786)
+  0.50  Q591177    person       1825–1910   Furnival (1)                                    Frederick James Furnivall — English lexicographer (1825–1910)
+  0.56  Q272975    organisation             Gatling (1)                                     Gatling gun — 1860s multi-barrel rapid-fire gun of Richard Gatling, or its 1880s-1890s variants
+  0.46  Q324031    person       1840–1897   General Walker (1)                              Francis Amasa Walker — Union Army general and a Commissioner of Indian Affairs (1840-1897)
+  0.72  Q131981    person       1683–1760   George II (1)                                   George II of Great Britain — King of Great Britain and Ireland from 1727 to 1760 (1683–1760)
+  0.75  Q127318    person       1738–1820   George III (1)                                  George III of Great Britain — King of Great Britain and Ireland from 1760 to 1820 (1738–1820)
+  0.30  Q5572821   null         1753–       Glyn Mills (1)                                  Glyn, Mills & Co. — UK business
+  0.49  Q1386939   person       1817–1888   Godin (1)                                       Jean-Baptiste André Godin — French industrialist, writer and political theorist (1817-1888)
+  0.51  Q188569    person       1756–1836   Godwin (1)                                      William Godwin — English journalist, political philosopher and novelist (1756–1836)
+  0.51  Q333749    person       1831–1907   Goschen (1)                                     George Goschen, 1st Viscount Goschen — British statesman and businessman (1831–1907)
+  0.41  Q5591890   person                   Gradgrinds (1)                                  Gradgrind — Term from a character in Dickens's Hard Times
+  0.78  Q2551919   person       1858–1932   GRAHAM WALLAS (1)                               Graham Wallas — English socialist, social psychologist, educationalist (1858–1932)
+  0.79  Q725248    person       1848–1899   Grant Allen (1)                                 Grant Allen — Canada born British science writer, novelist and scientist (1848–1899)
+  0.79  Q208663    person       1708–1778   Great Commoner (1)                              William Pitt, 1st Earl of Chatham — Prime Minister of Great Britain from 1766 to 1768 (1708–1778)
+  0.43  Q80330     war          1642–1651   Great Rebellion (1)                             English Civil War — series of armed conflicts and political machinations between Parliamentarians 
+  0.74  Q217831    place                    Greenock (1)                                    Greenock — town and administrative centre of Inverclyde, Scotland, UK
+  0.48  Q1364848   person       1794–1871   Grote (1)                                       George Grote — English historian and political radical (1794–1871)
+  0.49  Q19873768  organisation 1877–       Guild of St. Matthew (1)                        Guild of St Matthew
+  0.62  Q194297    null         1759–       Guinness (1)                                    Guinness — Irish brand of beer
+  0.41  Q334078    person       1856–1928   Haldene (1)                                     Richard Haldane, 1st Viscount Haldane — British politician (1856-1928)
+  0.71  Q36456     person       247 BC–183 BC Hannibal (1)                                    Hannibal — Carthaginian general (247–183/181 BC)
+  0.67  Q2966      place                    Heidelberg (1)                                  Heidelberg — large city in Karlsruhe Government Region, Baden-Württemberg, Germany
+  0.76  Q5703281   person       1831–1907   Helen Taylor (1)                                Helen Taylor — English feminist, suffragist, writer, and actress (1831–1907)
+  0.63  Q101384    person       1068–1135   Henry I (1)                                     Henry I of England — King of England from 1100 to 1135 (1068–1135)
+  0.63  Q131581    person       1386–1422   Henry V (1)                                     Henry V of England — King of England from 1413 to 1422
+  0.61  Q971275    null                     Hipparion (1)                                   Hipparion — genus of mammals (fossil)
+  0.67  Q37621     person       1588–1679   Hobbes (1)                                      Thomas Hobbes — English philosopher (1588–1679)
+  0.82  Q157217    organisation 1700–       House of Hanover (1)                            House of Hanover — European royal dynasty of German origin
+  0.82  Q201812    place        1086–       Huddersfield (1)                                Huddersfield — town in the Metropolitan Borough of Kirklees, in West Yorkshire, England
+  0.54  Q37160     person       1711–1776   Hume (1)                                        David Hume — Scottish philosopher, economist, and historian (1711-1776)
+  0.72  Q783947    person                   Humpty Dumpty (1)                               Humpty Dumpty — fictional character from the nursery rhyme and derivative works
+  0.69  Q36661     person       1828–1906   Ibsen (1)                                       Henrik Ibsen — Norwegian playwright and theatre director (1828–1906)
+  0.47  Q972178    person       1823–1907   Ingram (1)                                      John Kells Ingram — Irish economist and writer (1823–1907)
+  0.53  Q6070896   null                     Irish Land Acts (1)                             Irish Land Acts — United Kingdom legislation
+  0.58  Q282825    null                     iron law of wages (1)                           Iron law of wages — proposed law of Economics
+  0.72  Q613385    person       1420–1450   Jack Cade (1)                                   Jack Cade — leader of the 1450 revolt against the government of England
+  0.79  Q1156620   person       1769–1833   Jean Valjean (1)                                Jean Valjean — fictional character in Les Misérables
+  0.72  Q538549    person       1840–1893   John Addington Symonds (1)                      John Addington Symonds — British poet, literary critic and cultural historian (1840–1893)
+  0.68  Q176524    person       1811–1889   John Bright (1)                                 John Bright — British Radical and Liberal statesman (1811–1889)
+  0.77  Q714416    person       1614–1657   John Lilburne (1)                               John Lilburne — English political activist (1614-1657)
+  0.77  Q79759     person       1608–1674   John Milton (1)                                 John Milton — English poet and civil servant (1608–1674)
+  0.60  Q76555     person       1741–1790   Joseph the Seconds (1)                          Joseph II, Holy Roman Emperor — Holy Roman Emperor from 1765 to 1790, (1741-1790).
+  0.58  Q288781    place                    Kensington (1)                                  Kensington — district within the Royal Borough of Kensington and Chelsea in central London
+  0.61  Q23298     polity                   Kent (1)                                        Kent — ceremonial county of England, United Kingdom
+  0.56  Q134128    person       994–1035    King Canute (1)                                 Cnut the Great — 11th-century King of Denmark, Norway, and England
+  0.60  Q16185701  person       1837–1899   Lady Janetta Manners (1)                        Janetta Hughan Manners — Duchess of Rutland 1888–1899
+  0.76  Q1066      place                    Lake Superior (1)                               Lake Superior — largest of the Great Lakes of North America
+  0.35  Q1167252   null                     Lambeth Episcopal Conference (1)                Lambeth Conference — decennial assembly of Anglican bishops
+  0.80  Q132042    work         1855–       Leaves of Grass (1)                             Leaves of Grass — expansive Walt Whitman poetry collection
+  0.44  Q3047701   person       1801–1872   Leclaire (1)                                    Edme-Jean Leclaire — French businessman (1801-1872)
+  0.54  Q490228    null         1853–       Lehigh Valley Railroad (1)                      Lehigh Valley Railroad — American Class I railroad
+  0.75  Q5948429   person       1821–1888   Leone Levi (1)                                  Leone Levi — British jurist and statistician (1821–1888)
+  0.60  Q1367657   null                     Levellers (1)                                   Levellers — political movement during the English Civil War, committed to popular sovereignty, ext
+  0.55  Q1754707   organisation 1886–1912   Liberal Unionists (1)                           Liberal Unionist Party — British political party
+  0.54  Q91        person       1809–1865   Lincoln (1)                                     Abraham Lincoln — president of the United States from 1861 to 1865 (born 1809–1865)
+  0.57  Q1486303   null         1846–1922   London and North Western Railway (1)            London and North Western Railway — former railway company in United Kingdom (1846-1923)
+  0.73  Q10319638  organisation 1867–1900   London Dialectical Society (1)                  London Dialectical Society
+  0.54  Q6432856   null         1870–1904   London School Board (1)                         London School Board — former school board in Loudon
+  0.51  Q5927716   person       1832–1916   Lord Clanricarde (1)                            Hubert de Burgh-Canning, 2nd Marquess of Clanricarde — British politician and peer (1832–1916)
+  0.69  Q157259    person       1792–1878   Lord John Russell (1)                           John Russell, 1st Earl Russell — Prime Minister of the United Kingdom, 1846–1852 and 1865–1866 (17
+  0.50  Q312577    person       1757–1844   Lord Sidmouth (1)                               Henry Addington, 1st Viscount Sidmouth — Prime Minister of the United Kingdom, 1801 to 1804
+  0.78  Q355112    person       1811–1882   Louis Blanc (1)                                 Louis Blanc — French politician and historian (1811-1882)
+  0.72  Q7738      person       1710–1774   Louis XV (1)                                    Louis XV of France — King of France and Navarre 1715 to 1774 (1710–1774)
+  0.75  Q7732      person       1754–1793   Louis XVI (1)                                   Louis XVI of France — King of France and Navarre from 1774 to 1791, then King of the French from 1
+  0.65  Q315989    person       1800–1859   Macaulay (1)                                    Thomas Babington Macaulay, 1st Baron Macaulay — British historian and politician (1800–1859)
+  0.59  Q12519     work         1215–       Magna Charta (1)                                Magna Carta — charter of rights agreed between King John of England and the nobility in 1215
+  0.60  Q4309820   person       1849–1923   Mallock (1)                                     William Hurrell Mallock — British writer (1849-1923)
+  0.47  Q2015151   person       1841–1893   Malon (1)                                       Benoît Malon — French Socialist, writer, communard, and political leader (1841-1893)
+  0.74  Q10381595  work         1884–       Man versus the State (1)                        The Man Versus The State — book by Herbert Spencer
+  0.54  Q1888807   null                     Manchester School (1)                           Manchester liberalism — school of economic thought favouring free trade, laissez-faire capitalism,
+  0.59  Q1786933   null         1752–       Mansion House (1)                               Mansion House — official residence of the Lord Mayor of London
+  0.56  Q700951    person       1831–1909   Marquis de Gallifet (1)                         Gaston Alexandre Auguste, Marquis de Galliffet — French general (1831–1909)
+  0.57  Q41180     null         1792–       Marseillaise (1)                                La Marseillaise — national anthem of France
+  0.79  Q181894    person       1863–1945   Mascagni (1)                                    Pietro Mascagni — Italian composer known for operas (1863–1945)
+  0.80  Q771       polity       1788–       Massachusetts (1)                               Massachusetts — state of the United States of America
+  0.59  Q1254804   null         1692–       massacre of Glencoe (1)                         massacre of Glencoe — 1692 massacre which took place in Glen Coe, in the Highlands of Scotland
+  0.77  Q3141      polity       1835–       Melbourne (1)                                   Melbourne — capital city of Victoria, Australia
+  0.40  Q162527    null         1500–1800   mercantile system (1)                           mercantilism — early economic theory
+  0.77  Q1259003   organisation 1835–1977   Messageries Maritimes (1)                       Messageries Maritimes — organization
+  0.56  Q1546743   null         1856–1889   Metropolitan Board of Works (1)                 Metropolitan Board of Works — principal instrument of London-wide government from 1855 until 1889
+  0.62  Q177266    null                     militarism (1)                                  militarism — belief of government that it should maintain a strong military and be prepared to use
+  0.44  Q6864530   polity       1842–       Mining Act (1)                                  Mines and Collieries Act 1842 — 1842 United Kingdom of Great Britain and Ireland Act of Parliament
+  0.69  Q218747    person       1749–1791   Mirabeau (1)                                    Honoré Gabriel Riqueti, comte de Mirabeau — French writer, orator and statesman (1749-1791)
+  0.57  Q450197    person       1839–1898   Miss Willard (1)                                Frances Willard — American temperance activist and suffragist (1839–1898)
+  0.45  Q1497      place                    Mississippi Valley (1)                          Mississippi River — primary river of the largest drainage basin in the United States
+  0.50  Q8016040   person       1816–1890   Molesworth (1)                                  William Nassau Molesworth — English cleric and historian (1816-1890)
+  0.78  Q45240     place        1866–       Monte Carlo (1)                                 Monte Carlo — ward in the Principality of Monaco
+  0.53  Q5628433   person       1857–1919   Morse Stephen (1)                               Henry Morse Stephens — Anglo-American historian and professor of history
+  0.61  Q35171     person       1837–1908   Mr. Cleveland (1)                               Grover Cleveland — 22nd & 24th President of the United States (1885–1889; 1893–1897)
+  0.45  Q4310063   person       1836–1900   Mulhall (1)                                     Michael George Mulhall — Irish writer, journalist, editor and statistician (1836-1900)
+  0.44  Q4256081   polity       1835–       Municipal Corporations Act of 1835 (1)          Municipal Corporations Act 1835 — 1835 United Kingdom of Great Britain and Ireland Act of Parliame
+  0.41  Q5344551   person                   Murdstones (1)                                  Edward Murdstone — fictional antagonist of Dickens' "David Copperfield"
+  0.48  Q240633    person       1808–1890   Nasmyth (1)                                     James Nasmyth — Scottish mechanical engineer and inventor (1808–1890)
+  0.61  Q219825    null         1792–1795   National Convention (1)                         National Convention — single-chamber assembly in France from 21 September 1792 to 26 October 1795
+  0.58  Q3024789   null                     National Debt (1)                               government debt — total financial liabilities of a government sector, accumulated through borrowin
+  0.73  Q6974093   organisation 1877–       National Liberal Federation (1)                 National Liberal Federation — organization of the British Liberal Party, 1877–1936
+  0.58  Q20859012  null                     natural rights (1)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
+  0.85  Q1408      polity       1787–       New Jersey (1)                                  New Jersey — state of the United States of America
+  0.65  Q3131141   polity       1834–       New Poor Law (1)                                Poor Law Amendment Act 1834 — 1834 United Kingdom of Great Britain and Ireland Act of Parliament 4
+  0.64  Q113357423 organisation 1619–1904   New River (1)                                   New River Company — water company in London, England (1619-1904)
+  0.80  Q60        polity       1624–       New York City (1)                               New York City — most populous city in the United States
+  0.53  Q1425428   place        200–        Newcastle (1)                                   Newcastle upon Tyne — city in Tyne and Wear, England, UK
+  0.64  Q193042    person       1663–1729   Newcomen (1)                                    Thomas Newcomen — English inventor, ironmonger and Baptist lay preacher (1664-1729)
+  0.48  Q780899    person       1805–1897   Newman (1)                                      Francis William Newman — English classical scholar, writer and vegetarianism advocate (1805–1897)
+  0.77  Q7019506   work         1890–       News from Nowhere (1)                           News from Nowhere — novel by William Morris
+  0.57  Q182343    place                    Niagara (1)                                     Niagara River — watercourse on the boundary of Canada and the United States
+  0.54  Q7754213   null         1877–1900   Nineteenth Century (1)                          The Nineteenth Century — periodical
+  0.80  Q81422     person       2948 BC–1998 BC Noah (1)                                        Noah — biblical prophet, son of Lamech, major figure in the Book of Genesis
+  0.77  Q49        place                    North America (1)                               North America — continent in the Americas
+  0.56  Q3344093   null         1815–1940   North American Review (1)                       North American Review — first literary magazine in the United States
+  0.56  Q787383    null         1854–       North Eastern Railway (1)                       North Eastern Railway — British railway company, active 1854–1922
+  0.75  Q23092     polity                   Nottinghamshire (1)                             Nottinghamshire — ceremonial county of England
+  0.49  Q246726    person       1852–1928   O’Brien (1)                                     William O'Brien — Irish nationalist journalist and politician (1852–1928)
+  0.62  Q202628    place                    Oldham (1)                                      Oldham — town in Greater Manchester, England
+  0.24  Q1763600   null                     Orient (1)                                      Orient Steam Navigation Company — British shipping company
+  0.85  Q30875     person       1854–1900   Oscar Wilde (1)                                 Oscar Wilde — Irish poet, playwright, and aesthete (1854-1900)
+  0.59  Q7528416   person       1848–1915   Oswald Mosley (1)                               Sir Oswald Mosley, 4th Baronet — British Baronet (1848-1915)
+  0.66  Q191957    person       1860–1941   Paderewski (1)                                  Ignacy Jan Paderewski — Polish pianist, composer, supporter of Poland's independence movements, po
+  0.52  Q193656    person       1784–1865   Palmerston (1)                                  Henry Temple, 3rd Viscount Palmerston — British statesman and prime minister (1784–1865)
+  0.64  Q6241      null                     patriotism (1)                                  patriotism — devotion to one's country
+  0.59  Q836994    null                     pauperism (1)                                   pauperism — the state of being reliant on charity or public social assistance, often associated wi
+  0.44  Q5078965   person       1830–1894   Pearson (1)                                     Charles Henry Pearson — British-born Australian historian, educationist, politician and journalist
+  0.58  Q1197895   null         1846–1968   Pennsylvania Railroad (1)                       Pennsylvania Railroad — American Class I railroad (1846-1968)
+  0.76  Q130832    person                   Perseus (1)                                     Perseus — legendary Greek hero and founder of Mycenae, demigod son of Zeus and Danae; famous for b
+  0.57  Q876357    null         1819–       Peterloo (1)                                    Peterloo Massacre — event on 16 August 1819 in Manchester, England, when cavalry charged into a cr
+  0.69  Q1342      polity       1758–       Pittsburg (1)                                   Pittsburgh — city and county seat in Allegheny County, Pennsylvania, United States
+  0.58  Q189503    null         1772–       Place de la Révolution (1)                      place de la Concorde — square in the 8th arrondissement of Paris, France
+  0.74  Q41523     person       40–120      Plutarch (1)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.61  Q43382     place                    Plymouth (1)                                    Plymouth — city in Devon, England
+  0.59  Q184090    polity                   Preston (1)                                     Preston — city and the administrative centre of Lancashire, England
+  0.61  Q250843    null                     primogeniture (1)                               primogeniture — type of inheritance or succession in which the first-born qualifying child inherit
+  0.59  Q149942    null                     Primrose Hill (1)                               Primrose Hill — hill and park in the London Borough of Camden, England, UK
+  0.77  Q8442      person       1815–1898   Prince Bismarck (1)                             Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.56  Q324037    person       1823–1875   Professor Cairnes (1)                           John Elliott Cairnes — Irish economist
+  0.59  Q13529     person       1842–1924   Professor Marshall (1)                          Alfred Marshall — British economist (1842–1924)
+  0.54  Q3182374   person       1834–1895   Professor Seeley (1)                            John Robert Seeley — British historian (1834–1895)
+  0.49  Q95994372  person       1850–1900   Professor Shuttleworth (1)                      Henry Cary Shuttleworth — born 1850; died 1900
+  0.52  Q6143811   person       1843–1913   Professor Stuart (1)                            James Stuart — British educator and politician (1843-1913)
+  0.50  Q7248783   organisation 1888–1928   Progressives (1)                                Progressive Party — regional political party in London in the United Kingdom
+  0.78  Q23540     organisation 1517–       Protestant (1)                                  Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.57  Q2066504   null         1886–       Quarterly Journal of Economics (1)              Quarterly Journal of Economics — academic journal
+  0.57  Q2441261   null         1809–       Quarterly Review (1)                            Quarterly Review — literary and political periodical (London, 1809-1967)
+  0.67  Q7207      person       1533–1603   Queen Elizabeth (1)                             Elizabeth I of England — Queen of England and Ireland from 1558 to 1603 (1533–1603)
+  0.42  Q7396942   polity       1828–       Repeal of the Test and Corporation Acts (1)     Sacramental Test Act 1828 — 1828 United Kingdom of Great Britain and Ireland Act of Parliament 9 G
+  0.45  Q188759    null                     representative government (1)                   representative democracy — democracy where citizens elect a small set of people to represent them 
+  0.40  Q192769    null         1775–1783   revolt of the American colonies (1)             American Revolution — revolution establishing the United States of America
+  0.45  Q16652650  null         1885–1973   Revue Socialiste (1)                            La Revue socialiste
+  0.50  Q366147    person       1843–1916   Richter (1)                                     Hans Richter — Austrian-Hungarian orchestral and operatic conductor (1843-1916)
+  0.63  Q2156104   work         1817–       Rob Roy (1)                                     Rob Roy — novel by Walter Scott
+  0.59  Q16867633  person       1822–1891   Robert Somers (1)                               Robert Somers — British journalist (1822-1891)
+  0.66  Q474605    place                    Rochdale (1)                                    Rochdale — town in Greater Manchester, England
+  0.76  Q5463      place                    Rocky Mountains (1)                             Rocky Mountains — major mountain range in western North America
+  0.52  Q63695     person       1805–1875   Rodbertus (1)                                   Johann Karl Rodbertus — economist from Germany (1805-1875)
+  0.45  Q6219504   person       1802–1879   Roebuck (1)                                     John Arthur Roebuck — British politician
+  0.74  Q162314    place                    Roman law (1)                                   Roman law — legal system of ancient Rome and later the Roman and Byzantine Empire
+  0.74  Q130614    organisation             Roman Senate (1)                                Roman Senate — political institution in ancient Rome
+  0.56  Q6527      person       1712–1778   Rousseau (1)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.48  Q141747    null         1848–       Rue de Rivoli (1)                               rue de Rivoli — street in Paris, France
+  0.50  Q106805269 null         1889–       Salt Union (1)                                  Salt Union — business
+  0.82  Q188307    organisation 1865–       Salvation Army (1)                              The Salvation Army — Evangelical Christian church and charitable organisation
+  0.72  Q214648    person       1118 BC–1078 BC Samson (1)                                      Samson — judge of ancient Israel, known for wielding supernatural strength (Judges)
+  0.81  Q1195422   person       1812–1904   Samuel Smiles (1)                               Samuel Smiles — Scottish writer and journalist (1812-1904)
+  0.62  Q4605      person       1844–1923   Sara Bernhardt (1)                              Sarah Bernhardt — French stage actress, painter and sculptor (1844–1923)
+  0.66  Q7422325   person                   Sarah Gamp (1)                                  Sarah Gamp — fictional character in a Charles Dickens novel
+  0.55  Q70650     person       1831–1903   Schaeffle (1)                                   Albert Schäffle — German economist, 1871 Austrian minister of trade (1831–1903)
+  0.41  Q18527607  person       1850–1912   Schloss (1)                                     David  F Schloss — English economist and civil servant (1850-1912)
+  0.69  Q38193     person       1788–1860   Schopenhauer (1)                                Arthur Schopenhauer — German philosopher (1788-1860)
+  0.47  Q2743673   person       1861–1939   Seligman (1)                                    Edwin Robert Anderson Seligman — United States economist (1861–1939)
+  0.75  Q546520    person       1851–1895   Sergius Stepniak (1)                            Sergey Stepnyak-Kravchinsky — Russian revolutionary (1851–1895)
+  0.83  Q33143     war          1756–1763   Seven Years’ War (1)                            Seven Years' War — global war among European powers (1756–1763)
+  0.59  Q1631720   null                     Shaftesbury Avenue (1)                          Shaftesbury Avenue — major street in the West End of London
+  0.74  Q42448     place        701–        Sheffield (1)                                   Sheffield — city in South Yorkshire, England, United Kingdom
+  0.63  Q93343     person       1792–1822   Shelley (1)                                     Percy Bysshe Shelley — British Romantic poet (1792–1822)
+  0.71  Q5428      place                    Siberia (1)                                     Siberia — geographical region of Russia comprising North Asia
+  0.64  Q62377     person       1823–1883   Siemens (1)                                     Carl Wilhelm Siemens — engineer and inventor (1823–1883)
+  0.66  Q7532637   polity                   Six Acts (1)                                    Six Acts — group of acts of the UK Parliament passed in response to the 1819 Peterloo Massacre
+  0.68  Q170208    organisation 1652–       Society of Friends (1)                          Quakers — Christian denominational family (1652–)
+  0.72  Q1045096   place                    South Kensington (1)                            South Kensington — area in the Royal Borough of Kensington and Chelsea and partly in the City of W
+  0.48  Q1130022   null         1838–       South Western Railway (1)                       London and South Western Railway — British pre-grouping railway company
+  0.45  Q173882    place        1675–       St. Paul’s Cathedral (1)                        St Paul's Cathedral — cathedral in the City of London, England, UK
+  0.74  Q826782    polity       700–        Stafford (1)                                    Stafford — county town of Staffordshire in the West Midlands, England
+  0.52  Q171421    person       1841–1904   Stanley (1)                                     Henry Morton Stanley — British journalist and explorer (1841–1904)
+  0.39  Q2325038   null                     State Church (1)                                state church — organizational body within a Christian denomination which is given official status 
+  0.82  Q1612      polity       1836–       State of Arkansas (1)                           Arkansas — state of the United States of America
+  0.60  Q1130390   null                     state of nature (1)                             state of nature — hypothetical conditions of human life before society
+  0.57  Q1512      person       1850–1894   Stevenson (1)                                   Robert Louis Stevenson — Scottish novelist and poet (1850–1894)
+  0.60  Q5587422   person       1832–1916   Stopford Brooke (1)                             Stopford Brooke — Irish clergyman, royal chaplain and writer (1832–1916)
+  0.45  Q756819    null                     Strand (1)                                      Strand — major thoroughfare in the City of Westminster, London, England
+  0.61  Q188304    place                    Sunderland (1)                                  Sunderland — city in Tyne and Wear, North East England
+  0.61  Q332425    null                     surplus value (1)                               surplus value — central concept in Karl Marx's theory of value and critique of political economy
+  0.60  Q721322    null                     survival of the fittest (1)                     survival of the fittest — phrase to describe the mechanism of natural selection
+  0.61  Q23346     polity                   Sussex (1)                                      Sussex — historic county of England, United Kingdom
+  0.68  Q1810503   person       1859–1943   SYDNEY OLIVIER (1)                              Sydney Olivier, 1st Baron Olivier — British civil servant and politician (1859–1943)
+  0.41  Q639137    null         1861–1942   Temps (1)                                       Le Temps — French newspaper (1861-1942)
+  0.57  Q173869    person       1809–1892   Tennyson (1)                                    Alfred Tennyson — British Poet Laureate (1809–1892)
+  0.57  Q2575868   null                     theory of value (1)                             theory of value — economics
+  0.82  Q42544     person       1478–1535   Thomas More (1)                                 Thomas More — English statesman, lawyer and philosopher (1478–1535)
+  0.78  Q3069804   person       1823–1890   Thorold Rogers (1)                              Thorold Rogers — English economist, historian and Liberal politician (1823-1890)
+  0.73  Q503375    place                    Tottenham (1)                                   Tottenham — town in the London Borough of Haringey
+  0.58  Q49780     null                     Trade Unionism (1)                              trade unionism — part of the workers movement to protect and gain rights through collective organi
+  0.79  Q521207    organisation 1868–       Trades Union Congress (1)                       Trades Union Congress — federation of trade unions in England and Wales
+  0.64  Q7847162   polity                   Truck Acts (1)                                  Truck Acts — legislation that outlaws systems that lead to debt bondage
+  0.75  Q221303    person       1727–1781   Turgot (1)                                      Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.48  Q160590    null                     Utilitarianism (1)                              utilitarianism — ethical theory which holds that the right action is the one that maximizes aggreg
+  0.45  Q5081574   person       1802–1898   Villiers (1)                                    Charles Pelham Villiers — British lawyer and politician
+  0.77  Q1370      polity       1788–       Virginia (1)                                    Virginia — state of the United States of America
+  0.61  Q949973    null                     wage labor (1)                                  wage labor — relationship where a worker sells labour to an employer
+  0.44  Q5171469   person       1827–1885   Walford (1)                                     Cornelius Walford — English writer
+  0.50  Q104190    person       1676–1745   Walpole (1)                                     Robert Walpole — British statesman and art collector, 1st Earl of Orford (1676–1745)
+  0.76  Q974852    person       1836–1901   Walter Besant (1)                               Walter Besant — English novelist and historian (1836–1901)
+  0.82  Q79025     person       1771–1832   Walter Scott (1)                                Walter Scott — Scottish novelist, poet and playwright (1771–1832)
+  0.81  Q333994    person       1732–1818   Warren Hastings (1)                             Warren Hastings — Governor-General of Bengal, 1773–1785
+  0.46  Q501003    null                     Waterloo Bridge (1)                             Waterloo Bridge — bridge in London, England, UK
+  0.65  Q9041      person       1736–1819   Watt (1)                                        James Watt — British engineer (1736–1819)
+  0.82  Q233562    work         1776–       Wealth of Nations (1)                           The Wealth of Nations — 1776 work on economics by Adam Smith
+  0.80  Q1371      polity       1863–       West Virginia (1)                               West Virginia — state of the United States of America
+  0.53  Q86757037  null                     Westminster Palace Hotel (1)                    Westminster Palace Hotel — Luxury hotel in Victorian London
+  0.39  Q189508    null         1688–1689   Whig Treason of 1688 (1)                        Glorious Revolution — British revolution of 1688
+  0.57  Q124539    place                    Whitechapel (1)                                 Whitechapel — district within East London, England, UK
+  0.63  Q2306330   person       1844–1927   Wicksteed (1)                                   Philip Henry Wicksteed — English economist (1844–1927)
+  0.65  Q37594     person       1028–1087   William I (1)                                   William the Conqueror — King of England from 1066 to 1087, Duke of Normandy from 1035 to 1087 (102
+  0.81  Q78454     person       1533–1584   William the Silent (1)                          William the Silent — Dutch statesman and revolt leader (1533-1584)
+  0.83  Q42646     polity       1070–       Windsor Castle (1)                              Windsor Castle — historic castle, royal residence at Windsor in Berkshire, England, UK
+  0.83  Q126269    place        985–        Wolverhampton (1)                               Wolverhampton — city in the West Midlands, England, United Kingdom
+  0.69  Q504       person       1840–1902   Zola (1)                                        Émile Zola — French novelist, journalist, playwright, and poet (1840–1902)
+  0.85  Q72        place        200–        Zürich (1)                                      Zurich — most populous city in Switzerland and capital of the canton of Zurich
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 216, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Fabians": 'Q192186', // Fabian Society (in the shelf)
+  "Fabian Societies": 'Q192186', // Fabian Society (in the shelf)
+  "America": 'Q30', // United States (in the shelf)
+  "American Republic": 'Q30', // United States (in the shelf)
+  "Owen": 'Q179374', // Robert Owen (in the shelf)
+  "Ricardo": 'Q160270', // David Ricardo (in the shelf)
+  "German": 'Q46083', // Franco-Prussian War
+  "last war": 'Q46083', // Franco-Prussian War (in the shelf)
+  "Marx": 'Q9061', // Karl Marx (in the shelf)
+  "Bentham": 'Q60887', // Jeremy Bentham (in the shelf)
+  "Kingsley": 'Q353238', // Charles Kingsley (in the shelf)
+  "Lord Ashley": 'Q333294', // Anthony Ashley-Cooper, 7th Earl of Shaftesbury (in the shelf)
+  "Lord Shaftesbury": 'Q333294', // Anthony Ashley-Cooper, 7th Earl of Shaftesbury (in the shelf)
+  "Clarke": 'Q26832569', // William Clarke (in the shelf)
+  "Laisser Faire": 'Q171990', // laissez faire (in the shelf)
+  "Laisser-faire": 'Q171990', // laissez faire (in the shelf)
+  "Webb": 'Q332442', // Sidney Webb (in the shelf)
+  "Comte": 'Q12718', // Auguste Comte (in the shelf)
+  "Fabian Essays": 'Q52839522', // Fabian Essays in Socialism (in the shelf)
+  "Kropotkin": 'Q5752', // Peter Kropotkin (in the shelf)
+  "Ferdinand Lasselle": 'Q75784', // Ferdinand Lassalle (in the shelf)
+  "Whitman": 'Q81438', // Walt Whitman (in the shelf)
+  "Austin": 'Q60837', // John Austin (in the shelf)
+  "Fabius": 'Q274545', // Quintus Fabius Maximus Verrucosus (in the shelf)
+  "Quinctus Fabius Maximus": 'Q274545', // Quintus Fabius Maximus Verrucosus (in the shelf)
+  "Hyndman": 'Q548271', // Henry Hyndman (in the shelf)
+  "Lord Hobhouse": 'Q4799091', // Arthur Hobhouse, 1st Baron Hobhouse (in the shelf)
+  "Maurice": 'Q961022', // Frederick Denison Maurice (in the shelf)
+  "Pitt": 'Q128902', // William Pitt the Younger (in the shelf)
+  "Professor Sidgwick": 'Q433076', // Henry Sidgwick (in the shelf)
+  "Sedgwick": 'Q433076', // Henry Sidgwick (in the shelf)
+  "Reform Bill": 'Q1619120', // Representation of the People Act 1832 (in the shelf)
+  "Whig Bill of 1832": 'Q1619120', // Representation of the People Act 1832 (in the shelf)
+  "Spencer": 'Q144535', // Herbert Spencer (in the shelf)
+  "Bradlaugh": 'Q387458', // Charles Bradlaugh (in the shelf)
+  "Carlyle": 'Q151403', // Thomas Carlyle (in the shelf)
+  "Castlereagh": 'Q333050', // Robert Stewart, Viscount Castlereagh (in the shelf)
+  "Chartist Movement": 'Q193974', // Chartism (in the shelf)
+  "Christian Socialist": 'Q739609', // Christian socialism (in the shelf)
+  "Democratic Federation": 'Q1304246', // Social Democratic Federation (in the shelf)
+  "Gronlund": 'Q6500620', // Laurence Gronlund (in the shelf)
+  "Hargreaves": 'Q140696', // James Hargreaves (in the shelf)
+  "Hobhouse": 'Q332595', // John Hobhouse, 1st Baron Broughton (in the shelf)
+  "Stanley Jevons": 'Q312546', // William Stanley Jevons (in the shelf)
+  "Lecky": 'Q725927', // William Edward Hartpole Lecky (in the shelf)
+  "Lloyd": 'Q9287822', // Henry Demarest Lloyd (in the shelf)
+  "Arnold": 'Q271032', // Matthew Arnold (in the shelf)
+  "Morris": 'Q182589', // William Morris (in the shelf)
+  "Mr. Ritchie": 'Q669029', // Charles Ritchie, 1st Baron Ritchie of Dundee (in the shelf)
+  "Giffen": 'Q961773', // Robert Giffen (in the shelf)
+  "Secretan": 'Q3060168', // Eugène Secrétan (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+  "Tocqueville": 'Q140694', // Alexis de Tocqueville (in the shelf)
+  "Althorp": 'Q386213', // John Spencer, 3rd Earl Spencer (in the shelf)
+  "Lord Althorp": 'Q386213', // John Spencer, 3rd Earl Spencer (in the shelf)
+  "Arkwright": 'Q294153', // Richard Arkwright (in the shelf)
+  "Bax": 'Q1356254', // Ernest Belfort Bax (in the shelf)
+  "Bellamy": 'Q455776', // Edward Bellamy (in the shelf)
+  "Burns": 'Q337515', // John Burns (in the shelf)
+  "Chamberlain": 'Q315999', // Joseph Chamberlain (in the shelf)
+  "Clive": 'Q162296', // Robert Clive (in the shelf)
+  "Cobden": 'Q333072', // Richard Cobden (in the shelf)
+  "Crompton": 'Q140692', // Samuel Crompton (in the shelf)
+  "D. G. Ritchie": 'Q3703192', // David George Ritchie (in the shelf)
+  "Davidson": 'Q3525030', // Thomas Davidson (in the shelf)
+  "Duke of Argyle": 'Q335300', // George Campbell, 8th Duke of Argyll (in the shelf)
+  "Fall of the Bastille": 'Q6539', // Storming of the Bastille (in the shelf)
+  "Gould": 'Q709595', // Jay Gould (in the shelf)
+  "Home Rule": 'Q7467819', // Irish Home Rule movement (in the shelf)
+  "Icaria": 'Q7773128', // The Voyage to Icaria (in the shelf)
+  "Kay": 'Q140683', // John Kay (in the shelf)
+  "Kaye of Bury": 'Q140683', // John Kay (in the shelf)
+  "Local Government Bill": 'Q6664051', // Local Government Act 1888 (in the shelf)
+  "Lord Bramwell": 'Q5537210', // George Bramwell, 1st Baron Bramwell (in the shelf)
+  "Lord Salisbury": 'Q243705', // Robert Gascoyne-Cecil, 3rd Marquess of Salisbury (in the shelf)
+  "Morals and Health Act": 'Q16983634', // Health and Morals of Apprentices Act 1802 (in the shelf)
+  "Mrs. Sidney Webb": 'Q242666', // Beatrice Webb (in the shelf)
+  "Oastler": 'Q7328152', // Richard Oastler (in the shelf)
+  "Paley": 'Q433739', // William Paley (in the shelf)
+  "Professor Huxley": 'Q184366', // Thomas Henry Huxley (in the shelf)
+  "Rochdale Pioneers": 'Q1686026', // Rochdale Society of Equitable Pioneers (in the shelf)
+  "Rockefeller": 'Q160278', // John D. Rockefeller (in the shelf)
+  "Sadler": 'Q4404612', // Michael Thomas Sadler (in the shelf)
+  "Thomas Sadler": 'Q4404612', // Michael Thomas Sadler (in the shelf)
+  "St. Simon": 'Q82934', // Claude Henri de Rouvroy, comte de Saint-Simon (in the shelf)
+  "Tolstoi": 'Q7243', // Leo Tolstoy (in the shelf)
+  "Von Plener": 'Q324918', // Ernst von Plener (in the shelf)
+  "10th of August": 'Q1154330', // 10 August insurrection (in the shelf)
+  "1867 Household Suffrage": 'Q1318051', // Reform Act 1867 (in the shelf)
+  "18th Brumaire": 'Q620965', // coup of 18 Brumaire (in the shelf)
+  "aggression in Egypt in 1882": 'Q616939', // Anglo-Egyptian War (in the shelf)
+  "Agincourt": 'Q188495', // Battle of Agincourt (in the shelf)
+  "Astor": 'Q326229', // William Waldorf Astor, 1st Viscount Astor (in the shelf)
+  "Babœuf": 'Q189714', // François-Noël Babeuf (in the shelf)
+  "Bain": 'Q384882', // Alexander Bain (in the shelf)
+  "Baring": 'Q790455', // Barings Bank (in the shelf)
+  "Bartelott": 'Q1285985', // Edmund Musgrave Barttelot (in the shelf)
+  "Bebel": 'Q76520', // August Bebel (in the shelf)
+  "Bryce": 'Q336497', // James Bryce, 1st Viscount Bryce (in the shelf)
+  "Buckle": 'Q435699', // Henry Thomas Buckle (in the shelf)
+  "Bunyan": 'Q108206', // John Bunyan (in the shelf)
+  "Canon Furse": 'Q27489511', // Charles Wellington Furse (in the shelf)
+  "Cartwright": 'Q455166', // Edmund Cartwright (in the shelf)
+  "Chalmers": 'Q563069', // Thomas Chalmers (in the shelf)
+  "Chinese policy in 1857": 'Q418151', // Second Opium War (in the shelf)
+  "Clifford": 'Q17308892', // Frederick Clifford (in the shelf)
+  "Coleridge": 'Q82409', // Samuel Taylor Coleridge (in the shelf)
+  "Comte de Paris": 'Q354477', // Prince Philippe, Count of Paris (in the shelf)
+  "Condition of the English Working Classes": 'Q339624', // The Condition of the Working Class in England in 1844 (in the shelf)
+  "Cotton Mills Act": 'Q17511379', // Cotton Mills and Factories Act 1819 (in the shelf)
+  "Count Cenci": 'Q3749769', // Francesco Cenci (in the shelf)
+  "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
+  "Cunard": 'Q730587', // Cunard Line (in the shelf)
+  "Dakota": 'Q1117425', // Dakota Territory (in the shelf)
+  "Denshawai atrocity": 'Q578368', // Denshawai Incident (in the shelf)
+  "Disraeli": 'Q82006', // Benjamin Disraeli (in the shelf)
+  "Donisthorpe": 'Q1584954', // Wordsworth Donisthorpe (in the shelf)
+  "Drake": 'Q36517', // Francis Drake (in the shelf)
+  "Dream of John Ball": 'Q4656587', // A Dream of John Ball (in the shelf)
+  "Duke of Bedford": 'Q31178', // Francis Russell, 9th Duke of Bedford (in the shelf)
+  "Duke of Westminster": 'Q333256', // Hugh Grosvenor, 1st Duke of Westminster (in the shelf)
+  "Emin": 'Q60271', // Emin Paşa (in the shelf)
+  "Fawcett": 'Q334057', // Henry Fawcett (in the shelf)
+  "Fergus O’Connor": 'Q337488', // Feargus O'Connor (in the shelf)
+  "Fielden": 'Q4484367', // John Fielden (in the shelf)
+  "Flagler": 'Q746530', // Henry Morrison Flagler (in the shelf)
+  "Foxwell": 'Q5734114', // Herbert Foxwell (in the shelf)
+  "Frankenstein": 'Q150827', // Frankenstein; or, The Modern Prometheus (in the shelf)
+  "Furnival": 'Q591177', // Frederick James Furnivall (in the shelf)
+  "General Walker": 'Q324031', // Francis Amasa Walker (in the shelf)
+  "Glyn Mills": 'Q5572821', // Glyn, Mills & Co. (in the shelf)
+  "Godin": 'Q1386939', // Jean-Baptiste André Godin (in the shelf)
+  "Godwin": 'Q188569', // William Godwin (in the shelf)
+  "Goschen": 'Q333749', // George Goschen, 1st Viscount Goschen (in the shelf)
+  "Gradgrinds": 'Q5591890', // Gradgrind (in the shelf)
+  "Great Rebellion": 'Q80330', // English Civil War (in the shelf)
+  "Grote": 'Q1364848', // George Grote (in the shelf)
+  "Guild of St. Matthew": 'Q19873768', // Guild of St Matthew (in the shelf)
+  "Haldene": 'Q334078', // Richard Haldane, 1st Viscount Haldane (in the shelf)
+  "Hume": 'Q37160', // David Hume (in the shelf)
+  "Ibsen": 'Q36661', // Henrik Ibsen (in the shelf)
+  "Joseph the Seconds": 'Q76555', // Joseph II, Holy Roman Emperor (in the shelf)
+  "King Canute": 'Q134128', // Cnut the Great (in the shelf)
+  "Lady Janetta Manners": 'Q16185701', // Janetta Hughan Manners (in the shelf)
+  "Lambeth Episcopal Conference": 'Q1167252', // Lambeth Conference (in the shelf)
+  "Leclaire": 'Q3047701', // Edme-Jean Leclaire (in the shelf)
+  "Liberal Unionists": 'Q1754707', // Liberal Unionist Party (in the shelf)
+  "Lincoln": 'Q91', // Abraham Lincoln (in the shelf)
+  "Lord Clanricarde": 'Q5927716', // Hubert de Burgh-Canning, 2nd Marquess of Clanricarde (in the shelf)
+  "Lord Sidmouth": 'Q312577', // Henry Addington, 1st Viscount Sidmouth (in the shelf)
+  "Macaulay": 'Q315989', // Thomas Babington Macaulay, 1st Baron Macaulay (in the shelf)
+  "Man versus the State": 'Q10381595', // The Man Versus The State (in the shelf)
+  "Marquis de Gallifet": 'Q700951', // Gaston Alexandre Auguste, Marquis de Galliffet (in the shelf)
+  "Mining Act": 'Q6864530', // Mines and Collieries Act 1842 (in the shelf)
+  "Miss Willard": 'Q450197', // Frances Willard (in the shelf)
+  "Mississippi Valley": 'Q1497', // Mississippi River (in the shelf)
+  "Molesworth": 'Q8016040', // William Nassau Molesworth (in the shelf)
+  "Morse Stephen": 'Q5628433', // Henry Morse Stephens (in the shelf)
+  "Mr. Cleveland": 'Q35171', // Grover Cleveland (in the shelf)
+  "Mulhall": 'Q4310063', // Michael George Mulhall (in the shelf)
+  "Municipal Corporations Act of 1835": 'Q4256081', // Municipal Corporations Act 1835 (in the shelf)
+  "Murdstones": 'Q5344551', // Edward Murdstone (in the shelf)
+  "Nasmyth": 'Q240633', // James Nasmyth (in the shelf)
+  "New River": 'Q113357423', // New River Company (in the shelf)
+  "Newcastle": 'Q1425428', // Newcastle upon Tyne (in the shelf)
+  "Newcomen": 'Q193042', // Thomas Newcomen (in the shelf)
+  "Newman": 'Q780899', // Francis William Newman (in the shelf)
+  "O’Brien": 'Q246726', // William O'Brien (in the shelf)
+  "Orient": 'Q1763600', // Orient Steam Navigation Company (in the shelf)
+  "Pearson": 'Q5078965', // Charles Henry Pearson (in the shelf)
+  "Professor Cairnes": 'Q324037', // John Elliott Cairnes (in the shelf)
+  "Professor Marshall": 'Q13529', // Alfred Marshall (in the shelf)
+  "Professor Seeley": 'Q3182374', // John Robert Seeley (in the shelf)
+  "Professor Shuttleworth": 'Q95994372', // Henry Cary Shuttleworth (in the shelf)
+  "Professor Stuart": 'Q6143811', // James Stuart (in the shelf)
+  "Progressives": 'Q7248783', // Progressive Party (in the shelf)
+  "Repeal of the Test and Corporation Acts": 'Q7396942', // Sacramental Test Act 1828 (in the shelf)
+  "revolt of the American colonies": 'Q192769', // American Revolution (in the shelf)
+  "Revue Socialiste": 'Q16652650', // La Revue socialiste (in the shelf)
+  "Richter": 'Q366147', // Hans Richter (in the shelf)
+  "Roebuck": 'Q6219504', // John Arthur Roebuck (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Sara Bernhardt": 'Q4605', // Sarah Bernhardt (in the shelf)
+  "Schaeffle": 'Q70650', // Albert Schäffle (in the shelf)
+  "Schloss": 'Q18527607', // David  F Schloss (in the shelf)
+  "Schopenhauer": 'Q38193', // Arthur Schopenhauer (in the shelf)
+  "Seligman": 'Q2743673', // Edwin Robert Anderson Seligman (in the shelf)
+  "Shelley": 'Q93343', // Percy Bysshe Shelley (in the shelf)
+  "Siemens": 'Q62377', // Carl Wilhelm Siemens (in the shelf)
+  "St. Paul’s Cathedral": 'Q173882', // St Paul's Cathedral (in the shelf)
+  "Stanley": 'Q171421', // Henry Morton Stanley (in the shelf)
+  "Stevenson": 'Q1512', // Robert Louis Stevenson (in the shelf)
+  "Temps": 'Q639137', // Le Temps (in the shelf)
+  "Tennyson": 'Q173869', // Alfred Tennyson (in the shelf)
+  "Villiers": 'Q5081574', // Charles Pelham Villiers (in the shelf)
+  "Walford": 'Q5171469', // Cornelius Walford (in the shelf)
+  "Walpole": 'Q104190', // Robert Walpole (in the shelf)
+  "Watt": 'Q9041', // James Watt (in the shelf)
+  "Whig Treason of 1688": 'Q189508', // Glorious Revolution (in the shelf)
+  "Zola": 'Q504', // Émile Zola (in the shelf)
+  None proposed for 16, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "cost of production" (Q175490 production costs): the idea, by the book’s words “cost of production”, “costs of production” (ideas.mjs), 25 December 2026
+    "working classes" (Q191159 working class): the idea, by the book’s words “working class”, “working classes” (ideas.mjs), 25 December 2026
+    "Protection" (Q179073 protectionism): the idea, by the book’s words “Protection” (ideas.mjs), 25 December 2026
+    "rights of property" (Q11917765 right to property): the idea, by the book’s words “rights of property” (ideas.mjs), 25 December 2026
+    "collective property" (Q4227971 collective ownership): the idea, by the book’s words “collective property” (ideas.mjs), 25 December 2026
+    "entail" (Q11071039 Fee tail): the idea, by the book’s words “entail” (ideas.mjs), 25 December 2026
+    "Utopias" (Q131156 utopia): the idea, by the book’s words “Utopias” (ideas.mjs), 25 December 2026
+    "accumulation of capital" (Q420062 capital accumulation): the idea, by the book’s words “accumulation of capital” (ideas.mjs), 25 December 2026
+    "Benjamin Andrews" (Q5361726 Elisha Andrews): Elisha Benjamin Andrews, who wrote on trusts (25 December 2026)
+    "Darlington Railway" (Q375044 Stockton and Darlington Railway): the Stockton and Darlington Railway (25 December 2026)
+    "divine right" (Q839452 divine right of kings): the idea, by the book’s words “divine right” (ideas.mjs), 25 December 2026
+    "Ingram" (Q972178 John Kells Ingram): John Kells Ingram (25 December 2026)
+    "iron law of wages" (Q282825 Iron law of wages): the idea, by the book’s words “iron law of wages”, “iron law” (ideas.mjs), 25 December 2026
+    "Mallock" (Q4309820 William Hurrell Mallock): W. H. Mallock (25 December 2026)
+    "South Western Railway" (Q1130022 London and South Western Railway): the London and South Western Railway (25 December 2026)
+    "Wicksteed" (Q2306330 Philip Henry Wicksteed): Philip Wicksteed (25 December 2026)
+
+Skipped by the overrides: 172
+  "English" (49) → Q80330 English Civil War: an adjective (25 December 2026)
+  "Socialists" (49) → Q104212343 Socialists: the common noun; the idea is linked by “Socialism” (25 December 2026)
+  "Radical" (25) → Q916161 Danish Social Liberal Party: an adjective or any Radical (25 December 2026)
+  "American" (16) → Q11698 United States Constitution: an adjective (25 December 2026)
+  "French" (13) → Q30971 French Polynesia: an adjective, not French Polynesia (25 December 2026)
+  "Fabian" (12) → Q131159 Fabian: an adjective, of the Society or of its members (25 December 2026)
+  "Conservative" (9) → Q9626 Conservative Party: an adjective (25 December 2026)
+  "British" (7) → Q1973 British Columbia: an adjective (25 December 2026)
+  "August" (5) → Q12718 Auguste Comte: the month (25 December 2026)
+  "Christian" (5) → Q23540 Protestantism: an adjective (25 December 2026)
+  "Co" (5) → Q1261 Colorado: “& Co.”, not Colorado (25 December 2026)
+  "God" (5) → Q302 Jesus Christ: the God of the sentence, no person (25 December 2026)
+  "Ritchie" (5) → Q669029 Charles Ritchie, 1st Baron Ritchie of Dundee: D. G. Ritchie and Mr. Ritchie, each tagged whole (25 December 2026)
+  "St" (5) → Q656 Saint Petersburg: “St.” (25 December 2026)
+  "County Council" (4) → Q739384 London County Council: the councils of the counties in general; the London one is tagged by its whole name (25 December 2026)
+  "European" (4) → Q46 Europe: an adjective (25 December 2026)
+  "Greek" (4) → Q9129 Greek: an adjective (25 December 2026)
+  "Indian" (4) → Q1415 Indiana: an adjective (25 December 2026)
+  "Roman" (4) → Q202458 Roman: an adjective (25 December 2026)
+  "Social Democratic" (4) → Q49768 Social Democratic Party of Germany: an adjective (25 December 2026)
+  "Watts" (4) → Q183245 George Frederic Watts: the writer on cotton in the Encyclopædia Britannica, whom no page read names in full (25 December 2026)
+  "Communal Council" (3) → Q2993765 Commune Council: a council the essay proposes (25 December 2026)
+  "Metropolitan" (3) → Q35 Denmark: an adjective (25 December 2026)
+  "Ricardian" (3) → Q169492 Neukölln: an adjective (25 December 2026)
+  "Adams" (2) → Q1853362 Arthur Adams: the plural of Adam (25 December 2026)
+  "Argyle" (2) → Q178424 Argyle: part of the Duke of Argyle (25 December 2026)
+  "Asiatic" (2) → Q51614 Anatolia: an adjective (25 December 2026)
+  "Autobiography" (2) → Q4184 autobiography: Mill’s book, which has no record here (25 December 2026)
+  "Federals" (2) → Q753973 Federalsburg: the fédérés of the Commune (25 December 2026)
+  "James" (2) → Q43999 Saint James the Elder: a given name (25 December 2026)
+  "Londoners" (2) → Q119033842 Londoners Gypsying (The Family Holiday Party, in Epping Forest, near London): the people (25 December 2026)
+  "Montefiore" (2) → Q111833 Montefiore Conca: a reader on German socialism, whom the text does not name in full (25 December 2026)
+  "Norman" (2) → Q40347 Norman: an adjective (25 December 2026)
+  "October" (2) → Q116476883 October: the month (25 December 2026)
+  "Protectionist" (2) → Q1324190 Protectionist Party: an adjective (25 December 2026)
+  "Radical Union" (2) → Q633731 Free-minded Union: the London Liberal and Radical Union, not the German party (25 December 2026)
+  "Rev" (2) → Q1770 Tallinn: a title (25 December 2026)
+  "Second Series" (2) → Q109928993 Second Series of the Voyages, Travels, and Perilous Adventures of Restless Harry: part of a title (25 December 2026)
+  "Simon" (2) → Q33923 Saint Peter: part of “St. Simon” and of Simon Strauss, a sheep dealer (25 December 2026)
+  "Stephen" (2) → Q35171 Grover Cleveland: St. Stephen’s, the Commons, and Morse Stephen, tagged whole (25 December 2026)
+  "Swan" (2) → Q23051 Swansea: the publisher Swan Sonnenschein (25 December 2026)
+  "Ten Hours" (2) → Q3032584 Ten hours hunting: the bill (25 December 2026)
+  "Trades Union" (2) → Q521207 Trades Union Congress: part of the Trades Union Congress, tagged whole (25 December 2026)
+  "Vulcan" (2) → Q837964 Vulcan: a mill of St. Louis (25 December 2026)
+  "Abels" (1) → Q1819606 Jacob Abels: a plural of Abel, in a figure (25 December 2026)
+  "All Fools" (1) → Q124092886 All Fools: Being the Story of Some Very Young Men and a Girl: a day (25 December 2026)
+  "Allen" (1) → Q174784 Allen: part of Grant Allen (25 December 2026)
+  "Americans" (1) → Q19128351 Americans: the people (25 December 2026)
+  "Anarchists" (1) → Q105368523 Anarchists: the common noun; the idea is linked by “Anarchism” (25 December 2026)
+  "Antipodes" (1) → Q503712 Antipodes Island Group: the far side of the earth (25 December 2026)
+  "Antonines" (1) → Q2359184 Hendrik-Jozef Antonissen: the emperors, together (25 December 2026)
+  "Arabs" (1) → Q143487 Arab world: street Arabs (25 December 2026)
+  "Athenians" (1) → Q97016174 Athenians being Delivered to the Minotaur in the Cretan Labyrinth: the people (25 December 2026)
+  "Austrian" (1) → Q131964 Austrian Empire: an adjective (25 December 2026)
+  "Aveling" (1) → Q61412 Eleanor Marx: the Rev. F. W. Aveling of Taunton, not Edward or Eleanor (25 December 2026)
+  "Balfour" (1) → Q2191610 Balfour: part of A. J. Balfour, tagged by his whole name (25 December 2026)
+  "Bedford" (1) → Q1762823 Bedford: part of the Duke of Bedford (25 December 2026)
+  "Bell" (1) → Q101401 bell: the publisher George Bell (25 December 2026)
+  "Bishop Berkeley" (1) → Q484678 Berkeley: George Berkeley, whom the index holds and the tagger gives; not the city of California (25 December 2026)
+  "Bonanza" (1) → Q1984581 Bonanza: the Bonanza farms (25 December 2026)
+  "Brazilian" (1) → Q177567 Amazon rainforest: an adjective (25 December 2026)
+  "Brit" (1) → Q6373 British Museum: an abbreviation (25 December 2026)
+  "Brumaire" (1) → Q680881 Pierre Brossolette: part of the 18th Brumaire, tagged whole (25 December 2026)
+  "Bucker" (1) → Q31536 Bü 133 Jungmeister: an adjective of trade (25 December 2026)
+  "Cains" (1) → Q967504 Cainsville: a plural of Cain, in a figure (25 December 2026)
+  "Canal" (1) → Q182664 Giovanni Antonio Canal: the Nicaragua Canal, never built, not the painter (25 December 2026)
+  "Cathedral" (1) → Q2981 Notre-Dame de Paris: St. Paul’s, by its common noun (25 December 2026)
+  "Cf" (1) → Q30 United States: an abbreviation (25 December 2026)
+  "Chancellor" (1) → Q8442 Otto von Bismarck: a title (25 December 2026)
+  "Channel" (1) → Q34640 English Channel: the English Channel, by its common noun (25 December 2026)
+  "Chinese" (1) → Q8733 Qing dynasty: an adjective (25 December 2026)
+  "Christians" (1) → Q2415 Kristiansand Municipality: the faithful (25 December 2026)
+  "College" (1) → Q189004 college: a common noun (25 December 2026)
+  "Collision" (1) → Q59844323 The Crash: a common noun (25 December 2026)
+  "Continuation" (1) → Q3817531 Xu Zizhi Tongjian: a common noun (25 December 2026)
+  "Darwinism" (1) → Q5226079 Darwinism: the doctrine, in a title (25 December 2026)
+  "David" (1) → Q41370 David: part of Browning’s David and of David Schloss (25 December 2026)
+  "David F" (1) → Q18527607 David  F Schloss: part of a name (25 December 2026)
+  "Democratic State" (1) → Q319881 Republic of Formosa: a common noun (25 December 2026)
+  "Denfert-Rochereau" (1) → Q466834 Pierre Philippe Denfert-Rochereau: the director of the Comptoir d’Escompte who died in 1889, not the colonel of Belfort, who died in 1878 (25 December 2026)
+  "Dick" (1) → Q1210045 Dickinson College: any man (25 December 2026)
+  "Duke Street" (1) → Q1249656 Street: a street, which one the text does not say (25 December 2026)
+  "Dutch" (1) → Q78454 William the Silent: an adjective (25 December 2026)
+  "East London" (1) → Q209537 East London: the East End, in general; not the South African city (25 December 2026)
+  "Ellison" (1) → Q1332476 Ellison D. Smith: a namesake, not named in full (25 December 2026)
+  "Enc" (1) → Q455 Encyclopædia Britannica: an abbreviation (25 December 2026)
+  "Englishmen" (1) → Q106683343 Englishmen in the Alps: the people (25 December 2026)
+  "Feugueray" (1) → Q1553868 Guillaume Feugueray: the co-operator Mill quotes, not the painter (25 December 2026)
+  "Five Points" (1) → Q66091 Five Points: the points of the Charter (25 December 2026)
+  "Fortnightly" (1) → Q78049361 Fortnightly Club, of Yonkers, N. Y.: an adjective (25 December 2026)
+  "Francis W" (1) → Q102291 Francis William Aston: part of Francis W. Newman (25 December 2026)
+  "Geo" (1) → Q230 Georgia: an abbreviation of George (25 December 2026)
+  "Glencoe" (1) → Q2482588 Glencoe: part of the massacre of Glencoe, tagged whole (25 December 2026)
+  "Greco-Roman" (1) → Q937284 Greco-Roman world: an adjective (25 December 2026)
+  "Guild of St" (1) → Q5615765 Guild of St George: part of the Guild of St. Matthew, tagged whole (25 December 2026)
+  "Harry" (1) → Q11613 Harry S. Truman: any man (25 December 2026)
+  "Henry" (1) → Q131581 Henry V of England: a given name (25 December 2026)
+  "Henry D" (1) → Q131149 Henry David Thoreau: part of a name (25 December 2026)
+  "Henry V’s" (1) → Q9377321 German–Polish War of 1109: the king, tagged by the shelf (25 December 2026)
+  "High Church" (1) → Q18378294 High church of Saint Magnus: an adjective (25 December 2026)
+  "Historical Society" (1) → Q3798288 Historical Society of Washington, D.C.: a society not named in full (25 December 2026)
+  "Huntingdon" (1) → Q1184812 Huntingdon: the Countess of Huntingdon’s Connexion, by its whole name (25 December 2026)
+  "Index" (1) → Q873506 index: a common noun (25 December 2026)
+  "International Federation" (1) → Q253414 FIFA: a federation of the working classes hoped for, not the football body (25 December 2026)
+  "James Smith" (1) → Q6143332 James Smith: a namesake, not the one of the record (25 December 2026)
+  "John" (1) → Q44015 John the Apostle: a given name (25 December 2026)
+  "Joint Stock Company" (1) → Q7427495 Kalashnikov Concern: a common noun (25 December 2026)
+  "King Capital" (1) → Q220 Rome: a figure (25 December 2026)
+  "Labor Party" (1) → Q9630 Labour Party: a party hoped for in 1893, not the one of 1900 (25 December 2026)
+  "Lackawanna" (1) → Q1380568 Lackawanna: part of a railway’s name (25 December 2026)
+  "Ladies" (1) → Q1378024 lady: a common noun (25 December 2026)
+  "Lakes" (1) → Q491096 Lakes: the Lake poets’ country, by its common noun (25 December 2026)
+  "Lama" (1) → Q1108188 Lama: a title (25 December 2026)
+  "Lambeth" (1) → Q148349 Lambeth: part of the Lambeth Conference and a place of the Commission (25 December 2026)
+  "Land Nationalisation" (1) → Q139033656 Land Nationalisation Society: the policy, not the society (25 December 2026)
+  "Life of J" (1) → Q1218644 The Life of Samuel Johnson: part of a title (25 December 2026)
+  "Louis" (1) → Q529 Louis Pasteur: a given name (25 December 2026)
+  "Macmillan" (1) → Q123408873 MacMillan: the publisher (25 December 2026)
+  "Manhood Suffrage" (1) → Q6749354 Manhood Suffrage League: the demand, not a league (25 December 2026)
+  "Martyrdom" (1) → Q1119782 The Disputation with Simon Magus and the Crucifixion of Peter: a common noun (25 December 2026)
+  "Marxite" (1) → Q110473993 Margites: an adjective (25 December 2026)
+  "Masons" (1) → Q21162242 Masons: a common noun (25 December 2026)
+  "Matthew" (1) → Q43600 Matthew the Apostle: a given name (25 December 2026)
+  "Midland" (1) → Q128321 Midland: an adjective (25 December 2026)
+  "Minister" (1) → Q2602778 Ministry of the Ecological Transition: a title (25 December 2026)
+  "Muscovite" (1) → Q170770 Grand Principality of Moscow: an adjective (25 December 2026)
+  "National Assembly" (1) → Q648716 National Assembly: “respectable old oligarchy as it was”, which assembly the text does not say (25 December 2026)
+  "National Life" (1) → Q6974184 National Life Group: part of a title (25 December 2026)
+  "North Western Railway" (1) → Q16934076 North Western Railway: part of the London and North Western Railway, tagged whole (25 December 2026)
+  "Paul" (1) → Q9200 Paul the Apostle: St. Paul’s (25 December 2026)
+  "Philip H" (1) → Q443062 Philip Henry Gosse: part of Philip H. Wicksteed (25 December 2026)
+  "Polity" (1) → Q1170453 Polity of the Lacedaemonians: Comte’s book, by its common noun (25 December 2026)
+  "Pollard" (1) → Q67687 Pollard: a namesake, not named in full (25 December 2026)
+  "Presidency" (1) → Q1772596 Madras Presidency: the office (25 December 2026)
+  "Printing Company" (1) → Q107123618 Cuttack Printing Company: a common noun (25 December 2026)
+  "Prior" (1) → Q8015236 William Matthew Prior: a common word (25 December 2026)
+  "Professor H" (1) → Q701669 Hans Gude: part of Professor H. Sedgwick (25 December 2026)
+  "Provençals" (1) → Q101081 Provence: the people (25 December 2026)
+  "Prussian" (1) → Q46083 Franco-Prussian War: an adjective (25 December 2026)
+  "Quincey" (1) → Q16624 Quincey: part of De Quincey, tagged whole (25 December 2026)
+  "Radical Left" (1) → Q916161 Danish Social Liberal Party: the left of the English Radicals, not the Danish party (25 December 2026)
+  "Returning" (1) → Q19063302 I Years had been from Home: a common word (25 December 2026)
+  "Revolutionaries" (1) → Q3024068 Syrian opposition: a common noun (25 December 2026)
+  "Richard S" (1) → Q13894 Richard Strauss: part of a name (25 December 2026)
+  "Royal" (1) → Q706042 Prussian Army: an adjective (25 December 2026)
+  "Russian" (1) → Q34266 Russian Empire: an adjective (25 December 2026)
+  "Rutland" (1) → Q23107 Rutland: part of the Duchess of Rutland (25 December 2026)
+  "Saracens" (1) → Q20264132 Saracens and Crusaders: the people (25 December 2026)
+  "Savoyard" (1) → Q3591895 Savoyard state: an adjective (25 December 2026)
+  "Saxon" (1) → Q69572 Saxon: an adjective (25 December 2026)
+  "Seigneur" (1) → Q116006016 Seigneur Gaston d'Andouins, Baron de Navailles: a title (25 December 2026)
+  "Senate" (1) → Q66096 United States Senate: the committee of the State of New York, and the United States Senate in one place (25 December 2026)
+  "Shakspere" (1) → Q692 William Shakespeare: a duke of Shakspere, a figure of the argument (25 December 2026)
+  "Simon Strauss" (1) → Q105459503 Simon Strauss: a sheep dealer of 1888, not the modern namesake (25 December 2026)
+  "Société" (1) → Q270363 Société Générale: a common noun (25 December 2026)
+  "Soudan" (1) → Q1164872 Soudan: the country of the Nile, not the commune of the record (25 December 2026)
+  "South African" (1) → Q215112 Second Boer War: an adjective (25 December 2026)
+  "South Australia" (1) → Q35715 South Australia: part of Adelaide, South Australia, tagged whole (25 December 2026)
+  "Southern" (1) → Q1472347 Southern Illinois University Carbondale: an adjective (25 December 2026)
+  "Spaniards" (1) → Q19170352 Ispantsy: the people (25 December 2026)
+  "Stock Exchange" (1) → Q1371109 Palácio da Bolsa: the London exchange, by its common noun (25 December 2026)
+  "Stockton" (1) → Q49240 Stockton: part of the Stockton and Darlington Railway, not the city in California (25 December 2026)
+  "Stout" (1) → Q2673079 Rome: an adjective (25 December 2026)
+  "Stuart" (1) → Q17872 Alice Springs: an adjective of the monarchy, and Professor Stuart, tagged whole (25 December 2026)
+  "Teutonic" (1) → Q48189 Teutonic Order: an adjective (25 December 2026)
+  "Theodore D" (1) → Q486096 Theodore Dreiser: part of a name (25 December 2026)
+  "Theodore Wright" (1) → Q7782113 Theodore Wright: Mrs. Theodore Wright the actress, who has no record; not the abolitionist (25 December 2026)
+  "Tuscan" (1) → Q1273 Tuscany: an adjective (25 December 2026)
+  "Tutor" (1) → Q4930913 Țuțora: a title (25 December 2026)
+  "Unions" (1) → Q16354360 Unions: a common noun (25 December 2026)
+  "Vanderbilt" (1) → Q29052 Vanderbilt University: which Vanderbilt the text does not say (25 December 2026)
+  "Wild West" (1) → Q14947899 Wild West: a figure (25 December 2026)
+
+Unresolved: 354
+  "Political Economy" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p03: …table patch of Private Property. Adam is, as [Political Economy] fundamentally assumes him to be, “on the mak…
+  "Bill" (12): no candidate fits: Q5284 Bill Gates (first dated 1955, after 1908); Q1124 Bill Clinton (first dated 1946, after 1908); Q1077206 Bill (undated and little known (4 sitelinks): a namesake)
+        c01-p14: …e Socialism of John Ruskin; The Eight Hours’ [Bill]; Railway Reform; Liberty, Equality, Fraterni…
+  "Radicals" (10): no candidate fits: Q1765651 Radicals for Capitalism (dated 2007, after 1908); Q139727816 Radicals and the Republic (undated and little known (0 sitelinks): a namesake); Q3416486 Radicals of the Left (first dated 2004, after 1908)
+        c01-p17: … labor party, those who want to permeate the [Radicals] and gradually gain them over; and there are …
+  "County Councils" (9): no candidate fits: Q117766447 County Councils Association Expenses (Amendment) Act 1947 (undated and little known (0 sitelinks): a namesake); Q117798747 County Councils (Elections) Amendment Act 1900 (undated and little known (0 sitelinks): a namesake); Q117798848 County Councils (Bills in Parliament) Act 1903 (undated and little known (0 sitelinks): a namesake)
+        c00-p11: …n England in the last twenty years, from the [County Councils] of 1888 to the education authorities of 1902…
+  "Income Tax" (9): no candidate fits: Q6015016 Income Tax Act 2007 (undated and little known (1 sitelinks): a namesake)
+        c04-n49: [30] The minimum income chargeable to [Income Tax] (£150) closely corresponds with the average …
+  "February" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n65: …ance of the Executive and General Committee, [February] 8th, 1889. (Daily News, 9th February.) Profe…
+  "Englishman" (6): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c00-p07: …atter-of-course for the ordinary respectable [Englishman] to be a Socialist as to be a Liberal or a Co…
+  "Irish" (6): no candidate fits: Q27 Ireland (first dated 1937, after 1908); Q129821 Oireachtas (first dated 1937, after 1908)
+        c01-p05: … than a vigorous Radical protest against the [Irish] coercive policy of the Gladstone Cabinet the…
+  "Communal Councils" (5): Wikidata has no item of that name
+        c08-p13: …for a long time to come, will be through the [Communal Councils], which will appoint committees to superinten…
+  "November" (5): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c04-n96: …n “Economic Socialism,” Contemporary Review, [November], 1886.
+  "County Farm" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p07: …s, as directors of the farm business. To the [County Farm] will be drafted from the unemployed in the t…
+  "Senate Committee" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n59: [61] Report of [Senate Committee], p. 419.
+  "Socialist State" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p12: … the whole body of the inhabitants even of a [Socialist State], might conceivably be finally brought down t…
+  "April" (3): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1908); Q2858967 April (first dated 1996, after 1908)
+        c02-n02: [1] In the year ending [April], 1889, the number of lectures delivered by m…
+  "Fabian Tract" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n49: …responds with the average family income. See [Fabian Tract], No. 5, “Facts for Socialists.”
+  "Frenchman" (3): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c04-p42: …interferences and indignities. The non-noble [Frenchman] was bond, and he knew it; the middle-class E…
+  "January" (3): no candidate fits: Q223786 January Jones (first dated 1978, after 1908); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c04-n58: …rn for 1887–8, see “Board of Trade Journal,” [January], 1889, pp. 76–8.
+  "Land Nationalization" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p14: …ocial Statics the irresistible arguments for [Land Nationalization] by which he anticipated Henry George, we cou…
+  "Monday" (3): no candidate fits: Q93969529 Monday (first dated 2002, after 1908)
+        c09-p18: …y hours, with Individualism in full swing on [Monday] morning, a tidal wave of the insurgent prole…
+  "Political Economist" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p03: Let us, in the manner of the [Political Economist], trace the effects of settling a country by …
+  "Sam" (3): no candidate fits: Q683 Samoa (first dated 1962, after 1908); Q1816301 Seattle Art Museum (first dated 1933, after 1908)
+        c08-p04: … our sister, or the thriving business of our [Sam] who works early and late for his living; and…
+  "Borioboola Gha" (2): Wikidata has no item of that name
+        c05-p17: … world were busy ministering to the wants of [Borioboola Gha] by means of tracts and blankets, neither of …
+  "British Government" (2): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c01-p13: …collectivism. Mr. David F. Schloss, whom the [British Government] recently sent over to the United States to i…
+  "Burmah" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p27: …r has been made on China, Egypt, the Soudan, [Burmah], and Thibet. Germany follows England with ca…
+  "Central Boards" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p12: …ut of the market by associated capitals. The [Central Boards] or County Councils will be able to utilise t…
+  "Chancellor of the Exchequer" (2): no candidate fits: Q106156722 Chancellor of the Exchequer (Ireland) Act 1823 (undated and little known (0 sitelinks): a namesake)
+        c09-p29: …at least better than nothing.” Evidently the [Chancellor of the Exchequer] would have three courses open to him. (1) He…
+  "Co-operative Commonwealth" (2): no candidate fits: Q1104026 Co-operative Commonwealth Federation (first dated 1932, after 1908); Q3366722 Social Democratic Party of Quebec (first dated 1939, after 1908); Q5137462 Co-operative Commonwealth Federation (Ontario Section) (first dated 1932, after 1908)
+        c05-p77: …e across the gulf that separates us from the [Co-operative Commonwealth]; but they can never repair the old broken-do…
+  "Communal Bank" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p14: … case so much to be put to his credit at the [Communal Bank]. But there are many authors whose goods are …
+  "Cotton-seed Oil Trust" (2): Wikidata has no item of that name
+        c05-p57: …cularly the great Standard Oil Trust and the [Cotton-seed Oil Trust].
+  "December" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: LONDON, [December], 1889.
+  "Eighteenth Century" (2): no candidate fits: Q139867328 Eighteenth-Century Aesthetics and the Reconstruction of Art (undated and little known (0 sitelinks): a namesake)
+        c05-n24: [52] “History of the [Eighteenth Century],” i. 202.
+  "English Socialists" (2): Wikidata has no item of that name
+        c07-p20: …ree contract system of the open market. Most [English Socialists] seem inclined to believe that all work for t…
+  "European State" (2): no candidate fits: Q1376986 Eustafor (undated and little known (1 sitelinks): a namesake)
+        c05-p12: …er, render little better than that of an old [European State] with its centuries of misery and oppression.…
+  "Factory Act" (2): no candidate fits: Q1390816 Factory Acts (undated and little known (15 sitelinks): a namesake); Q5428740 Factories Act 1847 (undated and little known (3 sitelinks): a namesake); Q106353081 Factory Act 1856 (undated and little known (0 sitelinks): a namesake)
+        c05-p20: …lener in his useful manual as the first real [Factory Act]. Mr. Thomas Sadler, who had succeeded Oastle…
+  "Fair Trade" (2): no candidate fits: Q3738463 fair trade (first dated 1994, after 1908)
+        c04-p40: …ce. The “mercantile system” by which, as by “[Fair Trade]” to-day, foreign trade was to be regulated a…
+  "Finance" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n24: … on Import and Export Statistics, “Essays on [Finance],” Second Series, p. 194. (London: G. Bell & …
+  "Health Act" (2): no candidate fits: Q16983634 Health and Morals of Apprentices Act 1802 (undated and little known (1 sitelinks): a namesake); Q5690434 Health Act 2006 (undated and little known (1 sitelinks): a namesake); Q5690437 Health Act 2009 (undated and little known (1 sitelinks): a namesake)
+        c04-n48: …egislation is to be found in the “Morals and [Health Act],” 42 Geo. III, c. 73 (1802). Others followed…
+  "House of Lords Committee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n36: …of the House of Commons Committee of 1815–6, [House of Lords Committee], 1819, and Royal Commission, 1840. Marx (“Ca…
+  "Ibid" (2): no candidate fits: Q5984045 Ibid (first dated 1928, after 1889)
+        c04-n41: …d be incorporated to provide a water supply ([Ibid]., p. 480). Leeds was theoretically compelled…
+  "Impossibilists" (2): Wikidata has no item of that name
+        c00-p11: …ats in one or other of these little sects of [Impossibilists]. Therefore we not only suffer them as gladly…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c04-n103: …the Central Conference of Diocesan Councils, [June], 1889 (paper on Socialism by Canon Furse).
+  "Local Improvement Acts" (2): Wikidata has no item of that name
+        c04-p47: …nd protect her weaker members. Any number of [Local Improvement Acts], Drainage Acts, Truck Acts, Mines Regulation…
+  "London Programme" (2): Wikidata has no item of that name
+        c01-p17: …t of appropriating its entire pamphlet, “The [London Programme],” and making of it the Progressive platform …
+  "Mines Regulation Acts" (2): Wikidata has no item of that name
+        c04-p47: …Improvement Acts, Drainage Acts, Truck Acts, [Mines Regulation Acts], Factory Acts, Public Health Acts, Adulterat…
+  "Postmaster General" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p19: …hose of private enterprise. For example, the [Postmaster General] charges a penny for sending a letter weighin…
+  "Prof" (2): no candidate fits: Q17489794 Prof (first dated 1984, after 1889)
+        c04-n23: …ples of Political Economy,” p. 225; see also [Prof]. Thorold Rogers, “History of Agriculture and…
+  "Property Defence League" (2): no candidate fits: Q6542184 Liberty and Property Defence League (undated and little known (2 sitelinks): a namesake)
+        c01-p18: …ns sent out by a body called the Liberty and [Property Defence League], of which the American millionnaire, Mr. Ast…
+  "School Board" (2): no candidate fits: Q7432327 School boards in England and Wales (undated and little known (1 sitelinks): a namesake); Q100163805 School Boards (Scotland) Act 1988 (undated and little known (0 sitelinks): a namesake)
+        c10-p38: …otes have given to some of our candidates at [School Board] and other elections; and to the friendly pat…
+  "September" (2): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1889); Q150812 1939 Invasion of Poland (first dated 1939, after 1889)
+        c04-n64: … Report of the Annual Meeting at Birmingham, [September], 1888.
+  "Social Democratic State" (2): Wikidata has no item of that name
+        c03-p02: …ad succumbed to the old gambling spirit, the [Social Democratic State], which yet remains to be tried. As against S…
+  "Social Organism" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p46: …n and Herbert Spencer, the conception of the [Social Organism] has at last penetrated to the minds, though …
+  "Sonnenschein" (2): no candidate fits: Q33057214 Sonnenschein (dated 1928, after 1908)
+        c01-p23: …like the Social Science Series, published by [Sonnenschein]; half those books are Socialistic,—and that …
+  "Sunday" (2): no candidate fits: Q2366171 Sunday (first dated 1987, after 1908); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c02-p01: …efore the most patient of audiences. For any [Sunday] paper which contains a lecture list will she…
+  "White Terror" (2): no candidate fits: Q7995467 White Terror (Taiwan) (first dated 1949, after 1908)
+        c04-p29: …ple. Then came the Peace, and Castlereagh’s “[White Terror],” culminating in the “massacre of Peterloo” …
+  "Workshops Act" (2): Wikidata has no item of that name
+        c05-p21: …sed in 1867, and a consolidating Factory and [Workshops Act] in 1871. The Act now in force is the Factory…
+  "Act of Parliament" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n41: … England, is not absolutely so. It needed an [Act of Parliament] in 1758 (32 George II, c. 61) to free the in…
+  "Acts of Parliament" (1): no candidate fits: Q4677781 Acts of Parliament Numbering and Citation Act 1962 (undated and little known (2 sitelinks): a namesake); Q19028944 Acts of Parliament (Expiration) Act 1808 (undated and little known (1 sitelinks): a namesake); Q106178895 Acts of Parliament (Mistaken References) Act 1830 (undated and little known (0 sitelinks): a namesake)
+        c04-p56: … “Zeitgeist” is potent; but it does not pass [Acts of Parliament] without legislators, or erect municipal libr…
+  "Adelphi" (1): no candidate fits: Q4579847 Adelphi (undated and little known (9 sitelinks): a namesake); Q355301 Adelphi Edizioni (first dated 1962, after 1889); Q4682076 Adelphi University (first dated 1896, after 1889)
+        c04-n43: … the Church Reformer. London; 8 Duke Street, [Adelphi].
+  "Administrative Nihilism" (1): Wikidata has no item of that name
+        c04-p39: …e of what Professor Huxley has since called “[Administrative Nihilism].” It was the apotheosis of Laisser Faire, La…
+  "Adulteration Acts" (1): Wikidata has no item of that name
+        c04-p47: …tion Acts, Factory Acts, Public Health Acts, [Adulteration Acts], were passing into law.[29] The liberty of t…
+  "Alphabet of Economic Science" (1): Wikidata has no item of that name
+        c09-n14: …ons (London: Macmillan & Co.). See also “The [Alphabet of Economic Science].” Part by Philip H. Wicksteed. (Same publish…
+  "AMENDMENT OF POLITICAL MACHINERY" (1): Wikidata has no item of that name
+        c04-p82: [AMENDMENT OF POLITICAL MACHINERY].
+  "American Commonwealth" (1): Wikidata has no item of that name
+        c05-n37: [56] “The [American Commonwealth],” iii, note on p. 421.
+  "American Review" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n48: [59] “Lords of Industry.” North [American Review], June, 1884.
+  "AND ITS POLITICAL OUTCOME" (1): Wikidata has no item of that name
+        c04-p45: THE INTELLECTUAL AND MORAL REVOLT, [AND ITS POLITICAL OUTCOME].
+  "Annual Parliaments" (1): Wikidata has no item of that name
+        c04-n66: …sts, viz., Manhood Suffrage, Vote by Ballot, [Annual Parliaments], Payment of Members relieved from the proper…
+  "Annual Report" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p11: …cessible. The facts are taken from the first [Annual Report] of the United States Commissioner of Labor S…
+  "Annual Review of the Cotton Trade" (1): Wikidata has no item of that name
+        c05-p13: … large sale. In 1884, according to Ellison’s [Annual Review of the Cotton Trade], there were exported 4,417,000,000 yards of …
+  "Archbishop" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p11: …ubsequently enters the Church and becomes an [Archbishop], he will always have sufficient tenderness f…
+  "Are Rich Landowners Idle" (1): Wikidata has no item of that name
+        c06-n28: …69] See National Review for February, 1888, “[Are Rich Landowners Idle]?” by Lady Janetta Manners (now Duchess of Ru…
+  "Armageddon" (1): no candidate fits: Q142315855 Armageddon (undated and little known (0 sitelinks): a namesake)
+        c05-p02: …ot an ignorant soothsayer who foretells some [Armageddon], but rather he who perceives the inevitable …
+  "Aryan" (1): no candidate fits: Q4802633 Aryan (undated and little known (3 sitelinks): a namesake); Q717920 Aryan Nations (first dated 1970, after 1908); Q21122374 Aryan Khan (first dated 1997, after 1908)
+        c05-p30: …ginal function. Thus early society among the [Aryan] peoples of Europe develops a leader in war o…
+  "Australian" (1): no candidate fits: Q3258 Australian Capital Territory (first dated 1911, after 1908); Q781365 Australian Broadcasting Corporation (first dated 1932, after 1908)
+        c07-p24: …n a nation of individualist savages like the [Australian] blacks, and could not, perhaps, be introduce…
+  "Bench" (1): no candidate fits: Q108451820 Reigning Dynasty (undated and little known (0 sitelinks): a namesake); Q56993791 Driss Benchekroun (first dated 1967, after 1889)
+        c04-n60: …y obtained a mandamus in the Court of King’s [Bench] to restrain the civic competitor (Walford’s …
+  "Benjamin Tucker of Boston" (1): Wikidata has no item of that name
+        c09-p10: …ce Kropotkin, or Mr. Herbert Spencer, or Mr. [Benjamin Tucker of Boston], or any other modern Anarchist. They did not…
+  "Benthamic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p98: …f Lord Clanricarde. What then becomes of the [Benthamic] principle of the greatest happiness of the g…
+  "Benthamite" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p98: …t happiness of the greatest number? When the [Benthamite] comes to understand the Law of Rent, which o…
+  "Bi-annual" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p84: …ence as a qualification for registration. 3. [Bi-annual] registration by special public officer. 4. A…
+  "Blake-Mackay" (1): Wikidata has no item of that name
+        c05-p08: …00 pairs of boots and shoes were sewn by the [Blake-Mackay] machines. A visitor to a shoe factory to-day…
+  "Board of Trade Journal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n58: [33] Government Return for 1887–8, see “[Board of Trade Journal],” January, 1889, pp. 76–8.
+  "Boards of Guardians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p78: …r the unemployed. 4. The supersession of the [Boards of Guardians] by the local municipal authorities.
+  "Boards of Works" (1): Wikidata has no item of that name
+        c07-p16: …those benefited by them. The municipalities, [Boards of Works], School Boards, etc., of England have alread…
+  "British Colonies" (1): Wikidata has no item of that name
+        c05-p23: … we see in France, the United States and the [British Colonies]. “The desire of the moneyed classes,” says M…
+  "Budget" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p08: …mmons, with the result that in the very next [Budget] it was confessed for the first time that the…
+  "Bumble" (1): no candidate fits: Q21233433 Bumble (first dated 2014, after 1908); Q5236701 David Lloyd (first dated 1947, after 1908); Q358842 Ron "Bumblefoot" Thal (first dated 1969, after 1908)
+        c08-p07: … “relief works,” and tries, like an enlarged [Bumble], to shirk the difficulty by enforcing barren…
+  "Bureau of Statistics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p25: …6, according to the Report of the Washington [Bureau of Statistics], there were at least one and one-half millio…
+  "Calvinistic" (1): no candidate fits: Q56174714 Calvinistic Methodist Association of South Wales (undated and little known (0 sitelinks): a namesake)
+        c00-p11: …e application to practical politics than the [Calvinistic] covenants which so worried Cromwell when he,…
+  "Capitol" (1): no candidate fits: Q193023 Capitol Records (first dated 1942, after 1908); Q5035837 Capitol (dated 1979, after 1908)
+        c02-p03: …n is peculiar to no individual bias: it is a [Capitol] to which all roads lead; and at least seven …
+  "Central Board" (1): no candidate fits: Q2944404 Central Board of Film Certification (first dated 1951, after 1908); Q5060462 Central Board of Film Censors (undated and little known (4 sitelinks): a namesake); Q5060458 Central Board of Education, Ajmer, Delhi (first dated 1957, after 1908)
+        c08-p24: …al Councils shall send in their reports to a [Central Board], stating the number of their employees, the …
+  "Central Conference of Diocesan Councils" (1): Wikidata has no item of that name
+        c04-n103: …ct, “Socialism”: also the proceedings of the [Central Conference of Diocesan Councils], June, 1889 (paper on Socialism by Canon Fur…
+  "Central Manufacturing Company of Boston" (1): Wikidata has no item of that name
+        c05-p49: …at there were too many tacks, and formed the [Central Manufacturing Company of Boston], with 3,000,000 dollars capital. The tack-mi…
+  "Central National Council" (1): Wikidata has no item of that name
+        c08-p29: …, there remains only a word to say as to the [Central National Council]—the “State” par excellence. This would deriv…
+  "Central Post-Office" (1): no candidate fits: Q60347712 Central Post Office (undated and little known (1 sitelinks): a namesake); Q66898409 Central Post Office (undated and little known (1 sitelinks): a namesake)
+        c01-p10: A young man employed in the [Central Post-Office] at a salary of $650 a year. He has married a…
+  "Charter of Equality" (1): Wikidata has no item of that name
+        c04-p05: …ir Thomas More his Utopia, so Babœuf had his [Charter of Equality], Cabet his Icaria, St. Simon his Industrial …
+  "Cheque Bank" (1): Wikidata has no item of that name
+        c08-p26: …nal Banks, issuing cheques like those of the [Cheque Bank]; and these banks could open credits to the w…
+  "Chief Commissioner of Police" (1): Wikidata has no item of that name
+        c09-p30: … by the unemployed last winter (1887–8), the [Chief Commissioner of Police] in London started at his own shadow, and mis…
+  "Church Catechism" (1): Wikidata has no item of that name
+        c06-p30: …x morality. But even the interpreters of the [Church Catechism] have abandoned the appeal to status as the b…
+  "Church Reformer" (1): Wikidata has no item of that name
+        c04-n43: [28] See its organ, the [Church Reformer]. London; 8 Duke Street, Adelphi.
+  "Claims of Labor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n38: …ity College, London, p. 249 of Essay on the “[Claims of Labor]” (Edinburgh: Co-operative Printing Company, …
+  "Class War" (1): no candidate fits: Q5128009 Class Warfare (dated 1996, after 1908)
+        c00-p11: …nd their repetition of shibboleths about the [Class War] and the socialization of all the means of pr…
+  "Coal-cutting" (1): no candidate fits: Q119719647 Coal-Cutting Machine Underground, S. E. R. D. S. in a Potash Mine, France (undated and little known (0 sitelinks): a namesake)
+        c08-p18: …t: a machine was invented for sweeping them. [Coal-cutting] might now be done by machinery, instead of b…
+  "Cobdenism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p27: …ds or raw produce to work up in their mills. [Cobdenism] was in the ascendant; and the State was more…
+  "Colonies the English Government" (1): Wikidata has no item of that name
+        c04-p47: …oology, geography, and even theology. In our [Colonies the English Government] further allows and encourages the communitie…
+  "Commenting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p12: [Commenting] on these very remarkable statistics, the Lab…
+  "Comments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: … the Church’s Message to Men of Wealth; Free [Comments] on the Population Question; The Worker’s Sha…
+  "Commissioner of Labor Statistics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p11: …the first Annual Report of the United States [Commissioner of Labor Statistics] in Washington for 1886. The Commissioner, in…
+  "Committee of the Fabian Society" (1): Wikidata has no item of that name
+        c04-n62: …vernment Organization of Labor,” Report by a [Committee of the Fabian Society], 1886.
+  "Committee of the New York State Legislature" (1): Wikidata has no item of that name
+        c05-p57: …ject of trusts is contained in a report of a [Committee of the New York State Legislature], which was appointed to investigate the new …
+  "Common Weal" (1): no candidate fits: Q28333148 Common Weal (first dated 2013, after 1908); Q5153505 Common Wealth Party (first dated 1942, after 1908); Q5153502 Common Wealth: Economics for a Crowded Planet (dated 2008, after 1908)
+        c04-p92: …n, to this subjection to the higher end, the [Common Weal]. Accordingly, conscious “direct adaptation” …
+  "Communal Banks" (1): Wikidata has no item of that name
+        c08-p26: …nce. It would probably be convenient to have [Communal Banks], issuing cheques like those of the Cheque Ba…
+  "Compagnie Anonyme" (1): no candidate fits: Q111608222 L'Urbaine et la Seine (undated and little known (0 sitelinks): a namesake)
+        c05-p32: … hence has arisen the Joint Stock Company or [Compagnie Anonyme]. Through this new capitalist agency a person…
+  "Concurrently" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p11: [Concurrently] with this rural and urban organisation of no…
+  "Conservative Parliament" (1): Wikidata has no item of that name
+        c04-p63: … Property Defence League fail to hinder even [Conservative Parliament] from further Socialistic legislation. Mr. Gl…
+  "Copper Syndicate" (1): Wikidata has no item of that name
+        c05-p54: …ost noted of combinations has been the great [Copper Syndicate] which attracted world-wide attention early i…
+  "Copper Trust" (1): Wikidata has no item of that name
+        c05-p54: …Nor has aught taken place to indicate that a [Copper Trust], organized like the Standard Oil Trust, with…
+  "Corporation Acts" (1): Wikidata has no item of that name
+        c04-p29: …enches there came the Repeal of the Test and [Corporation Acts] (1828), Catholic Emancipation (1829), the be…
+  "Cotton-wool" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p06: …r he will let the trees rot before his eyes. [Cotton-wool], a finished product in the hands of a doctor…
+  "Council Chamber of Windsor Castle" (1): Wikidata has no item of that name
+        c10-p04: … the Fabian Society hold its meetings in the [Council Chamber of Windsor Castle], will be anything more than one of those “tr…
+  "COUNTY FAMILY" (1): Wikidata has no item of that name
+        c03-p13: THE [COUNTY FAMILY].
+  "County Government Act" (1): Wikidata has no item of that name
+        c07-p09: …t is very likely that the development of the [County Government Act] and of the parochial and municipal systems w…
+  "Court of King" (1): no candidate fits: Q106142121 Court of King's Bench Act 1817 (undated and little known (0 sitelinks): a namesake); Q106154327 Court of King's Bench, Westminster Act 1821 (undated and little known (0 sitelinks): a namesake)
+        c04-n60: …ings, who finally obtained a mandamus in the [Court of King]’s Bench to restrain the civic competitor (Wa…
+  "Creator" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p07: …ty of its framers with the intentions of the [Creator] and the natural rights of Man. He may prove,…
+  "Darwinian" (1): no candidate fits: Q5226064 Darwinian Pool Room (dated 1950, after 1908)
+        c05-p56: …ts most intelligent opponents to lie in that [Darwinian] theory. And yet when the copper syndicate or…
+  "Denshawai" (1): no candidate fits: Q5259323 Denshawai (undated and little known (7 sitelinks): a namesake)
+        c00-p06: … of cowardice and cruelty, and committed the [Denshawai] atrocity, compared to which the massacre of …
+  "DEVELOPMENT OF THE DEMOCRATIC IDEAL" (1): Wikidata has no item of that name
+        c04-p02: THE [DEVELOPMENT OF THE DEMOCRATIC IDEAL].
+  "Dictionary of Statistics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n42: [58] Mulhall: “[Dictionary of Statistics].”
+  "DISINTEGRATION OF THE OLD SYNTHESIS" (1): Wikidata has no item of that name
+        c04-p16: THE [DISINTEGRATION OF THE OLD SYNTHESIS].
+  "Dragons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v19: “[Dragons] of the prime, That tare each other in their …
+  "Drainage Acts" (1): Wikidata has no item of that name
+        c04-p47: …mbers. Any number of Local Improvement Acts, [Drainage Acts], Truck Acts, Mines Regulation Acts, Factory …
+  "Drang" (1): Wikidata has no item of that name
+        c10-p47: …all recollections of these days of Sturm und [Drang], of petty jealousies, constant errors, and f…
+  "Dreadful" (1): no candidate fits: Q139790623 Dreadful (undated and little known (0 sitelinks): a namesake); Q5306219 Dreadful Sanctuary (dated 1951, after 1908)
+        c09-p30: … bring them into the street with a red flag. [Dreadful] dilemma! in which the County Council, betwee…
+  "East Indian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p26: …ue to the highest possible point. Cargoes of [East Indian] spices have been destroyed by the Dutch as c…
+  "Economic Section of the British Association" (1): Wikidata has no item of that name
+        c09-n01: …delivered on the 7th September, 1888, to the [Economic Section of the British Association] at Bath.
+  "Eight Hours" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: The Socialism of John Ruskin; The [Eight Hours]’ Bill; Railway Reform; Liberty, Equality, Fr…
+  "English Commercial Code" (1): Wikidata has no item of that name
+        c05-p23: …t than in the multiplied restrictions of the [English Commercial Code].”[54]
+  "English Factory Legislation" (1): Wikidata has no item of that name
+        c04-n36: …s on which it was founded, see Von Plener’s “[English Factory Legislation].” The chief official reports are those of th…
+  "English Politics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n09: [14] See the article on “Socialism in [English Politics],” by William Clarke, in the Political Scienc…
+  "English Radicals" (1): Wikidata has no item of that name
+        c09-p27: …er since Mr. Henry George’s book reached the [English Radicals], there has been a growing disposition to imp…
+  "English Socialist" (1): no candidate fits: Q266714 Ingsoc (undated and little known (18 sitelinks): a namesake)
+        c10-p04: …hich more was heard in the salad days of the [English Socialist] movement—in its pre-Fabian era—than now, viz…
+  "English Sundays" (1): Wikidata has no item of that name
+        c07-p23: … of workdays spent in English factories, and [English Sundays] spent in English streets, then we must give …
+  "Epidemic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p17: …isite number of beds being provided for all. [Epidemic] fevers were rife in consequence. Medical ins…
+  "Equal Electoral Districts" (1): Wikidata has no item of that name
+        c04-n66: …elieved from the property qualification, and [Equal Electoral Districts].
+  "Equalization" (1): no candidate fits: Q693883 Equalization Payments in Switzerland (undated and little known (4 sitelinks): a namesake)
+        c04-p69: …system of successive levels of abatement. 3. [Equalization] and increase of death duties and the use of …
+  "Erie Railroad" (1): no candidate fits: Q20505646 Erie Railroad (undated and little known (0 sitelinks): a namesake)
+        c05-p21: …district I am a Democrat; but I am always an [Erie Railroad] man.” One of Lord Ashley’s strong opponents …
+  "Errors Excepted" (1): no candidate fits: Q124661385 Errors Excepted (undated and little known (1 sitelinks): a namesake)
+        c00-p14: …t first came into the world, merely writing “[Errors Excepted]” as solicitors do: that is, with the firm co…
+  "Ethically" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p40: … branch of the great joint-stock enterprise. [Ethically] considered, its results are often doubtful. …
+  "Executive Committee of the Fabian Society" (1): Wikidata has no item of that name
+        c10-p04: …elter-skelter down Parliament Street and the [Executive Committee of the Fabian Society] hold its meetings in the Council Chamber of …
+  "Executive Council of the Fabian Society" (1): Wikidata has no item of that name
+        c02-p03: …ne by the seven essayists, associated as the [Executive Council of the Fabian Society]; and not one of the essays could be what it …
+  "Export Statistics" (1): Wikidata has no item of that name
+        c09-n24: [82] See Mr. Robert Giffen on Import and [Export Statistics], “Essays on Finance,” Second Series, p. 194.…
+  "Fabian Essayists" (1): Wikidata has no item of that name
+        c00-p12: … have elapsed since our youthful escapade as [Fabian Essayists].
+  "Fabian Tract No" (1): Wikidata has no item of that name
+        c09-n46: …s will find a number of cognate instances in [Fabian Tract No]. 8, “Facts for Londoners.”
+  "FACTORY ACTS" (1): no candidate fits: Q1390816 Factory Acts (undated and little known (15 sitelinks): a namesake); Q106395284 Factory Acts Extension Act 1864 (undated and little known (0 sitelinks): a namesake); Q106409152 Factory Acts Extension Act 1867 (undated and little known (0 sitelinks): a namesake)
+        c04-p70: EXTENSION OF [FACTORY ACTS].
+  "Factory System" (1): no candidate fits: Q131809060 Q131809060 (first dated 1999, after 1908)
+        c04-p24: …y with its innumerable secondary results—the [Factory System] and the upspringing of the Northern and Midl…
+  "Falernian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p29: …ould have smiled, offered you another cup of [Falernian] wine, and changed the subject. Yet we know t…
+  "Farm Laborers" (1): no candidate fits: Q110028814 Farm Laborers and Other Studies (undated and little known (0 sitelinks): a namesake)
+        c01-p14: …or Party; The Gospel of getting on; What the [Farm Laborers] want; The Social Hell and its Sources; Exper…
+  "Final Report of Royal Commission" (1): Wikidata has no item of that name
+        c09-n21: [80] See [Final Report of Royal Commission] on Trade Unions, 1869. Vol. i, p. xvii, sec.…
+  "Finishing the Transition" (1): Wikidata has no item of that name
+        c09-p03: …oposed to do so by reading a paper entitled “[Finishing the Transition] to Social Democracy.” The word “finishing” h…
+  "France the King" (1): Wikidata has no item of that name
+        c04-p18: …oligarchy had prevailed over the monarch; in [France the King] had defeated the Fronde. For the mass of the…
+  "Free Competition" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p04: …berty and Equality are unheard of; but so is [Free Competition]. The law does not suffer a laborer’s wife to…
+  "Free Love" (1): no candidate fits: Q126773768 Free Love (undated and little known (1 sitelinks): a namesake)
+        c00-p10: … such self-questioning is a grave symptom of [Free Love] and Atheism may terrify him; but it does not…
+  "Freethinker" (1): no candidate fits: Q119692836 Freethinker (undated and little known (0 sitelinks): a namesake); Q16457988 Freethinkers' Society of Ethical Culture (undated and little known (2 sitelinks): a namesake); Q3544903 Freethinkers' Party (first dated 1922, after 1908)
+        c09-p47: …the possibility of the election of an avowed [Freethinker] like Mr. John Morley or Mr. Bradlaugh to the…
+  "General Committee" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n65: …ouncil, at the instance of the Executive and [General Committee], February 8th, 1889. (Daily News, 9th Februa…
+  "German Transcendentalism" (1): Wikidata has no item of that name
+        c04-p46: …assed. Coleridge did his best to drown it in [German Transcendentalism]. Robert Owen and his following of enthusiast…
+  "Gladstone Cabinet" (1): Wikidata has no item of that name
+        c01-p05: …est against the Irish coercive policy of the [Gladstone Cabinet] then in power. Immense demonstrations, some …
+  "Gladstonians" (1): Wikidata has no item of that name
+        c10-n14: …inciple here is more apparent than real. The [Gladstonians] repudiate any desire for separation, and aff…
+  "Government Organization of Labor" (1): Wikidata has no item of that name
+        c04-n62: [36] See “The [Government Organization of Labor],” Report by a Committee of the Fabian Societ…
+  "Grand Industry" (1): Wikidata has no item of that name
+        c10-p07: …tury, which ended in the installation of the [Grand Industry], was the last of the great unconscious world…
+  "Groat" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p19: …s an ounce letter from Land’s End to John o’ [Groat]’s House for a penny. Private enterprise woul…
+  "Guards" (1): no candidate fits: Q1593346 Guards (undated and little known (7 sitelinks): a namesake); Q2305012 Guards unit (first dated 1941, after 1908)
+        c10-p04: …sical force revolutionists” should chase the [Guards] helter-skelter down Parliament Street and th…
+  "Historical Basis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n08: …s must grow out of the old” (H. M. Hyndman, “[Historical Basis] of Socialism,” 1883, p. 305).
+  "History of Private Bill Legislation" (1): Wikidata has no item of that name
+        c04-n41: …rain at the manorial watermills (Clifford’s “[History of Private Bill Legislation],” vol. ii, p. 478). Even so late as 1809 the…
+  "History of the Eighteenth Century" (1): Wikidata has no item of that name
+        c04-n28: [22] W. J. Lecky, “[History of the Eighteenth Century],” vol. v, p. 453.
+  "History of the Reform Bill" (1): Wikidata has no item of that name
+        c04-p19: …jority of the House of Commons (Molesworth, “[History of the Reform Bill],” p. 347). The Church, once a universal demo…
+  "Home Ruler" (1): Wikidata has no item of that name
+        c10-p12: …n of the Radical press over the victory of a [Home Ruler] at a bye-election, at a brief and vague refe…
+  "Hopeful" (1): no candidate fits: Q6921311 Mount Hopeful (undated and little known (8 sitelinks): a namesake); Q104774428 Hopeful (first dated 1909, after 1908); Q127060770 Hopeful (first dated 2013, after 1908)
+        c03-p40: …to economic science—once the Dismal, now the [Hopeful]—that we are indebted for the discovery that …
+  "House of Commons Committee" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n36: … The chief official reports are those of the [House of Commons Committee] of 1815–6, House of Lords Committee, 1819, a…
+  "House of Commons Return" (1): Wikidata has no item of that name
+        c04-p57: … comprises more than a quarter of the whole ([House of Commons Return], 1887–8, No. 347). The last important work c…
+  "Household Brigade" (1): Wikidata has no item of that name
+        c10-p04: …ot believe in the even temporary rout of the [Household Brigade], nor indeed in any popular outbreak not easi…
+  "Household Suffrage" (1): Wikidata has no item of that name
+        c04-p29: …ory party which gave the townspeople in 1867 [Household Suffrage]. Eleven years later a Conservative majority …
+  "Housing the People" (1): Wikidata has no item of that name
+        c01-p14: … Social Hell and its Sources; Experiments in [Housing the People]; Socialism and Individual Liberty; the Churc…
+  "Howbeit" (1): Wikidata has no item of that name
+        c09-p19: …lpful perfection of that manly independence. [Howbeit], self-help flourished, especially at Manches…
+  "Hudson Railroad" (1): Wikidata has no item of that name
+        c05-p46: …wanna and Western Railroad, the Delaware and [Hudson Railroad], the Pennsylvania Railroad, the Pennsylvania…
+  "Humanity-intoxicated Frenchmen" (1): Wikidata has no item of that name
+        c04-p07: …ir academic youth as the impossible ideal of [Humanity-intoxicated Frenchmen], they go their ways through the nineteenth c…
+  "Hypocrite" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p39: …uckles complacently over his tailor’s bills. [Hypocrite]! straining at a gnat and swallowing a camel.…
+  "ILLTH" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p35: “[ILLTH].”
+  "Impossibilism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p11: … half a crown, will cure any sensible man of [Impossibilism] for the rest of his life. And such cures are…
+  "Impossibilities" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p15: …rica; “The Reform of the Poor Law”; and “The [Impossibilities] of Anarchism,” a searching criticism of the …
+  "Indignant" (1): no candidate fits: Q30905514 Critical Pride (first dated 2006, after 1908)
+        c09-p10: …failure, corruption and self-stultification. [Indignant] at the spectacle of the peasant struggling a…
+  "Individualists" (1): no candidate fits: Q60678587 Individualistas Tendiendo a lo Salvaje (undated and little known (5 sitelinks): a namesake)
+        c04-p14: …abreast of their time, Socialists as well as [Individualists], realize that important organic changes can …
+  "Industrial History" (1): no candidate fits: Q55074719 industrial history of Monterrey (undated and little known (1 sitelinks): a namesake); Q96382133 industrial history of Lyon (undated and little known (1 sitelinks): a namesake); Q59177653 Industrial History from the Air. By Kenneth Hudson. 28.5 × 19.5 cm. Pp. xv + 139, 110 pls., 6 figs. Cambridge: Cambridge University Press, 1984. ISBN 0-521-25333-0. Price not stated (dated 1986, after 1908)
+        c01-p14: …ist Movement; The Religion of Socialism; the [Industrial History] of England; Gospel of Bread and Butter; Work…
+  "Industrial Ministry" (1): Wikidata has no item of that name
+        c08-p20: …be represented in some central Executive, or [Industrial Ministry]; that the Minister of Agriculture, of Minera…
+  "Industrial Remuneration Conference" (1): Wikidata has no item of that name
+        c04-n102: …6, and Mr. Frederic Harrison’s speech at the [Industrial Remuneration Conference] held in January, 1885 (Report, p. 429).
+  "Industrial System" (1): no candidate fits: Q30257086 Industrial Systems Institute (first dated 1998, after 1908)
+        c04-p05: …of Equality, Cabet his Icaria, St. Simon his [Industrial System], and Fourier his ideal Phalanstery. Robert O…
+  "Insanity" (1): no candidate fits: Q77252210 Insanity (undated and little known (0 sitelinks): a namesake)
+        c06-p09: …y, unreasonably, in extreme cases insanely. ([Insanity] is only the name we give to abnormal deviati…
+  "Insurance Cyclopædia" (1): Wikidata has no item of that name
+        c04-n60: … to restrain the civic competitor (Walford’s [Insurance Cyclopædia], vol. iii, pp. 445–446).
+  "INTELLECTUAL AND MORAL REVOLT" (1): Wikidata has no item of that name
+        c04-p45: THE [INTELLECTUAL AND MORAL REVOLT], AND ITS POLITICAL OUTCOME.
+  "International Labor Congresses" (1): Wikidata has no item of that name
+        c01-p12: …cs also. The society has been represented at [International Labor Congresses] in Paris, Brussels, Zürich and Chicago.
+  "Internationalists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p04: … we must not say that the Revolutionists and [Internationalists] of 1848–71 believed in a dramatic overthrow …
+  "Iron Board" (1): Wikidata has no item of that name
+        c08-p11: … by a ring of capitalists: a Local Board, an [Iron Board], a Tin Board, can be as easily held responsi…
+  "Iron Company" (1): no candidate fits: Q141359411 Iron Company (undated and little known (0 sitelinks): a namesake)
+        c05-p46: …,000 acres, and held by the Reading Coal and [Iron Company], the Lehigh Valley Railroad, the Delaware, L…
+  "Italian" (1): no candidate fits: Q38 Italy (first dated 1946, after 1908); Q214195 Italian National Institute of Statistics (first dated 1926, after 1908)
+        c05-p60: …h cotton-seed oil was sold to the French and [Italian] buyers, who mix it with a little olive oil a…
+  "Jellybys" (1): Wikidata has no item of that name
+        c05-p17: … England to a deplorable condition. The Mrs. [Jellybys] of the philanthropic world were busy ministe…
+  "Jewish" (1): no candidate fits: Q666186 Jewish Telegraphic Agency (first dated 1917, after 1908)
+        c01-p19: …879, when I went one evening to hear a young [Jewish] gentleman, since deceased, Mr. Montefiore, r…
+  "Journal of Economics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n55: [60] Quarterly [Journal of Economics], July, 1889.
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1889)
+        c05-n55: [60] Quarterly Journal of Economics, [July], 1889.
+  "Justice of the Peace" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p20: …iction of his manorial courts, his powers as [Justice of the Peace] formed a full equivalent. His unrestrained o…
+  "Kelly" (1): no candidate fits: Q2691285 Kelly (undated and little known (10 sitelinks): a namesake); Q483507 Kelly Clarkson (first dated 1982, after 1908); Q184249 Kelly Rowland (first dated 1981, after 1908)
+        c05-p05: …ine were made by Pollard, of Manchester, and [Kelly], of Glasgow. In 1785, steam was first applie…
+  "Labor Commissioner" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p12: …ing on these very remarkable statistics, the [Labor Commissioner] says: “The apparent evils resulting from the…
+  "Laisser Aller" (1): Wikidata has no item of that name
+        c04-p39: …sm.” It was the apotheosis of Laisser Faire, [Laisser Aller].
+  "Lamb Butchers" (1): Wikidata has no item of that name
+        c05-p66: A representative of the Sheep and [Lamb Butchers]’ Mutual Benefit Association testified that t…
+  "Lasciate" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p19: …d it might well bear the more poetic legend, [Lasciate] ogni speranza, voi ch’ entrate. This man, bo…
+  "Law of Rent" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p98: … When the Benthamite comes to understand the [Law of Rent], which of the two will he abandon? For he ca…
+  "Leading Principles of Political Economy" (1): Wikidata has no item of that name
+        c05-n34: [55] “Some [Leading Principles of Political Economy],” p. 32.
+  "Liability Acts" (1): Wikidata has no item of that name
+        c07-p13: …nal liberty; but in Factory Acts, Employers’ [Liability Acts], Irish Land Acts, etc., certain contracts ar…
+  "Liberal Parties" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p11: … public action. Just as the Conservative and [Liberal Parties] are recruited at Primrose League meetings an…
+  "Little Bethel" (1): no candidate fits: Q138674294 Little Bethel Baptist Church (undated and little known (1 sitelinks): a namesake); Q60747288 Little Bethel African Methodist Episcopal Church (undated and little known (1 sitelinks): a namesake)
+        c10-p34: …isitiveness of these persons and the envy of [Little Bethel].
+  "Local Board" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p11: …it is being done by a ring of capitalists: a [Local Board], an Iron Board, a Tin Board, can be as easil…
+  "Local Government" (1): no candidate fits: Q6664051 Local Government Act 1888 (undated and little known (4 sitelinks): a namesake)
+        c08-p06: …em; hence the value of Mr. Ritchie’s gift of [Local Government], enabling each locality to move swiftly or s…
+  "Local Government Board Report" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p57: …one for electric lighting) in a single year ([Local Government Board Report], 1887–8, c—5526, pp. 319–367). With equal ra…
+  "London Liberal" (1): no candidate fits: Q24060533 London Liberal Democrats (undated and little known (4 sitelinks): a namesake)
+        c04-p63: …n of so much of the landlords’ property. The [London Liberal] and Radical Union, which has Mr. John Morley…
+  "Lord Lieutenant of Ireland" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n29: …t save out of £1,000 a year; and the post of [Lord Lieutenant of Ireland] can only be filled by a man who brings consi…
+  "Luckily" (1): no candidate fits: Q113668916 Luckily the Account Representative Knew CPR (undated and little known (0 sitelinks): a namesake); Q132086483 Q132086483 (first dated 2001, after 1908)
+        c07-p22: …erty by means of copyright and patent right. [Luckily] for us the dominion is neither complete nor …
+  "Made Plain" (1): Wikidata has no item of that name
+        c01-p05: …lished a little pamphlet entitled “Socialism [Made Plain],” which had a great run and which, singular …
+  "Many Poor" (1): Wikidata has no item of that name
+        c01-p15: …he society. The first of these, “Why are the [Many Poor]?” was a crude one, but good for rousing atte…
+  "Men of Wealth" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: … Individual Liberty; the Church’s Message to [Men of Wealth]; Free Comments on the Population Question; T…
+  "Message" (1): no candidate fits: Q428842 Mensagem (dated 1934, after 1908)
+        c01-p14: …cialism and Individual Liberty; the Church’s [Message] to Men of Wealth; Free Comments on the Popul…
+  "Métaux" (1): no candidate fits: Q18224378 Q18224378 (undated and little known (1 sitelinks): a namesake)
+        c05-p54: …cretan, managing director of the Société des [Métaux], the world’s largest buyer of, and dealer in…
+  "Milk Exchange" (1): Wikidata has no item of that name
+        c05-p63: …s. On April 29th, 1885, the directors of the [Milk Exchange] met in New York and unanimously resolved:
+  "Mineral Industries" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p20: …nistry; that the Minister of Agriculture, of [Mineral Industries], of Textile Industries, and so on, will have…
+  "Mines Act" (1): no candidate fits: Q6864530 Mines and Collieries Act 1842 (undated and little known (5 sitelinks): a namesake); Q96393284 Mines Act 1860 (undated and little known (1 sitelinks): a namesake)
+        c05-p21: …his branch of industry took place in 1870. A [Mines Act] was passed in 1860, and made more stringent …
+  "Minister of Agriculture" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p20: … Executive, or Industrial Ministry; that the [Minister of Agriculture], of Mineral Industries, of Textile Industrie…
+  "Modern Press" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n50: …ee “The Progress of Socialism.” (London: The [Modern Press], 13 Paternoster Row, E. C. Price One Penny.)
+  "Moral Aspect of the Basis" (1): Wikidata has no item of that name
+        c06-p07: …bered that the subject of this essay is “The [Moral Aspect of the Basis] of Socialism,” and not “The Socialist View o…
+  "MUNICIPAL ACTIVITY" (1): no candidate fits: Q20472036 Municipal Activity (first dated 1913, after 1908)
+        c04-p79: EXTENSION OF [MUNICIPAL ACTIVITY].
+  "Municipal Corporations Act" (1): no candidate fits: Q4256081 Municipal Corporations Act 1835 (undated and little known (4 sitelinks): a namesake); Q6936223 Municipal Corporations Act 1882 (undated and little known (1 sitelinks): a namesake); Q100161422 Municipal Corporations Act 1883 (undated and little known (0 sitelinks): a namesake)
+        c04-p29: …nchised the middle-class for Parliament: the [Municipal Corporations Act] of 1835 gave them the control of the provinc…
+  "Mutual Benefit Association" (1): Wikidata has no item of that name
+        c05-p66: …presentative of the Sheep and Lamb Butchers’ [Mutual Benefit Association] testified that the members of that body agre…
+  "Nabobs" (1): Wikidata has no item of that name
+        c04-p24: … of the moneyed city classes and the Indian “[Nabobs]” into the rural districts tended to destroy …
+  "National Burial Case Association" (1): Wikidata has no item of that name
+        c05-p51: …ave formed a close corporation known as the ‘[National Burial Case Association],’ and held their annual convention in Chicag…
+  "National Government" (1): no candidate fits: Q2308761 National Government of the Republic of China (first dated 1925, after 1908); Q136767052 National Government (undated and little known (0 sitelinks): a namesake); Q7784906 National Government of 1935-1937 (first dated 1935, after 1908)
+        c04-p47: …, carried on by parish, municipality, or the [National Government] itself without the intervention of any middl…
+  "Nationalist" (1): no candidate fits: Q865 Taiwan (first dated 1912, after 1908); Q31113 Kuomintang (first dated 1919, after 1908); Q13474305 Francoist Spain (first dated 1939, after 1908)
+        c00-p06: …ropertied classes in Cairo, terrified by the [Nationalist] movement in Egypt, fell into a paroxysm of c…
+  "Nemesis" (1): no candidate fits: Q2071504 Nemesis (dated 1989, after 1908); Q111731073 Nemesis (undated and little known (0 sitelinks): a namesake); Q12040642 Nemesis (first dated 2002, after 1908)
+        c05-p02: …t: a 10th of August, followed perhaps by its [Nemesis] in an 18th Brumaire. But these are not the S…
+  "New Fellowship" (1): no candidate fits: Q122561298 New Fellowship (undated and little known (0 sitelinks): a namesake)
+        c01-p06: …med themselves into a little body called the [New Fellowship], which still exists, small in numbers, but v…
+  "New Moral World" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p05: … pressing upon an unbelieving generation his [New Moral World]; and even Auguste Comte, superior as he was …
+  "NEW SYNTHESIS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p89: THE [NEW SYNTHESIS].
+  "Nulla" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p77: …ial reformers to adopt? Their motto must be, [Nulla] vestigia retrorsum. To all quack proposals t…
+  "Oftener" (1): Wikidata has no item of that name
+        c04-p46: …who knew how to compel men to listen to him. [Oftener] wrong than right in his particular proposals…
+  "Ohio Legislature" (1): no candidate fits: Q7080820 Ohio General Assembly (undated and little known (14 sitelinks): a namesake)
+        c05-p58: …s Senate, it is said, through bribery in the [Ohio Legislature] over which body it certainly acquired strong…
+  "One Penny" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n50: …odern Press, 13 Paternoster Row, E. C. Price [One Penny].)
+  "Overproduction" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p33: …yment in that trade and disorganises others. [Overproduction] in one year leaves thousands of workers wage…
+  "Pan-Anglican Synod" (1): Wikidata has no item of that name
+        c09-n32: [86] Proceedings of the [Pan-Anglican Synod]: Lambeth, 1888. Report of Committee on Socia…
+  "Pan-Anglican Synods" (1): Wikidata has no item of that name
+        c09-p30: … to that view of the situation, that we have [Pan-Anglican Synods], bewildered by a revival of Christianity, pl…
+  "Paris Federals" (1): Wikidata has no item of that name
+        c00-p06: …the treatment we should receive if, like the [Paris Federals], we terrified the property classes before th…
+  "Parisians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p06: …ridiculous “complot.” England laughed at the [Parisians] (though plenty of English visitors had left …
+  "Parodies" (1): no candidate fits: Q79028480 Parodies and Legends (undated and little known (0 sitelinks): a namesake)
+        c04-p07: …bsolete Utopias of the pre-evolutionary age. [Parodies] of the domestic details of an imaginary Phal…
+  "Party of the Masses" (1): no candidate fits: Q15839581 Party of the Masses for Labour (first dated 1992, after 1908)
+        c04-p29: … the Conservative party nor the self-styled “[Party of the Masses]” gives proof of any real desire to give the …
+  "Paternoster Row" (1): no candidate fits: Q119682612 Paternoster Row (first dated 1944, after 1889)
+        c04-n50: …of Socialism.” (London: The Modern Press, 13 [Paternoster Row], E. C. Price One Penny.)
+  "Payment of Members" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n66: …uffrage, Vote by Ballot, Annual Parliaments, [Payment of Members] relieved from the property qualification, an…
+  "Pennsylvania Coal Company" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p46: …son Railroad, the Pennsylvania Railroad, the [Pennsylvania Coal Company], and smaller firms and corporations tributar…
+  "Pennsylvania Legislatures" (1): Wikidata has no item of that name
+        c05-p58: …s expenditure in the lobbies of the Ohio and [Pennsylvania Legislatures]. By entering into arrangements with the trun…
+  "PERIOD OF ANARCHY" (1): Wikidata has no item of that name
+        c04-p32: THE [PERIOD OF ANARCHY].
+  "Philanthropists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p20: …ouse, in 1825. Workmen, Radicals, Tories and [Philanthropists] then joined in an agitation under Mr. Richar…
+  "Philosophic Radical" (1): Wikidata has no item of that name
+        c04-p93: …rinciples of the Political Economist and the [Philosophic Radical]. We left them sailing gaily into Anarchy on …
+  "Political Economists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p42: …litarians are appropriately coupled with the [Political Economists] in connexion with this phase of thought. Alt…
+  "Population Question" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p14: …ssage to Men of Wealth; Free Comments on the [Population Question]; The Worker’s Share of Wealth; The Programme…
+  "Post Office" (1): no candidate fits: Q2290467 Post Office (first dated 1971, after 1908); Q7757862 Dak Ghar (dated 1912, after 1908); Q50375342 Post office (first dated 1918, after 1908)
+        c07-p21: … expenses of producing it. In this sense the [Post Office], for example, is now a purely Socialistic in…
+  "Postmaster" (1): no candidate fits: Q19096902 Postmaster (undated and little known (3 sitelinks): a namesake); Q127604209 Postmaster (undated and little known (1 sitelinks): a namesake)
+        c09-p19: …ses the necessity for rigidly protecting the [Postmaster]’s monopoly.
+  "Postmaster-General" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p47: …or is one of the ministers of the Crown (the [Postmaster-General]); and almost every conceivable trade is, som…
+  "President of the Economic Section of the British Association" (1): Wikidata has no item of that name
+        c09-n36: [90] Lord Bramwell, [President of the Economic Section of the British Association] in 1888.
+  "Prime Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p07: …st, to provide a parliamentary program for a [Prime Minister] converted to Socialism as Peel was converted…
+  "Primrose Dame" (1): Wikidata has no item of that name
+        c06-p27: … of useless ones. The fiction so dear to the [Primrose Dame], that the rich are the employers of the poor…
+  "Principal of Taunton Independent College" (1): Wikidata has no item of that name
+        c04-n96: [45] Rev. F. W. Aveling, [Principal of Taunton Independent College], in leaflet “Down with the Socialists,” Augu…
+  "Professor Leone Levi" (1): Wikidata has no item of that name
+        c04-n102: [49] See [Professor Leone Levi]’s letter to the Times, 13th August, 1886, an…
+  "Protestant Individualism" (1): Wikidata has no item of that name
+        c06-p37: [Protestant Individualism] in England shattered the Catholic Church; fo…
+  "Public Health Act" (1): no candidate fits: Q7257394 Public Health Act 1875 (undated and little known (2 sitelinks): a namesake); Q100162989 Public Health Act 1848 (undated and little known (1 sitelinks): a namesake); Q17111595 Public Health Act 1961 (undated and little known (1 sitelinks): a namesake)
+        c04-n48: …d by reference in all local Acts. The first “[Public Health Act]” was passed in 1848; and successive extensio…
+  "Public Health Acts" (1): no candidate fits: Q100163001 Public Health Acts Amendment Act 1890 (undated and little known (0 sitelinks): a namesake)
+        c04-p47: …k Acts, Mines Regulation Acts, Factory Acts, [Public Health Acts], Adulteration Acts, were passing into law.[2…
+  "Quarrelsomeness" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p15: The case of self-defence is similar. [Quarrelsomeness] and violence are destructive of social exist…
+  "Quintessence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-n03: [66] “The [Quintessence] of Socialism.” Swan, Sonnenschein and Co.
+  "Ranching" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p27: …re still outside the pale of respectability. [Ranching] in America, though not yet drovering and but…
+  "RE-ORGANIZATION OF POOR LAW ADMINISTRATION" (1): Wikidata has no item of that name
+        c04-p76: [RE-ORGANIZATION OF POOR LAW ADMINISTRATION].
+  "Reading Coal" (1): Wikidata has no item of that name
+        c05-p46: … area of some 270,000 acres, and held by the [Reading Coal] and Iron Company, the Lehigh Valley Railroad…
+  "Recent Rate of Material Progress" (1): Wikidata has no item of that name
+        c09-n23: [81] See Mr. Robert Giffen’s address on “The [Recent Rate of Material Progress] in England.” Proceedings of the British Asso…
+  "Reform of the Poor Law" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p15: …with advantage be reprinted in America; “The [Reform of the Poor Law]”; and “The Impossibilities of Anarchism,” a …
+  "Reign of Terror" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p06: …itors had left Paris to avoid the threatened [Reign of Terror]); yet in the very next month our own propert…
+  "Rent Fund" (1): Wikidata has no item of that name
+        c07-p21: …nd. Indeed, if the whole or any part of that [Rent Fund] which is due to the difference between the b…
+  "Repeal of the Test" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p29: … series of political wrenches there came the [Repeal of the Test] and Corporation Acts (1828), Catholic Emanci…
+  "Report of Commissioners" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n26: …verpool 100 per cent, and Leeds 99 per cent ([Report of Commissioners] on State of Health of Large Towns, 1843–45).
+  "Report of the Annual Meeting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n64: [37] See [Report of the Annual Meeting] at Birmingham, September, 1888.
+  "Report of the Lambeth Episcopal Conference" (1): Wikidata has no item of that name
+        c04-n103: [50] See [Report of the Lambeth Episcopal Conference], 1888; subject, “Socialism”: also the procee…
+  "Republican State of New York" (1): Wikidata has no item of that name
+        c05-p71: …cord of Bagdad under the caliphs, but of the [Republican State of New York]! The threatened despotism of Socialism has b…
+  "Reviewing" (1): no candidate fits: Q139735038 Reviewing Political Criticism (undated and little known (0 sitelinks): a namesake)
+        c06-p13: [Reviewing] the development in society of the conditions…
+  "Royal Commission" (1): no candidate fits: Q82079769 Royal Commission on the Ancient and Historical Monuments of Scotland. North-East Perth. An Archaeological Landscape (dated 1990, after 1889)
+        c04-n36: … 1815–6, House of Lords Committee, 1819, and [Royal Commission], 1840. Marx (“Capital”) gives many other ref…
+  "Russians" (1): no candidate fits: Q19216930 Russians (first dated 1923, after 1908)
+        c01-p07: …tepniak, next to Tolstoi the first of living [Russians]; Alfred Hayes, one of the first of our young…
+  "Saturday" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p20: …improvement on the previous state of things. [Saturday] labor was next shortened by an Act passed by…
+  "School Boards" (1): no candidate fits: Q7432327 School boards in England and Wales (undated and little known (1 sitelinks): a namesake); Q100163805 School Boards (Scotland) Act 1988 (undated and little known (0 sitelinks): a namesake); Q117807175 School Boards Act 1885 (undated and little known (0 sitelinks): a namesake)
+        c07-p16: …y them. The municipalities, Boards of Works, [School Boards], etc., of England have already created enorm…
+  "Scotch" (1): no candidate fits: Q1086381 Christophe Arleston (first dated 1963, after 1908); Q22549643 Scotch River (undated and little known (1 sitelinks): a namesake)
+        c04-p53: …, vivisection laboratories, explosive works, [Scotch] herrings, and common lodging-houses.
+  "Scotchman" (1): no candidate fits: Q49071927 Scotchman Peak (undated and little known (3 sitelinks): a namesake); Q23073942 Scotchman Lake (undated and little known (2 sitelinks): a namesake); Q22549682 Scotchman Lake (undated and little known (1 sitelinks): a namesake)
+        c09-p05: … morality it had no notion. A Frenchman or a [Scotchman] was a natural enemy: a Muscovite was a forei…
+  "Seedtime" (1): no candidate fits: Q28554471 Seedtime (first dated 1958, after 1908); Q42195412 Seedtime on the Cumberland (undated and little known (0 sitelinks): a namesake); Q125567184 SeedTime: Selected Poems I (dated 2022, after 1908)
+        c01-p06: …h publishes a small quarterly journal called [Seedtime]. The other class, which agreed with the Soci…
+  "Share of Wealth" (1): Wikidata has no item of that name
+        c01-p14: …nts on the Population Question; The Worker’s [Share of Wealth]; The Programme of Social Democracy; John Lil…
+  "Sheep Brokers" (1): Wikidata has no item of that name
+        c05-p66: …hey would only buy sheep and calves from the [Sheep Brokers]’ Association, a penalty for violation of thi…
+  "Siberian Pacific" (1): Wikidata has no item of that name
+        c05-p29: …nd of the century will perhaps see the great [Siberian Pacific] in actual existence. As in railways, so in s…
+  "Six Centuries of Work" (1): Wikidata has no item of that name
+        c04-n23: …s, “History of Agriculture and Prices,” and “[Six Centuries of Work] and Wages.”
+  "Sixty-five" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p57: …reaching nearly a million sterling annually. [Sixty-five] local authorities borrowed money for water s…
+  "Smilesian" (1): Wikidata has no item of that name
+        c03-p36: …to be a simulacrum. With all its energy, its [Smilesian] “self-help,” its merchant-princely enterpris…
+  "Social Evolution" (1): no candidate fits: Q107203207 Social Evolution (undated and little known (2 sitelinks): a namesake); Q7550651 Social Evolution (undated and little known (1 sitelinks): a namesake); Q130420861 Social evolution (dated 1951, after 1908)
+        c01-p14: …m; Liberty, Equality, Fraternity; Methods of [Social Evolution]; Adam, the first and last Individualist; Why…
+  "Social Hell" (1): Wikidata has no item of that name
+        c01-p14: …getting on; What the Farm Laborers want; The [Social Hell] and its Sources; Experiments in Housing the …
+  "Social Order" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p05: This [Social Order], relics of which are still to be found in al…
+  "Social Science Series" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p23: …men’s minds. Take a series of books like the [Social Science Series], published by Sonnenschein; half those books…
+  "Social State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p03: …ly pass, I shall scarcely touch on the ideal [Social State] that will one day exist; and my sketch must …
+  "Social-Democratic State" (1): Wikidata has no item of that name
+        c09-p25: …emocracy. A democratic State cannot become a [Social-Democratic State] unless it has in every centre of population …
+  "Socialist Ideal" (1): Wikidata has no item of that name
+        c10-p49: … life and sweeten death. By the light of the [Socialist Ideal] he sees the evil—yet sees it pass. Then and …
+  "Socialist Radical" (1): no candidate fits: Q5843822 Socialist Radical Party (first dated 1931, after 1889)
+        c04-n85: …find no place in the modern programme of the [Socialist Radical], or Social Democrat. They are survivals of t…
+  "Socialist View of the Basis of Morals" (1): Wikidata has no item of that name
+        c06-p07: …ect of the Basis of Socialism,” and not “The [Socialist View of the Basis of Morals].” We may therefore conscientiously steer cle…
+  "Socialists I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p04: …monarchs.”[96] All sociologists I think, all [Socialists I] am sure, are agreed that until the economic …
+  "Socialists Propose" (1): Wikidata has no item of that name
+        c01-p14: …e French Revolution; The Right to Live; What [Socialists Propose] to Do; Twenty Years of the Labor Movement.
+  "Song of the Exposition" (1): Wikidata has no item of that name
+        c05-p77: …d, and the life hinted at by Whitman in his “[Song of the Exposition]” be attained:
+  "Sonneshein" (1): Wikidata has no item of that name
+        c04-n91: …utor of Jesus College, Oxford (London: Swan, [Sonneshein] & Co., 1889).
+  "South Kensington I" (1): Wikidata has no item of that name
+        c04-p10: …g of later date. When I see the Hipparion at [South Kensington I] do not take his unfamiliar points to be thos…
+  "South London" (1): no candidate fits: Q100252388 South Londonderry (undated and little known (4 sitelinks): a namesake)
+        c01-p11: …n meal, will go down to some far-off club in [South London], or to some street-corner in East London, or…
+  "Speculating" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: [Speculating] on the possibility of foreign competition de…
+  "Standard Oil Companies" (1): Wikidata has no item of that name
+        c05-p58: …rs pretending perfect innocence. In 1882 the [Standard Oil Companies] were consolidated in the Standard Oil Trust.…
+  "State of Britain" (1): Wikidata has no item of that name
+        c06-p34: …the laws of property and inheritance in this [State of Britain]. They can, as soon as they see clearly what …
+  "State of Health of Large Towns" (1): Wikidata has no item of that name
+        c04-n26: …eeds 99 per cent (Report of Commissioners on [State of Health of Large Towns], 1843–45).
+  "State Rent" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p16: …ay every citizen in hard cash a share of the [State Rent] of the future, it, like the taxes of to-day,…
+  "Step-mother Earth" (1): Wikidata has no item of that name
+        c03-p02: …me between his private individual powers and [Step-mother Earth], but rather to secure some acres of her and …
+  "Stetson Gillman" (1): Wikidata has no item of that name
+        c00-p09: …nents nor confute them. We simply, like Mrs. [Stetson Gillman]’s prejudice slayer, “walk through them as if…
+  "Stuart Mill" (1): no candidate fits: Q3976234 Stuart Mill (undated and little known (4 sitelinks): a namesake); Q15461184 Stuart Milligan (first dated 1953, after 1908); Q106925667 Stuart Milligan (undated and little known (1 sitelinks): a namesake)
+        c03-p06: [Stuart Mill][2] says that “the rent of land consists of t…
+  "Sturm" (1): Wikidata has no item of that name
+        c10-p47: …n quit of all recollections of these days of [Sturm] und Drang, of petty jealousies, constant err…
+  "Tennysonian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p14: …ly a difference between wrong and right. The [Tennysonian] process of making stepping stones of our dea…
+  "Text-book of Political Economy" (1): Wikidata has no item of that name
+        c03-n11: [6] “Brief [Text-book of Political Economy],” chap. ii, sec. 216, p. 173 (1885).
+  "Textile Industries" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p20: …er of Agriculture, of Mineral Industries, of [Textile Industries], and so on, will have relations with similar…
+  "Tin Board" (1): Wikidata has no item of that name
+        c08-p11: …capitalists: a Local Board, an Iron Board, a [Tin Board], can be as easily held responsible to the na…
+  "Tobin" (1): no candidate fits: Q310190 Tobin Bell (first dated 1942, after 1908); Q899214 Tobin J. Marks (first dated 1944, after 1908); Q115867098 Tobin (undated and little known (0 sitelinks): a namesake)
+        c05-p67: …enalty of 15 cents per head fine. Richard S. [Tobin], Secretary.”[65]
+  "Tom" (1): no candidate fits: Q312255 Tom Gehrels (first dated 1925, after 1908); Q5711551 Tomas Eneroth (first dated 1966, after 1908)
+        c09-p17: …cket? Who is the people? what is the people? [Tom] we know, and Dick: also Harry; but solely an…
+  "Trade Unions" (1): no candidate fits: Q17027246 trade unions in the Netherlands (undated and little known (5 sitelinks): a namesake); Q139772424 Trade Unions and Politics (undated and little known (0 sitelinks): a namesake); Q139773553 Trade Unions and the Coming of Democracy in Africa (undated and little known (0 sitelinks): a namesake)
+        c09-n21: [80] See Final Report of Royal Commission on [Trade Unions], 1869. Vol. i, p. xvii, sec. 46.
+  "Treason" (1): no candidate fits: Q55230558 Treason (undated and little known (0 sitelinks): a namesake); Q18535475 Treason (dated 1958, after 1908)
+        c04-p24: …, not by the Great Rebellion nor by the Whig [Treason] of 1688, nor yet by the rule of the Great Co…
+  "Tuesday" (1): no candidate fits: Q239818 Tuesday Weld (first dated 1943, after 1908); Q2469007 Tuesday Knight (first dated 1969, after 1908); Q7851422 Tuesday (dated 1991, after 1908)
+        c09-p18: …, and Socialism in complete working order on [Tuesday]. A man who believes that such a happy despat…
+  "Unionists" (1): no candidate fits: Q6071313 Irish Unionist Alliance (first dated 1891, after 1889)
+        c10-n14: …e veto of the imperial Parliament; while the [Unionists] avow their ultimate intention of giving to I…
+  "Universal Abolitionist" (1): Wikidata has no item of that name
+        c09-p17: …ions by the roots—who is, briefly, a sort of [Universal Abolitionist]. Consequently, we have the distinctive term …
+  "Unluckily" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p15: …, as painfully as may be, their daily bread. [Unluckily], there are no unappropriated acres and facto…
+  "Unsaddled" (1): Wikidata has no item of that name
+        c09-p40: …h the private concerns will be irresistible. [Unsaddled] with a single idle person, and having, there…
+  "Unsocialism" (1): Wikidata has no item of that name
+        c03-p02: …ad of cabbages. This is Private Property, or [Unsocialism]. Our own choice is shewn by our continual as…
+  "Utilitarians" (1): Wikidata has no item of that name
+        c04-p42: …ts and to create the modern proletariat. The [Utilitarians] are appropriately coupled with the Political…
+  "Utopians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: The mere [Utopians], on the other hand, who wove the baseless fa…
+  "Utopist" (1): no candidate fits: Q126210122 Utopistas y autoritarios en 1900 (undated and little known (0 sitelinks): a namesake)
+        c08-p02: …ivid imagination is the one desideratum. The [Utopist] needs no knowledge of facts; indeed such a k…
+  "Volunteer Colonels" (1): Wikidata has no item of that name
+        c06-p27: …companies and the patronizing of nitrogenous [Volunteer Colonels] are legitimate modes of exploiting of a titl…
+  "Western Cracker Bakers" (1): Wikidata has no item of that name
+        c05-p53: “The [Western Cracker Bakers]’ Association met in Chicago, in February, to…
+  "Western Railroad" (1): no candidate fits: Q817905 Bennington and Rutland Railway (undated and little known (1 sitelinks): a namesake)
+        c05-p46: …alley Railroad, the Delaware, Lackawanna and [Western Railroad], the Delaware and Hudson Railroad, the Penns…
+  "White Slavery" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p46: …ee to the principles upon which the current “[White Slavery]” was maintained. But the first man who reall…
+  "Woolsey Sampson" (1): Wikidata has no item of that name
+        c06-n05: …ee “Communism and Socialism,” by Theodore D. [Woolsey Sampson], Low and Co., London.
+  "Workshops Acts" (1): Wikidata has no item of that name
+        c04-p72: …of the general provisions of the Factory and [Workshops Acts] (or the Mines Regulation Acts, as the case m…
+  "Workshops Regulation Act" (1): Wikidata has no item of that name
+        c05-p21: …mney-sweeping and pottery works in 1864. The [Workshops Regulation Act], relating to small trades and handicrafts, w…
+  "World-State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p09: … national society, and to some degree in the [World-State] of to-day, we find the individualist activit…
+  "Years of the Labor Movement" (1): Wikidata has no item of that name
+        c01-p14: … Live; What Socialists Propose to Do; Twenty [Years of the Labor Movement].
+  "Zeitgeist" (1): no candidate fits: Q109085737 Zeitgeist (dated 2000, after 1908)
+        c04-p56: …scious efforts of individual reformers. The “[Zeitgeist]” is potent; but it does not pass Acts of Par…

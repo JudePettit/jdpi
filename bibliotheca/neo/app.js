@@ -324,6 +324,8 @@ function contentsLine(chapters, shelf = 'books') {
   // (a numeral with a star is a chapter too: the second Chapter V and Chapter VIII of Ricardo's first edition, V* and VIII*)
   const isNumbered = c => unit === 'No.' || new RegExp(`\\b${unit} (?:[IVXLCDM]+\\*?|\\d+)$`).test(c.heading || '');
   const numbered = chapters.filter(isNumbered).length, other = chapters.length - numbered;
+  // A book with no numbered chapter at all (the eight Fabian Essays, God and the State) is counted in pieces, not as "0 chapters".
+  if (!numbered) return `<b>${chapters.length}</b> pieces`;
   const lone = other === 1 ? chapters.find(c => !isNumbered(c)).title || 'front matter' : '', name = unit === 'No.' ? 'paper' : unit.toLowerCase();
   const rest = other === 1 ? (lone.length > 40 || /[A-Z0-9]/.test(lone.slice(1)) ? ' and 1 other piece' : ` and the ${lone.toLowerCase()}`)
     : other > 1 ? ` and ${other} other pieces` : '';

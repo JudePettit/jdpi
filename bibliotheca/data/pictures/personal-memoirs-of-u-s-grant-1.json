@@ -1,0 +1,281 @@
+{
+ "slug": "personal-memoirs-of-u-s-grant-1",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "grant-thulstrup-1885",
+   "place": "front",
+   "file": "File:Ulysses S. Grant from West Point to Appomattox unrestored.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg/500px-Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg",
+   "width": 500,
+   "height": 645,
+   "title": "Ulysses S. Grant from West Point to Appomattox unrestored",
+   "author": "Thure de Thulstrup",
+   "date": "1885",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thure de Thulstrup",
+     "year": 1930,
+     "source": "https://www.wikidata.org/wiki/Q7779204"
+    }
+   ],
+   "bytes": 89996,
+   "read": "2026-12-25",
+   "alt": "General Grant in 1865, in uniform, framed by nine scenes of his career from West Point to Appomattox: a print after Thure de Thulstrup, 1885",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     38,
+     1.06
+    ],
+    "to": [
+     50,
+     52,
+     1.16
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "palo-alto-nebel",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": "File:Nebel Mexican War 01 Battle of Palo Alto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg/500px-Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg",
+   "width": 500,
+   "height": 375,
+   "title": "Nebel Mexican War 01 Battle of Palo Alto",
+   "author": "Adolphe Jean-Baptiste Bayot / Carl Nebel",
+   "date": "1851",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Carl Nebel",
+     "year": 1855,
+     "source": "https://www.wikidata.org/wiki/Q329557"
+    },
+    {
+     "name": "Adolphe Jean-Baptiste Bayot",
+     "year": 1871,
+     "source": "https://www.wikidata.org/wiki/Q4684426"
+    }
+   ],
+   "bytes": 48545,
+   "read": "2026-12-25",
+   "alt": "The Battle of Palo Alto, 8 May 1846, the American line and its ox-drawn guns on the prairie: a lithograph by Bayot after Carl Nebel, 1851",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "cerro-gordo-nebel",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": "File:Nebel Mexican War 05 Battle of Cerro Gordo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg/500px-Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg",
+   "width": 500,
+   "height": 369,
+   "title": "Nebel Mexican War 05 Battle of Cerro Gordo",
+   "author": "Adolphe Jean-Baptiste Bayot / Carl Nebel",
+   "date": "1851",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Carl Nebel",
+     "year": 1855,
+     "source": "https://www.wikidata.org/wiki/Q329557"
+    },
+    {
+     "name": "Adolphe Jean-Baptiste Bayot",
+     "year": 1871,
+     "source": "https://www.wikidata.org/wiki/Q4684426"
+    }
+   ],
+   "bytes": 49308,
+   "read": "2026-12-25",
+   "alt": "The Battle of Cerro Gordo, 1847, smoke on the hill above the American column: a lithograph by Bayot after Carl Nebel, 1851",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "chapultepec-nebel",
+   "place": {
+    "chapters": [
+     11,
+     11
+    ]
+   },
+   "file": "File:Nebel Mexican War 11 Chapultepec Quitman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nebel_Mexican_War_11_Chapultepec_Quitman.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Nebel_Mexican_War_11_Chapultepec_Quitman.jpg/500px-Nebel_Mexican_War_11_Chapultepec_Quitman.jpg",
+   "width": 500,
+   "height": 368,
+   "title": "Nebel Mexican War 11 Chapultepec Quitman",
+   "author": "Adolphe Jean-Baptiste Bayot / Carl Nebel",
+   "date": "1851",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Carl Nebel",
+     "year": 1855,
+     "source": "https://www.wikidata.org/wiki/Q329557"
+    },
+    {
+     "name": "Adolphe Jean-Baptiste Bayot",
+     "year": 1871,
+     "source": "https://www.wikidata.org/wiki/Q4684426"
+    }
+   ],
+   "bytes": 52456,
+   "read": "2026-12-25",
+   "alt": "The storming of Chapultepec, 1847, General Quitman’s attack below the castle: a lithograph by Bayot after Carl Nebel, 1851",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "shiloh-thulstrup",
+   "place": {
+    "chapters": [
+     24,
+     24
+    ]
+   },
+   "file": "File:Battle of Shiloh - Thulstrup. LCCN92500191.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg/500px-Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg",
+   "width": 500,
+   "height": 364,
+   "title": "Battle of Shiloh - Thulstrup. LCCN92500191",
+   "author": "Thure de Thulstrup",
+   "date": "1888",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thure de Thulstrup",
+     "year": 1930,
+     "source": "https://www.wikidata.org/wiki/Q7779204"
+    }
+   ],
+   "bytes": 65295,
+   "read": "2026-12-25",
+   "alt": "The Battle of Shiloh, 1862, Union guns and infantry in the woods: a print after Thure de Thulstrup, 1888",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "vicksburg-thulstrup",
+   "place": {
+    "chapters": [
+     38,
+     38
+    ]
+   },
+   "file": "File:Thure de Thulstrup - Siege of Vicksburg - Assault on Fort Hill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg/500px-Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg",
+   "width": 500,
+   "height": 366,
+   "title": "Thure de Thulstrup - Siege of Vicksburg - Assault on Fort Hill",
+   "author": "Thure de Thulstrup",
+   "date": "1888",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thure de Thulstrup",
+     "year": 1930,
+     "source": "https://www.wikidata.org/wiki/Q7779204"
+    }
+   ],
+   "bytes": 68560,
+   "read": "2026-12-25",
+   "alt": "The siege of Vicksburg, the assault on Fort Hill after the mine of 25 June 1863: a print after Thure de Thulstrup, 1888",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

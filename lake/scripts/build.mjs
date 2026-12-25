@@ -304,6 +304,8 @@ const LABEL_OVERRIDES = [
   // Read on 24 December 2026, when a builder's proof showed the "Barbary" of Gibbon renamed in two volumes: the name is
   // the one the item had until that day's edit, which the last build had too.
   { q: 'Q28227', label: 'Maghreb', why: 'its English label was changed from "Maghreb" to "Morocco", another entry (Q1028), on 24 December 2026 (revision 2586483985, which also set its French and Spanish labels to "le Maroc" and "morocco"), while its German and multilingual labels ("Maghreb"), its English aliases (The Maghreb, Barbary, Berbery), its English description ("part of North Africa") and its English Wikipedia article ("Maghreb") still name the region, so the "Barbary" of Gibbon would have read "Morocco"', read: '2026-12-24' },
+  // Read on 25 December 2026, when Grant's Memoirs brought the general in (Bibliotheca, step 8).
+  { q: 'Q6135209', label: 'James H. Ledlie', why: 'its English label is "James pp", while its English alias is "James Hewett Ledlie", its description ("Union United States Army general (1832–1882)") is his, and its English Wikipedia article is "James H. Ledlie"', read: '2026-12-25' },
 ];
 // VM's canon list holds three more, each with its reason there (canon.mjs CANON_LABELS: Wikidata's English label is
 // cut short or misspelt, or names another entry).

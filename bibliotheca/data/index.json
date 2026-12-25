@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:08:03.081Z",
+ "generated": "2026-12-25T22:39:26.181Z",
  "books": [
   {
    "slug": "the-prince",
@@ -51,7 +51,7 @@
    "chapters": 389,
    "paragraphs": 3029,
    "terms": 3888,
-   "generated": "2026-12-25T20:07:46.980Z",
+   "generated": "2026-12-25T22:39:25.162Z",
    "set": {
     "slug": "spirit-of-laws",
     "title": "The Spirit of Laws",
@@ -533,6 +533,54 @@
    "paragraphs": 3210,
    "terms": 3190,
    "generated": "2026-12-18T02:54:14.771Z"
+  },
+  {
+   "slug": "personal-memoirs-of-u-s-grant-1",
+   "title": "Personal Memoirs of U. S. Grant, Volume I",
+   "shelf": "books",
+   "author": "Ulysses S. Grant",
+   "translator": null,
+   "year": 1885,
+   "era": [
+    1822,
+    1865
+   ],
+   "words": 129097,
+   "chapters": 40,
+   "paragraphs": 854,
+   "terms": 5046,
+   "generated": "2026-12-25T22:39:15.421Z",
+   "set": {
+    "slug": "personal-memoirs-of-u-s-grant",
+    "title": "Personal Memoirs of U. S. Grant",
+    "volume": 1,
+    "volumes": 2
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "personal-memoirs-of-u-s-grant-2",
+   "title": "Personal Memoirs of U. S. Grant, Volume II",
+   "shelf": "books",
+   "author": "Ulysses S. Grant",
+   "translator": null,
+   "year": 1886,
+   "era": [
+    1822,
+    1865
+   ],
+   "words": 149301,
+   "chapters": 33,
+   "paragraphs": 1392,
+   "terms": 8323,
+   "generated": "2026-12-25T22:39:20.327Z",
+   "set": {
+    "slug": "personal-memoirs-of-u-s-grant",
+    "title": "Personal Memoirs of U. S. Grant",
+    "volume": 2,
+    "volumes": 2
+   },
+   "positionNone": "applies-none"
   },
   {
    "slug": "communist-manifesto",

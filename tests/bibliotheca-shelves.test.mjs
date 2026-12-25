@@ -120,7 +120,8 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // And, since step 8's cards 9.3 to 9.5 (25 December 2026), Kropotkin's Conquest of Bread, Bakunin's God and the State and the Fabian Essays in Socialism.
 // And Marx's Eighteenth Brumaire of Louis Bonaparte, Russell's British Expedition to the Crimea and Marx's Eastern
 // Question (25 December 2026).
-const ON_BOOKS = 101;
+// And, since step 8's card 10.1 (25 December 2026), both volumes of Grant's Personal Memoirs.
+const ON_BOOKS = 103;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -243,6 +244,8 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['theory-of-moral-sentiments', 'applies-none'],
     ['protection-or-free-trade', 'applies-none'],
     ['importation-act-1846', 'applies-none'],
+    ['personal-memoirs-of-u-s-grant-1', 'applies-none'],
+    ['personal-memoirs-of-u-s-grant-2', 'applies-none'],
     ['on-liberty', 'Centre · vm-course'],
     ['second-treatise-of-government', 'applies-none'],
     ['discourses-on-livy', 'applies-none'],

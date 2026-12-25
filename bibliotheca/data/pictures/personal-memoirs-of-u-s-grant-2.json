@@ -1,0 +1,266 @@
+{
+ "slug": "personal-memoirs-of-u-s-grant-2",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "grant-brady",
+   "place": "front",
+   "file": "File:Ulysses S Grant by Brady c1870-restored.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ulysses_S_Grant_by_Brady_c1870-restored.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Ulysses_S_Grant_by_Brady_c1870-restored.jpg/500px-Ulysses_S_Grant_by_Brady_c1870-restored.jpg",
+   "width": 500,
+   "height": 625,
+   "title": "Ulysses S Grant by Brady c1870-restored",
+   "author": "Mathew Benjamin Brady",
+   "date": "circa 1870",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Mathew Benjamin Brady",
+     "year": 1896,
+     "source": "https://www.wikidata.org/wiki/Q187850"
+    }
+   ],
+   "bytes": 53693,
+   "read": "2026-12-25",
+   "alt": "Ulysses S. Grant about 1870, bearded, in a dark coat and bow tie, photographed by Mathew Brady",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "chattanooga-thulstrup",
+   "place": {
+    "chapters": [
+     44,
+     44
+    ]
+   },
+   "file": "File:Battle of Chattanooga Thulstrup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chattanooga_Thulstrup.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Battle_of_Chattanooga_Thulstrup.jpg/500px-Battle_of_Chattanooga_Thulstrup.jpg",
+   "width": 500,
+   "height": 356,
+   "title": "Battle of Chattanooga",
+   "author": "Thure de Thulstrup",
+   "date": "Boston : L. Prang & Co., c1880.",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thure de Thulstrup",
+     "year": 1930,
+     "source": "https://www.wikidata.org/wiki/Q7779204"
+    }
+   ],
+   "bytes": 56085,
+   "read": "2026-12-25",
+   "alt": "The Battle of Chattanooga, November 1863, Union generals on a hill watching the attack on Missionary Ridge: a print after Thure de Thulstrup",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "atlanta-thulstrup",
+   "place": {
+    "chapters": [
+     49,
+     49
+    ]
+   },
+   "file": "File:Thure de Thulstrup - Siege of Atlanta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg/500px-Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg",
+   "width": 500,
+   "height": 357,
+   "title": "The Siege of Atlanta",
+   "author": "Thure de Thulstrup",
+   "date": "1888",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thure de Thulstrup",
+     "year": 1930,
+     "source": "https://www.wikidata.org/wiki/Q7779204"
+    }
+   ],
+   "bytes": 68199,
+   "read": "2026-12-25",
+   "alt": "The siege of Atlanta, 1864, Union officers on horseback beside a battery: a print after Thure de Thulstrup, 1888",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "sheridans-ride-thulstrup",
+   "place": {
+    "chapters": [
+     58,
+     58
+    ]
+   },
+   "file": "File:Sheridan's ride by Thure de Thulstrup 04047u original.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg/500px-Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg",
+   "width": 500,
+   "height": 366,
+   "title": "Sheridan's Ride",
+   "author": "Thure de Thulstrup",
+   "date": "1886",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thure de Thulstrup",
+     "year": 1930,
+     "source": "https://www.wikidata.org/wiki/Q7779204"
+    }
+   ],
+   "bytes": 53315,
+   "read": "2026-12-25",
+   "alt": "Sheridan’s ride at Cedar Creek, October 1864, the general galloping past cheering troops with his flag: a print after Thure de Thulstrup, 1886",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     68,
+     50,
+     1.04
+    ],
+    "to": [
+     32,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "surrender-nast",
+   "place": {
+    "chapters": [
+     67,
+     67
+    ]
+   },
+   "file": "File:General Robert E. Lee surrenders at Appomattox Court House 1865.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg/500px-General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg",
+   "width": 500,
+   "height": 304,
+   "title": "General Robert E. Lee surrenders at Appomattox Court House 1865",
+   "author": "Thomas Nast",
+   "date": null,
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Thomas Nast",
+     "year": 1902,
+     "source": "https://www.wikidata.org/wiki/Q214957"
+    }
+   ],
+   "bytes": 71589,
+   "read": "2026-12-25",
+   "alt": "General Lee and General Grant shake hands at Appomattox Court House, 9 April 1865, their officers about them: after Thomas Nast’s painting Peace in Union",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "peacemakers-healy",
+   "place": {
+    "chapters": [
+     69,
+     69
+    ]
+   },
+   "file": "File:The Peacemakers 1868.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Peacemakers_1868.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Peacemakers_1868.jpg/500px-The_Peacemakers_1868.jpg",
+   "width": 500,
+   "height": 376,
+   "title": "The Peacemakers .",
+   "author": "George Peter Alexander Healy",
+   "date": "1868",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "George Peter Alexander Healy",
+     "year": 1894,
+     "source": "https://www.wikidata.org/wiki/Q64633"
+    }
+   ],
+   "bytes": 56690,
+   "read": "2026-12-25",
+   "alt": "Sherman, Grant, Lincoln and Admiral Porter in council aboard the River Queen at City Point, March 1865, painted by George Peter Alexander Healy in 1868",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

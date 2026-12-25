@@ -2303,6 +2303,307 @@
    "entry": false
   },
   {
+   "work": "personal-memoirs-of-u-s-grant",
+   "wq": "Q7170526",
+   "part": null,
+   "subject": {
+    "q": "Q34836",
+    "label": "Ulysses S. Grant",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Wikidata names Grant as the author, and the Preface, signed by him and dated 1 July 1885, says how he came to write his memoirs and that the comments are his own.",
+   "source": [
+    {
+     "wd": "Q7170526",
+     "p": "P50",
+     "v": "Q34836"
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 0
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book: his life from his birth in 1822 to the end of the Civil War.",
+   "note": "The Memoirs stand on the shelf in two volumes, and chapter 72 is Grant’s official report of 1865, which the book prints as its appendix.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "personal-memoirs-of-u-s-grant",
+   "wq": "Q7170526",
+   "part": null,
+   "subject": {
+    "q": "Q6683",
+    "label": "Mexican-American War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 37
+    }
+   ],
+   "evidence": "The author tells of the war as a young officer who marched and fought in it, from Palo Alto to the City of Mexico (volume I, chapters VII to XII); Wikidata dates the war from 1846 to 1848, within his life. He wrote in 1885, thirty-seven years after it ended.",
+   "source": [
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 7
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 8
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 9
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 10
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 11
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 12
+    },
+    {
+     "wd": "Q34836",
+     "p": "P569"
+    },
+    {
+     "wd": "Q34836",
+     "p": "P570"
+    },
+    {
+     "wd": "Q6683",
+     "p": "P580"
+    },
+    {
+     "wd": "Q6683",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1822,
+     "Q34836",
+     "P569"
+    ],
+    "died": [
+     1885,
+     "Q34836",
+     "P570"
+    ],
+    "start": [
+     1846,
+     "Q6683",
+     "P580"
+    ],
+    "end": [
+     1848,
+     "Q6683",
+     "P582"
+    ],
+    "written": [
+     1885,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "Six chapters are his account of the war in which he served as a lieutenant.",
+   "note": "The Memoirs stand on the shelf in two volumes, and chapter 72 is Grant’s official report of 1865, which the book prints as its appendix.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "personal-memoirs-of-u-s-grant",
+   "wq": "Q7170526",
+   "part": null,
+   "subject": {
+    "q": "Q8676",
+    "label": "American Civil War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 20
+    }
+   ],
+   "evidence": "The author tells the war as he fought it, from colonel of the 21st Illinois to the command of all the armies of the United States and Lee’s surrender to him at Appomattox; Wikidata dates the war from 1861 to 1865, within his life. He wrote in 1885, twenty years after it ended; the report printed as the appendix is of 1865.",
+   "source": [
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 18
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 22
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 24
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-1",
+     "ch": 38
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 46
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 50
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 67
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 72
+    },
+    {
+     "wd": "Q34836",
+     "p": "P569"
+    },
+    {
+     "wd": "Q34836",
+     "p": "P570"
+    },
+    {
+     "wd": "Q8676",
+     "p": "P580"
+    },
+    {
+     "wd": "Q8676",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1822,
+     "Q34836",
+     "P569"
+    ],
+    "died": [
+     1885,
+     "Q34836",
+     "P570"
+    ],
+    "start": [
+     1861,
+     "Q8676",
+     "P580"
+    ],
+    "end": [
+     1865,
+     "Q8676",
+     "P582"
+    ],
+    "written": [
+     1885,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "More than three quarters of the book is the history of this war by the Union’s commanding general.",
+   "note": "The Memoirs stand on the shelf in two volumes, and chapter 72 is Grant’s official report of 1865, which the book prints as its appendix.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "personal-memoirs-of-u-s-grant",
+   "wq": "Q7170526",
+   "part": null,
+   "subject": {
+    "q": "Q91",
+    "label": "Abraham Lincoln",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author tells of his own meetings with the President: the first, when he came to Washington to receive his commission as lieutenant-general (chapter XLVI), at City Point (chapter LXIII) and at Petersburg (chapter LXV), and sets down his view of Lincoln’s character (chapter LXX).",
+   "source": [
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 46
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 63
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 65
+    },
+    {
+     "book": "personal-memoirs-of-u-s-grant-2",
+     "ch": 70
+    },
+    {
+     "wd": "Q34836",
+     "p": "P569"
+    },
+    {
+     "wd": "Q34836",
+     "p": "P570"
+    },
+    {
+     "wd": "Q91",
+     "p": "P569"
+    },
+    {
+     "wd": "Q91",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1822,
+     "Q34836",
+     "P569"
+    ],
+    "died": [
+     1885,
+     "Q34836",
+     "P570"
+    ],
+    "start": [
+     1809,
+     "Q91",
+     "P569"
+    ],
+    "end": [
+     1865,
+     "Q91",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "First-hand accounts of the President by the general he chose to command the armies.",
+   "note": "The Memoirs stand on the shelf in two volumes, and chapter 72 is Grant’s official report of 1865, which the book prints as its appendix.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
    "work": "communist-manifesto",
    "wq": "Q40591",
    "part": null,

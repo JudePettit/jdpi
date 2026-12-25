@@ -5,7 +5,7 @@
 // both OCRs often read as a quotation mark or another letter, set by the letter the page's own notes carry. The numbers
 // are the reader's own (a run through each Book; the build numbers a chapter's notes afresh), so a change to the reader
 // that finds a note more or a note less asks for these lists to be read again.
-// Volume I: 691 places.
+// Volume I: 696 places (691 of the repair, and five for four chapter titles).
 export const SPIRIT_FIXES_1 = [
   ["‘“‘Men forget", "“Men forget"], ["replied: ‘I send you", "replied: “I send you"], ["Watson—‘decry", "Watson—“decry"],
   ["his subject.””", "his subject.”"], ["he says: ‘“Liberty", "he says: “Liberty"], ["Gospel..", "Gospel."], ["““No man", "“No man"],
@@ -322,6 +322,13 @@ export const SPIRIT_FIXES_1 = [
   ["established —witness", "established—witness"],
   ["minds —a shame", "minds—a shame"],
   ["‘“‘The human family had lost its title deeds —Montesquieu", "“The human family had lost its title deeds—Montesquieu"],
+  // Four chapter titles that kept the first scan's slips (IX.5, XI.13, XII.18 and XIX.7), set from the second scan on
+  // 25 December 2026: its text reads "provides for / its Security", "on the State of Rome after the / Expulsion of its
+  // Kings" and "punishing the Crime"; its page image (leaf 352, the print's page 295) shows the ligature of
+  // "Lacedæmonians", which both scans' text layers read as an e.
+  ["Government provides for.\nits Security", "Government provides for\nits Security"],
+  ["Reflections on. the State", "Reflections on the State"], ["Expulsion of tts Kings", "Expulsion of its Kings"],
+  ["\npumshing the Crime", "\npunishing the Crime"], ["Of the Athenians and Lacedemonians", "Of the Athenians and Lacedaemonians"],
 ];
 
 // Volume II: 804 places.

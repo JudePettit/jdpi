@@ -642,6 +642,7 @@ describe('Screens only: pictures and screens in turn', () => {
       'leviathan': 'no Kino film has its scenes yet',
       'spirit-of-laws-1': 'no Kino film has its scenes yet', 'spirit-of-laws-2': 'no Kino film has its scenes yet',
       'english-constitution': 'no Kino film has its scenes yet',
+      'personal-memoirs-of-u-s-grant-1': 'no Kino film has its scenes yet', 'personal-memoirs-of-u-s-grant-2': 'no Kino film has its scenes yet',
       'conquest-of-bread': 'no Kino film has its scenes yet',
       'god-and-the-state': 'no Kino film has its scenes yet',
       'fabian-essays-in-socialism': 'no Kino film has its scenes yet',

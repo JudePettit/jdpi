@@ -245,6 +245,11 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                (the notes a reviser added to the translation, and the figures of later censuses inside the author's
                notes): one whose words match `keep` stays as it is, any other is left out with the space before it, and
                a note that was nothing else goes with its mark
+     starNotes true: a file that marks its notes "(*12)" and sets them together at its end, each "(*12) …", under a line
+               `notesFrom` names, all of them indented alike (Grant's Personal Memoirs: step 8, 25 December 2026): the
+               marks become the "[12]" that notes 'end-list' reads, set against the word before them, and the notes lose
+               their common margin; a row with a ditto mark in it (a list, not a table of figures) keeps one space
+               between its words, and the mark is set ”
      indent    the text's own left margin, so a file with every line indented (Smith, Gibbon) is not all verse
      verse     false: no block is verse by its indentation (Gibbon's and Darwin's indents are quotations and asides
                rewrapped as prose); otherwise a block with a line indented four spaces past the margin keeps its lines
@@ -347,6 +352,18 @@ export function titleCase(title, counts, { lower = [], proper = [], stops = fals
   }).replace(/\s*—\s*/g, '—').replace(/\.$/, '');
 }
 
+/** The text with its "(*n)" marks and the notes they lead to written as notes 'end-list' reads them (`starNotes`). */
+function starNotes(text, { notesFrom }) {
+  const lines = text.split('\n'), from = lines.findIndex(l => notesFrom.test(l));
+  if (from < 0) throw new Error('the layout\'s `notesFrom` line was not found: the source file has changed shape');
+  const list = lines.slice(from + 1), margin = Math.min(...list.filter(l => /^\s+\(\*\d+\)/.test(l)).map(l => l.search(/\S/)));
+  const body = lines.slice(0, from).join('\n').replace(/(\S)[ \n]?\(\*(\d+)\)/g, '$1[$2]');
+  return [body, lines[from], ...list.map(l => {
+    const s = l.slice(Math.min(margin, Math.max(0, l.search(/\S/)))).replace(/^\(\*(\d+)\)/, '[$1]');
+    return / " /.test(`${s} `) ? s.replace(/(\S) {2,}/g, '$1 ').replace(/(^|\s)"(?=\s|$)/g, '$1”') : s;
+  })].join('\n');
+}
+
 /** The book's lines after the fixes, from its start to its end, with the skipped ranges gone. */
 function cut(text, layout) {
   let t = String(text).split('\n').map(l => l.replace(/\s+$/, '')).join('\n'); // a fix is written without trailing spaces
@@ -355,6 +372,7 @@ function cut(text, layout) {
     if (n !== count) throw new Error(`fix "${find.slice(0, 60).replace(/\n/g, '\\n')}" is in the text ${n} times, the layout expects ${count}: the source file has changed`);
     t = t.split(find).join(replace);
   }
+  if (layout.starNotes) t = starNotes(t, layout);
   let lines = t.split('\n').map(l => l.replace(/\s+$/, ''));
   if (layout.start) {
     const { line, nth = 1 } = layout.start instanceof RegExp ? { line: layout.start } : layout.start;
@@ -602,7 +620,7 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       if (C.within && !part && division) part = { n: division.n * 10, heading: division.heading, ...(division.title ? { title: division.title } : {}) };
       if (C.within && !part) throw new Error(`chapter ${cm[1]} (line ${b.at + 1}) comes before any ${P?.label || 'part'}`);
       let title;
-      if (C.titles && !C.within) title = C.titles[num];
+      if (C.titles && !C.within) { title = C.titles[num]; if (C.title === 'next') k++; } // (its title block given way)
       else if (C.titles?.[part.n * 100 + num]) { title = C.titles[part.n * 100 + num]; if (C.title === 'next') k++; } // (its title block given way)
       else if (C.title === 'next') {
         let t = joined(bl[++k] || { lines: [''] });

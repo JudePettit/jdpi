@@ -1,0 +1,894 @@
+Personal Memoirs of U. S. Grant, Volume I: the cast — 632 names the lake does not know, seen at least twice (Wikidata: 0 requests, 5686 answers from the cache)
+  resolved 456 into 412 records: 412 auto (fed to the lake), 0 review (fed once a human flips them); 75 unresolved; 101 skipped by the overrides
+  threshold 0.75; 569 overrides; era 1822–1865, names bound to 1885 (1885 for a name only a note uses)
+
+Auto: fed to the lake: 412
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.84  Q188936    person       1820–1891   Sherman (146) + SHERMAN, General Sherman        William Tecumseh Sherman — United States Army general (1820–1891)
+  0.86  Q493787    polity       1825–       Vicksburg (142)                                 Vicksburg — city and county seat of Warren County, Mississippi, United States
+  0.77  Q2988131   person       1812–1900   McClernand (116) + MCCLERNAND, General McClern  John Alexander McClernand — Union United States Army general (1812-1900)
+  0.82  Q1992093   polity       1853–       Corinth (97)                                    Corinth — city in Mississippi, United States
+  0.66  Q1354905   person       1828–1864   McPherson (94) + General McPherson, Colonel Mc  James B. McPherson — career officer of the United States Army (1828–1864)
+  0.86  Q16563     polity       1819–       Memphis (83)                                    Memphis — city in and county seat of Shelby County, Tennessee, United States
+  0.73  Q354759    person       1786–1866   Scott (81) + General Scott                      Winfield Scott — United States Army general (1786–1866)
+  0.78  Q724339    person       1818–1898   Buell (72) + BUELL, General Buell               Don Carlos Buell — American Union Army General (1818–1898)
+  0.63  Q731456    person       1814–1881   Pemberton (71) + General Pemberton              John C. Pemberton — Confederate Army officer (1814–1881)
+  0.78  Q5471076   place        1862–       Donelson (64) + Fort Donelson, FORT DONELSON    Fort Donelson — confederate fort near Dover, Tennessee during the American Civil War
+  0.64  Q439669    person       1807–1891   Johnston (61)                                   Joseph E. Johnston — Confederate general (1807-1891)
+  0.88  Q11896     person       1784–1850   Taylor (61) + General Taylor, Zachary Taylor    Zachary Taylor — president of the United States from 1849 to 1850
+  0.86  Q504369    person       1815–1872   Halleck (59) + HALLECK, General Halleck         Henry Halleck — Union Army general (1815–1872)
+  0.95  Q28198     polity       1822–       Jackson, Mississippi (57)                       Jackson — capital city of the U.S. state of Mississippi and seat of Hinds County, also located in 
+  0.80  Q2170410   place        1804–       Columbus (52)                                   Columbus — city in Hickman County, Kentucky, United States
+  0.89  Q38022     place        1764–       St. Louis (46)                                  St. Louis — independent city in Missouri, United States
+  0.91  Q23197     polity       1779–       Nashville (44) + NASHVILLE                      Nashville — capital city of the U.S. state of Tennessee and seat of Davidson County
+  0.69  Q4993807   person       1807–1862   C. F. Smith (40)                                Charles Ferguson Smith — Union Army General
+  0.81  Q575306    polity       1818–       Cairo (40)                                      Cairo — city in Illinois, United States
+  0.86  Q193737    place                    Tennessee (40) + TENNESSEE, Tennessee River     Tennessee River — river in the southeastern United States
+  0.65  Q357102    person       1827–1905   Wallace (40)                                    Lew Wallace — American lawyer, Union general in the American Civil War, territorial governor and s
+  0.80  Q96418495  place                    Grand Gulf (39)                                 Grand Gulf — ghost town in Mississippi, United States
+  0.38  Q12331916  null                     Pittsburg (39)                                  Pittsburg Landing — human settlement in Tennessee, United States of America
+  0.63  Q188055    null                     siege (38)                                      siege — military blockade of a city or fortress
+  0.79  Q1042217   place                    Big Black (37) + Big Black River                Big Black River — river in the U.S. state of Mississippi and a tributary of the Mississippi River
+  0.65  Q2702214   place                    Fort Henry (37) + Henry                         Fort Henry — fort in Tennessee, USA
+  0.94  Q1603      polity       1792–       Kentucky (36)                                   Kentucky — state of the United States of America
+  0.62  Q954410    person       1826–1886   Logan (36)                                      John A. Logan — American soldier and politician (1826–1886)
+  0.57  Q943277    battle       1862–1862   Shiloh (35)                                     Battle of Shiloh — 1862 battle of the American Civil War
+  0.75  Q160636    place                    Rio Grande (34)                                 Rio Grande — river originating in Colorado, flowing south through New Mexico, and forming part of 
+  0.78  Q541708    person       1819–1898   Rosecrans (34) + General Rosecrans              William Rosecrans — American diplomat, politician and army officer (1819–1898)
+  0.62  Q1350196   person       1821–1875   Blair (31)                                      Francis Preston Blair Jr. — Union Army general, politician (1821–1875)
+  0.61  Q449208    person       1821–1891   Hovey (31)                                      Alvin Peterson Hovey — Union Army general (1821-1891)
+  0.93  Q49242     polity       1839–       Corpus Christi (30)                             Corpus Christi — city and county seat of Nueces County, Texas, United States
+  0.83  Q1201857   place                    Yazoo (30) + Yazoo River                        Yazoo River — river in Mississippi, United States
+  0.94  Q1204      polity       1818–       Illinois (29) + ILLINOIS, State of Illinois     Illinois — state of the United States of America
+  0.93  Q1439      polity       1845–       Texas (28)                                      Texas — state of the United States of America
+  0.84  Q1143718   place                    Cumberland (27) + Cumberland River              Cumberland River — river in Kentucky and Tennessee, United States
+  0.65  Q387130    person       1813–1891   Porter (27) + Admiral Porter                    David Dixon Porter — United States Navy admiral (1813-1891)
+  0.91  Q361140    person       1803–1862   A. S. Johnston (26)                             Albert Sidney Johnston — Confederate States Army officer (1803–1862)
+  0.97  Q1489      place        1521–       City of Mexico (25)                             Mexico City — capital and largest city of Mexico
+  0.82  Q1246956   person       1820–1863   Van Dorn (24) + General Van Dorn                Earl Van Dorn — Confederate States Army general (1820–1863)
+  0.66  Q373931    person       1819–1901   Prentiss (23) + General Prentiss                Benjamin Prentiss — American lawyer and military officer (1819–1901)
+  0.85  Q1779125   place        1829–       Raymond (23)                                    Raymond — city in and seat of Hinds County, Mississippi, United States
+  0.67  Q2344492   person       1815–1882   Hurlbut (22)                                    Stephen A. Hurlbut — Union Army general (1815-1882)
+  0.63  Q714106    person       1816–1894   Banks (21)                                      Nathaniel P. Banks — American politician of Massachusetts and general of the Union Army (1816-1894
+  0.62  Q712376    person       1818–1883   Ord (21) + General Ord                          E. O. C. Ord — United States Army officer (1818–1883)
+  0.93  Q1588      polity       1812–       Louisiana (20) + LOUISIANA                      Louisiana — state of the United States of America
+  0.93  Q79875     place        1702–       Mobile (20)                                     Mobile — county seat of Mobile County, Alabama, United States
+  0.67  Q11639276  null                     pursuit (20)                                    pursuit — following a retreating adversary
+  0.97  Q975       polity       1718–       San Antonio (20)                                San Antonio — city in Texas, United States
+  0.91  Q186702    polity       1839–       Chattanooga (19)                                Chattanooga — city in and county seat of Hamilton County, Tennessee, United States
+  0.61  Q81033     place        1596–       Monterey (19)                                   Monterrey — capital of the State of Nuevo Leon, Mexico
+  0.80  Q2544978   polity       1825–       Bolivar (18)                                    Bolivar — seat of Hardeman County in Tennessee
+  0.63  Q638962    person       1823–1914   Buckner (18) + BUCKNER, General Buckner         Simon Bolivar Buckner — Confederate Army general (1823-1914)
+  0.75  Q523194    place                    Chapultepec (18)                                Chapultepec — urban park in Mexico City
+  0.58  Q6756473   person       1830–1865   Crocker (18)                                    Marcellus M. Crocker — Union Army general (1830-1865)
+  0.75  Q214896    person       1823–1917   Osterhaus (17)                                  Peter Joseph Osterhaus — Union Army general
+  0.87  Q984377    polity       1821–       Paducah (17)                                    Paducah — city in and the county seat of McCracken County, Kentucky, United States
+  0.63  Q532248    person       1809–1867   Price (17)                                      Sterling Price — American politician and Confederate States Army general in the Civil War (1809–18
+  0.92  Q689952    organisation 1861–       Army of the Tennessee (16) + Department of the  Army of the Tennessee — unit of the Union Army during the American Civil War
+  0.66  Q27995276  place                    Belmont (16)                                    Belmont — ghost town in Mississippi County, Missouri, United States
+  0.80  Q1023488   polity       1819–       Georgetown (16)                                 Georgetown — village in Pleasant Township, Brown County, Ohio, United States, and county seat of B
+  0.82  Q2273202   polity       1836–       Holly Springs (16)                              Holly Springs — city in and county seat of Marshall County, Mississippi, United States
+  0.45  Q127867477 null                     Milliken’s Bend (16)                            Milliken's Bend, Louisiana — extinct settlement along Mississippi River
+  0.59  Q2902284   person       1824–1862   Nelson (16) + General Nelson                    William "Bull" Nelson — 19th-century American naval officer and Army general
+  0.71  Q3398360   null                     Port Hudson (16)                                Port Hudson — human settlement in Louisiana, United States of America
+  0.85  Q189145    person       1794–1876   Santa Anna (16)                                 Antonio López de Santa Anna — Mexican politician and military leader (1794-1876)
+  0.73  Q8463      null                     slavery (16)                                    slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.82  Q577903    place        1826–       Galena (15) + GALENA                            Galena — county seat of Jo Daviess County, Illinois
+  0.61  Q207645    null                     military tactics (15)                           military tactics — science and art of organizing a military force and techniques
+  0.74  Q2603914   person       1806–1878   Pillow (15) + General Pillow                    Gideon Johnson Pillow — Confederate States Army general (1806–1878)
+  0.63  Q125293    null         1531–       Puebla (15)                                     Puebla — capital of the State of Puebla, Mexico
+  0.71  Q891642    place                    Bolton (14)                                     Bolton — town in Hinds County, Mississippi, United States
+  0.55  Q4757475   person       1815–1897   A. J. Smith (13)                                Andrew Jackson Smith — American military officer (1815–1897)
+  0.79  Q15693968  place                    Bruinsburg (13)                                 Bruinsburg — human settlement in Claiborne County, Mississippi, United States of America
+  0.71  Q1004677   place                    Dover (13) + DOVER                              Dover — city in Stewart County, Tennessee, United States
+  0.72  Q1012278   polity                   Iuka (13)                                       Iuka — city in Mississippi, United States
+  0.91  Q985409    place        1821–       Jackson, Tennessee (13)                         Jackson — city in and county seat of Madison County, Tennessee, United States
+  0.64  Q3176643   null         1826–       Jefferson Barracks (13)                         Jefferson Barracks Military Post — historic military post on the Mississippi River
+  0.57  Q738353    place        1774–       Matamoras (13)                                  Matamoros — municipal seat of Matamoros, State of Tamaulipas, Mexico
+  0.64  Q465291    person       1822–1892   Pope (13) + General Pope                        John Pope — Union United States Army general (1822–1892)
+  0.79  Q1877325   place        1820–       Savannah (13)                                   Savannah — city in Tennessee, United States
+  0.59  Q448348    person       1790–1862   Twiggs (13) + General Twiggs                    David Emanuel Twiggs — Confederate Army general (1790–1862)
+  0.72  Q692062    null                     Yankee (13) + Yankees                           Yankee — regional term
+  0.63  Q313976    person       1818–1893   Beauregard (12)                                 P. G. T. Beauregard — Confederate general (1818–1893)
+  0.83  Q328941    place        1785–       Clarksville (12)                                Clarksville — city in Tennessee, United States
+  0.57  Q6234892   person       1792–1861   Garland (12)                                    John Garland — United States general
+  0.67  Q3568734   person       1794–1849   General Worth (12)                              William J. Worth — American army general (1794–1849)
+  0.78  Q3292509   place        1854–       Grand Junction (12)                             Grand Junction — human settlement in Tennessee, United States of America
+  0.70  Q595837    place                    La Grange (12)                                  La Grange — town in Fayette County, Tennessee, United States
+  0.26  Q129078651 null                     New Carthage (12) + Carthage                    New Carthage, Louisiana — extinct settlement in Tensas Parish
+  0.98  Q34404     polity       1718–       New Orleans (12)                                New Orleans — largest city of the state of Louisiana, United States
+  0.75  Q2001676   null                     offensive (12)                                  offensive — type of military operation
+  0.86  Q2005276   place                    Port Gibson (12)                                Port Gibson — city in Mississippi, USA
+  0.84  Q28515     polity       1821–       Springfield (12)                                Springfield — capital city of the U.S. state of Illinois and county seat of Sangamon County
+  0.89  Q689900    organisation 1861–       Army of the Ohio (11)                           Army of the Ohio — unit of the Union Army during the American Civil War
+  0.89  Q99        polity       1850–       California (11)                                 California — state of the United States of America
+  0.79  Q540861    place        1823–       Clinton (11)                                    Clinton — suburb city of Jackson, located in Hinds County, Mississippi, United States
+  0.84  Q982494    polity       1749–       Goliad (11)                                     Goliad — city in and county seat of Goliad County, Texas, United States
+  0.86  Q43668     polity       1778–       Louisville (11)                                 Louisville — county seat of Jefferson County, Kentucky, United States
+  0.81  Q694545    polity       1798–       Bowling Green (10)                              Bowling Green — city and county seat of Warren, Kentucky, United States
+  0.70  Q380562    person       1817–1876   Bragg (10)                                      Braxton Bragg — Confederate Army general (1817–1876)
+  0.58  Q282468    person       1830–1910   Carr (10)                                       Eugene Asa Carr — Union Army General and Medal of Honor recipient (1830–1910)
+  0.60  Q542938    person       1806–1863   Floyd (10)                                      John B. Floyd — American politician (1806-1863)
+  0.69  Q679084    place                    Helena (10)                                     Helena — city in Phillips County, Arkansas, United States
+  0.82  Q959843    polity                   Jackson, Missouri (10)                          Jackson — city in and county seat of Cape Girardeau County, Missouri, United States
+  0.82  Q2044239   polity                   Lake Providence (10) + Providence               Lake Providence — town in East Carroll Parish, Louisiana, United States of America
+  0.71  Q2088231   null                     military reserve (10)                           military reserve — units, personnel, and resources not initially committed to battle and available
+  0.86  Q43421     place        1607–       Richmond (10)                                   Richmond — independent city in and capital of the U.S. state of Virginia
+  0.96  Q62        polity       1776–       San Francisco (10)                              San Francisco — city and county in California, United States
+  0.58  Q1533438   person       1830–1863   Bowen (9) + General Bowen                       John Stevens Bowen — Confederate Army general (1830–1863)
+  0.72  Q1985622   null                     defense (9)                                     defense — protection from attack in military operations
+  0.83  Q221051    place        1791–       Jalapa (9)                                      Xalapa — capital of the Mexican state of Veracruz
+  0.62  Q1468723   place                    Nueces (9) + Nueces River                       Nueces River — river in Texas, United States
+  0.89  Q2292656   person       1821–1862   W. H. L. Wallace (9)                            W. H. L. Wallace — Union Army general (1821–1862)
+  0.68  Q892587    place                    Burnsville (8)                                  Burnsville — town in Mississippi, United States
+  0.83  Q866294    place        1793–       Cape Girardeau (8)                              Cape Girardeau — city in Cape Girardeau and Scott Counties in the U.S. state of Missouri
+  0.66  Q505219    person       1806–1863   Flag-officer Foote (8)                          Andrew Hull Foote — Union Navy admiral and United States Navy admiral (1806–1863)
+  0.69  Q478393    place                    Maysville (8)                                   Maysville — city in Mason County, Kentucky, United States
+  0.81  Q310192    person       1826–1885   McClellan (8) + General McClellan               George Brinton McClellan — American soldier and politician (1826–1885)
+  0.84  Q1920179   organisation 1846–       Memphis and Charleston railroad (8)             Memphis and Charleston Railroad — transport company in United States of America
+  0.56  Q6879083   null                     Mississippi Central (8)                         Mississippi Central Railroad — railroad in Mississippi, USA
+  0.86  Q1523823   organisation 1848–       Mobile and Ohio railroad (8)                    Mobile and Ohio Railroad — defunct railroad in the Southern U.S.
+  0.67  Q2419102   null         1789–1947   Secretary of War (8)                            United States Secretary of War — former statutory office and the head of the U.S. War Department
+  0.61  Q355452    person       1831–1888   Sheridan (8)                                    Philip Sheridan — United States Army general (1831-1888)
+  0.38  Q2390504   null                     Tallahatchie (8)                                Tallahatchie River — river in the United States of America
+  0.59  Q365679    person       1820–1906   Thayer (8) + Colonel Thayer                     John Milton Thayer — Union Army general and politician (1820–1906)
+  0.79  Q1143596   war          1789–1947   War Department (8)                              United States Department of War — United States Cabinet department (1789-1947)
+  0.86  Q16559     polity       1835–       Austin (7)                                      Austin — capital city of the U.S. state of Texas and seat of Travis County
+  0.51  Q1002986   null                     Churubusco (7)                                  Churubusco — neighborhood in Mexico City, Mexico
+  0.85  Q43196     polity       1788–       Cincinnati (7)                                  Cincinnati — city in and seat of Hamilton County, Ohio, United States
+  0.64  Q15429844  person       1831–1895   General Badeau (7) + Badeau                     Adam Badeau — American diplomat (1831-1895)
+  0.55  Q7791631   person       1800–1846   Hamer (7)                                       Thomas L. Hamer — American politician (1800-1846)
+  0.68  Q964772    polity                   Ironton (7)                                     Ironton — city in and county seat of Missouri, United States
+  0.90  Q28180     polity       1821–       Jefferson City (7)                              Jefferson City — capital city of the U.S. state of Missouri and seat of Cole County
+  0.85  Q162269    person       1808–1889   Jefferson Davis (7) + Davis                     Jefferson Davis — President of the Confederate States from 1861 to 1865 (1808–1889)
+  0.77  Q983822    place        1837–       Oxford (7) + OXFORD                             Oxford — city and county seat of Lafayette County, Mississippi, United States
+  0.81  Q53077     place        1577–       Saltillo (7)                                    Saltillo — capital city of the State of Coahuila, Mexico
+  0.59  Q740330    person       1816–1870   Thomas (7) + THOMAS                             George Henry Thomas — United States Army general (1816–1870)
+  0.45  Q2599098   null                     Yallabusha (7)                                  Yalobusha River — river in Mississippi, United States
+  0.53  Q8042196   organisation             13th corps (6)                                  XIII Corps — unit in the American Civil War
+  0.86  Q2252166   organisation 1862–       Army of the Mississippi (6)                     Army of the Mississippi — unit of the Union Army during the American Civil War
+  0.61  Q3845876   place                    Camargo (6)                                     Camargo Municipality — municipality in the State of Tamaulipas, Mexico
+  0.64  Q5535984   person       1802–1868   Captain McCall (6) + McCall                     George A. McCall — Union Army general
+  0.84  Q2251      place                    Columbia River (6)                              Columbia River — river in North America; flows from British Columbia, through Washington, and alon
+  0.95  Q779       polity       1788–       Connecticut (6)                                 Connecticut — state of the United States of America
+  0.80  Q12630     place                    Gulf (6) + Gulf of Mexico                       Gulf of Mexico — marginal sea of the Atlantic Ocean
+  0.38  Q5655453   null                     Hard Times (6)                                  Hard Times Plantation — plantation in Assumption Parish, Louisiana, United States
+  0.57  Q4383537   person       1831–1903   McCook (6) + General McCook                     Alexander McDowell McCook — Union Army general (1831–1903)
+  0.59  Q735342    person       1824–1899   Oglesby (6) + Colonel Oglesby                   Richard J. Oglesby — Union Army general (1824–1899)
+  0.59  Q982504    place                    Point Isabel (6)                                Port Isabel — city in Cameron County, Texas, United States
+  0.53  Q7789162   person       1834–1864   Ransom (6)                                      Thomas E. G. Ransom — Union United States Army general (1834–1864)
+  0.56  Q718922    person       1831–1869   Rawlins (6)                                     John Aaron Rawlins — Union Army general, 29th Secretary of War (1831-1869)
+  0.54  Q14623660  person       1819–1868   Steele (6)                                      Frederick Steele — United States Army officer (1819–1868)
+  0.56  Q880651    person       1805–1868   Tod (6)                                         David Tod — American businessman, lawyer, diplomat and railroad executive (1805-1868)
+  0.55  Q1985012   person       1800–1874   Trist (6)                                       Nicholas Trist — American diplomat (1800-1874)
+  0.50  Q7970664   null                     Warrenton (6)                                   Warrenton — unincorporated community in Warren County, Mississippi
+  0.84  Q8012314   person       1835–1903   William Hicks Jackson (6)                       William Hicks Jackson — Confederate Army general (1835–1903)
+  0.70  Q273976    null                     blockade (5)                                    blockade — effort to cut off supplies from a particular area by force
+  0.72  Q12325     person       1791–1868   Buchanan (5)                                    James Buchanan — president of the United States from 1857 to 1861
+  0.55  Q693499    person       1791–1880   Butler (5)                                      William Orlando Butler — United States general (1791-1880)
+  0.56  Q5027283   null         1861–       Camp Jackson (5)                                Camp Jackson Affair — Massacre during American Civil War
+  0.90  Q485582    polity       1800–       Clermont County (5)                             Clermont County — county in Ohio, United States
+  0.63  Q847785    place                    Colorado River (5) + Colorado                   Colorado River — river in Texas, United States
+  0.59  Q7755      null                     constitution (5)                                constitution — set of fundamental principles or established precedents according to which a state 
+  0.46  Q939959    null                     Cuantla (5)                                     Cuautla de Morelos — municipal seat of Cuautla, State of Morelos, Mexico
+  0.71  Q204245    null         1714–       Cuernavaca (5)                                  Cuernavaca — capital of the State of Morelos, Mexico
+  0.47  Q96418363  null                     Eastport (5)                                    Eastport — unincorporated community in Mississippi, United States
+  0.62  Q3885416   polity       1822–       Fort Jessup (5)                                 Fort Jesup — park in Sabine Parish, Louisiana, United States of America
+  0.59  Q659775    person       1823–1873   General Gardner (5) + Gardner                   Franklin Gardner — Confederate army general (1823–1873)
+  0.66  Q966437    polity                   Greenville (5)                                  Greenville — city in and county seat of Wayne County, Missouri, United States
+  0.83  Q985543    polity       1836–       Grenada (5)                                     Grenada — city in and county seat of Grenada County, Mississippi, United States
+  0.71  Q785321    person       1815–1873   Hardee (5)                                      William Joseph Hardee — Confederate Army general (1815-1873)
+  0.52  Q1752492   person       1826–1895   Harris (5)                                      Thomas Alexander Harris — American politician in Missouri, Kentucky (1826-1895)
+  0.73  Q5681137   place                    Hatchie River (5) + Hatchie                     Hatchie River — river in the United States of America
+  0.78  Q1023019   polity       1819–       Hickman (5)                                     Hickman — city and county seat of Fulton County, Kentucky, United States
+  0.87  Q1166      polity       1837–       Michigan (5)                                    Michigan — state of the United States of America
+  0.87  Q1400      polity       1787–       Pennsylvania (5)                                Pennsylvania — state of the United States of America
+  0.67  Q2071648   null                     Perote (5)                                      Perote — municipal seat of Perote, State of Veracruz, Mexico
+  0.52  Q3154742   person       1821–1891   Quinby (5)                                      Isaac Ferdinand Quinby — Union Army general (1821-1891)
+  0.75  Q575750    polity       1819–       Quincy (5)                                      Quincy — county seat of Adams County, Illinois, United States
+  0.55  Q441838    person       1798–1858   Quitman (5)                                     John Anthony Quitman — American politician (1798-1858)
+  0.60  Q7405926   place                    Salt River (5)                                  Salt River — river in Pike, Ralls, and Monroe counties in Missouri, United States
+  0.50  Q7986638   null                     West Tennessee (5)                              West Tennessee — region in Tennessee, United States
+  0.73  Q1787206   place        1633–       Windsor (5)                                     Windsor — town in Connecticut, United States
+  0.51  Q8042540   organisation             17th corps (4)                                  XVII Corps — division of the Union Army during the American Civil War
+  0.63  Q1187072   null         1845–       annexation of Texas (4)                         Texas annexation — the incorporation of the Republic of Texas into the United States
+  0.66  Q5112028   person       1821–1898   Augur (4)                                       Christopher C. Augur — Union Army general (1821–1898)
+  0.85  Q2736004   battle       1846–       battle of Palo Alto (4)                         Battle of Palo Alto — 1846 battle of the Mexican-American War
+  0.85  Q2890818   battle       1846–       battle of Resaca de la Palma (4)                Battle of Resaca de la Palma — 1846 battle of the Mexican–American War
+  0.63  Q4075779   null                     Bayou Pierre (4)                                Bayou Pierre — river in Mississippi, United States. Tributary of the Mississippi River.
+  0.57  Q433174    person       1813–1861   Douglas (4)                                     Stephen A. Douglas — American politician and lawyer (1813–1861)
+  0.44  Q1049334   null         1775–       Engineer Corps (4)                              United States Army Corps of Engineers — direct reporting unit and U.S. Army's branch for military 
+  0.57  Q366102    person       1821–1877   Forrest (4)                                     Nathan Bedford Forrest — Confederate States Army general (1821–1877)
+  0.78  Q694550    polity       1780–       Gettysburg (4)                                  Gettysburg — borough and the county seat of Adams County in the U.S. state of Pennsylvania
+  0.46  Q5644275   null                     Hamburg (4)                                     Hamburg — unincorporated community in Hardin County, Tennessee
+  0.65  Q81981031  person       1831–1874   Hillyer (4)                                     William S. Hillyer — American Civil War general
+  0.31  Q7870382   null                     Indianola (4)                                   USS Indianola — American casemate ironclad
+  0.55  Q1677492   person       1813–1867   Lauman (4)                                      Jacob Gartner Lauman — Union Army general (1813-1867)
+  0.63  Q165557    person       1807–1870   Lee (4)                                         Robert E. Lee — Confederate States general (1807–1870)
+  0.91  Q1391      polity       1788–       Maryland (4)                                    Maryland — state of the United States of America
+  0.40  Q75855320  person       1601–1681   Mathew Grant (4)                                Matthew Grant — (1601-1681)
+  0.61  Q54888732  null                     Mill Springs (4)                                Mill Springs — human settlement in United States of America
+  0.83  Q1345      polity       1682–       Philadelphia (4)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.47  Q181157    null                     Popocatapetl (4)                                Popocatépetl — North American volcano
+  0.81  Q555911    organisation             private property (4)                            private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.72  Q2666983   place        1812–       Ripley (4)                                      Ripley — village in Union Township, Brown County, Ohio, United States
+  0.81  Q7356825   place        1828–       Rodney (4)                                      Rodney — former city in Jefferson County, Mississippi, United States
+  0.64  Q974215    place                    San Patricio (4)                                San Patricio — city in Nueces and San Patricio counties, Texas, United States
+  0.85  Q1026427   place        –1928       Tacubaya (4)                                    Tacubaya — neighborhood
+  0.65  Q798633    place                    Utica (4)                                       Utica — town in Mississippi, United States
+  0.73  Q50647     place                    valley of Mexico (4)                            Valley of Mexico — highlands plateau in central Mexico
+  0.37  Q581813    null                     15th corps (3)                                  XV Corps — unit in the American Civil War
+  0.84  Q173       polity       1819–       Alabama (3)                                     Alabama — state of the United States of America
+  0.55  Q93867     place                    Ameca Ameca (3)                                 Amecameca Municipality — municipality in the State of Mexico, Mexico
+  0.86  Q653089    organisation 1861–1865   Army of the Potomac (3)                         Army of the Potomac — unit of the Union Army during the American Civil War
+  0.74  Q12825018  place        1850–       Aspinwall (3)                                   Colón City — city of Panama
+  0.83  Q2353599   battle       1861–       battle of Belmont (3)                           Battle of Belmont — battle of the American Civil War
+  0.61  Q793922    battle       1863–       battle of Champion’s Hill (3)                   Battle of Champion Hill — 1863 battle of the American Civil War
+  0.49  Q4959014   place                    Brazos Santiago (3)                             Brazos Island — island in the United States of America
+  0.51  Q7287971   person       1812–1892   Buckland (3)                                    Ralph Pomeroy Buckland — Union Army general (1812-1892)
+  0.55  Q355444    person       1824–1881   Burnside (3)                                    Ambrose Burnside — American general and politician (1824–1881)
+  0.77  Q1408661   place                    Chagres River (3)                               Chagres River — river
+  0.91  Q1297      place        1837–       Chicago (3)                                     Chicago — city and county seat of Cook County, and largest city in State of Illinois, United State
+  0.82  Q42138     organisation             citizenship (3)                                 citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
+  0.56  Q5081829   person       1843–1863   Colonel Ellet (3)                               Charles R. Ellet — Union Army officer
+  0.69  Q170156    null                     confederation (3)                               confederation — union of sovereign states linked by treaties, whose common government does not dir
+  0.44  Q5250706   null                     Deer Creek (3)                                  Deer Creek — river in Mississippi in the United States; feeds into the Yazoo River as part of the 
+  0.31  Q5250928   null                     Deerfield (3)                                   Deerfield Township — township in Portage County, Ohio
+  0.91  Q12439     polity       1701–       Detroit (3)                                     Detroit — city in and county seat of Wayne County, and largest city in State of Michigan, United S
+  0.62  Q601359    battle       1862–1862   fall of Fort Donelson (3)                       Battle of Fort Donelson — 1862 battle of the American Civil War
+  0.63  Q892650    place                    Farmington (3)                                  Farmington — town in Alcorn County, Mississippi, United States
+  0.70  Q537803    place        1831–       Florida (3)                                     Florida — village in Monroe County, Missouri, United States
+  0.83  Q1438804   place        1824–       Fort Vancouver (3)                              Fort Vancouver — fort
+  0.64  Q169011    person       1813–1890   General Fremont (3)                             John C. Frémont — American politician, explorer and military officer (1813–1890)
+  0.52  Q2895184   person       1821–1876   Granger (3)                                     Gordon Granger — Union Army General (1821–1876)
+  0.50  Q14629450  person       1840–1921   Hains (3)                                       Peter Conover Hains — United States Army general (1840-1921)
+  0.80  Q25280     polity       1719–       Harrisburg (3)                                  Harrisburg — capital city of the U.S. state of Pennsylvania and seat of Dauphin County
+  0.80  Q319630    person       1777–1852   Henry Clay (3)                                  Henry Clay — American politician from Kentucky (1777-1852)
+  0.51  Q5481430   person       1837–1902   Herron (3)                                      Francis J. Herron — United States Army Medal of Honor recipient
+  0.52  Q2419131   person       1804–1880   Holmes (3)                                      Theophilus H. Holmes — senior officer of the Confederate States Army (1804-1880)
+  0.44  Q1636952   place                    Humboldt (3)                                    Humboldt Bay — bay on the North Coast of California, United States
+  0.79  Q8321      place                    Illinois River (3)                              Illinois River — Illinois tributary of the Mississippi River in the United States
+  0.82  Q1415      polity       1816–       Indiana (3)                                     Indiana — state of the United States of America
+  0.72  Q6712724   person       1826–1876   Jeff. Thompson (3)                              M. Jeff Thompson — Missouri State Guard general (1826–1876)
+  0.48  Q135778076 person       1828–1867   Lagow (3)                                       Clark B. Lagow — American soldier (1828–1867)
+  0.73  Q2148540   place                    Lake Chalco (3)                                 Lake Chalco — lake in Mexico
+  0.51  Q3865959   person       1821–1896   Leggett (3)                                     Mortimer Dormer Leggett — Union Army general (1821–1896)
+  0.67  Q4356926   person       1818–1886   Loring (3)                                      William W. Loring — Confederate Army general (1818–1886)
+  0.54  Q517116    person       1818–1861   Lyon (3)                                        Nathaniel Lyon — first Union general to be killed in the American Civil War
+  0.50  Q6247384   person       1826–1906   McArthur (3)                                    John McArthur — Union Army general (1826–1906)
+  0.74  Q6841610   place                    Middle Tennessee (3)                            Middle Tennessee — geographic region
+  0.67  Q153936    null                     militia (3)                                     militia — generally refers to an army or other fighting force that is composed of non-professional
+  0.71  Q6907498   place                    Moon Lake (3)                                   Moon Lake — lake in Coahoma County, Mississippi, USA
+  0.72  Q576386    polity       1857–       Mound City (3)                                  Mound City — city in and seat of Pulaski County, Illinois, United States
+  0.52  Q233641    person       1826–1902   Mrs. Grant (3)                                  Julia Grant — First Lady of the United States from 1869 to 1877
+  0.70  Q6241      null                     patriotism (3)                                  patriotism — devotion to one's country
+  0.44  Q7261010   null                     Purdy (3)                                       Purdy — rural unincorporated community
+  0.81  Q199725    place        1830–       Rienzi (3)                                      Rienzi — town in Alcorn County, Mississippi, United States
+  0.50  Q6525300   person       1823–1901   Ross (3)                                        Leonard Fulton Ross — Union Army general (1823-1901)
+  0.55  Q408187    place                    San Augustin Tlalpam (3)                        Tlalpan — territorial demarcation of Mexico City
+  0.61  Q1696230   place        1565–       San Juan de Ulloa (3)                           Castle of San Juan de Ulúa — colonial Spanish group of defensive military settlements in Veracruz,
+  0.63  Q3181116   polity                   Smithland (3)                                   Smithland — city in Livingston County, Kentucky, United States of America
+  0.41  Q14693385  place                    Sunflower (3)                                   Sunflower River — river in the United States of America
+  0.81  Q1317969   person       1782–1858   Thomas H. Benton (3)                            Thomas Hart Benton — State Senator from Tennessee, Senator and U.S. Representative from Missouri (
+  0.68  Q160128    null                     treason (3)                                     treason — crime that covers some of the more extreme acts against one's sovereign or nation
+  0.63  Q6138590   person       1823–1892   Tuttle (3)                                      James M. Tuttle — United States Army general during American Civil War (1823–1892)
+  0.84  Q1370      polity       1788–       Virginia (3)                                    Virginia — state of the United States of America
+  0.52  Q369835    person       1818–1882   Washburn (3)                                    Cadwallader C. Washburn — General Mills founder and politician (1818–1882)
+  0.49  Q6282459   person       1811–1876   Webster (3)                                     Joseph Dana Webster — Union Army general
+  0.88  Q1537      polity       1848–       Wisconsin (3)                                   Wisconsin — state of the United States of America
+  0.41  Q4156546   organisation 1862–       9th army corps (2)                              IX Corps — corps of the Union Army during the American Civil War
+  0.45  Q2636724   null         1718–       Alamo (2)                                       Alamo Mission — historic place in San Antonio, Bexar County, Texas
+  0.43  Q727321    person       1805–1868   Ampudia (2)                                     Pedro de Ampudia — Mexican politician (1805-1868)
+  0.51  Q1344911   person       1821–1879   Anderson (2)                                    Richard H. Anderson — Confederate Army general (1821-1879)
+  0.65  Q672913    polity       1686–       Arkansas Post (2)                               Arkansas Post — historic site in Arkansas, United States
+  0.78  Q8319      place                    Arkansas River (2)                              Arkansas River — major tributary of the Mississippi River, United States
+  0.81  Q376825    person       1826–1885   B. Gratz Brown (2)                              B. Gratz Brown — American politician, Missouri (1826-1885)
+  0.88  Q28218     polity       1699–       Baton Rouge (2)                                 Baton Rouge — capital city of the U.S. state of Louisiana and seat of East Baton Rouge Parish
+  0.81  Q1808450   battle       1847–1847   battle of Buena Vista (2)                       Battle of Buena Vista — 1847 battle of the Mexican–American War
+  0.45  Q1477050   war          1863–       battle of Chattanooga (2)                       Chattanooga campaign — 1863 military campaign of the American Civil War
+  0.81  Q2399696   battle       1847–       battle of Contreras (2)                         Battle of Contreras — 1847 battle of the Mexican–American War
+  0.81  Q2689975   battle       1847–       battle of Molino del Rey (2)                    Battle of Molino del Rey — 1847 battle in the American-Mexican war
+  0.80  Q2865994   battle       1863–       battle of Port Gibson (2)                       Battle of Port Gibson — 1863 battle of the American Civil War
+  0.85  Q817301    place        1850–       Benicia (2)                                     Benicia — city in Solano County, California, United States
+  0.47  Q14623607  person       1814–1894   Brooks (2)                                      Horace Brooks — Brigadier general in the United States Army during the American Civil War
+  0.77  Q2960041   person       1824–1887   C. P. Stone (2)                                 Charles Pomeroy Stone — Union Army general (1824-1887)
+  0.55  Q5082557   person       1822–1891   C. S. Hamilton (2)                              Charles Smith Hamilton — Union Army general (1822–1891)
+  0.60  Q862443    war          1862–1863   campaign against Vicksburg (2)                  Vicksburg Campaign — military campaign during the American Civil War
+  0.62  Q1998325   polity                   Canton (2)                                      Canton — city in Madison County, Mississippi, USA
+  0.78  Q4078      place                    Cape Horn (2)                                   Cape Horn — headland of the Tierra del Fuego archipelago located in Chile
+  0.55  Q4758296   person       1820–1872   Captain Andrew Porter (2)                       Andrew Porter — United States Army officer
+  0.55  Q2580961   person       1815–1853   Captain Bliss (2)                               William Wallace Smith Bliss — American army officer and mathematician (1815-1853)
+  0.47  Q2491814   person       1809–1896   Captain Walke (2)                               Henry A. Walke — 1809-1896, United States Navy admiral
+  0.56  Q4994135   person       1808–1864   Captain Wm. Porter (2)                          William D. Porter — United States Navy officer (1808–1864)
+  0.61  Q2471002   null         1881–1930   Century Magazine (2)                            The Century Magazine — US publication 1880s-1930s
+  0.70  Q3845791   place                    Cerralvo (2)                                    Cerralvo Municipality — municipality in the State of Nuevo León, Mexico
+  0.45  Q1962104   null         1824–       Chalco (2)                                      Chalco de Díaz Covarrubias — municipal seat of Chalco, State of México, Mexico
+  0.51  Q139414    person       1813–1879   Chandler (2)                                    Zachariah Chandler — American politician (1813–1879)
+  0.58  Q5094505   null                     Chewalla (2)                                    Chewalla — unincorporated community in McNairy County, Tennessee
+  0.57  Q56510068  null                     Chickasaw Bayou (2)                             Chickasaw Bayou — natural watercourse in Warren County, Mississippi, United States of America
+  0.69  Q959568    polity       1855–       Chillicothe (2)                                 Chillicothe — city in and county seat of Livingston County, Missouri, United States
+  0.69  Q8432      null                     civilization (2)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.61  Q892656    place                    Coldwater (2)                                   Coldwater — town in Tate County, Mississippi, United States
+  0.56  Q8017071   person       1831–1899   Colonel Preston Johnston (2)                    William Preston Johnston — American writer and Confederate Army soldier (1831–1899)
+  0.52  Q778010    battle       1775–       Concord (2)                                     Battles of Lexington and Concord — first military engagements of the American Revolutionary War (1
+  0.50  Q175546    person       1819–1893   Crittenden (2)                                  Thomas Leonidas Crittenden — Union Army general
+  0.57  Q2958396   person       1819–1897   Dana (2)                                        Charles Anderson Dana — American journalist and government official (1819–1897)
+  0.46  Q5498879   person       1820–1892   Dent (2)                                        Frederick Tracy Dent — United States Army general
+  0.57  Q3023473   null         1861–       Department of the Missouri (2)                  Department of the Missouri — defunct American military command
+  0.65  Q380351    null                     emancipation (2)                                emancipation — effort to procure economic and social rights, political rights or equality
+  0.28  Q3547414   null                     Essex (2)                                       USS Essex — 1856 gunboat of the United States Navy
+  0.52  Q431200    person       1817–1872   Ewell (2)                                       Richard S. Ewell — Confederate Army general (1817–1872)
+  0.59  Q1366089   battle       1862–       fall of Fort Henry (2)                          Battle of Fort Henry — 1862 battle of the American Civil War
+  0.76  Q1344993   person       1850–1912   Frederick D. Grant (2)                          Frederick Dent Grant — United States Army general and son of Ulysses S. Grant (1850–1912)
+  0.65  Q12312     person       1804–1869   General Pierce (2)                              Franklin Pierce — president of the United States from 1853 to 1857
+  0.60  Q1368292   person       1806–1864   General Polk (2)                                Leonidas Polk — Confederate General (1806-1864)
+  0.58  Q373923    person       1806–1862   Governor Claiborn Jackson (2)                   Claiborne Fox Jackson — 15th Governor of Missouri (1806-1862)
+  0.59  Q880987    person       1815–1873   Governor Yates (2)                              Richard Yates — 13th Governor of Illinois, U.S. Senator (1815-1873)
+  0.65  Q3288      person       1828–1864   Gregg (2)                                       John Gregg — American politician (1828–1864)
+  0.64  Q4888732   person       1826–1911   Grierson (2)                                    Benjamin Grierson — Union Army General (1826-1911)
+  0.72  Q64759245  person       1798–1883   Hannah Simpson (2)                              Hannah Simpson Grant — mother of Ulysses S. Grant
+  0.48  Q5343364   person       1832–1889   Hatch (2)                                       Edward Hatch — Union Army general (1832–1889)
+  0.51  Q2631722   person       1802–1886   Hunter (2)                                      David Hunter — American Union general during the Civil War (1802–1886)
+  0.87  Q1546      polity       1846–       Iowa (2)                                        Iowa — state of the United States of America
+  0.41  Q6230432   person       1821–1897   J. D. Stevenson (2)                             John Dunlap Stevenson — American lawyer, Missouri politician and army officer (1821–1897)
+  0.76  Q2525166   person       1828–1879   Jefferson C. Davis (2)                          Jefferson C. Davis — Union general in the American Civil War (1828–1879)
+  0.40  Q20767945  person       1794–1873   Jesse R. Grant (2)                              Jesse Root Grant — father of Ulysses S. Grant (1794-1873)
+  0.77  Q189366    person       1800–1859   John Brown (2)                                  John Brown — American abolitionist
+  0.64  Q6230926   person       1816–1897   John E. Smith (2)                               John E. Smith — United States Army general of the American Civil War (1816–1897)
+  0.83  Q1558      polity       1861–       Kansas (2)                                      Kansas — state of the United States of America
+  0.68  Q550678    organisation 1845–1860   Know-Nothings (2)                               Know Nothing Party — American political movement and party in the 19th century with anti-catholic 
+  0.76  Q185582    polity       1786–       Knoxville (2)                                   Knoxville — city and county seat of Knox County, State of Tennessee, United States
+  0.48  Q14623638  person       1814–1882   Lawler (2)                                      Michael Kelly Lawler — United States general
+  0.81  Q966449    polity       1822–       Lexington, Missouri (2)                         Lexington — city in and county seat of Lafayette County, Missouri, United States
+  0.49  Q3286537   person       1822–1884   Lovell (2)                                      Mansfield Lovell — Confederate Army general (1822–1884)
+  0.54  Q65665812  person       1789–1846   Major Jacob Brown (2)                           Jacob Brown — American army officer (1789–1846)
+  0.50  Q3820408   person       1803–1862   Mansfield (2)                                   Joseph K. Mansfield — civil engineer and career officer of the United States Army (1803–1862)
+  0.76  Q575271    place        1853–       Mattoon (2)                                     Mattoon — city in Illinois, United States
+  0.61  Q693670    place                    Medon (2)                                       Medon — city in Madison County, Tennessee, United States
+  0.70  Q378527    polity       1784–       Montgomery County (2)                           Montgomery County — county in Pennsylvania, United States
+  0.48  Q14707026  place                    MOUNT MACGREGOR (2)                             Mount McGregor — mountain in United States of America
+  0.48  Q3184505   person       1827–1870   Mower (2)                                       Joseph A. Mower — United States Army officer (1827–1870)
+  0.63  Q6964999   place        1830–1874   Napoleon (2)                                    Napoleon — former port in Arkansas, United States
+  0.77  Q944044    polity       1716–       Natchez (2)                                     Natchez — county seat of Adams County, Mississippi, United States
+  0.84  Q2278195   polity       1714–       Natchitoches (2)                                Natchitoches — small city and the parish seat of Natchitoches Parish, Louisiana, United States
+  0.64  Q993904    null                     Orizaba (2)                                     Orizaba — municipal seat of Orizaba, State of Veracruz, Mexico
+  0.72  Q3300448   place                    Ozumba (2)                                      Ozumba Municipality — municipality in the State of Mexico, Mexico
+  0.66  Q160750    null                     Pachuca (2)                                     Pachuca — capital of the Mexican state of Hidalgo
+  0.69  Q952843    polity       1818–       Palmyra (2)                                     Palmyra — city in and county seat of Marion County, Missouri, United States
+  0.49  Q4345359   person       1827–1900   Parke (2)                                       John Parke — Union Army general, surveyor, and United States Military Academy superintendent (1827
+  0.59  Q1739672   place                    Pearl River (2)                                 Pearl River — river in the Louisiana and Mississippi in the United States
+  0.57  Q1002654   place                    Point Pleasant (2)                              Point Pleasant — unincorporated community in Clermont County, Ohio, United States
+  0.84  Q11891     person       1795–1849   President Polk (2)                              James K. Polk — President of the United States from 1845 to 1849 (1795–1849)
+  0.84  Q11881     person       1790–1862   President Tyler (2)                             John Tyler — president of the United States from 1841 to 1845
+  0.51  Q109796024 person       1807–1878   Professor Church (2)                            Albert E. Church — mathematician
+  0.66  Q17946     null                     public opinion (2)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.69  Q989843    place        1799–       Ravenna (2)                                     Ravenna — city in Portage County, Ohio, United States
+  0.68  Q7270      polity                   republic (2)                                    republic — form of government where the head of state is elected
+  0.68  Q10931     null                     revolution (2)                                  revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.70  Q1967771   person       1826–1879   Richard Taylor (2)                              Richard Taylor — Confederate general (1826-1879)
+  0.64  Q11917765  null                     right to property (2)                           right to property — the human right to own property
+  0.69  Q7356018   place                    Rocky Springs (2)                               Rocky Springs — human settlement in Mississippi, United States of America
+  0.76  Q772856    place                    Rolling Fork (2)                                Rolling Fork — city in Sharkey County, Mississippi, United States
+  0.71  Q596106    place                    Sabine (2)                                      Sabine River — river in Texas and Louisiana, United States
+  0.60  Q1973465   place        1801–       Sackett’s Harbor (2)                            Sackets Harbor — village in Jefferson County, New York, United States
+  0.85  Q18013     polity       1849–       Sacramento (2)                                  Sacramento — capital city of the U.S. state of California and seat of Sacramento County
+  0.74  Q1751381   place                    San Antonio River (2)                           San Antonio River — river in Texas, United States of America
+  0.51  Q616138    person       1816–1886   Sibley (2)                                      Henry Hopkins Sibley — Confederate Army general (1816–1886)
+  0.86  Q1456      polity       1788–       South Carolina (2)                              South Carolina — state of the United States of America
+  0.63  Q1365383   null                     standing army (2)                               standing army — permanent, often professional, army
+  0.85  Q49240     place        1849–       Stockton (2)                                    Stockton — county seat of San Joaquin County, California, United States
+  0.48  Q1176767   person       1816–1868   Stuart (2)                                      David Stuart — Union Army officer and American politician (1816-1868)
+  0.53  Q737517    place        1811–       Sumter (2)                                      Fort Sumter — fort in Charleston, South Carolina
+  0.53  Q8161      null                     tax (2)                                         tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.56  Q3433833   place                    Tensas (2)                                      Tensas Bayou and Tensas River — river–bayou system in the United States of America
+  0.39  Q13700     place                    Texcoco (2)                                     Lake Texcocan — former natural lake formation within the Valley of Mexico
+  0.68  Q1395876   person       1776–1844   Thomas Morris (2)                               Thomas Morris — American politician from Ohio (1776-1844)
+  0.48  Q6662779   person       1816–1863   Tilghman (2)                                    Lloyd Tilghman — Confederate Army general
+  0.48  Q3575052   person       1819–1900   Tower (2)                                       Zealous Bates Tower — Union army general (1819-1900)
+  0.78  Q667727    polity       1860–       Tupelo (2)                                      Tupelo — city in, and the county seat of, Lee County, Mississippi, United States
+  0.58  Q2276388   null                     USS Louisville (2)                              USS Louisville — Union ironclad
+  0.58  Q7874939   null                     USS Tyler (2)                                   USS Tyler — gunboat of the United States Navy
+  0.67  Q731492    person       1816–1887   Washburne (2)                                   Elihu B. Washburne — American politician and diplomat (1816–1887)
+  0.83  Q1710656   place        1853–1889   Washington Territory (2)                        Washington Territory — territory of the USA between 1853–1889
+  0.59  Q1126227   place                    Western Reserve (2)                             Connecticut Western Reserve — land area claimed by Connecticut until 1800
+  0.50  Q3806582   person       1837–1925   Wilson (2)                                      James H. Wilson — United States Army officer (1837–1925)
+  0.77  Q643026    place                    Xochimilco (2)                                  Xochimilco — territorial demarcation of Mexico City
+  0.80  Q1327790   battle       1863–       battle of Chickamauga (1)                       Battle of Chickamauga — 1863 battle of the American Civil War
+  0.58  Q233360    battle       1862–1862   battle of Corinth (1)                           Second Battle of Corinth — 1862 battle of the American Civil War
+  0.82  Q33132     battle       1863–1863   battle of Gettysburg (1)                        Battle of Gettysburg — 1863 battle of the American Civil War
+  0.76  Q2103752   battle       1862–       battle of Iuka (1)                              Battle of Iuka — 1862 battle of the American Civil War
+  0.76  Q2018804   battle       1862–       battle of Mill Springs (1)                      Battle of Mill Springs — 1862 battle fought in Wayne and Pulaski counties during the American Civi
+  0.54  Q1628057   battle       1846–1846   battle of Monterey (1)                          Battle of Monterrey — 1846 battle in Mexico during the Mexican–American War
+  0.56  Q1272132   battle       1862–1863   battles of Stone River (1)                      Battle of Stones River — 1862 battle of the American Civil War
+  0.53  Q523364    battle       1862–1862   capture of Island Number Ten (1)                Battle of Island Number Ten — 1862 battle
+  0.61  Q8465      war                      civil war (1)                                   civil war — war between organized groups within the same sovereign state or republic
+  0.58  Q580750    null                     conscription (1)                                conscription — compulsory enlistment into national or military service
+  0.44  Q773009    null                     equality (1)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.56  Q459447    battle       1781–1781   fall of Yorktown (1)                            Siege of Yorktown — siege, part of American Revolutionary War
+  0.63  Q168247    null                     famine (1)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.62  Q277569    null                     freedom of thought (1)                          freedom of thought — freedom of an individual to hold or consider a fact, viewpoint, or thought, i
+  0.55  Q1362021   battle       1862–1862   investment of Corinth (1)                       Siege of Corinth — 1862 battle of the American Civil War
+  0.55  Q2745368   battle       1847–1847   investment of Vera Cruz (1)                     Siege of Veracruz — 1847 battle of the Mexican-American War
+  0.58  Q11105360  null                     medium of exchange (1)                          medium of exchange — intermediary used in trade to avoid the inconveniences of a pure barter syste
+  0.63  Q43637     null                     monopoly (1)                                    monopoly — market structure with a single firm dominating the market
+  0.58  Q20859012  null                     natural rights (1)                              natural rights — rights not contingent upon the laws and therefore universal and inalienable
+  0.75  Q134737    polity                   nobility (1)                                    nobility — official privileged social class
+  0.63  Q170585    null                     polygamy (1)                                    polygamy — marriage to more than one spouse
+  0.63  Q184840    null                     smuggling (1)                                   smuggling — illegal transportation of goods or people
+  0.63  Q133182    null                     superstition (1)                                superstition — belief in irrational supernatural causality
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 215, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Sherman": 'Q188936', // William Tecumseh Sherman (in the shelf)
+  "SHERMAN": 'Q188936', // William Tecumseh Sherman
+  "McClernand": 'Q2988131', // John Alexander McClernand (in the shelf)
+  "MCCLERNAND": 'Q2988131', // John Alexander McClernand
+  "General McClernand": 'Q2988131', // John Alexander McClernand (in the shelf)
+  "McPherson": 'Q1354905', // James B. McPherson (in the shelf)
+  "General McPherson": 'Q1354905', // James B. McPherson (in the shelf)
+  "Colonel McPherson": 'Q1354905', // James B. McPherson (in the shelf)
+  "Scott": 'Q354759', // Winfield Scott (in the shelf)
+  "General Scott": 'Q354759', // Winfield Scott (in the shelf)
+  "Buell": 'Q724339', // Don Carlos Buell (in the shelf)
+  "BUELL": 'Q724339', // Don Carlos Buell
+  "General Buell": 'Q724339', // Don Carlos Buell (in the shelf)
+  "Pemberton": 'Q731456', // John C. Pemberton (in the shelf)
+  "General Pemberton": 'Q731456', // John C. Pemberton (in the shelf)
+  "Donelson": 'Q5471076', // Fort Donelson (in the shelf)
+  "Johnston": 'Q439669', // Joseph E. Johnston (in the shelf)
+  "Taylor": 'Q11896', // Zachary Taylor (in the shelf)
+  "General Taylor": 'Q11896', // Zachary Taylor (in the shelf)
+  "Halleck": 'Q504369', // Henry Halleck (in the shelf)
+  "HALLECK": 'Q504369', // Henry Halleck
+  "General Halleck": 'Q504369', // Henry Halleck (in the shelf)
+  "C. F. Smith": 'Q4993807', // Charles Ferguson Smith (in the shelf)
+  "Tennessee": 'Q193737', // Tennessee River (in the shelf)
+  "TENNESSEE": 'Q193737', // Tennessee River
+  "Wallace": 'Q357102', // Lew Wallace (in the shelf)
+  "Pittsburg": 'Q12331916', // Pittsburg Landing (in the shelf)
+  "Big Black": 'Q1042217', // Big Black River (in the shelf)
+  "Henry": 'Q2702214', // Fort Henry (in the shelf)
+  "Logan": 'Q954410', // John A. Logan (in the shelf)
+  "Shiloh": 'Q943277', // Battle of Shiloh (in the shelf)
+  "Rosecrans": 'Q541708', // William Rosecrans (in the shelf)
+  "General Rosecrans": 'Q541708', // William Rosecrans (in the shelf)
+  "Blair": 'Q1350196', // Francis Preston Blair Jr. (in the shelf)
+  "Hovey": 'Q449208', // Alvin Peterson Hovey (in the shelf)
+  "Cumberland": 'Q1143718', // Cumberland River (in the shelf)
+  "Porter": 'Q387130', // David Dixon Porter (in the shelf)
+  "Admiral Porter": 'Q387130', // David Dixon Porter (in the shelf)
+  "Van Dorn": 'Q1246956', // Earl Van Dorn (in the shelf)
+  "General Van Dorn": 'Q1246956', // Earl Van Dorn (in the shelf)
+  "Prentiss": 'Q373931', // Benjamin Prentiss (in the shelf)
+  "General Prentiss": 'Q373931', // Benjamin Prentiss (in the shelf)
+  "Hurlbut": 'Q2344492', // Stephen A. Hurlbut (in the shelf)
+  "Banks": 'Q714106', // Nathaniel P. Banks (in the shelf)
+  "Ord": 'Q712376', // E. O. C. Ord (in the shelf)
+  "General Ord": 'Q712376', // E. O. C. Ord (in the shelf)
+  "Monterey": 'Q81033', // Monterrey (in the shelf)
+  "Buckner": 'Q638962', // Simon Bolivar Buckner (in the shelf)
+  "BUCKNER": 'Q638962', // Simon Bolivar Buckner
+  "General Buckner": 'Q638962', // Simon Bolivar Buckner (in the shelf)
+  "Crocker": 'Q6756473', // Marcellus M. Crocker (in the shelf)
+  "Osterhaus": 'Q214896', // Peter Joseph Osterhaus (in the shelf)
+  "Price": 'Q532248', // Sterling Price (in the shelf)
+  "Department of the Tennessee": 'Q689952', // Army of the Tennessee (in the shelf)
+  "DEPARTMENT OF THE TENNESSEE": 'Q689952', // Army of the Tennessee
+  "Milliken’s Bend": 'Q127867477', // Milliken's Bend, Louisiana (in the shelf)
+  "Nelson": 'Q2902284', // William "Bull" Nelson (in the shelf)
+  "General Nelson": 'Q2902284', // William "Bull" Nelson (in the shelf)
+  "Pillow": 'Q2603914', // Gideon Johnson Pillow (in the shelf)
+  "General Pillow": 'Q2603914', // Gideon Johnson Pillow (in the shelf)
+  "A. J. Smith": 'Q4757475', // Andrew Jackson Smith (in the shelf)
+  "Matamoras": 'Q738353', // Matamoros (in the shelf)
+  "Pope": 'Q465291', // John Pope (in the shelf)
+  "General Pope": 'Q465291', // John Pope (in the shelf)
+  "Twiggs": 'Q448348', // David Emanuel Twiggs (in the shelf)
+  "General Twiggs": 'Q448348', // David Emanuel Twiggs (in the shelf)
+  "Beauregard": 'Q313976', // P. G. T. Beauregard (in the shelf)
+  "Garland": 'Q6234892', // John Garland (in the shelf)
+  "General Worth": 'Q3568734', // William J. Worth (in the shelf)
+  "New Carthage": 'Q129078651', // New Carthage, Louisiana (in the shelf)
+  "Carthage": 'Q129078651', // New Carthage, Louisiana (in the shelf)
+  "Bragg": 'Q380562', // Braxton Bragg (in the shelf)
+  "Carr": 'Q282468', // Eugene Asa Carr (in the shelf)
+  "Floyd": 'Q542938', // John B. Floyd (in the shelf)
+  "Bowen": 'Q1533438', // John Stevens Bowen (in the shelf)
+  "General Bowen": 'Q1533438', // John Stevens Bowen (in the shelf)
+  "Nueces": 'Q1468723', // Nueces River (in the shelf)
+  "Flag-officer Foote": 'Q505219', // Andrew Hull Foote (in the shelf)
+  "McClellan": 'Q310192', // George Brinton McClellan (in the shelf)
+  "Mississippi Central": 'Q6879083', // Mississippi Central Railroad (in the shelf)
+  "Sheridan": 'Q355452', // Philip Sheridan (in the shelf)
+  "Tallahatchie": 'Q2390504', // Tallahatchie River (in the shelf)
+  "Thayer": 'Q365679', // John Milton Thayer (in the shelf)
+  "Colonel Thayer": 'Q365679', // John Milton Thayer (in the shelf)
+  "General Badeau": 'Q15429844', // Adam Badeau (in the shelf)
+  "Badeau": 'Q15429844', // Adam Badeau (in the shelf)
+  "Hamer": 'Q7791631', // Thomas L. Hamer (in the shelf)
+  "Thomas": 'Q740330', // George Henry Thomas (in the shelf)
+  "THOMAS": 'Q740330', // George Henry Thomas
+  "Yallabusha": 'Q2599098', // Yalobusha River (in the shelf)
+  "13th corps": 'Q8042196', // XIII Corps (in the shelf)
+  "Captain McCall": 'Q5535984', // George A. McCall (in the shelf)
+  "McCall": 'Q5535984', // George A. McCall (in the shelf)
+  "Gulf": 'Q12630', // Gulf of Mexico (in the shelf)
+  "Hard Times": 'Q5655453', // Hard Times Plantation (in the shelf)
+  "McCook": 'Q4383537', // Alexander McDowell McCook (in the shelf)
+  "General McCook": 'Q4383537', // Alexander McDowell McCook (in the shelf)
+  "Oglesby": 'Q735342', // Richard J. Oglesby (in the shelf)
+  "Colonel Oglesby": 'Q735342', // Richard J. Oglesby (in the shelf)
+  "Point Isabel": 'Q982504', // Port Isabel (in the shelf)
+  "Ransom": 'Q7789162', // Thomas E. G. Ransom (in the shelf)
+  "Rawlins": 'Q718922', // John Aaron Rawlins (in the shelf)
+  "Steele": 'Q14623660', // Frederick Steele (in the shelf)
+  "Tod": 'Q880651', // David Tod (in the shelf)
+  "Trist": 'Q1985012', // Nicholas Trist (in the shelf)
+  "Buchanan": 'Q12325', // James Buchanan (in the shelf)
+  "Butler": 'Q693499', // William Orlando Butler (in the shelf)
+  "Camp Jackson": 'Q5027283', // Camp Jackson Affair (in the shelf)
+  "Colorado": 'Q847785', // Colorado River (in the shelf)
+  "Cuantla": 'Q939959', // Cuautla de Morelos (in the shelf)
+  "Fort Jessup": 'Q3885416', // Fort Jesup (in the shelf)
+  "General Gardner": 'Q659775', // Franklin Gardner (in the shelf)
+  "Gardner": 'Q659775', // Franklin Gardner (in the shelf)
+  "Hardee": 'Q785321', // William Joseph Hardee (in the shelf)
+  "Harris": 'Q1752492', // Thomas Alexander Harris (in the shelf)
+  "Hatchie": 'Q5681137', // Hatchie River (in the shelf)
+  "Quinby": 'Q3154742', // Isaac Ferdinand Quinby (in the shelf)
+  "Quitman": 'Q441838', // John Anthony Quitman (in the shelf)
+  "17th corps": 'Q8042540', // XVII Corps (in the shelf)
+  "Augur": 'Q5112028', // Christopher C. Augur (in the shelf)
+  "Douglas": 'Q433174', // Stephen A. Douglas (in the shelf)
+  "Engineer Corps": 'Q1049334', // United States Army Corps of Engineers (in the shelf)
+  "Forrest": 'Q366102', // Nathan Bedford Forrest (in the shelf)
+  "Hillyer": 'Q81981031', // William S. Hillyer (in the shelf)
+  "Indianola": 'Q7870382', // USS Indianola (in the shelf)
+  "Lauman": 'Q1677492', // Jacob Gartner Lauman (in the shelf)
+  "Lee": 'Q165557', // Robert E. Lee (in the shelf)
+  "Mathew Grant": 'Q75855320', // Matthew Grant (in the shelf)
+  "Popocatapetl": 'Q181157', // Popocatépetl (in the shelf)
+  "15th corps": 'Q581813', // XV Corps (in the shelf)
+  "Ameca Ameca": 'Q93867', // Amecameca Municipality (in the shelf)
+  "battle of Champion’s Hill": 'Q793922', // Battle of Champion Hill (in the shelf)
+  "Brazos Santiago": 'Q4959014', // Brazos Island (in the shelf)
+  "Buckland": 'Q7287971', // Ralph Pomeroy Buckland (in the shelf)
+  "Burnside": 'Q355444', // Ambrose Burnside (in the shelf)
+  "Colonel Ellet": 'Q5081829', // Charles R. Ellet (in the shelf)
+  "Deerfield": 'Q5250928', // Deerfield Township (in the shelf)
+  "fall of Fort Donelson": 'Q601359', // Battle of Fort Donelson (in the shelf)
+  "General Fremont": 'Q169011', // John C. Frémont (in the shelf)
+  "Granger": 'Q2895184', // Gordon Granger (in the shelf)
+  "Hains": 'Q14629450', // Peter Conover Hains (in the shelf)
+  "Herron": 'Q5481430', // Francis J. Herron (in the shelf)
+  "Holmes": 'Q2419131', // Theophilus H. Holmes (in the shelf)
+  "Humboldt": 'Q1636952', // Humboldt Bay (in the shelf)
+  "Jeff. Thompson": 'Q6712724', // M. Jeff Thompson (in the shelf)
+  "Lagow": 'Q135778076', // Clark B. Lagow (in the shelf)
+  "Leggett": 'Q3865959', // Mortimer Dormer Leggett (in the shelf)
+  "Loring": 'Q4356926', // William W. Loring (in the shelf)
+  "Lyon": 'Q517116', // Nathaniel Lyon (in the shelf)
+  "McArthur": 'Q6247384', // John McArthur (in the shelf)
+  "Mrs. Grant": 'Q233641', // Julia Grant (in the shelf)
+  "Ross": 'Q6525300', // Leonard Fulton Ross (in the shelf)
+  "San Augustin Tlalpam": 'Q408187', // Tlalpan (in the shelf)
+  "San Juan de Ulloa": 'Q1696230', // Castle of San Juan de Ulúa (in the shelf)
+  "Sunflower": 'Q14693385', // Sunflower River (in the shelf)
+  "Tuttle": 'Q6138590', // James M. Tuttle (in the shelf)
+  "Washburn": 'Q369835', // Cadwallader C. Washburn (in the shelf)
+  "Webster": 'Q6282459', // Joseph Dana Webster (in the shelf)
+  "9th army corps": 'Q4156546', // IX Corps (in the shelf)
+  "Ampudia": 'Q727321', // Pedro de Ampudia (in the shelf)
+  "Anderson": 'Q1344911', // Richard H. Anderson (in the shelf)
+  "battle of Chattanooga": 'Q1477050', // Chattanooga campaign (in the shelf)
+  "Brooks": 'Q14623607', // Horace Brooks (in the shelf)
+  "C. S. Hamilton": 'Q5082557', // Charles Smith Hamilton (in the shelf)
+  "campaign against Vicksburg": 'Q862443', // Vicksburg Campaign (in the shelf)
+  "Captain Andrew Porter": 'Q4758296', // Andrew Porter (in the shelf)
+  "Captain Bliss": 'Q2580961', // William Wallace Smith Bliss (in the shelf)
+  "Captain Walke": 'Q2491814', // Henry A. Walke (in the shelf)
+  "Captain Wm. Porter": 'Q4994135', // William D. Porter (in the shelf)
+  "Chandler": 'Q139414', // Zachariah Chandler (in the shelf)
+  "Colonel Preston Johnston": 'Q8017071', // William Preston Johnston (in the shelf)
+  "Concord": 'Q778010', // Battles of Lexington and Concord (in the shelf)
+  "Crittenden": 'Q175546', // Thomas Leonidas Crittenden (in the shelf)
+  "Dent": 'Q5498879', // Frederick Tracy Dent (in the shelf)
+  "Essex": 'Q3547414', // USS Essex (in the shelf)
+  "Ewell": 'Q431200', // Richard S. Ewell (in the shelf)
+  "fall of Fort Henry": 'Q1366089', // Battle of Fort Henry (in the shelf)
+  "General Pierce": 'Q12312', // Franklin Pierce (in the shelf)
+  "General Polk": 'Q1368292', // Leonidas Polk (in the shelf)
+  "Governor Claiborn Jackson": 'Q373923', // Claiborne Fox Jackson (in the shelf)
+  "Governor Yates": 'Q880987', // Richard Yates (in the shelf)
+  "Gregg": 'Q3288', // John Gregg (in the shelf)
+  "Grierson": 'Q4888732', // Benjamin Grierson (in the shelf)
+  "Hatch": 'Q5343364', // Edward Hatch (in the shelf)
+  "Hunter": 'Q2631722', // David Hunter (in the shelf)
+  "J. D. Stevenson": 'Q6230432', // John Dunlap Stevenson (in the shelf)
+  "Jesse R. Grant": 'Q20767945', // Jesse Root Grant (in the shelf)
+  "Know-Nothings": 'Q550678', // Know Nothing Party (in the shelf)
+  "Lawler": 'Q14623638', // Michael Kelly Lawler (in the shelf)
+  "Lovell": 'Q3286537', // Mansfield Lovell (in the shelf)
+  "Major Jacob Brown": 'Q65665812', // Jacob Brown (in the shelf)
+  "Mansfield": 'Q3820408', // Joseph K. Mansfield (in the shelf)
+  "MOUNT MACGREGOR": 'Q14707026', // Mount McGregor (in the shelf)
+  "Mower": 'Q3184505', // Joseph A. Mower (in the shelf)
+  "Parke": 'Q4345359', // John Parke (in the shelf)
+  "Professor Church": 'Q109796024', // Albert E. Church (in the shelf)
+  "Sackett’s Harbor": 'Q1973465', // Sackets Harbor (in the shelf)
+  "Sibley": 'Q616138', // Henry Hopkins Sibley (in the shelf)
+  "Stuart": 'Q1176767', // David Stuart (in the shelf)
+  "Sumter": 'Q737517', // Fort Sumter (in the shelf)
+  "Tensas": 'Q3433833', // Tensas Bayou and Tensas River (in the shelf)
+  "Texcoco": 'Q13700', // Lake Texcocan (in the shelf)
+  "Tilghman": 'Q6662779', // Lloyd Tilghman (in the shelf)
+  "Washburne": 'Q731492', // Elihu B. Washburne (in the shelf)
+  "Wilson": 'Q3806582', // James H. Wilson (in the shelf)
+  "battle of Monterey": 'Q1628057', // Battle of Monterrey (in the shelf)
+  "battles of Stone River": 'Q1272132', // Battle of Stones River (in the shelf)
+  "capture of Island Number Ten": 'Q523364', // Battle of Island Number Ten (in the shelf)
+  "fall of Yorktown": 'Q459447', // Siege of Yorktown (in the shelf)
+  "investment of Corinth": 'Q1362021', // Siege of Corinth (in the shelf)
+  "investment of Vera Cruz": 'Q2745368', // Siege of Veracruz (in the shelf)
+  None proposed for 4, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Providence" (Q2044239 Lake Providence): Lake Providence, Louisiana, Town in Louisiana, United States; its other places are the shelf’s (25 December 2026)
+    "Davis" (Q162269 Jefferson Davis): Jefferson Davis, President of the Confederate States from 1861 to 1865; its other places are the shelf’s (25 December 2026)
+    "Dana" (Q2958396 Charles Anderson Dana): Charles Anderson Dana, American journalist and government official (1819–1897) (25 December 2026)
+    "Tower" (Q3575052 Zealous Bates Tower): Zealous Bates Tower, Union army general (1819–1900) (25 December 2026)
+
+Skipped by the overrides: 101
+  "Jackson" (86) → Q28198 Jackson: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Smith" (54) → Q507606 Andrew Smith: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "St" (53) → Q656 Saint Petersburg: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Louis" (44) → Q529 Louis Pasteur: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Mexican" (29) → Q96 Mexico: an adjective or a people’s name, left as the earlier books leave them (25 December 2026)
+  "President" (29) → Q34296 Woodrow Wilson: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "February" (24) → Q98150344 February in the Isle of Wight: a month or a day, not a name (25 December 2026)
+  "Haines" (20) → Q5894532 Henry Haselfoot Haines: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "September" (18) → Q137927450 September in Australia: a month or a day, not a name (25 December 2026)
+  "American" (16) → Q34969 Benjamin Franklin: an adjective or a people’s name, left as the earlier books leave them (25 December 2026)
+  "August" (16) → Q84 London: a month or a day, not a name (25 December 2026)
+  "Milliken" (16) → Q1910256 Milliken: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Edward" (15) → Q165557 Robert E. Lee: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Crump" (12) → Q2184894 Crump: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "General C" (12) → Q721242 General Carrera Province: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Presidency" (11) → Q1772596 Madras Presidency: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Champion" (9) → Q2344650 George Charles Champion: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Contreras" (9) → Q2000946 Contreras: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Jacinto" (9) → Q83184 Jacinto Benavente: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Cerro Gordo" (7) → Q1055851 Cerro Gordo, North Carolina: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Lew" (7) → Q38082 Lewis Carroll: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Bailey" (6) → Q3301476 Jacob Whitman Bailey: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Baker" (6) → Q4849228 Baker University: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Belen" (6) → Q815399 Belen: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Benjamin" (6) → Q34969 Benjamin Franklin: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Gen" (6) → Q71 Geneva: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Loche" (6) → Q727795 Loché-sur-Indrois: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Payne" (6) → Q8016701 William Payne: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Resaca" (6) → Q1402992 Resaca: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Thompson" (6) → Q6712724 M. Jeff Thompson: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Brownsville" (5) → Q51693 Brownsville: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Cruces" (5) → Q5042 Cruces: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "October" (5) → Q116476883 October: a month or a day, not a name (25 December 2026)
+  "Perkins" (5) → Q3892474 Janet Russell Perkins: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Southern States" (5) → Q49042 Southern United States: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Baxter" (4) → Q2045671 Baxter: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Benton" (4) → Q79374 Benton: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Bethel" (4) → Q263912 Bethel: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Brig" (4) → Q131491 Brighton: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Brown" (4) → Q49114 Brown University: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Fulton" (4) → Q839802 Fulton: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Lexington" (4) → Q49241 Lexington: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Murphy" (4) → Q2029042 Murphy: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Palma" (4) → Q8826 Palma de Mallorca: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "September I" (4) → Q137927450 September in Australia: a month or a day, not a name (25 December 2026)
+  "Slave States" (4) → Q1573058 slave state: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Yazoo Pass" (4) → Q2122306 Yazoo Pass Expedition: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Americans" (3) → Q141817 German Americans: an adjective or a people’s name, left as the earlier books leave them (25 December 2026)
+  "Auburn" (3) → Q79728 Auburn: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "August I" (3) → Q60791 Augustus, Grand Duke of Oldenburg: a month or a day, not a name (25 December 2026)
+  "Christian" (3) → Q160422 Theo van Doesburg: an adjective or a people’s name, left as the earlier books leave them (25 December 2026)
+  "Colonel J" (3) → Q111443033 colonel James Paterson: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Dorchester" (3) → Q141977 Saint-Jean-sur-Richelieu: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "February I" (3) → Q98150344 February in the Isle of Wight: a month or a day, not a name (25 December 2026)
+  "Fred" (3) → Q107135 Fredrikstad Municipality: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "French" (3) → Q30971 French Polynesia: an adjective or a people’s name, left as the earlier books leave them (25 December 2026)
+  "General W" (3) → Q188936 William Tecumseh Sherman: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Gorgona" (3) → Q19347 Gorgona: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "New Mexico" (3) → Q178652 Mexico: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "North Fork" (3) → Q1265 Colorado River: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Palace" (3) → Q2946 Palace of Versailles: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Patterson" (3) → Q2496764 Patterson: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Ralston" (3) → Q959304 Ralston: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Steel" (3) → Q1342 Pittsburgh: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Thirteenth" (3) → Q721807 Thirteenth Dynasty of Egypt: a number of a corps or a regiment (25 December 2026)
+  "Tyler" (3) → Q499169 Tyler: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "America" (2) → Q828 Americas: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Baldwin" (2) → Q156163 Baldwin County: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Bishop" (2) → Q583637 Bishop: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Blair I" (2) → Q4446191 Blair Swannell: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Captain C" (2) → Q7324 James Cook: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Chickamauga" (2) → Q2957660 Chickamauga: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Chilton" (2) → Q1014161 Chilton: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "El Penon" (2) → Q1908008 El Peñón: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "English" (2) → Q34640 English Channel: an adjective or a people’s name, left as the earlier books leave them (25 December 2026)
+  "European" (2) → Q46 Europe: an adjective or a people’s name, left as the earlier books leave them (25 December 2026)
+  "Flat Rock" (2) → Q2736742 Flat Rock: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "General George H" (2) → Q16558763 George Conyngham, 3rd Marquess Conyngham: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Gibson" (2) → Q1700207 John Gibson: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "God" (2) → Q302 Jesus Christ: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Hudson" (2) → Q1023499 Hudson: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Jeff" (2) → Q28180 Jefferson City: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Jesse R" (2) → Q105806284 Jesse Robinette: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "John A" (2) → Q11806 John Adams: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "John D" (2) → Q213355 John Dryden: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Lieutenant C" (2) → Q966125 Charles Hamilton Smith: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Marin" (2) → Q629183 Marin: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Mason" (2) → Q982490 Mason: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "May I" (2) → Q273716 May Irwin: a month or a day, not a name (25 December 2026)
+  "Monte" (2) → Q1335 Montevideo: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "MORALE" (2) → Q615597 Morales: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "NEW YORK" (2) → Q1384 New York: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Noah Grant" (2) → Q47087663 Noah Grant: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "October I" (2) → Q20737868 October in the Catskills: a month or a day, not a name (25 December 2026)
+  "Peter" (2) → Q33923 Saint Peter: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Polk" (2) → Q11891 James K. Polk: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Rockwell" (2) → Q218636 Rockwell B-1 Lancer: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Sackett" (2) → Q21607599 Walter George Sackett: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+  "Seventeenth" (2) → Q642301 Seventeenth Dynasty of Egypt: a number of a corps or a regiment (25 December 2026)
+  "Shiloh I" (2) → Q943277 Battle of Shiloh: a piece of a longer name, which the run cuts at a stop or an initial (25 December 2026)
+  "Stevenson" (2) → Q514457 Stevenson: several men or places of the name, or one Wikidata has no item for: the shelf gives the places the page settles (25 December 2026)
+
+Unresolved: 75
+  "Mexicans" (34): no candidate fits: Q79287828 Mexicans and Texas Soldiers; Battle (San Jacinto) during Texas Revolution (undated and little known (0 sitelinks): a namesake); Q51490615 Mexicanos Contra la Corrupción y la Impunidad (first dated 2015, after 1885); Q58397957 Mexicans & Americans Thinking Together (MATT) (first dated 2006, after 1885)
+        c04-p05: …and domestic cotton-cloths and calicoes. The [Mexicans] had, before the arrival of the army, but lit…
+  "April" (27): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1885); Q2858967 April (first dated 1996, after 1885)
+        c01-p15: …ed Hannah Simpson. I was born on the 27th of [April], 1822, at Point Pleasant, Clermont County, O…
+  "July" (24): no candidate fits: Q16183076 July (first dated 1980, after 1885)
+        c00-p07: MOUNT MACGREGOR, NEW YORK, [July] 1, 1885.
+  "June" (18): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p15: In [June], 1821, my father, Jesse R. Grant, married Ha…
+  "San Cosme" (12): no candidate fits: Q1015239 San Cosme (undated and little known (12 sitelinks): a namesake); Q113514351 San Cosme (undated and little known (2 sitelinks): a namesake)
+        c11-p13: … those engaged defensively. At points on the [San Cosme] road parapets were thrown across, with an em…
+  "December" (11): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: … in the session of the Congress which met in [December], 1839, a bill was discussed abolishing the M…
+  "January" (10): no candidate fits: Q223786 January Jones (first dated 1978, after 1885); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c02-p01: …d been appointed in 1837. Finding before the [January] examination following, that he could not pas…
+  "Molino del Rey" (10): no candidate fits: Q137260955 Molino del Rey (undated and little known (0 sitelinks): a namesake)
+        c11-p12: …t, and also a little above the plain, stands [Molino del Rey]. The mill is a long stone structure, one sto…
+  "Black Fort" (8): no candidate fits: Q119781054 Black Fort, Innishmore (undated and little known (0 sitelinks): a namesake)
+        c08-p02: …l sides, to which our army gave the name of “[Black Fort].” Its guns commanded the approaches to the c…
+  "Hankinson" (8): no candidate fits: Q2278238 Hankinson (first dated 1886, after 1885)
+        c34-p08: … position from this (Grindstone) crossing to [Hankinson]’s ferry over the Big Black was occupied by t…
+  "November" (8): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c16-p09: …with myself. When the election took place in [November], 1860, I had not been a resident of Illinois…
+  "General Lew" (7): no candidate fits: Q27897940 General Lew Wallace (first dated 1904, after 1885); Q30258065 General Lew Wallace Study and Museum (first dated 1895, after 1885); Q75895033 Lewis Fitzgerald (undated and little known (0 sitelinks): a namesake)
+        c22-p07: …ind to guard forts Henry and Heiman. He left [General Lew]. Wallace with 2,500 men. With the remainder …
+  "Buena Vista" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p03: …f his army, and his subsequent movement upon [Buena Vista] would indicate that he did not share the vie…
+  "General Smith" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p05: …ry or Donelson to Buckner. I at once ordered [General Smith] to send a force up the west bank of the Tenn…
+  "Spanish" (6): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1885); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1885)
+        c04-p07: Under [Spanish] rule Mexico was prohibited from producing an…
+  "Augustin Tlalpam" (5): Wikidata has no item of that name
+        c11-p02: …and by the 18th of August troops were in St. [Augustin Tlalpam], a town about eleven miles due south from th…
+  "Black Bayou" (5): no candidate fits: Q16254897 Black Bayou (undated and little known (3 sitelinks): a namesake); Q32842596 Black Bayou (undated and little known (1 sitelinks): a namesake); Q32842600 Black Bayou (undated and little known (1 sitelinks): a namesake)
+        c31-p26: …e Young’s Point. Steel’s Bayou connects with [Black Bayou], Black Bayou with Deer Creek, Deer Creek wit…
+  "General Wallace" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p10: …as accordingly directed to go back and order [General Wallace] to march immediately to Pittsburg by the roa…
+  "Rio Frio" (5): no candidate fits: Q3433689 Frio River (undated and little known (7 sitelinks): a namesake); Q136810484 Rio Frio (undated and little known (0 sitelinks): a namesake); Q140366768 Rio Frio (undated and little known (0 sitelinks): a namesake)
+        c11-p01: …y from Puebla to the City of Mexico was over [Rio Frio] mountain, the road leading over which, at th…
+  "Snake Creek" (5): no candidate fits: Q35278399 Snake Creek (undated and little known (3 sitelinks): a namesake); Q97362334 Snake Creek (undated and little known (2 sitelinks): a namesake); Q22645560 Snake Creek (undated and little known (1 sitelinks): a namesake)
+        c24-p10: …he two points a bridge had been built across [Snake Creek] by our troops, at which Wallace’s command ha…
+  "Southerners" (5): no candidate fits: Q20858354 Southerners On New Ground (first dated 1993, after 1885); Q131847703 Q131847703 (undated and little known (0 sitelinks): a namesake)
+        c16-p09: … pro-slavery sentiment to cool down; for the [Southerners] to think well before they took the awful lea…
+  "Sunday" (5): no candidate fits: Q2366171 Sunday (first dated 1987, after 1885); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c03-p15: …the appearance of a continuous well-observed [Sunday]. I recollect but one occasion when this obse…
+  "Texans" (5): no candidate fits: Q7707332 Texans for Truth (undated and little known (2 sitelinks): a namesake); Q114024411 Texans All (undated and little known (1 sitelinks): a namesake); Q38269689 Texans for Vaccine Choice (first dated 2015, after 1885)
+        c03-p09: …ueces. I am aware that a treaty, made by the [Texans] with Santa Anna while he was under duress, c…
+  "Cairo I" (4): no candidate fits: Q1025968 Cairo International Film Festival (first dated 1976, after 1885); Q1069103 Cairo International Book Fair (first dated 1969, after 1885); Q5017766 Cairo International Model United Nations (undated and little known (2 sitelinks): a namesake)
+        c19-p17: …y the majority of that body. On my return to [Cairo I] found authority from department headquarters…
+  "Camp Salubrity" (4): Wikidata has no item of that name
+        c03-p07: …m the river. The place was given the name of [Camp Salubrity], and proved entitled to it. The camp was on …
+  "Fourteen Mile Creek" (4): no candidate fits: Q5475916 Fourteen Mile Creek (undated and little known (4 sitelinks): a namesake); Q32201995 Fourteen Mile Creek (undated and little known (2 sitelinks): a namesake); Q21890898 Fourteen Mile Creek (undated and little known (1 sitelinks): a namesake)
+        c34-p18: …nced from Utica. May 12th, McClernand was at [Fourteen Mile Creek]; Sherman at Fourteen Mile Creek; McPherson a…
+  "Owl Creek" (4): no candidate fits: Q14685040 Owl Creek (undated and little known (2 sitelinks): a namesake)
+        c24-p10: …oad from Pittsburg to Purdy where it crosses [Owl Creek] on the right of Sherman; but this is not whe…
+  "Shell Island" (4): no candidate fits: Q7493669 Shell Island (undated and little known (5 sitelinks): a namesake); Q130310231 Shell Island (undated and little known (1 sitelinks): a namesake); Q130310499 Shell Island (undated and little known (1 sitelinks): a namesake)
+        c04-p01: …mers, and at an island in the channel called [Shell Island], the ships anchoring some miles out from sho…
+  "Adjutant-General of the Army" (3): Wikidata has no item of that name
+        c17-p15: …rote from Galena the following letter to the [Adjutant-General of the Army].
+  "Colonel Murphy" (3): Wikidata has no item of that name
+        c28-p04: … 12th all were in except a small force under [Colonel Murphy] of the 8th Wisconsin. He had been detained t…
+  "Duckport" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p31: …established by the medical director, between [Duckport] and Milliken’s Bend. All sick and disabled s…
+  "Flag Officer" (3): no candidate fits: Q5456631 Flag Officer Scotland, Northern England, Northern Ireland (undated and little known (1 sitelinks): a namesake)
+        c07-p16: …rm, was in order to receive a visit from the [Flag Officer] of the naval squadron off the mouth of the R…
+  "General Johnston" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p19: …rvices in the Mexican war. He telegraphed to [General Johnston], at Nashville, after our men were within the…
+  "March I" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p18: On the 2d of [March I] received orders dated March 1st to move my c…
+  "November I" (3): no candidate fits: Q21680049 November in Sint-Martens-Bodegem (Dilbeek) (undated and little known (0 sitelinks): a namesake); Q50323945 November in New Mexico (first dated 1926, after 1885); Q119155303 November in the Dolomites (first dated 1904, after 1885)
+        c20-p01: …ervice which was sure to come. By the 1st of [November I] had not fewer than 20,000 men, most of them …
+  "Pedregal" (3): no candidate fits: Q20271346 Pedregal (undated and little known (6 sitelinks): a namesake); Q20215826 Pedregal (undated and little known (4 sitelinks): a namesake); Q3373995 Pedregal (undated and little known (3 sitelinks): a namesake)
+        c11-p03: … filled with water. To the south-west is the [Pedregal]—the volcanic rock before spoken of—over whic…
+  "Vaqueria" (3): no candidate fits: Q20273858 Vaquería (undated and little known (6 sitelinks): a namesake); Q20273859 Vaquería (undated and little known (6 sitelinks): a namesake); Q1751136 Vaquería (first dated 1992, after 1885)
+        c13-p09: …was a deserted house of one room, called the [Vaqueria], which had been occupied years before by men…
+  "Vicksburg I" (3): Wikidata has no item of that name
+        c30-p09: At this stage of the campaign against [Vicksburg I] was very much disturbed by newspaper rumors …
+  "April McClernand" (2): Wikidata has no item of that name
+        c32-p17: …cross the overflowed interval. By the 6th of [April McClernand] had reached New Carthage with one division a…
+  "Captain Wm" (2): Wikidata has no item of that name
+        c21-p09: …ne I boarded the gunboat Essex and requested [Captain Wm]. Porter commanding it, to approach the fort …
+  "December I" (2): no candidate fits: Q116264381 December in Dacca (undated and little known (0 sitelinks): a namesake); Q137269221 December in Pune is Not Really Winter (undated and little known (0 sitelinks): a namesake)
+        c30-p21: … itself to my mind earlier, for on the 3d of [December I] asked Halleck if it would not be well to hol…
+  "Fifteenth" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p22: Second.—The [Fifteenth] army corps, Major-General W. T. Sherman comm…
+  "Flamingo" (2): no candidate fits: Q131445621 Flamingo (first dated 1997, after 1885)
+        c14-p07: …lso hospital tents on shore on the island of [Flamingo], which stands in the bay.
+  "Fort Holt" (2): Wikidata has no item of that name
+        c20-p02: …en I gathered up all the troops at Cairo and [Fort Holt], except suitable guards, and moved them down…
+  "Friday" (2): no candidate fits: Q1641639 Friday (first dated 1982, after 1885); Q437603 Linda Friday (first dated 1971, after 1885)
+        c24-p08: On [Friday] the 4th, the day of Buckland’s advance, I wa…
+  "General A" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-n03: …rote for the Century Magazine, I stated that [General A]. McD. McCook, who commanded a division of Bu…
+  "General Jackson" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c27-p05: …ad hit him. Mr. De Loche knew that the rebel [General Jackson] was in that neighborhood with a detachment o…
+  "Generals Butler" (2): Wikidata has no item of that name
+        c08-p03: …ve hundred strong, in three divisions, under [Generals Butler], Twiggs and Worth. The troops went into camp…
+  "Generals Twiggs" (2): Wikidata has no item of that name
+        c10-p02: …force was composed of three divisions, under [Generals Twiggs], Patterson, and Worth. The importance of esc…
+  "Grand Ecore" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p07: …ds, between the old town of Natchitoches and [Grand Ecore], about three miles from each, and on high gr…
+  "Halls of the Montezumas" (2): Wikidata has no item of that name
+        c11-p28: …is the building generally designated as the “[Halls of the Montezumas].”
+  "Humboldt Bay" (2): no candidate fits: Q1636952 Humboldt Bay (undated and little known (11 sitelinks): a namesake); Q22649457 Humboldt Bay (undated and little known (1 sitelinks): a namesake)
+        c15-p09: …the captaincy of a company then stationed at [Humboldt Bay], California. The notice reached me in Septem…
+  "June I" (2): no candidate fits: Q12715924 June Island (undated and little known (8 sitelinks): a namesake); Q76028490 June Isobel Brown (undated and little known (0 sitelinks): a namesake); Q109830271 June Izquierdo (first dated 1995, after 1885)
+        c27-p01: …s was, however, approved, and on the 21st of [June I] started for that point with my staff and a c…
+  "La Grange April" (2): Wikidata has no item of that name
+        c34-p07: …ugh central Mississippi. He had started from [La Grange April] 17th with three regiments of about 1,700 men…
+  "Lick Creek" (2): no candidate fits: Q136463292 Lick Creek (undated and little known (2 sitelinks): a namesake); Q19986791 Lick Creek (undated and little known (2 sitelinks): a namesake); Q21197047 Lick Creek (undated and little known (2 sitelinks): a namesake)
+        c24-p13: …on of our troops made a continuous line from [Lick Creek] on the left to Owl Creek, a branch of Snake …
+  "Lieutenant Sidney Smith" (2): Wikidata has no item of that name
+        c09-p09: … a great deal of attention. I recollect that [Lieutenant Sidney Smith], of the 4th infantry, by whom I happened to …
+  "Long Wharf" (2): no candidate fits: Q6673405 Long Wharf Theatre (first dated 1965, after 1885)
+        c15-p01: …to. In the evening when these boats arrived, [Long Wharf]—there was but one wharf in San Francisco in …
+  "Maj" (2): no candidate fits: Q18543 Major League Soccer (first dated 1993, after 1885); Q1163715 Major League Baseball (first dated 1903, after 1885); Q18243244 Maj Karlsson (first dated 1980, after 1885)
+        c23-p19: [MAJ].-GEN. U. S. GRANT, Fort Henry:
+  "Major Dix" (2): no candidate fits: Q75867046 Dixie Henry Coddington (first dated 1909, after 1885)
+        c05-p01: …ge, including the cavalry escort, Paymaster, [Major Dix], his clerk and the officers who, like myself…
+  "Major Hawkins" (2): Wikidata has no item of that name
+        c25-p01: …oon, while riding with Colonel McPherson and [Major Hawkins], then my chief commissary, we got beyond the…
+  "Mile Creek" (2): no candidate fits: Q21908895 Mile Creek (undated and little known (1 sitelinks): a namesake); Q30605813 Mile Creek (undated and little known (1 sitelinks): a namesake)
+        c34-p20: …g Black guarding all the crossings. Fourteen [Mile Creek], a stream substantially parallel with the ra…
+  "Monday" (2): no candidate fits: Q93969529 Monday (first dated 2002, after 1885)
+        c25-n03: …ed some unwillingness to pursue the enemy on [Monday], April 7th, because of the condition of his …
+  "New Orleans Barracks" (2): Wikidata has no item of that name
+        c03-p15: …received, but they only took the regiment to [New Orleans Barracks]. We reached there before the middle of the m…
+  "Panama Bay" (2): no candidate fits: Q15265261 Panama Bay (undated and little known (8 sitelinks): a namesake)
+        c14-p08: …e Isthmus of Panama or on Flamingo island in [Panama Bay].
+  "Pine Street" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p11: …quarters in a central and public position on [Pine Street], near Fifth—from which the rebel flag was fl…
+  "Plan del Rio" (2): no candidate fits: Q20271515 Plan del Río (undated and little known (4 sitelinks): a namesake); Q20295845 Q20295845 (undated and little known (6 sitelinks): a namesake); Q20209087 Q20209087 (undated and little known (4 sitelinks): a namesake)
+        c10-p03: …on the road to Jalapa, and went into camp at [Plan del Rio], about three miles from the fortifications. …
+  "President-elect" (2): no candidate fits: Q137554968 President Elect (first dated 1960, after 1885)
+        c16-p21: …similar views. When the time arrived for the [President-elect] to go to the capital of the Nation to be swo…
+  "PUBLISHERS" (2): no candidate fits: Q4809616 Association of American Publishers (undated and little known (3 sitelinks): a namesake)
+        c08-n11: …t offered his services, which were accepted.—[PUBLISHERS].
+  "Samuel" (2): no candidate fits: Q37327 Samuel Beckett (first dated 1906, after 1885); Q172678 Samuel L. Jackson (first dated 1948, after 1885); Q113138121 Samuel Ross Meehan (undated and little known (0 sitelinks): a namesake)
+        c01-p02: …re all born in this country. His eldest son, [Samuel], took lands on the east side of the Connecti…
+  "Senator" (2): no candidate fits: Q434706 Elizabeth Warren (first dated 1949, after 1885)
+        c02-p01: … Honorable Thomas Morris, then United States [Senator] from Ohio. When he read it he said to me, “U…
+  "Sherman I" (2): no candidate fits: Q2698383 Sherman Island (undated and little known (13 sitelinks): a namesake); Q3802876 Sherman Island (undated and little known (5 sitelinks): a namesake); Q108330720 Sherman Guity (first dated 1996, after 1885)
+        c24-p25: …and to engage the enemy as soon as found. To [Sherman I] told the story of the assault at Fort Donels…
+  "Shields" (2): no candidate fits: Q116177404 Christine A. Shields (undated and little known (0 sitelinks): a namesake)
+        c11-p07: …t this juncture, ordered two brigades, under [Shields], to move north and turn the right of the ene…
+  "Suviah" (2): Wikidata has no item of that name
+        c04-p02: …on or other to return on board. While on the [Suviah]—I think that was the name of our vessel—I he…
+  "Walnut Hills" (2): no candidate fits: Q31614499 Walnut Hills (undated and little known (2 sitelinks): a namesake); Q34850279 Walnut Hills (undated and little known (2 sitelinks): a namesake); Q31614485 Walnut Hills (undated and little known (1 sitelinks): a namesake)
+        c36-p09: …s line of march led him to the very point on [Walnut Hills] occupied by the enemy the December before wh…
+  "Washita" (2): no candidate fits: Q2993598 Washita River (undated and little known (16 sitelinks): a namesake); Q495958 Washita County (first dated 1900, after 1885); Q131226456 Washitarō Kawaguchi (first dated 1903, after 1885)
+        c31-p21: …h Bayou Baxter, Bayou Macon, and the Tensas, [Washita] and Red Rivers. The last three are navigable…

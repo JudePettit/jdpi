@@ -778,6 +778,27 @@
    "asked": "File:Battle at Pont Milvius.jpg",
    "at": "2026-12-17T20:02:16.089Z"
   },
+  "File:Battle of Chattanooga Thulstrup.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Chattanooga_Thulstrup.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Battle_of_Chattanooga_Thulstrup.jpg/500px-Battle_of_Chattanooga_Thulstrup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 356,
+   "width": 1242,
+   "height": 884,
+   "mime": "image/jpeg",
+   "artist": "Thure de Thulstrup",
+   "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3g02382 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "Boston : L. Prang & Co., c1880.",
+   "object": "Battle of Chattanooga",
+   "description": "depicting the Battle of Missionary Ridge) of the Chattanooga Campaign.",
+   "pdSelf": false,
+   "title": "File:Battle of Chattanooga Thulstrup.jpg",
+   "asked": "File:Battle of Chattanooga Thulstrup.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "File:Battle of Malaga, 1704.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Malaga,_1704.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Battle_of_Malaga%2C_1704.jpg/500px-Battle_of_Malaga%2C_1704.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -798,6 +819,27 @@
    "title": "File:Battle of Malaga, 1704.jpg",
    "asked": "File:Battle of Malaga, 1704.jpg",
    "at": "2026-12-17T21:19:04.886Z"
+  },
+  "File:Battle of Shiloh - Thulstrup. LCCN92500191.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg/500px-Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 364,
+   "width": 10062,
+   "height": 7324,
+   "mime": "image/jpeg",
+   "artist": "Thure de Thulstrup",
+   "credit": "Library of Congress Catalog: http://lccn.loc.gov/92500191 Image download: http://cdn.loc.gov/service/pnp/pga/04000/04037v.jpg Original url: https://www.loc.gov/pictures/item/92500191/",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1888",
+   "object": "Battle of Shiloh - Thulstrup. LCCN92500191",
+   "description": "Title: Battle of Shiloh / Thulstrup. Abstract/medium: 1 print : chromolithograph.",
+   "pdSelf": false,
+   "title": "File:Battle of Shiloh - Thulstrup. LCCN92500191.jpg",
+   "asked": "File:Battle of Shiloh - Thulstrup. LCCN92500191.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
   },
   "File:Battle of Sinop.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Sinop.jpg",
@@ -2038,6 +2080,27 @@
    "title": "File:G. Kneller - Willem III (1650-1702), prins van Oranje, koning van Engeland - C252 - Cultural Heritage Agency of the Netherlands Art Collection.jpg",
    "asked": "File:G. Kneller - Willem III (1650-1702), prins van Oranje, koning van Engeland - C252 - Cultural Heritage Agency of the Netherlands Art Collection.jpg",
    "at": "2026-12-17T19:37:57.527Z"
+  },
+  "File:General Robert E. Lee surrenders at Appomattox Court House 1865.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg/500px-General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 304,
+   "width": 1600,
+   "height": 973,
+   "mime": "image/jpeg",
+   "artist": "Thomas Nast",
+   "credit": "http://38ccda.medialib.glogster.com/media/2ac4b05089e7aa91745de5be102243e550864dff4043259b7a4b0b987742461a/surrender.jpg",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": null,
+   "object": "General Robert E. Lee surrenders at Appomattox Court House 1865",
+   "description": "Lee's surrender 1865. 'Peace in Union.' The surrender of General Lee to General Grant at Appomattox Court House, Virginia, 9 April 1865. Reproduction of a painting by Thomas Nast, which was completed thirty years after the surrender.",
+   "pdSelf": false,
+   "title": "File:General Robert E. Lee surrenders at Appomattox Court House 1865.jpg",
+   "asked": "File:General Robert E. Lee surrenders at Appomattox Court House 1865.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
   },
   "File:Genseric sacking rome 456.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Genseric_sacking_rome_456.jpg",
@@ -3512,6 +3575,69 @@
    "asked": "File:National Liberal Club Wikimedia UK portrait of William Clarke.jpg",
    "at": "2026-12-25T06:13:30.983Z"
   },
+  "File:Nebel Mexican War 01 Battle of Palo Alto.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg/500px-Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 375,
+   "width": 5066,
+   "height": 3797,
+   "mime": "image/jpeg",
+   "artist": "Adolphe Jean-Baptiste Bayot / Carl Nebel",
+   "credit": "Immediate image source: http://www.dsloan.com/Auctions/A22/item-kendall-nebel.html Originally published in George Wilkins Kendall & Carl Nebel: The War between the United States and Mexico Illustrated, Embracing Pictorial Drawings of all the Principal Conflicts , New York: D. Appleton; Philadelphia: George Appleton [Paris: Plon Brothers], 1851.",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1851",
+   "object": "Nebel Mexican War 01 Battle of Palo Alto",
+   "description": "Battle of Palo Alto near Brownsville , fought on May 8, 1846 in the Mexican-American War . View from behind the U.S. lines towards the Mexican positions in the south. Hand-colored lithograph; original size of painted area: 42×27.8 cm.",
+   "pdSelf": false,
+   "title": "File:Nebel Mexican War 01 Battle of Palo Alto.jpg",
+   "asked": "File:Nebel Mexican War 01 Battle of Palo Alto.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
+  "File:Nebel Mexican War 05 Battle of Cerro Gordo.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg/500px-Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 369,
+   "width": 5152,
+   "height": 3802,
+   "mime": "image/jpeg",
+   "artist": "Adolphe Jean-Baptiste Bayot / Carl Nebel",
+   "credit": "Immediate image source: http://www.dsloan.com/Auctions/A22/item-kendall-nebel.html Originally published in George Wilkins Kendall & Carl Nebel: The War between the United States and Mexico Illustrated, Embracing Pictorial Drawings of all the Principal Conflicts , New York: D. Appleton; Philadelphia: George Appleton [Paris: Plon Brothers], 1851.",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1851",
+   "object": "Nebel Mexican War 05 Battle of Cerro Gordo",
+   "description": "Battle of Cerro Gordo (April 18, 1847) in the Mexican-American War . Hand-colored lithograph; original size of painted area: 42.5×27.8 cm.",
+   "pdSelf": false,
+   "title": "File:Nebel Mexican War 05 Battle of Cerro Gordo.jpg",
+   "asked": "File:Nebel Mexican War 05 Battle of Cerro Gordo.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
+  "File:Nebel Mexican War 11 Chapultepec Quitman.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Nebel_Mexican_War_11_Chapultepec_Quitman.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nebel_Mexican_War_11_Chapultepec_Quitman.jpg/500px-Nebel_Mexican_War_11_Chapultepec_Quitman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 368,
+   "width": 5123,
+   "height": 3773,
+   "mime": "image/jpeg",
+   "artist": "Adolphe Jean-Baptiste Bayot / Carl Nebel",
+   "credit": "Immediate image source: http://www.dsloan.com/Auctions/A22/item-kendall-nebel.html Originally published in George Wilkins Kendall & Carl Nebel: The War between the United States and Mexico Illustrated, Embracing Pictorial Drawings of all the Principal Conflicts , New York: D. Appleton; Philadelphia: George Appleton [Paris: Plon Brothers], 1851.",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1851",
+   "object": "Nebel Mexican War 11 Chapultepec Quitman",
+   "description": "Storming of Chapultepec – Quitman 's attack (September 13, 1847) in the Mexican-American War . Hand-colored lithograph; original size of painted area: 42×27.5 cm.",
+   "pdSelf": false,
+   "title": "File:Nebel Mexican War 11 Chapultepec Quitman.jpg",
+   "asked": "File:Nebel Mexican War 11 Chapultepec Quitman.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "File:Nietzsche187a.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nietzsche187a.jpg/500px-Nietzsche187a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4290,6 +4416,27 @@
    "asked": "File:ShaysRebellionMapByEzraStiles.jpg",
    "at": "2026-12-17T19:38:29.011Z"
   },
+  "File:Sheridan's ride by Thure de Thulstrup 04047u original.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg/500px-Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 366,
+   "width": 10028,
+   "height": 7350,
+   "mime": "image/jpeg",
+   "artist": "Thure de Thulstrup",
+   "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID pga.04047 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1886",
+   "object": "Sheridan's Ride",
+   "description": "Depicting the return of Philip Sheridan to the field of battle at Cedar Creek, after having heard the sound of artillery, October 19 1864.",
+   "pdSelf": false,
+   "title": "File:Sheridan's ride by Thure de Thulstrup 04047u original.jpg",
+   "asked": "File:Sheridan's ride by Thure de Thulstrup 04047u original.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "File:Sir Joshua Reynolds - Edmund Burke, 1729 - 1797. Statesman, orator and author - PG 2362 - National Galleries of Scotland.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sir_Joshua_Reynolds_-_Edmund_Burke%2C_1729_-_1797._Statesman%2C_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg/500px-Sir_Joshua_Reynolds_-_Edmund_Burke%2C_1729_-_1797._Statesman%2C_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4648,6 +4795,27 @@
    "asked": "File:The Passing of the Great Race book cover.jpg",
    "at": "2026-12-18T19:55:31.791Z"
   },
+  "File:The Peacemakers 1868.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:The_Peacemakers_1868.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Peacemakers_1868.jpg/500px-The_Peacemakers_1868.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 376,
+   "width": 3000,
+   "height": 2254,
+   "mime": "image/jpeg",
+   "artist": "George Peter Alexander Healy",
+   "credit": "The White House Historical Association [1]",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1868",
+   "object": "The Peacemakers .",
+   "description": null,
+   "pdSelf": false,
+   "title": "File:The Peacemakers 1868.jpg",
+   "asked": "File:The Peacemakers 1868.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "File:The Ratification of the Irish Treaty in the English House of Lords, 1921 P5690.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:The_Ratification_of_the_Irish_Treaty_in_the_English_House_of_Lords,_1921_P5690.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Ratification_of_the_Irish_Treaty_in_the_English_House_of_Lords%2C_1921_P5690.jpg/500px-The_Ratification_of_the_Irish_Treaty_in_the_English_House_of_Lords%2C_1921_P5690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4859,6 +5027,48 @@
    "asked": "File:Thucydides, Florence, Plut. 69.2.jpg",
    "at": "2026-12-06T01:42:09.743Z"
   },
+  "File:Thure de Thulstrup - Siege of Atlanta.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg/500px-Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 357,
+   "width": 1206,
+   "height": 862,
+   "mime": "image/jpeg",
+   "artist": "Thure de Thulstrup",
+   "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3g03194 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1888",
+   "object": "The Siege of Atlanta",
+   "description": "showing the Union Soldiers.",
+   "pdSelf": false,
+   "title": "File:Thure de Thulstrup - Siege of Atlanta.jpg",
+   "asked": "File:Thure de Thulstrup - Siege of Atlanta.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
+  "File:Thure de Thulstrup - Siege of Vicksburg - Assault on Fort Hill.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg/500px-Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 366,
+   "width": 10019,
+   "height": 7341,
+   "mime": "image/jpeg",
+   "artist": "Thure de Thulstrup",
+   "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID pga.04049 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1888",
+   "object": "Thure de Thulstrup - Siege of Vicksburg - Assault on Fort Hill",
+   "description": "Siege of Vicksburg - Assault on Fort Hill, fighting between Union and Confederate forces on June 25th, 1863, at the 3rd Louisiana Redan, known as Fort Hill during the siege of Vicksburg.",
+   "pdSelf": false,
+   "title": "File:Thure de Thulstrup - Siege of Vicksburg - Assault on Fort Hill.jpg",
+   "asked": "File:Thure de Thulstrup - Siege of Vicksburg - Assault on Fort Hill.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "File:Tissaphernes portrait.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Tissaphernes_portrait.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tissaphernes_portrait.jpg/500px-Tissaphernes_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4921,6 +5131,48 @@
    "title": "File:Treaty of Paris by Benjamin West 1783.jpg",
    "asked": "File:Treaty of Paris by Benjamin West 1783.jpg",
    "at": "2026-12-20T17:56:55.051Z"
+  },
+  "File:Ulysses S Grant by Brady c1870-restored.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Ulysses_S_Grant_by_Brady_c1870-restored.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ulysses_S_Grant_by_Brady_c1870-restored.jpg/500px-Ulysses_S_Grant_by_Brady_c1870-restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 625,
+   "width": 2014,
+   "height": 2518,
+   "mime": "image/jpeg",
+   "artist": "Mathew Benjamin Brady",
+   "credit": "Library of Congress",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "circa 1870",
+   "object": "Ulysses S Grant by Brady c1870-restored",
+   "description": "Portrait photograph of US President Ulysses S. Grant",
+   "pdSelf": false,
+   "title": "File:Ulysses S Grant by Brady c1870-restored.jpg",
+   "asked": "File:Ulysses S Grant by Brady c1870-restored.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
+  "File:Ulysses S. Grant from West Point to Appomattox unrestored.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg/500px-Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 645,
+   "width": 6122,
+   "height": 7902,
+   "mime": "image/jpeg",
+   "artist": "Thure de Thulstrup",
+   "credit": "This image is available from the United States Library of Congress 's Prints and Photographs division under the digital ID cph.3a32932 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing .",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1885",
+   "object": "Ulysses S. Grant from West Point to Appomattox unrestored",
+   "description": "A half-length portrait of Ulysses S. Grant surrounded by nine scenes of his career from West Point graduation in 1843 to Lee's surrender in 1865. Clockwise from lower left: Graduated at West Point 1843 - Gen. Scott presenting diplomas In the tower at Chapultepec 1847 Drilling his Volunteers 1861 Fort Donelson 1862 The Battle of Shiloh 1862 The Siege of Vicksburg 1863 The Battle of Chattanooga 1863 Commander-in-Chief 1864 The Surrender of Gen. Lee 1865",
+   "pdSelf": false,
+   "title": "File:Ulysses S. Grant from West Point to Appomattox unrestored.jpg",
+   "asked": "File:Ulysses S. Grant from West Point to Appomattox unrestored.jpg",
+   "at": "2026-12-25T14:59:06.617Z"
   },
   "File:Valley of the Shadow of Death.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Valley_of_the_Shadow_of_Death.jpg",
@@ -5602,6 +5854,12 @@
    "type": "image/jpeg",
    "at": "2026-12-17T20:02:16.089Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Nebel_Mexican_War_11_Chapultepec_Quitman.jpg/500px-Nebel_Mexican_War_11_Chapultepec_Quitman.jpg": {
+   "status": 200,
+   "bytes": 52456,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/W.v.Humboldt.jpg/500px-W.v.Humboldt.jpg": {
    "status": 200,
    "bytes": 119745,
@@ -6190,6 +6448,12 @@
    "type": "image/jpeg",
    "at": "2026-12-17T19:35:04.218Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Ulysses_S_Grant_by_Brady_c1870-restored.jpg/500px-Ulysses_S_Grant_by_Brady_c1870-restored.jpg": {
+   "status": 200,
+   "bytes": 53693,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/William_Simpson_-_Attack_on_the_Malakoff.jpg/500px-William_Simpson_-_Attack_on_the_Malakoff.jpg": {
    "status": 200,
    "bytes": 70754,
@@ -6322,6 +6586,12 @@
    "type": "image/jpeg",
    "at": "2026-12-17T19:35:04.218Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg/500px-Ulysses_S._Grant_from_West_Point_to_Appomattox_unrestored.jpg": {
+   "status": 200,
+   "bytes": 89996,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Balfour_declaration_unmarked.jpg/500px-Balfour_declaration_unmarked.jpg": {
    "status": 200,
    "bytes": 82249,
@@ -6442,6 +6712,12 @@
    "type": "image/jpeg",
    "at": "2026-12-17T19:55:26.435Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Peacemakers_1868.jpg/500px-The_Peacemakers_1868.jpg": {
+   "status": 200,
+   "bytes": 56690,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/George_Frederic_Watts_%281817-1904%29_-_Thomas_Carlyle_-_NPG_1002_-_National_Portrait_Gallery.jpg/500px-George_Frederic_Watts_%281817-1904%29_-_Thomas_Carlyle_-_NPG_1002_-_National_Portrait_Gallery.jpg": {
    "status": 200,
    "bytes": 55545,
@@ -6459,6 +6735,12 @@
    "bytes": 67002,
    "type": "image/jpeg",
    "at": "2026-12-17T20:04:43.162Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg/500px-Nebel_Mexican_War_01_Battle_of_Palo_Alto.jpg": {
+   "status": 200,
+   "bytes": 48545,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016_%282%29.jpg/500px-Bust_of_Elagabalus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016_%282%29.jpg": {
    "status": 200,
@@ -6513,6 +6795,12 @@
    "bytes": 47810,
    "type": "image/jpeg",
    "at": "2026-12-06T01:42:09.743Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg/500px-Nebel_Mexican_War_05_Battle_of_Cerro_Gordo.jpg": {
+   "status": 200,
+   "bytes": 49308,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Syracusa01%28js%29.jpg/500px-Syracusa01%28js%29.jpg": {
    "status": 200,
@@ -6586,11 +6874,23 @@
    "type": "image/jpeg",
    "at": "2026-12-17T21:19:04.886Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg/500px-General_Robert_E._Lee_surrenders_at_Appomattox_Court_House_1865.jpg": {
+   "status": 200,
+   "bytes": 71589,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg/500px-William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg": {
    "status": 200,
    "bytes": 119649,
    "type": "image/jpeg",
    "at": "2026-12-16T14:02:00.547Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg/500px-Thure_de_Thulstrup_-_Siege_of_Atlanta.jpg": {
+   "status": 200,
+   "bytes": 68199,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Alexander_I_by_Fran%C3%A7ois_G%C3%A9rard.jpg/500px-Alexander_I_by_Fran%C3%A7ois_G%C3%A9rard.jpg": {
    "status": 200,
@@ -6748,6 +7048,12 @@
    "type": "image/png",
    "at": "2026-12-23T18:56:51.026Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg/500px-Battle_of_Shiloh_-_Thulstrup._LCCN92500191.jpg": {
+   "status": 200,
+   "bytes": 65295,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/JohnLocke.png/500px-JohnLocke.png": {
    "status": 200,
    "bytes": 422216,
@@ -6856,6 +7162,12 @@
    "type": "image/jpeg",
    "at": "2026-12-06T01:42:09.743Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg/500px-Sheridan%27s_ride_by_Thure_de_Thulstrup_04047u_original.jpg": {
+   "status": 200,
+   "bytes": 53315,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Charles_Montesquieu.jpg/500px-Charles_Montesquieu.jpg": {
    "status": 200,
    "bytes": 90897,
@@ -6886,6 +7198,12 @@
    "type": "image/jpeg",
    "at": "2026-12-25T06:13:30.983Z"
   },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg/500px-Thure_de_Thulstrup_-_Siege_of_Vicksburg_-_Assault_on_Fort_Hill.jpg": {
+   "status": 200,
+   "bytes": 68560,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
+  },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Alexander_VI_-_Pinturicchio_detail.jpg/500px-Alexander_VI_-_Pinturicchio_detail.jpg": {
    "status": 200,
    "bytes": 148280,
@@ -6915,6 +7233,12 @@
    "bytes": 111851,
    "type": "image/jpeg",
    "at": "2026-12-17T19:35:04.218Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Battle_of_Chattanooga_Thulstrup.jpg/500px-Battle_of_Chattanooga_Thulstrup.jpg": {
+   "status": 200,
+   "bytes": 56085,
+   "type": "image/jpeg",
+   "at": "2026-12-25T14:59:06.617Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Friedrich_Engels_%281891%29.jpg/500px-Friedrich_Engels_%281891%29.jpg": {
    "status": 200,

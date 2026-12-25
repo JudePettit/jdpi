@@ -695,6 +695,12 @@ const STATED = {
   'decline-and-fall-6': { n: range(59, 71), notes: 1245, verse: 0, words: [233000, 234500] },
   'on-war': { n: [...range(0, 4), ...range(101, 108), ...range(201, 206), ...range(301, 318), ...range(401, 414), ...range(501, 518), ...range(601, 630), ...range(701, 722), ...range(801, 809)],
     books: 8, notes: 61, unmarked: 2, verse: 3, words: [291000, 293000] },
+  // Step 8's card 10.1 (25 December 2026): Grant's Personal Memoirs from Gutenberg #4367, the edition of 1885 and 1886 in its
+  // two volumes: the Preface (0) and Chapters I to XXXIX with notes 1 to 14 and the table of the losses before Vicksburg
+  // (verse, it keeps its lines); Chapters XL to LXX, the Conclusion (71) and the Appendix, Grant's report of 22 July 1865
+  // (72), with notes 15 to 44 and one block with lines.
+  'personal-memoirs-of-u-s-grant-1': { n: range(0, 39), notes: 14, unmarked: 0, verse: 1, words: [128400, 129800] },
+  'personal-memoirs-of-u-s-grant-2': { n: range(40, 72), notes: 30, unmarked: 0, verse: 1, words: [148600, 150000] },
   // Engels's first note of Section I is on its title.
   'communist-manifesto': { n: range(0, 4), notes: 10, unmarked: 1, verse: 0, words: [13500, 13800] },
   'capital-and-interest': { n: [0, 1, ...range(101, 105), ...range(201, 203), ...range(301, 311), ...range(401, 403), 501, ...range(601, 603), 701, 702, 800],
@@ -1103,7 +1109,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and step 8's cards 9.3 to 9.5 (25 December 2026): Kropotkin's Conquest of Bread, Bakunin's God and the State and the Fabian Essays in Socialism.
   // and, on 25 December 2026, Marx's Eighteenth Brumaire of Louis Bonaparte, Russell's British Expedition to the Crimea and
   // Marx's Eastern Question.
-  assert.equal(files.length, 116);
+  // and step 8's card 10.1 (25 December 2026): Grant's Personal Memoirs in two volumes.
+  assert.equal(files.length, 118);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);

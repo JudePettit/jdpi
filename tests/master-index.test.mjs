@@ -2136,13 +2136,15 @@ test('the index build outlasts a short outage of Wikimedia, within an allowance'
 // ALIAS_OVERRIDES; the second readers of the refresh mend, 3 December 2026): the full build of that day read "la
 // bombilla" for the light bulb, the town's Arabic name for the Siege of Kobanî, "oujadisme", and for the SARS outbreak
 // an alias in Spanish that claims 80,000 deaths in Spain.
-test('committed lake: three labels and two alias lists held against vandalised Wikidata names', () => {
+test('committed lake: four labels and two alias lists held against vandalised Wikidata names', () => {
   const recs = lakeRecords();
   const src = text('lake/scripts/build.mjs');
   assert.match(src, /CANON_BY_QID\.get\(q\)\?\.aliases \?\? aliasOverride\.get\(q\)/);
   // The holds are pinned in the source; the data is checked where the entry is still in the lake (an entry with no
   // mention of its own, as Poujadisme, leaves it when the entry that names it does: the second reader, 3 December).
-  for (const [q, label] of [['Q47616', 'incandescent light bulb'], ['Q15055256', 'Poujadisme'], ['Q18071930', 'Siege of Kobanî']]) {
+  for (const [q, label] of [['Q47616', 'incandescent light bulb'], ['Q15055256', 'Poujadisme'], ['Q18071930', 'Siege of Kobanî'],
+    // The Union general of the Crater, whose English label read "James pp" on 25 December 2026.
+    ['Q6135209', 'James H. Ledlie']]) {
     assert.ok(src.includes(`q: '${q}', label: '${label}'`), `${q}: held in LABEL_OVERRIDES`);
     const r = recs.get(q);
     if (r) assert.equal(r.label, label, q);

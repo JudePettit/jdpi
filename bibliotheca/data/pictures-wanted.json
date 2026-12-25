@@ -451,6 +451,62 @@
           "motion": { "kind": "pan", "from": [50, 12, 1.04], "to": [50, 46, 1.14], "seconds": 24 } }
       ]
     },
+    "personal-memoirs-of-u-s-grant-1": {
+      "pictures": [
+        { "id": "grant-thulstrup-1885", "place": "front", "file": "File:Ulysses S. Grant from West Point to Appomattox unrestored.jpg", "basis": "pd-art",
+          "alt": "General Grant in 1865, in uniform, framed by nine scenes of his career from West Point to Appomattox: a print after Thure de Thulstrup, 1885",
+          "died": [{ "name": "Thure de Thulstrup", "year": 1930, "source": "https://www.wikidata.org/wiki/Q7779204" }],
+          "motion": { "kind": "pan", "from": [50, 38, 1.06], "to": [50, 52, 1.16], "seconds": 24 } },
+        { "id": "palo-alto-nebel", "place": { "chapters": [7, 7] }, "file": "File:Nebel Mexican War 01 Battle of Palo Alto.jpg", "basis": "pd-art",
+          "alt": "The Battle of Palo Alto, 8 May 1846, the American line and its ox-drawn guns on the prairie: a lithograph by Bayot after Carl Nebel, 1851",
+          "died": [{ "name": "Carl Nebel", "year": 1855, "source": "https://www.wikidata.org/wiki/Q329557" }, { "name": "Adolphe Jean-Baptiste Bayot", "year": 1871, "source": "https://www.wikidata.org/wiki/Q4684426" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } },
+        { "id": "cerro-gordo-nebel", "place": { "chapters": [10, 10] }, "file": "File:Nebel Mexican War 05 Battle of Cerro Gordo.jpg", "basis": "pd-art",
+          "alt": "The Battle of Cerro Gordo, 1847, smoke on the hill above the American column: a lithograph by Bayot after Carl Nebel, 1851",
+          "died": [{ "name": "Carl Nebel", "year": 1855, "source": "https://www.wikidata.org/wiki/Q329557" }, { "name": "Adolphe Jean-Baptiste Bayot", "year": 1871, "source": "https://www.wikidata.org/wiki/Q4684426" }],
+          "motion": { "kind": "pan", "from": [68, 50, 1.04], "to": [32, 50, 1.12], "seconds": 26 } },
+        { "id": "chapultepec-nebel", "place": { "chapters": [11, 11] }, "file": "File:Nebel Mexican War 11 Chapultepec Quitman.jpg", "basis": "pd-art",
+          "alt": "The storming of Chapultepec, 1847, General Quitman’s attack below the castle: a lithograph by Bayot after Carl Nebel, 1851",
+          "died": [{ "name": "Carl Nebel", "year": 1855, "source": "https://www.wikidata.org/wiki/Q329557" }, { "name": "Adolphe Jean-Baptiste Bayot", "year": 1871, "source": "https://www.wikidata.org/wiki/Q4684426" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } },
+        { "id": "shiloh-thulstrup", "place": { "chapters": [24, 24] }, "file": "File:Battle of Shiloh - Thulstrup. LCCN92500191.jpg", "basis": "pd-art",
+          "alt": "The Battle of Shiloh, 1862, Union guns and infantry in the woods: a print after Thure de Thulstrup, 1888",
+          "died": [{ "name": "Thure de Thulstrup", "year": 1930, "source": "https://www.wikidata.org/wiki/Q7779204" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } },
+        { "id": "vicksburg-thulstrup", "place": { "chapters": [38, 38] }, "file": "File:Thure de Thulstrup - Siege of Vicksburg - Assault on Fort Hill.jpg", "basis": "pd-art",
+          "alt": "The siege of Vicksburg, the assault on Fort Hill after the mine of 25 June 1863: a print after Thure de Thulstrup, 1888",
+          "died": [{ "name": "Thure de Thulstrup", "year": 1930, "source": "https://www.wikidata.org/wiki/Q7779204" }],
+          "motion": { "kind": "pan", "from": [68, 50, 1.04], "to": [32, 50, 1.12], "seconds": 26 } }
+      ]
+    },
+    "personal-memoirs-of-u-s-grant-2": {
+      "pictures": [
+        { "id": "grant-brady", "place": "front", "file": "File:Ulysses S Grant by Brady c1870-restored.jpg", "basis": "pd-art",
+          "alt": "Ulysses S. Grant about 1870, bearded, in a dark coat and bow tie, photographed by Mathew Brady",
+          "died": [{ "name": "Mathew Benjamin Brady", "year": 1896, "source": "https://www.wikidata.org/wiki/Q187850" }],
+          "motion": { "kind": "pan", "from": [50, 22, 1.04], "to": [50, 34, 1.13], "seconds": 23 } },
+        { "id": "chattanooga-thulstrup", "place": { "chapters": [44, 44] }, "file": "File:Battle of Chattanooga Thulstrup.jpg", "basis": "pd-art",
+          "alt": "The Battle of Chattanooga, November 1863, Union generals on a hill watching the attack on Missionary Ridge: a print after Thure de Thulstrup",
+          "died": [{ "name": "Thure de Thulstrup", "year": 1930, "source": "https://www.wikidata.org/wiki/Q7779204" }],
+          "motion": { "kind": "pan", "from": [68, 50, 1.04], "to": [32, 50, 1.12], "seconds": 26 } },
+        { "id": "atlanta-thulstrup", "place": { "chapters": [49, 49] }, "file": "File:Thure de Thulstrup - Siege of Atlanta.jpg", "basis": "pd-art",
+          "alt": "The siege of Atlanta, 1864, Union officers on horseback beside a battery: a print after Thure de Thulstrup, 1888",
+          "died": [{ "name": "Thure de Thulstrup", "year": 1930, "source": "https://www.wikidata.org/wiki/Q7779204" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } },
+        { "id": "sheridans-ride-thulstrup", "place": { "chapters": [58, 58] }, "file": "File:Sheridan's ride by Thure de Thulstrup 04047u original.jpg", "basis": "pd-art",
+          "alt": "Sheridan’s ride at Cedar Creek, October 1864, the general galloping past cheering troops with his flag: a print after Thure de Thulstrup, 1886",
+          "died": [{ "name": "Thure de Thulstrup", "year": 1930, "source": "https://www.wikidata.org/wiki/Q7779204" }],
+          "motion": { "kind": "pan", "from": [68, 50, 1.04], "to": [32, 50, 1.12], "seconds": 26 } },
+        { "id": "surrender-nast", "place": { "chapters": [67, 67] }, "file": "File:General Robert E. Lee surrenders at Appomattox Court House 1865.jpg", "basis": "pd-art",
+          "alt": "General Lee and General Grant shake hands at Appomattox Court House, 9 April 1865, their officers about them: after Thomas Nast’s painting Peace in Union",
+          "died": [{ "name": "Thomas Nast", "year": 1902, "source": "https://www.wikidata.org/wiki/Q214957" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } },
+        { "id": "peacemakers-healy", "place": { "chapters": [69, 69] }, "file": "File:The Peacemakers 1868.jpg", "basis": "pd-art",
+          "alt": "Sherman, Grant, Lincoln and Admiral Porter in council aboard the River Queen at City Point, March 1865, painted by George Peter Alexander Healy in 1868",
+          "died": [{ "name": "George Peter Alexander Healy", "year": 1894, "source": "https://www.wikidata.org/wiki/Q64633" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } }
+      ]
+    },
     "communist-manifesto": {
       "pictures": [
         { "id": "manifest-1848-cover", "place": "front", "file": "File:Manifest der kommunistischen Partei (Marx) 001.jpg", "basis": "pd-art",

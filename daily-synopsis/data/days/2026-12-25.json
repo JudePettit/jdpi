@@ -1,0 +1,936 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-25",
+ "input": "2026-12-25-9f43e11baa65",
+ "generated": "2026-12-25T15:49:50.838Z",
+ "updated": "2026-12-25T15:49:50.838Z",
+ "window": {
+  "from": "2026-12-24T13:32:32.527Z",
+  "to": "2026-12-25T13:32:32.527Z"
+ },
+ "storeGenerated": "2026-12-25T13:32:32.527Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 5,
+   "lead": "s1-5",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+     "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+     "published": "2026-12-24T17:44:40.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+     "published": "2026-12-24T15:31:12.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "At least 27 killed, dozens hurt in Pakistan in suicide bombing of funeral",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/Pakistan-funeral-suicide-bombing/6561798117107/",
+     "published": "2026-12-24T15:08:20.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+     "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "published": "2026-12-24T14:02:08.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Suicide Bombing At Funeral Kills At Least 27 In Northwest Pakistan",
+     "url": "https://www.zerohedge.com/geopolitical/suicide-bombing-funeral-kills-least-27-northwest-pakistan",
+     "published": "2026-12-24T17:45:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s1-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s1-2",
+       "s1-3",
+       "s1-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s1-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 5,
+   "lead": "s2-3",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+     "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-24T15:06:00.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Dutch court rules Meta smart glasses illegal",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/netherlands-meta-smart-glasses-illegal/8661798120549/",
+     "published": "2026-12-24T14:11:38.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Dutch Court Bans Sales Of Meta Smart Glasses Over \"Personal Privacy\" Concerns",
+     "url": "https://www.zerohedge.com/technology/dutch-court-bans-meta-smart-glasses-over-personal-privacy-concerns",
+     "published": "2026-12-24T14:00:00.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Dutch Court Bans Sale of Meta Glasses over Privacy Concerns",
+     "url": "https://www.breitbart.com/europe/2026/12/24/dutch-court-bans-sale-of-meta-glasses-over-privacy-concerns/",
+     "published": "2026-12-24T17:05:37.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Court Bans Meta’s Smart Glasses Over Covert Filming",
+     "url": "https://thenationalpulse.com/2026/12/24/court-bans-metas-smart-glasses-over-covert-filming/",
+     "published": "2026-12-24T17:53:36.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s2-3",
+       "s2-4",
+       "s2-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 4,
+   "lead": "s3-4",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-miami-republican-ron-desantis-eric-trump-b3108237.html",
+     "published": "2026-12-24T17:14:10.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Judge dismisses challenge to planned Trump library in Miami",
+     "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
+     "published": "2026-12-24T14:25:12.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Judge tosses legal challenge to Trump’s presidential library in Miami",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4844407/judge-toss-legal-challenge-trump-presidential-library-miami/",
+     "published": "2026-12-24T19:28:29.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Federal Judge Uses Plain English to Dismiss Lawsuit Against Trump's Presidential Library in Miami",
+     "url": "https://www.breitbart.com/politics/2026/12/24/federal-judge-uses-plain-english-dismiss-lawsuit-against-trumps-presidential-library-miami/",
+     "published": "2026-12-24T18:06:26.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s3-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 4,
+   "lead": "s4-2",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Megaspeed facing charges in Singapore after Nvidia chip scandal",
+     "url": "https://www.independent.co.uk/news/world/asia/megaspeed-charges-nvidia-scandal-huang-b3108215.html",
+     "published": "2026-12-24T17:29:32.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore to bring criminal charges against Megaspeed",
+     "url": "https://thehill.com/policy/international/6301082-singapore-to-charge-megaspeed/",
+     "published": "2026-12-24T14:27:24.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Megaspeed to face criminal charges in Singapore",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/singapore-megaspeed-criminal-charges/1741798125535/",
+     "published": "2026-12-24T15:52:15.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Megacharged: Singapore Set To Become First Country To Bring Criminal Charges Against Megaspeed",
+     "url": "https://www.zerohedge.com/technology/megacharged-singapore-set-become-first-country-bring-criminal-charges-against-megaspeed",
+     "published": "2026-12-24T14:15:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s4-2",
+       "s4-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 3,
+   "lead": "s5-2",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia accused of breaking Christmas ceasefire on Ukraine frontline",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html",
+     "published": "2026-12-24T16:31:23.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "published": "2026-12-24T15:54:34.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+     "published": "2026-12-24T19:54:09.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+     "published": "2026-12-25T11:33:43.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "REPORT: Trump’s Christmas Truce Between Russia, Ukraine Crumbles Within Hours",
+     "url": "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump",
+     "published": "2026-12-24T17:41:03.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s5-2",
+       "s5-3",
+       "s5-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
+     "url": "https://www.independent.co.uk/news/world/europe/finland-russian-cruise-missile-stubb-b3108394.html",
+     "published": "2026-12-25T12:13:19.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+     "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+     "published": "2026-12-25T12:58:02.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Finland says Russian cruise missile launched from aircraft likely object shot down over its airspace",
+     "url": "https://www.dailymail.com/news/article-16393937/Finland-says-Russian-cruise-missile-launched-aircraft-likely-object-shot-airspace.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-25T12:35:19.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s6-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s6-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will sign AI chip export control bill into law",
+     "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013/",
+     "published": "2026-12-24T20:27:44.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+     "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+     "published": "2026-12-24T23:41:23.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will sign export control bill despite reservations",
+     "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+     "published": "2026-12-24T18:27:49.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Says He Will Sign Bill Keeping Top AI Chips Out of China",
+     "url": "https://amgreatness.com/2026/12/25/trump-says-he-will-sign-bill-keeping-top-ai-chips-out-of-china/",
+     "published": "2026-12-25T09:22:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s7-1",
+       "s7-2",
+       "s7-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s7-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "lead": "s8-1",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+     "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+     "published": "2026-12-24T14:39:24.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+     "published": "2026-12-25T13:03:48.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "U.S. and China extend bilateral trade truce by 6 months, freezing current tariff rates",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOU84RllBU0w0OElmSVhlSDItUl9iYllEVnY2RXBIMEFCZzV0QUxmZWloWkVvaWZ2bURPcWJQNVhQQ0RTWjVBcWNfdFFTV09MNTIwWEpSMWNwV19XUXpnenhOQWtlZjRJb09SOXpVd1VMWXAyNEJyaGFDQWJYbGtsdjQxeGhjYUFqVWd1VWxDUjFpQmpzZXpEM1N0dXJnNnFrbGNvUE03a2VsY2RhU2NiaUtMQ19Fdw?oc=5",
+     "published": "2026-12-24T20:08:20.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-2",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+     "url": "https://www.washingtonexaminer.com/news/justice/4844487/brooke-rollins-appeals-court-christmas-emails-usda/",
+     "published": "2026-12-24T22:26:20.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Court Blocks Agriculture Secretary Rollins From Sending Christmas Message to USDA Workers",
+     "url": "https://amgreatness.com/2026/12/25/court-blocks-agriculture-secretary-rollins-from-sending-christmas-message-to-usda-workers/",
+     "published": "2026-12-25T09:22:03.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Court Blocks Brooke Rollins from Sending Christmas Message to Federal Employees",
+     "url": "https://www.breitbart.com/politics/2026/12/24/court-blocks-brooke-rollins-from-sending-christmas-message-to-federal-employees/",
+     "published": "2026-12-24T21:53:49.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s9-2",
+       "s9-3"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

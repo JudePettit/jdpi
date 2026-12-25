@@ -1,27 +1,22 @@
 {
-  "generated": "2026-12-24T16:42:43.288Z",
+  "generated": "2026-12-25T16:43:57.757Z",
   "ok": false,
-  "problems": 9,
+  "problems": 7,
   "failing": [
     {
       "name": "Realtime Calendar",
       "what": "calendar/data/2020s.json",
-      "detail": "5 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "6 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Month by Month",
       "what": "monthly/data/marks.json",
-      "detail": "5 days old, limit 2 days (calendar-refresh.yml)"
-    },
-    {
-      "name": "Political Briefing refresh",
-      "what": "briefing-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-24 13:40 UTC: https://github.com/JudePettit/jdpi/actions/runs/51596863203"
+      "detail": "6 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-24 12:36 UTC: https://github.com/JudePettit/jdpi/actions/runs/51586376222"
+      "detail": "last scheduled run failure on 2026-12-25 12:22 UTC: https://github.com/JudePettit/jdpi/actions/runs/51784389173"
     },
     {
       "name": "Investor Impersonator refresh",
@@ -42,12 +37,7 @@
       "name": "National Analysis refresh",
       "what": "national-refresh.yml",
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
-    },
-    {
-      "name": "OSINT sanctions index refresh",
-      "what": "sanctions-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-24 14:48 UTC: https://github.com/JudePettit/jdpi/actions/runs/51608175231"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/51627162470"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/51816463111"
 }

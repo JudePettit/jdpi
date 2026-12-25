@@ -5,27 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-24 to 2028-06-24)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-25 to 2028-06-25)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:450eba266b27b9cc@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Earthquake: 2026 Venezuela earthquakes
-DESCRIPTION:On 24 June 2026\, doublet large strike-slip earthquakes affecte
- d northwestern and central Venezuela. The epicenter of the first earthquak
- e was in Veroes Municipality\, west of San Felipe\, the capital city of Ya
- racuy. This earthquake\, which measured Mw 7.2\, occurred at 18:04 VET and
-  was classified as a foreshock.\n\nCrisis: Venezuela\nSource: https://en.w
- ikipedia.org/wiki/2026_Venezuela_earthquakes\nText: Wikipedia (CC BY-SA 4.
- 0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Crisis
-URL:https://en.wikipedia.org/wiki/2026_Venezuela_earthquakes
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:2d33975530981119@jdpi.pages.dev
 DTSTAMP:20261219T105253Z

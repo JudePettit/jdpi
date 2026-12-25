@@ -1369,7 +1369,7 @@ export const SHELF = [
       ...SPIRIT_SCAN,
       // How some pages' notes are parted, where the two scans' letters and indents do not tell (scan-pair.mjs), each
       // read in both scans' lines (25 December 2026).
-      openings: {
+      noteOpenings: {
         66: { 'Pages 691': 'e', 'Ff Lib.': 'f' }, 147: { 'Rhetor. Schol.': '' }, 153: { 'De Moribus': 'g', 'The Suiones': 'h' }, 154: { 'Opulentia': 'l' },
         162: { 'culpa inter viros': 'o' }, 177: { 'tile a hundred': 'l', 'See Book XI': 'm' }, 178: { 'As when a petty': 'o' }, 182: { 'See the order of Tsongtou': 'v' },
         211: { 'As at Athens': 'i' }, 212: { 'See Aristotle': 'j' }, 257: { 'Ex Andocide': '' }, 263: { 'History of the Tartars': 'g' }, 264: { 'hit is plain': 'h' }, 322: { 'Ibid.': 'h', 'Indeed sterility': 'i', 'In his comparison': 'j' },
@@ -1454,7 +1454,7 @@ export const SHELF = [
       witness: 'spiritoflawsincl02montuoft', witnessPages: '18-292',
       ...SPIRIT_SCAN,
       // As volume I's: how some pages' notes are parted (`apart`: verse set in, not a note across the page).
-      openings: {
+      noteOpenings: {
         26: { 'The Gauls': 'l' }, 27: { 'Repub.': 'm', 'Ibid.': 'n', 'Polit.': 'o' }, 37: { 'Ibid.': 'w', 'Lib. IX': 'x' }, 66: { 'Rogum vino': 'q', 'Law of the Twelve': '' }, 127: { 'Tit. 55': 'd', 'Ibid. tit. 56': 'e' },
         131: { 'Ibid., sec. 23': 'x' }, 132: { 'Cassiod': 'y', 'In palatio': 'z', 'Life of Louis': '' }, 138: { 'In the year 1283': 'f' },
         147: { 'Defontaines': 'l', 'Ibid.': 'm' }, 154: { 'Gentlemen may': 'j', 'Chap. xxii. art. 14': 'k' }, 162: { 'See above': 'x', 'Chap. Ixi': 'y' },

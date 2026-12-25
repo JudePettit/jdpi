@@ -421,10 +421,10 @@ function buildPages({ A, s, pairs, stage, medA, pages, pitch, ocrPages, known, l
         if (!pickWords(r.a, r.b, known).length) return;
         // (the sheet's number or a page's, alone at the foot between the columns)
         if (lefts[i] > 0.3 && lefts[i] < 0.48 && /^\W*\d{1,3}\W*$/.test((r.b.length ? r.b : r.a).map(w => w.t).join(' '))) { log.push(`p${p}: furniture "${r.a.map(w => w.t).join(' ')}"`); return; }
-        // (`openings`, by page: the words a line begins with, and the letter of the note it opens, '' for none; a letter
+        // (`noteOpenings`, by page: the words a line begins with, and the letter of the note it opens, '' for none; a letter
         // before words inside a line parts it there: for the places the rule cannot tell, each read in the scans)
         const all = pickWords(r.a, r.b, known), from = j => all.slice(j).map(w => w.t).join(' ').replace(/^[^\p{L}\p{N}]*[a-z]?[^\p{L}\p{N}]*(?=[\p{Lu}\p{N}])|^[^\p{L}\p{N}]+/u, '');
-        const hints = Object.entries(s.openings?.[p] || {}).filter(([w]) => !used.has(`${p} ${w}`)).map(([w, letter]) => ({ w, letter, k: all.findIndex((_, j) => from(j).startsWith(w)) })).filter(h => h.k >= 0).sort((x, z) => x.k - z.k);
+        const hints = Object.entries(s.noteOpenings?.[p] || {}).filter(([w]) => !used.has(`${p} ${w}`)).map(([w, letter]) => ({ w, letter, k: all.findIndex((_, j) => from(j).startsWith(w)) })).filter(h => h.k >= 0).sort((x, z) => x.k - z.k);
         if (hints.length) {
           hints.forEach(h => used.add(`${p} ${h.w}`));
           const lone = j => j >= 0 && /^[^\p{L}\p{N}]*[a-z]?[^\p{L}\p{N}]*$|^bp\W*$/u.test(all[j].t), cut = hints.map((h, n) => (h.letter && lone(h.k - 1) && h.k - 1 > (hints[n - 1]?.k ?? -1) ? h.k - 1 : h.k));
@@ -448,7 +448,7 @@ function buildPages({ A, s, pairs, stage, medA, pages, pitch, ocrPages, known, l
     });
     byPage.set(p, lines);
   }
-  const lost = Object.entries(s.openings || {}).flatMap(([p, h]) => Object.keys(h).filter(w => !used.has(`${p} ${w}`)).map(w => `openings: no line of page ${p}'s notes has "${w}": ${byPage.get(+p).map(l => lineText({ words: l.read(false) })).join(' / ')}`));
+  const lost = Object.entries(s.noteOpenings || {}).flatMap(([p, h]) => Object.keys(h).filter(w => !used.has(`${p} ${w}`)).map(w => `noteOpenings: no line of page ${p}'s notes has "${w}": ${byPage.get(+p).map(l => lineText({ words: l.read(false) })).join(' / ')}`));
   if (lost.length) throw new Error(lost.join('\n'));
   // (a Book begins on the page: its notes' letters begin again)
   const books = new Set(body.filter(pg => pg.body.some(l => l.kind === 'center' && s.restart.test(lineText(l).trim()))).map(pg => pg.p));

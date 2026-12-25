@@ -1868,6 +1868,29 @@ test('scan-text: a word the scan reads as a word stands against the witness with
   assert.equal(alone, 'headshaking');
 });
 
+// The two readers take their page hints under two names. `openings` is a division's opening (ocrText): `n` words of the
+// page given way to it, its number and title in `head`, its date lines in `dates`. `noteOpenings` is the pair reader's
+// (scan-pair.mjs): the words a note's line begins with, and the letter of the note it opens. On 25 December 2026 both
+// were named `openings`, by two builders working side by side; the joined reader took the note hints of The Spirit of
+// Laws for division openings and stopped, and no test said so, since none reads a scan.
+test('scan-text: a scan’s page hints have the shape their reader takes', () => {
+  const strings = l => Array.isArray(l) && l.every(x => typeof x === 'string');
+  let openings = 0, notes = 0;
+  for (const e of SHELF.filter(e => e.scan)) {
+    for (const [page, o] of Object.entries(e.scan.openings || {})) {
+      openings++;
+      assert.ok(!e.scan.pair, `${e.slug}: the pair reader’s page hints are noteOpenings`);
+      assert.ok(/^\d+$/.test(page) && Number.isInteger(o.n) && strings(o.head) && o.head.length > 0 && strings(o.dates), `${e.slug}: openings of page ${page}`);
+    }
+    for (const [page, o] of Object.entries(e.scan.noteOpenings || {})) {
+      notes++;
+      assert.ok(e.scan.pair, `${e.slug}: noteOpenings is the pair reader’s`);
+      assert.ok(/^\d+$/.test(page) && Object.entries(o).length > 0 && Object.entries(o).every(([w, letter]) => w.length > 0 && /^[a-z]?$/.test(letter)), `${e.slug}: noteOpenings of page ${page}`);
+    }
+  }
+  assert.ok(openings > 0 && notes > 0, 'both kinds stand on the shelf');
+});
+
 test('built: the second shelf’s reviews put right (the witness rule, the OCR’s slips, quotation marks, tables, titles, rights wording)', () => {
   const book = slug => shelfBooks.find(([e]) => e.slug === slug)[1];
   const all = slug => texts(book(slug)).map(p => p.text).join('\n');

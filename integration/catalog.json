@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:27:07.330Z",
+  "generated": "2026-12-25T21:16:45.419Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1442,7 +1442,7 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 369,
+      "rows": 317,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
@@ -1450,7 +1450,7 @@
       "updated": "2026-12-25",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 219595
+      "bytes": 194299
     },
     {
       "id": "econ-briefing-sources",
@@ -1586,7 +1586,7 @@
       "updated": "2026-12-25",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 219595
+      "bytes": 194299
     },
     {
       "id": "science-briefing-stories",
@@ -1906,7 +1906,7 @@
           "description": "The publisher's own mark on this item (free or paid: an open licence, LWN's \"[$]\"), which overrides its source's class"
         }
       ],
-      "rows": 915,
+      "rows": 828,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
@@ -1914,7 +1914,7 @@
       "updated": "2026-12-25",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 559413
+      "bytes": 516134
     },
     {
       "id": "digital-briefing-sources",
@@ -2060,7 +2060,7 @@
       "updated": "2026-12-25",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 559413
+      "bytes": 516134
     },
     {
       "id": "political-calendar",

@@ -18,6 +18,7 @@ import { SHELF_IDS } from '../lib/marks.js';
 import { expandBook, compactBook, isCompact } from '../lib/terms.js';
 import { ideaDecisions } from './ideas.mjs';
 import { openings as EQ_OPENINGS, respell as EQ_RESPELL, fix as EQ_FIX } from './eastern-question.mjs';
+import { SPIRIT_FIXES_1, SPIRIT_FIXES_2 } from './spirit-fixes.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -444,12 +445,17 @@ function spiritOfLaws(volume, { scan, layout, decisions = {} }) {
       // The historian by the name the notes give him ("Dionysius Halicarnassus", whose city the cast would tag alone);
       // "the Emperor Alexander" of the Code and the coins is Severus Alexander; "Thebes in Egypt" is the Egyptian city.
       // The Valerian law is the Roman law of appeal, not the emperor Valerian; "Sir" ("Sir John Chardin", "you, Sir") is
-      // not the Syr Darya, and "POR" is the scan's noise in a note.
+      // not the Syr Darya.
       'Dionysius Halicarnassus': 'Q26204', 'Emperor Alexander': 'Q1769', 'Alexander Severus': 'Q1769', 'Thebes in Egypt': 'Q101583',
       // "Paulus" is four men in volume II (Paulus Emilius, the jurist's "sentences of Paulus", a rebel of the Goths,
       // Paulus Diaconus), none the apostle the lake gives the word; "St. Paul" there is a county ("the Counts of Nevers,
-      // Boulogne, St. Paul").
-      ...untag('Valerian', 'Sir', 'POR', 'Paulus', 'St. Paul'),
+      // Boulogne, St. Paul"). “Book VI. ‘of the Gallic Wars’” is Caesar's own book, not the war.
+      // The “East India Company” stands only in the title of a “Collection of Voyages that contributed to the establishment of
+      // the East India Company”, one of whose voyages is of 1596 (volume I, Book XIX, chapter 2, note 6), before the English company the lake gives the name
+      // was founded in 1600: left plain.
+      // “Arybas, King of Epirus” is not Arybbas, the bodyguard of Alexander the lake holds under that name; Philostratus's
+      // “Lives of the Sophists” is not the lake's work of Eunapius; Ceres is the goddess, not the dwarf planet: left plain.
+      ...untag('Valerian', 'Sir', 'Paulus', 'St. Paul', 'Gallic Wars', 'East India Company', 'Arybas', 'Lives of the Sophists', 'Ceres'),
       Zeno: 'Q171303', Milton: 'Q79759', Perseus: 'Q207363', ...untag('Penn', 'Alba', 'this paper', 'Francia', 'Gregorius', 'Cambridge'),
       // The casts' book-only names (their reports): the names Wikidata does not give these men, whom the casts feed.
       America: 'Q828', Mahomet: 'Q9458', Justinian: 'Q41866', Cyrus: 'Q8423', Cromwell: 'Q44279', Clovis: 'Q82339', Numa: 'Q200031',
@@ -462,10 +468,10 @@ function spiritOfLaws(volume, { scan, layout, decisions = {} }) {
       // Gulf of Siam”) nor for the Frankish capitularies (“the Capitular of Charles the Bald”): left plain.
       'Asia Minor': 'Q51614', 'Narbonne Gaul': 'Q26897', Loire: 'Q1469', ...untag('Siam', 'Capitular'),
       // Men the casts left unresolved, by the names the books give them: Sylla is Sulla ("When Sylla thought of restoring
-      // Rome to her liberty"), Cesar (so the scan reads Cæsar) Julius Caesar ("Cesar, Tiberius, Caius Claudius, Nero",
-      // "Cesar afterwards conducted that against the Gauls"), Dio the historian Cassius Dio ("Dio, book XXXVI"); the
-      // Ephori are the ephors of Sparta.
-      Sylla: 'Q483783', Cesar: 'Q1048', Dio: 'Q185223', Ephori: 'Q109432',
+      // Rome to her liberty"), Caesar Julius Caesar ("Caesar, Tiberius, Caius Claudius, Nero", "Caesar afterwards
+      // conducted that against the Gauls"; "Augustus Caesar" once, Augustus), Dio the historian Cassius Dio ("Dio, book XXXVI"); the
+      // Ephori are the ephors of Sparta. Alcibiades the Athenian stands once (“Alcibiades would never have been the admiration of the universe”).
+      Sylla: 'Q483783', Caesar: 'Q1048', 'Augustus Caesar': 'Q1405', Dio: 'Q185223', Ephori: 'Q109432', Alcibiades: 'Q187982',
       // And so volume II's Louis the Debonnaire, Louis the Pious; Rotharis, Rothari, king of the Lombards; Duchesne, the
       // historian André Duchesne ("Duchesne's Collection"); and both volumes' Marius ("the wars of Marius and Sylla"), the
       // Gracchi, the Areopagus of Athens, the Euxine Sea (the Black Sea), the Franks, Goths, Visigoths and Samnites, the
@@ -493,10 +499,34 @@ function spiritOfLaws(volume, { scan, layout, decisions = {} }) {
 // headings keep the edition's own capitals (`keepCase`); the notes signed "—Ed." go with their marks (`dropNotes`, the signature also as the OCR cut it, "—E",
 // "—Ed", and with the stray marks it read after it), and so do the two signed "—D.", whose writer it does not name either.
 const SPIRIT_SCAN = {
+  // (the shelf of 25 December 2026 without these two volumes: SPIRIT_FIXES_1 and _2 are read against what these words give)
+  words: `
+    anglo-irish-treaty atlantic-charter balfour-declaration bill-of-rights-1689 brown-v-board-of-education
+    capital-and-interest common-sense communist-manifesto conquest-of-bread constitution-of-the-empire-of-japan
+    constitution-of-the-united-states contact-hypothesis-re-evaluated dawes-act declaration-of-independence
+    declaration-of-sentiments decline-and-fall-1 decline-and-fall-2 decline-and-fall-3 decline-and-fall-4
+    decline-and-fall-5 decline-and-fall-6 democracy-in-america-1 democracy-in-america-2 discourses-on-livy
+    dred-scott-v-sandford economic-consequences-of-the-peace eisenhower-farewell emancipation-proclamation
+    english-constitution essay-on-the-principle-of-population fabian-essays-in-socialism four-freedoms
+    fourteen-points-address free-trade geographical-pivot-of-history gettysburg-and-second-inaugural
+    global-nationalism-covid-19 global-polycrisis god-and-the-state homestead-act illiberal-turn-or-swerve
+    importation-act-1846 in-defence-of-new-wars influence-of-sea-power-upon-history j-accuse junius-pamphlet
+    karl-marx-and-the-close-of-his-system kellogg-briand-pact kennedy-inaugural-address leviathan long-telegram
+    magna-carta marbury-v-madison marshall-harvard-address national-energy-transitions natural-value nsc-68
+    old-regime-and-the-revolution on-liberty on-war origin-of-money origin-of-species passing-of-the-great-race
+    peloponnesian-war person-sitting-in-darkness plessy-v-ferguson positive-theory-of-capital potsdam-protocol
+    principles-of-political-economy-and-taxation proclamation-of-the-irish-republic protection-or-free-trade
+    psychology-of-revolution reagan-brandenburg-gate reflections-on-the-revolution-in-france reflections-on-violence
+    regimes-of-the-world renewable-energy-and-geopolitics report-on-manufactures representative-government
+    rights-of-man rising-tide-of-color second-treatise-of-government servile-state socialism-utopian-and-scientific
+    technology-sovereignty ten-days-that-shook-the-world the-federalist the-prince theory-of-migration
+    theory-of-moral-sentiments treaty-of-nanking treaty-of-paris-1783 treaty-of-tordesillas treaty-of-versailles
+    treaty-of-waitangi truman-doctrine urban-ii-at-clermont washington-farewell-address wealth-of-nations-1
+    wealth-of-nations-2 what-is-property white-mans-burden yalta-agreements`.trim().split(/\s+/),
   furniture: [/^.{0,8}\bMONTESQUIEU\b.{0,8}$/, /^.{0,8}TH\S{0,3}\s?\S{0,3}S\S{0,2}[IR]\S{0,4}\s?\S{0,4}\s?\S{0,3}L?AWS\b.{0,10}$/,
-    /^(?:SPECIAL INTRODUCTION|PREFACE|ANALYSIS)\s+\S{1,8}$/, /^\S{1,8}\s+(?:SPECIAL INTRODUCTION|PREFACE)$/, /^Vo\S{0,2}[.,]?\s?[IVl1]{1,2}/],
+    /^(?:SPECIAL INTRODUCTION|PREFACE|ANALYSIS)\s+\S{1,8}$/, /^\S{1,8}\s+(?:SPECIAL INTRODUCTION|PREFACE)$/, /^Vo\S{0,2}[.,]?\s?[IVl1]{1,2}(?!\p{L}{2})/u],
   signature: /^Vo\S{0,2}[.,]? ?[IVl1]{1,2}[.,]? ?—\S{0,4}$|^Vo\S{0,2}[.,]? ?[IVl1]{1,2}[.,]? —\S{1,3}$/,
-  cut: 40, restart: /^BOOK /, columns: true, lettered: true, keepCase: true, capsLine: true, headGap: 2.2, dropCaps: true,
+  cut: 40, restart: /^BOOK /, columns: true, lettered: true, pair: true, keepCase: true, capsLine: true, headGap: 2.2, dropCaps: true,
   headLine: /^[_—.(\s]{0,5}(?:\d{1,2}|[Igt]\d?|\d[lI])[.,:]?-?—\s?\p{Lu}/u, dropNotes: /—(?:Ed?\.?|D\.)(?:[\s_.,:;'’‘“”*~-]|\s[a-z]{1,2}){0,4}$/u,
 };
 
@@ -1337,12 +1367,21 @@ export const SHELF = [
       pages: '17-28,45-47,49-50,57-164,167-264,267-390,393-464',
       witness: 'spiritoflawsincl01montuoft', witnessPages: '14-25,42-44,46-47,50-463',
       ...SPIRIT_SCAN,
+      // How some pages' notes are parted, where the two scans' letters and indents do not tell (scan-pair.mjs), each
+      // read in both scans' lines (25 December 2026).
+      openings: {
+        66: { 'Pages 691': 'e', 'Ff Lib.': 'f' }, 147: { 'Rhetor. Schol.': '' }, 153: { 'De Moribus': 'g', 'The Suiones': 'h' }, 154: { 'Opulentia': 'l' },
+        162: { 'culpa inter viros': 'o' }, 177: { 'tile a hundred': 'l', 'See Book XI': 'm' }, 178: { 'As when a petty': 'o' }, 182: { 'See the order of Tsongtou': 'v' },
+        211: { 'As at Athens': 'i' }, 212: { 'See Aristotle': 'j' }, 257: { 'Ex Andocide': '' }, 263: { 'History of the Tartars': 'g' }, 264: { 'hit is plain': 'h' }, 322: { 'Ibid.': 'h', 'Indeed sterility': 'i', 'In his comparison': 'j' },
+        331: { 'Life of Solon': 'b' }, 357: { 'By the nature': 'l', 'Du Halde': 'n', 'Lib. XLIII': 'm' }, 385: { 'De Proventibus': 'p' },
+        408: { 'Pliny, lib. VI. cap. xvii': 'g', 'Lib. XV.': 'h' }, 409: { 'fe pou nti': 'i', 'The Macedonians of Bactria': 'j', 'oe Lib. VI.': 'k', 'Pliny, lib. VI.': 'l' },
+      },
+      oneScan: [153], across: [182],
       // Notes signed "—Ed." that the OCR ran on from one of Montesquieu's own (the second column's note after the
       // first's, or the editor's words after his): only the editor's words go, from these, read against the witness
       // (24 December 2026). The others signed so go whole.
       edStart: {
-        99: ['* Philolaus'], 105: ['* The instance'], 151: ['lius_with'], 152: ['The Suiones'], 261: ['It is worthy'],
-        182: ['Voltaire notes'], 294: ['Great exception'], 407: ['bit is'], 415: ['— , ’ Diodorus'], 443: ['In point of fact,'],
+        182: ['Voltaire notes'], 261: ['It is worthy'], 294: ['Great exception'], 443: ['In point of fact,'],
       },
       // The OCR's misreadings the witness does not reach, each read against the witness and the page: the headings'
       // ("Of ihe", "W hat", the titles of Books IV and XIII, a stray mark in three others), Book XXI's epigraph,
@@ -1374,13 +1413,13 @@ export const SHELF = [
           'Political servitude does not less depend on'], ['He goodness of the land', 'The goodness of the land'],
         ['His subject is very extensive', 'This subject is very extensive'], ['He following subjects deserve', 'The following subjects deserve'],
         ['Hough commerce be subject', 'Though commerce be subject'], ['Eople who have little merchandise', 'People who have little merchandise'],
-        // (a note's mark read as a capital)
-        ['Dio says P that', 'Dio says that'],
+        ...SPIRIT_FIXES_1, // (the places read against both scans on 25 December 2026)
       ],
       licence: 'Internet Archive scan spiritoflaws0001baro_s2k8 of The Spirit of Laws, volume I (New York: The Colonial Press, 1900), its OCR '
         + 'checked word by word against the OCR of a second copy of the same printing (archive.org/details/spiritoflawsincl01montuoft, the '
         + 'University of Toronto’s). No transcription is used. The words are Montesquieu’s in Thomas Nugent’s English, with Frederic R. '
-        + 'Coudert’s introduction, and the book is in the public domain.',
+        + 'Coudert’s introduction, and the book is in the public domain. In three passages neither scan’s reading is certain (a fraction '
+        + 'and two references), and five notes stand without a mark in the text.',
     },
     // The three pieces before Book I, sections 1–3 under their own headings; then the twenty-two Books, each its heading
     // ("BOOK XI") and its title in capitals in one block, and their chapters numbered within each Book ("6.—Of the
@@ -1397,6 +1436,14 @@ export const SHELF = [
       chapter: { heading: /^(\d+)\.—(.+)$/, numbering: 'arabic', title: 'line', within: true },
       notes: 'bracket', verse: false,
     },
+    // “The Indies” are the East Indies (the cast's record) but for the places that mean Spain's in America (“The Indies and
+    // Spain are two powers under the same master”, “since the discovery of the Indies”, “both the Indies”): left plain
+    // there; the West Indies by their name, as in volume II (25 December 2026).
+    decisions: {
+      'West Indies': 'Q669037',
+      ...at('Indies', null, 'c2121-p03#2', 'c2122-p13', 'c2122-p18', 'c2122-p26#1', 'c2122-p26#2', 'c2122-p26#3', 'c2122-p27#1', 'c2122-p27#2',
+        'c2123-p01#1', 'c2123-p01#2', 'c2123-p01#3', 'c2123-p01#4', 'c2206-p01#1', 'c2206-p01#2', 'c2208-p04'),
+    },
   }),
   spiritOfLaws(2, {
     scan: {
@@ -1406,9 +1453,19 @@ export const SHELF = [
       pages: '17-96,99-188,191-287',
       witness: 'spiritoflawsincl02montuoft', witnessPages: '18-292',
       ...SPIRIT_SCAN,
+      // As volume I's: how some pages' notes are parted (`apart`: verse set in, not a note across the page).
+      openings: {
+        26: { 'The Gauls': 'l' }, 27: { 'Repub.': 'm', 'Ibid.': 'n', 'Polit.': 'o' }, 37: { 'Ibid.': 'w', 'Lib. IX': 'x' }, 66: { 'Rogum vino': 'q', 'Law of the Twelve': '' }, 127: { 'Tit. 55': 'd', 'Ibid. tit. 56': 'e' },
+        131: { 'Ibid., sec. 23': 'x' }, 132: { 'Cassiod': 'y', 'In palatio': 'z', 'Life of Louis': '' }, 138: { 'In the year 1283': 'f' },
+        147: { 'Defontaines': 'l', 'Ibid.': 'm' }, 154: { 'Gentlemen may': 'j', 'Chap. xxii. art. 14': 'k' }, 162: { 'See above': 'x', 'Chap. Ixi': 'y' },
+        163: { 'He says of himself': 'z' }, 186: { 'alt is': 'a' }, 187: { 'Book XII': 'b', 'See Julius': 'c', 'Ibid.': 'd' }, 188: { 'In his': 'e' },
+        220: { 'it. 28': 'f' }, 233: { 'Ibid., secs. 1-7': 'b', 'Ibid., sec. 15': 'c', 'Ibid., sec. 7': 'd', 'Si quis, quolibet': 'e' },
+        264: { 'Baluzius': 'a', 'Si vero': '' }, 286: { '145': '', 'ibid, i': 'l' },
+      },
+      apart: [70, 108, 148, 198, 243],
       // As volume I's: the editor's words run on from Montesquieu's notes (the note to Phèdre, Aristotle on laws in
       // verse, the note on Plato's Timaeus).
-      edStart: { 77: ['Piipolvis:'], 183: ['Aristotle avers'], 207: ['uv“ Apud'] },
+      edStart: { 183: ['Aristotle avers'] },
       // As volume I's: the headings' misreadings, Book XXIII's heading the OCR set as text, two chapter headings broken
       // over a paragraph's gap, Book XXVIII's epigraph from Ovid (after the Book's title, as in volume I; the mark after
       // its title is that of a note signed "—Ed.", left out), and the drop capitals.
@@ -1427,11 +1484,12 @@ export const SHELF = [
         ['Should think my work imperfect', 'I should think my work imperfect'], ['He counts at first were sent', 'The counts at first were sent'],
         // (notes' marks read as capitals)
         ['senators Q to', 'senators to'], ['law M of nature', 'law of nature'], ['authors Q of', 'authors of'],
+        ...SPIRIT_FIXES_2,
       ],
       licence: 'Internet Archive scan spiritoflaws0002baro_i7k1 of The Spirit of Laws, volume II (New York: The Colonial Press, 1900), its OCR '
         + 'checked word by word against the OCR of a second copy of the same printing (archive.org/details/spiritoflawsincl02montuoft, the '
         + 'University of Toronto’s). No transcription is used. The words are Montesquieu’s in Thomas Nugent’s English, and the book is in '
-        + 'the public domain.',
+        + 'the public domain. In five passages, all of them references in notes, neither scan’s reading is certain.',
     },
     // The nine Books XXIII–XXXI as in volume I.
     layout: {
@@ -1441,6 +1499,9 @@ export const SHELF = [
       chapter: { heading: /^(\d+)\.—(.+)$/, numbering: 'arabic', title: 'line', within: true },
       notes: 'bracket', verse: false,
     },
+    // “A New Survey of the West Indies”, Thomas Gage's book (notes in XXIII.7 and XXIII.11), whose last words are the place
+    // the lake tags: the rest of the title stands alone, Wikidata having no item of the whole (the cast's own finding).
+    decisions: { ...untag('New Survey') },
   }),
   /* Bagehot's English Constitution (London: Chapman and Hall, 1867), in its second edition, with the introduction
      Bagehot wrote for it (dated "THE POPLARS, WIMBLEDON: June 20, 1872"): Project Gutenberg eBook #4351. Step 8, the
@@ -10167,6 +10228,15 @@ export const SHELF = [
       ...untag('c204-v41: Kazan', 'c204-p45: Kazan', 'c204-v41: Minsk', 'c204-p44: Minsk', 'c204-p45: Minsk #1', 'c204-p45: Minsk #2',
         'c204-v41: Moscow', 'c204-p14: Moscow', 'c204-p44: Moscow #1', 'c204-p44: Moscow #2', 'c204-p45: Moscow #1', 'c204-p45: Moscow #2',
         'c204-p45: Moscow #3', 'c102-p08: Cape of Good Hope #1', 'c102-p08: Cape of Good Hope #2', 'c401-p36: England', 'c102-p05: Ireland', 'c301-p36: Rome', 'c101-p15: liberty', 'c906-p03: liberty', 'Bulgaria'),
+      // Ships that bear the name of a town, a river or a man. The print sets a ship's name in italics, and Project
+      // Gutenberg #46242 marks them: the Danube, the City of London, the London, the Valetta, the Emperor Nicholas, H.M.S.
+      // Algiers, the Ville de Paris, the frigate Varna, the Chersonese and the Odessa (the first Odessa of c708-p01 is the
+      // harbour and stays). The last key is the London Gazette, which the Master Index does not hold.
+      ...untag('c101-p24: Valetta', 'c103-p05: London', 'c103-p05: Emperor Nicholas', 'c107-p38: Paris', 'c201-p09: London',
+        'c201-p21: Paris #1', 'c201-p21: Paris #2', 'c202-p21: Paris', 'c205-p01: Varna', 'c402-p05: London', 'c601-p18: Danube',
+        'c704-p40: London', 'c708-p01: Chersonese', 'c708-p01: Odessa #2', 'c708-p03: London', 'c803-v03: Algiers',
+        'c803-v09: Algiers', 'c803-v11: Danube', 'c803-p28: Danube', 'c804-p22: Danube #1', 'c804-p22: Danube #2',
+        'c804-p23: Danube #1', 'c804-p23: Danube #2', 'c908-p22: Algiers', 'c802-p33: London'),
       // The powers of 1854 to 1856 as they were. Bulgaria was then a part of the Ottoman Empire, Italy and Germany were no
       // states, and the Australian colonies were six: they stay untagged (LATER_STATES and the list above).
       England: 'Q174193', 'Great Britain': 'Q174193', France: 'Q71092', Russia: 'Q34266', Turkey: 'Q12560', Austria: 'Q131964',

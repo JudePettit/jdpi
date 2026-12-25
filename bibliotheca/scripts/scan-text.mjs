@@ -28,6 +28,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CACHE, BOOKS, SHELF, shelfEntry } from './shelf.mjs';
 import { align } from './align.mjs';
+import { pairPages, pairMarks, settleNotes } from './scan-pair.mjs';
 
 const UA = { 'User-Agent': 'VM build check (https://jdpi.pages.dev)' };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -415,6 +416,12 @@ export function sourceOf(pages, problems = []) {
                 reads them, "3-—", "_2.—"); capsLine true: a line in capitals is a heading's; keepCase true: the
                 headings keep their case (a word broken at a heading's line end is one word)
      signature  a regexp for the sheet's signature at a page's foot ("Vol. I.—5"), dropped from the notes' line
+     pair       true: the witness is a second copy of the same printing, and its pages are laid over the scan's, one by
+                one (scan-pair.mjs), so that where the notes begin, their columns, letters and words, and what is no
+                print, are read from the two together (the Spirit of Laws, the repair pass of 25 December 2026)
+     words      the books of the shelf whose words the reader calls known, by slug, where the entry's corrections count on
+                the same reading each time (else all of them but the book itself, so that a book added to the shelf can
+                change what is read); with `pair`, the same edition's other volume left out
      dropCaps   true: a chapter's first paragraph, read as two beside its drop capital, is one again
      dropNotes  a regexp for the notes that are not the work's (the edition's "—Ed." notes), left out with their marks;
                 edStart { page: [words, …] }: the words that open such a note where the OCR ran it on from one of the
@@ -1011,7 +1018,7 @@ export function letterMarks(toks, known, hinted = false, wFor = new Map()) {
 
 /** The text of a scan with no transcription (see above): { text, problems, stats }. `known(word)` says whether the shelf
     has a word; `restart(heading)` whether a heading opens a chapter (where the notes' numbers start again at 1). */
-export function ocrText(pages, s, { witness = null, known = () => false, restart = () => true, log = [], raw = false, marksWitness = null, three = null } = {}) {
+export function ocrText(pages, s, { witness = null, known = () => false, restart = () => true, log = [], raw = false, marksWitness = null, three = null, pairWith = null } = {}) {
   const problems = [];
   const ranges = s.pages.split(',').map(r => r.split('-').map(Number));
   // (lettered, with `marksWitness`: the witness's tokens as its own scan lays them out, in the same order; a mark the
@@ -1023,7 +1030,8 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
       if (op.op === 'eq' || op.i1 - op.i0 === op.j1 - op.j0) for (let i = op.i0; i < op.i1; i++) wFor.set(mine[i].i, marksWitness[op.j0 + i - op.i0].t);
     }
   }
-  const laid = ocrPages(pages, ranges, { cut: s.cut, furniture: s.furniture || [], scribbles: s.scribbles, columns: s.columns, lettered: s.lettered, headLine: s.headLine, capsLine: s.capsLine, signature: s.signature });
+  // (`pair`: the witness's scan laid over this one, page by page, scan-pair.mjs: the notes read from both)
+  const laid = pairWith ? pairPages(pages, pairWith, s, { ocrPages, known, log }) : ocrPages(pages, ranges, { cut: s.cut, furniture: s.furniture || [], scribbles: s.scribbles, columns: s.columns, lettered: s.lettered, headLine: s.headLine, capsLine: s.capsLine, signature: s.signature });
   if (!raw) for (const pg of laid) for (const d of pg.dropped) log.push(`p${pg.p}: furniture "${d}"`);
   // (`openings`, by page: a division's opening as the copies read it, `head` its number and title, `dates` its date
   // lines: they stand for the page's first `n` lines, and are no part of the vote; no other line is then a heading, and
@@ -1033,7 +1041,7 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
     for (const l of pg.body) if (l.kind === 'center') { l.kind = 'text'; l.run = true; }
   }
   // (lettered: a note's letter the OCR misread, set right by the letters before and after it, which run a, b, c …)
-  if (s.lettered) {
+  if (s.lettered && !pairWith) {
     const all = laid.flatMap(pg => pg.notes.filter(n => !n.cont)), succ = c => (c === 'z' ? 'a' : String.fromCharCode(c.charCodeAt(0) + 1));
     all.forEach((n, i) => {
       const prev = all[i - 1]?.label, next = all[i + 1]?.label;
@@ -1048,6 +1056,7 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
   const append = (blk, l, p) => {
     for (const [i, w] of l.words.entries()) {
       const x = tok(w, p, l), last = blk.toks.at(-1);
+      if (w.wit != null) wFor.set(x.i, w.wit);
       if (i === 0 && last && /\p{L}[-¬]$/u.test(last.t) && /^\p{Ll}/u.test(x.t)) { last.t = joinBroken(last.t, x.t); last.c = Math.min(last.c, x.c); continue; }
       blk.toks.push(x);
     }
@@ -1103,6 +1112,21 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
       const note = { kind: 'note', id: ++ids, page: pg.p, toks: [], label: n.label };
       n.lines.forEach((l, k) => append(note, k ? l : { ...l, words: l.words.slice(1) }, pg.p));
       blocks.push(note); own.push(note); lastNote = note;
+    }
+    if (pairWith) {
+      // (`pair`: the marks as either scan reads them; one no note answers to goes, a letter with no note)
+      const heads = blocks.filter(b => b.kind === 'h' && b.page === pg.p && / [a-zA-Z@¢®]$/.test(b.lines.at(-1)) && !/ [AIO]$/.test(b.lines.at(-1))).map(head => ({ head, at: head.at, mark: head.lines.at(-1).slice(-1).toLowerCase() }));
+      const { found, list, off } = pairMarks(pageToks, own, heads, wFor, known);
+      const say = m => (m.head ? 'heading' : `${m.tok.t}|${wFor.get(m.tok.i) ?? ''}`);
+      if (found.some(m => !m)) problems.push(`page ${pg.p}: notes ${own.map((n, i) => `${n.label}${found[i] ? `=${say(found[i])}` : ' NONE'}`).join(' ')}; marks over: ${off.map(say).join('  ')}`);
+      found.forEach((m, i) => {
+        if (!m) { own[i].unmarked = true; return; }
+        if (m.head) { m.head.lines[m.head.lines.length - 1] = m.head.lines.at(-1).slice(0, -2); (m.head.notes ||= []).push(own[i]); own[i].placed = true; return; }
+        m.tok.t = m.cut; m.tok.mark = [...(m.tok.mark || []), own[i].id]; if (!m.cut) m.tok.markOnly = true;
+        m.tok.agreed = true;
+      });
+      for (const m of off) if (m.tok) { log.push(`p${pg.p}: a mark no note answers to, taken off "${say(m)}"`); m.tok.t = m.cut; m.tok.agreed = true; if (!m.cut) m.tok.gone = true; }
+      continue;
     }
     if (!own.length || raw) continue;
     const hint = s.marks?.[pg.p];
@@ -1183,7 +1207,9 @@ export function ocrText(pages, s, { witness = null, known = () => false, restart
   if (raw) return blocks.flatMap(b => b.toks);
   // the witness puts the scan's misreadings right
   blocks.forEach((b, i) => b.toks.forEach(x => { x.blk = i; }));
-  const stream = blocks.flatMap(b => b.toks).filter(x => !x.markOnly && x.t && !x.fixed);
+  // (`pair`: the notes are both scans' already; the text is read against the witness's text alone)
+  if (pairWith) witness = textWords(laid.witness);
+  const stream = blocks.filter(b => !pairWith || b.kind !== 'note').flatMap(b => b.toks).filter(x => !x.markOnly && x.t && !x.fixed);
   let stats = null;
   // (`three`, the sources of two witnesses: the three readings put to the vote)
   if (three) stats = voteThree(stream, three[0], three[1], known, laid.flatMap(pg => pg.dropped), log);
@@ -1299,15 +1325,16 @@ export function witnessWords(src, { from = null, to = null, drop = [] } = {}) {
 }
 
 /** The words of the shelf's built books, other than `slug`'s own: what ocrText's witness rule calls known, and how the
-    shelf writes its compounds (joinBroken). */
-export function shelfWords(slug) {
+    shelf writes its compounds (joinBroken). `only`: of these books alone (the entry's `words`). */
+export function shelfWords(slug, only = null) {
   // (the forms are this book's and the shelf's: none left from a book read before it in the same process)
   forms.clear();
   const vocab = new Set();
+  vocab.count = new Map(); // how often each stands there (scan-pair.mjs)
   // the SHELF's books only: the English Claude made for the translated books (translated.mjs) is no witness of a scan
   const shelf = new Set(SHELF.map(e => `${e.slug}.json`));
-  for (const f of readdirSync(BOOKS).filter(f => f.endsWith('.json') && f !== `${slug}.json` && shelf.has(f))) {
-    for (const c of JSON.parse(readFileSync(join(BOOKS, f), 'utf8')).chapters) for (const p of c.paragraphs) for (const w of p.text.split(/\s+/)) { const k = letters(w); if (k) vocab.add(k); countForm(w); }
+  for (const f of readdirSync(BOOKS).filter(f => f.endsWith('.json') && f !== `${slug}.json` && shelf.has(f) && (!only || only.includes(f.slice(0, -5))))) {
+    for (const c of JSON.parse(readFileSync(join(BOOKS, f), 'utf8')).chapters) for (const p of c.paragraphs) for (const w of p.text.split(/\s+/)) { const k = letters(w); if (k) { vocab.add(k); vocab.count.set(k, (vocab.count.get(k) || 0) + 1); } countForm(w); }
   }
   return vocab;
 }
@@ -1322,15 +1349,17 @@ async function scanAlone(entry, { log = [] } = {}) {
   const src = s.witness ? await fetchTo(iaFile(s.witness, s.witnessFile, '_djvu.txt'), join(CACHE, `${s.witness}_djvu.txt`)) : null;
   // (`second`: another copy, a second witness; the three readings are then put to the vote, voteThree)
   const src2 = s.second ? await fetchTo(iaFile(s.second, s.secondFile, '_djvu.txt'), join(CACHE, `${s.second}_djvu.txt`)) : null;
-  const vocab = shelfWords(entry.slug);
+  const vocab = shelfWords(entry.slug, s.words);
   const known = w => { const k = letters(w); return k.length > 0 && !/\d/.test(k) && vocab.has(k); };
   // the headings that open a chapter, where the notes are numbered from 1 again
   const L = entry.layout || {};
   const heads = [L.part?.heading, L.chapter?.heading, ...(L.sections || []).map(x => x.heading), ...(L.front?.pieces || []).map(x => x.heading)].filter(Boolean);
   const restart = h => (s.restart ? s.restart.test(h) : heads.some(re => re.test(h)));
   // (`witnessPages`, lettered: the witness's own scan read too, those pages of it, for the marks the scan lost)
-  const marksWitness = s.witnessPages ? ocrText(readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))), { ...s, pages: s.witnessPages, marks: null }, { raw: true, known }) : null;
-  const { text: raw, problems, stats } = ocrText(readHocr(hocr), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness, three: src2 && [src, src2] });
+  const pairWith = s.pair ? readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))) : null;
+  known.count = w => vocab.count.get(letters(w)) || 0;
+  const marksWitness = s.witnessPages && !s.pair ? ocrText(readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))), { ...s, pages: s.witnessPages, marks: null }, { raw: true, known }) : null;
+  const { text: raw, problems, stats } = ocrText(readHocr(hocr), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness, three: src2 && [src, src2], pairWith });
   let text = raw;
   // (`runOn`: a paragraph the layout parted from its own beginning, a page's turn or a line set in, joins it again: one
   // that opens in a small letter after one with no stop at its end, or that closes a bracket the one before opened; a
@@ -1364,6 +1393,8 @@ async function scanAlone(entry, { log = [] } = {}) {
     if (n !== count) throw new Error(`fix "${find}" is in the text ${n} times, the shelf expects ${count}`);
     text = text.split(find).join(replace);
   }
+  // (`pair`: the notes whose marks the fix list gave back go to the paragraphs that cite them)
+  if (s.pair) text = settleNotes(text, { restart }).text;
   return { text: renumber(text, h => heads.some(re => re.test(h))), stats, problems, alone: true };
 }
 

@@ -1,61 +1,66 @@
-The Spirit of Laws, Volume II: the cast — 362 names the lake does not know, seen at least twice (Wikidata: 0 requests, 2859 answers from the cache)
-  resolved 201 into 194 records: 74 auto (fed to the lake), 120 review (fed once a human flips them); 149 unresolved; 12 skipped by the overrides
-  threshold 0.75; 43 overrides; era 1748–1748, names bound to 1748 (1748 for a name only a note uses)
+The Spirit of Laws, Volume II: the cast — 364 names the lake does not know, seen at least twice (Wikidata: 0 requests, 2860 answers from the cache)
+  resolved 209 into 203 records: 84 auto (fed to the lake), 119 review (fed once a human flips them); 144 unresolved; 11 skipped by the overrides
+  threshold 0.75; 51 overrides; era 1748–1748, names bound to 1748 (1748 for a name only a note uses)
 
-Auto: fed to the lake: 74
+Auto: fed to the lake: 84
   conf  qid        type         dates       name (mentions) + other forms                  label — description
-  0.88  Q289351    person       1630–1718   Baluzius (76)                                   Étienne Baluze — French scholar (1630-1718)
-  0.96  Q71231     person       823–877     Charles the Bald (33)                           Charles the Bald — King of West Francia from 843 to 877 and Carolingian Emperor from 875 to 877
-  0.95  Q67841     person       538–594     Gregory of Tours (32)                           Gregory of Tours — Gallo-Roman historian and Bishop of Tours
+  0.88  Q289351    person       1630–1718   Baluzius (83)                                   Étienne Baluze — French scholar (1630-1718)
+  0.95  Q67841     person       538–594     Gregory of Tours (33)                           Gregory of Tours — Gallo-Roman historian and Bishop of Tours
+  0.96  Q71231     person       823–877     Charles the Bald (32)                           Charles the Bald — King of West Francia from 843 to 877 and Carolingian Emperor from 875 to 877
   0.90  Q38060     polity                   Gaul (28)                                       Gaul — historical region of Western Europe inhabited by Celtic tribes
   0.86  Q2161      person       56–120      Tacitus (26)                                    Tacitus — Roman historian and senator (c. 56 – c. 120)
   0.68  Q82339     person       466–511     Clovis (25)                                     Clovis I — first king of the Franks (c. 466-511)
   0.68  Q41866     person       482–565     Justinian (23)                                  Justinian I — Eastern Roman Emperor who ruled from 527 to 565 (482-565)
-  0.94  Q310076    person       170–228     Ulpian (22)                                     Ulpian — early 3rd century Roman jurist
+  0.94  Q310076    person       170–228     Ulpian (23)                                     Ulpian — early 3rd century Roman jurist
   0.86  Q3301      person       688–741     Charles Martel (20)                             Charles Martel — Frankish military and political leader (c. 688–741)
   0.92  Q46        place                    Europe (18)                                     Europe — terrestrial continent located in north-western Eurasia
   0.77  Q230639    person       –613        Brunehaut (17)                                  Brunhilda of Austrasia — Queen of Austrasia
-  0.89  Q41523     person       40–120      Plutarch (17)                                   Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
-  0.79  Q947108    person       700–660     Fredegarius (14)                                Fredegar
+  0.79  Q947108    person       700–660     Fredegarius (15)                                Fredegar
+  0.89  Q41523     person       40–120      Plutarch (15)                                   Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
   0.70  Q295086    person       532–593     Gontram (13)                                    Guntram — king of Burgundy from 561 to 592
   0.93  Q294800    person       123–165     Aulus Gellius (12)                              Aulus Gellius — 2nd century Roman author and grammarian
   0.84  Q150735    person       795–855     Lotharius (11)                                  Lothair I — Emperor of the Carolingian Empire from 817 to 855
   0.92  Q105098    polity       511–751     Austrasia (10)                                  Austrasia — Medieval European territory
   0.80  Q8413      person       272–337     Constantine (10)                                Constantine the Great — Roman emperor from 306 to 337 and first to convert to Christianity (272–33
   0.67  Q364245    person       450–516     Gundebald (10)                                  Gundobad — King of the Burgundians
+  0.70  Q213137    place                    Indies (9)                                      East Indies — region encompassing Southeast and South Asia
+  0.88  Q395171    person       769–840     Agobard (8)                                     Agobard — Spanish saint
   0.78  Q442240    person       1610–1688   Ducange (8) + Du Cange                          Charles du Fresne, sieur du Cange — French philologist (1610–1688)
+  0.86  Q230898    person       –597        Fredegonda (8)                                  Fredegund — Frankish queen
   0.79  Q2039      person       59 BC–17    Livy (8)                                        Titus Livius — Roman historian (59 BC – AD 17)
+  0.91  Q106577    polity       511–977     Neustria (8)                                    Neustria — western part of the Kingdom of the Franks
   0.90  Q23540     organisation 1517–       Protestant (8) + Protestants                    Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
-  0.87  Q395171    person       769–840     Agobard (7)                                     Agobard — Spanish saint
   0.80  Q176873    place                    Carisiacum (7)                                  Quierzy — commune in Aisne, France
-  0.85  Q230898    person       –597        Fredegonda (7)                                  Fredegund — Frankish queen
-  0.90  Q106577    polity       511–977     Neustria (7)                                    Neustria — western part of the Kingdom of the Franks
+  0.96  Q90        place        300 BC–     Paris (7)                                       Paris — capital and most populous city in France
+  0.89  Q10133     person       70–126      Suetonius (7)                                   Suetonius — late 1st/early 2nd-century Roman historian
   0.87  Q159575    person       940–996     Hugh Capet (6)                                  Hugh Capet of France — King of the Franks
   0.72  Q200031    person       753 BC–671 BC Numa (6)                                        Numa Pompilius — legendary second king of Rome, succeeding Romulus
-  0.95  Q90        place        300 BC–     Paris (6)                                       Paris — capital and most populous city in France
   0.79  Q2186      person       771 BC–717 BC Romulus (6)                                     Romulus — legendary founder and first king of Rome
-  0.88  Q10133     person       70–126      Suetonius (6)                                   Suetonius — late 1st/early 2nd-century Roman historian
   0.81  Q107426    place        1482–1790   Anjou (5)                                       Anjou — province in the lower Loire Valley in France
   0.80  Q22502     place                    Formosa (5)                                     Taiwan Island — island in East Asia; main land of the Republic of China (Taiwan)
-  0.72  Q211326    person       800 BC–730 BC Lycurgus (5)                                    Lycurgus of Sparta — legislator of Sparta
   0.84  Q133337    person       638 BC–558 BC Solon (5)                                       Solon — Athenian legislator
+  0.85  Q15        place                    Africa (4)                                      Africa — continent
   0.87  Q302       person       7 BC–30     Christ (4)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.68  Q707285    person       1522–1590   Cujas (4)                                       Jacques Cujas — French jurist (1522–1590)
+  0.53  Q119611    person       1578–1635   Goldast (4)                                     Melchior Goldast — Swiss historian (1578-1635)
+  0.87  Q428       work         631–        Koran (4)                                       Qur’an — foundational Islamic religious text
   0.87  Q182840    person       846–879     Louis the Stammerer (4)                         Louis the Stammerer — King of West Francia from 877 to 879
-  0.83  Q15        place                    Africa (3)                                      Africa — continent
+  0.70  Q211326    person       800 BC–730 BC Lycurgus (4)                                    Lycurgus of Sparta — legislator of Sparta
+  0.72  Q380564    person       700–642     Aega (3)                                        Aega — Mayor of the Palace
+  0.52  Q1017      place                    Aix-la-Chapelle (3)                             Aachen — city in North Rhine-Westphalia, Germany
   0.74  Q375438    person       1620–1688   Bernier (3)                                     François Bernier — French physician and traveller
   0.79  Q1411      person       10 BC–54    Claudius (3)                                    Claudius — fourth Roman emperor (41–54)
-  0.67  Q707285    person       1522–1590   Cujas (3)                                       Jacques Cujas — French jurist (1522–1590)
   0.79  Q221125    person       1651–1715   Dampier (3)                                     William Dampier — British pirate and explorer (1651-1715)
   0.69  Q319399    person       1646–1715   Galland (3)                                     Antoine Galland — French orientalist, numismatist and translator (1646–1715)
-  0.85  Q428       work         631–        Koran (3)                                       Qur’an — foundational Islamic religious text
-  0.87  Q43974     person       778–840     Louis the Pious (3)                             Louis the Pious — King of the Franks
-  0.85  Q9077      person       1393 BC–1273 BC Moses (3)                                       Moses — Abrahamic prophet said to have led the Israelites out of Egypt
+  0.87  Q9077      person       1393 BC–1273 BC Moses (3)                                       Moses — Abrahamic prophet said to have led the Israelites out of Egypt
   0.85  Q7198      person       43 BC–17    Ovid (3)                                        Ovid — Roman poet (43 BC – 17/18 AD)
   0.82  Q60930     place        700–1482    Ponthieu (3)                                    Ponthieu — feudal county
   0.75  Q186153    person       500–565     Procopius (3)                                   Procopius — 6th-century historian
   0.85  Q192998    person       600 BC–535 BC Servius Tullius (3)                             Servius Tullius — legendary sixth king of Rome
+  0.61  Q458847    person       742–794     Tassillon (3)                                   Tassilo III, Duke of Bavaria — Duke of Bavaria
   0.75  Q1407      person       42 BC–37    Tiberius (3)                                    Tiberius — second Roman Emperor from 14 to 37 AD
   0.77  Q5489      place                    Troyes (3)                                      Troyes — commune in Aube, France
+  0.87  Q42211     polity       –600        Vandals (3)                                     Vandals — East Germanic tribe
   0.89  Q3852      place        100 BC–     Worms (3)                                       Worms — town in Rhineland-Palatinate, Germany
   0.52  Q1283657   person       960–1010    Aimoin (2)                                      Aimoin of Fleury — Benedictine monk, chronicler and hagiographer at Fleury
   0.77  Q1035338   person       1658–1722   Boulainvilliers (2)                             Henri de Boulainvilliers — French historian, writer and noble
@@ -63,60 +68,67 @@ Auto: fed to the lake: 74
   0.84  Q187519    person       879–929     Charles the Simple (2)                          Charles the Simple — King of West Francia
   0.67  Q133372    person       1403–1461   Charles VII (2)                                 Charles VII of France — monarch of the House of Valois who ruled as King of France (1403-1461)
   0.83  Q274091    person       475–550     Dionysius Exiguus (2)                           Dionysius Exiguus — Byzantine saint
-  0.50  Q119611    person       1578–1635   Goldast (2)                                     Melchior Goldast — Swiss historian (1578-1635)
+  0.74  Q154526    person       774–840     Eginhard (2)                                    Einhard — Frankish scholar and courtier (c. 775 – 840)
+  0.83  Q217620    person       440–484     Euric (2)                                       Euric — Visigothic king
   0.73  Q38370     person       1491–1547   Henry VIII (2)                                  Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.78  Q712257    person       806–882     Hincmar (2)                                     Hincmar — archbishop of Reims
   0.78  Q714834    person       1643–1713   John Chardin (2)                                Jean Chardin — French jeweler, traveler and author
+  0.52  Q3098793   person       1631–1702   La Thaumassiére (2)                             Gaspard Thaumas de la Thaumassière — French historian, jurist-consultant and numismatist
+  0.84  Q43974     person       778–840     Louis the Pious (2)                             Louis the Pious — King of the Franks
+  0.74  Q165284    person       1187–1226   Louis VIII (2)                                  Louis VIII of France — King of France 1223-1226 (1187–1226)
   0.81  Q7742      person       1638–1715   Louis XIV (2)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.83  Q14634     place        1607–       Macassar (2)                                    Makassar — city in South Sulawesi Province, Indonesia
   0.75  Q59488     organisation             Merovingians (2)                                Merovingian dynasty — Frankish aristocratic family that ruled from the 5th century to 751
+  0.46  Q661001    person       –845        Nitard (2)                                      Nithard — Frankish historian
   0.77  Q15878     place        –1790       Normandy (2)                                    Normandy — geographical and cultural region which extends over a part of France and the British Ch
   0.67  Q130969    person       1268–1314   Philip the Fair (2)                             Philip IV of France — King of France from 1285 to 1314 (1268–1314)
   0.66  Q354350    person       400–450     Sozomenus (2)                                   Sozomen — Byzantine historian
   0.74  Q207499    person       430–487     Syagrius (2)                                    Syagrius — 5th-century Roman general and the last ruler of the Roman rump state in northern Gaul, 
-  0.59  Q458847    person       742–794     Tassillon (2)                                   Tassilo III, Duke of Bavaria — Duke of Bavaria
   0.85  Q174929    person       150–220     Tertullian (2)                                  Tertullian — Roman Christian theologian and writer (c. 155 – c. 220)
   0.85  Q1425      person       53–117      Trajan (2)                                      Trajan — 13th Roman Emperor (98–117)
   0.75  Q312600    person       633–        Vamba (2)                                       Wamba — Visigothic king
-  0.85  Q42211     polity       –600        Vandals (2)                                     Vandals — East Germanic tribe
   0.78  Q669037    place                    West Indies (2)                                 West Indies — island region in the Caribbean
 
-Review: not fed until a human flips them (overrides): 120
+Review: not fed until a human flips them (overrides): 119
   conf  qid        type         dates       name (mentions) + other forms                  label — description
   0.82  Q202458    place        1234–       Roman (65)                                      Roman — city in Neamț County, Romania
         the name is its label; 1234–, in the era 1748–1748; 51 sitelinks; 65 mentions; next: Q9592 Catholic Church; held: Q9592 Catholic Church is close behind
   0.70  Q5432      person       1746–1828   Louis (64) + Franci                             Francisco Goya — Spanish painter and printmaker (1746–1828)
-        the name is one word of its name; 1746–1828, in the era 1748–1748; 189 sitelinks; 62 mentions; next: Q7742 Louis XIV of France; held: Q7742 Louis XIV of France is close behind; the book's longer names give "Louis" to Q182840 Louis the Stammerer (Louis the Stammerer) and Q43974 Louis the Pious (Louis the Pious) and Q7742 Louis XIV of France (Louis XIV); also as Franci (2)
+        the name is one word of its name; 1746–1828, in the era 1748–1748; 189 sitelinks; 62 mentions; next: Q7742 Louis XIV of France; held: Q7742 Louis XIV of France is close behind; the book's longer names give "Louis" to Q182840 Louis the Stammerer (Louis the Stammerer) and Q43974 Louis the Pious (Louis the Pious) and Q165284 Louis VIII of France (Louis VIII) and Q7742 Louis XIV of France (Louis XIV); also as Franci (2)
   0.70  Q656       place        1703–       St (61)                                         Saint Petersburg — federal city and former capital of Russia
         the name is one word of its name; 1703–, in the era 1748–1748; 273 sitelinks; 61 mentions; next: Q9200 Paul the Apostle; held: Q9200 Paul the Apostle is close behind
-  0.80  Q81212     person       715–768     Pepin (42) + King Pepin, Duke Pepin             Pepin the Short — King of the Franks from 751 to 768
-        the name is one of its aliases; 715–768, before the era; 83 sitelinks; 27 mentions; next: Q313373 Pepin of Landen; held: Q313373 Pepin of Landen is close behind; also as King Pepin (13), Duke Pepin (2)
+  0.80  Q81212     person       715–768     Pepin (44) + King Pepin, Duke Pepin             Pepin the Short — King of the Franks from 751 to 768
+        the name is one of its aliases; 715–768, before the era; 83 sitelinks; 28 mentions; next: Q313373 Pepin of Landen; held: Q313373 Pepin of Landen is close behind; also as King Pepin (14), Duke Pepin (2)
   0.74  Q100       polity       1630–       Bos (25)                                        Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
         only the start of its name matches; 1630–, in the era 1748–1748; 218 sitelinks; 25 mentions; next: Q894440 Boskovice; held: only the start of its name matches
+  0.50  Q273370    place                    Salic (22)                                      Salice — commune in Corse-du-Sud, France
+        only the start of its name matches; undated; 38 sitelinks; 22 mentions; next: Q245717 Saliceto; held: only the start of its name matches; Q245717 Saliceto is close behind; a one-word name for an item known to 38 sites
   0.66  Q1794      place        100–        Frank (21)                                      Frankfurt — most populated city of Hesse, Germany
         only the start of its name matches; 100–, in the era 1748–1748; 211 sitelinks; 21 mentions; next: Q4024 Frankfurt (Oder); held: only the start of its name matches
-  0.50  Q273370    place                    Salic (21)                                      Salice — commune in Corse-du-Sud, France
-        only the start of its name matches; undated; 38 sitelinks; 21 mentions; next: Q245717 Saliceto; held: only the start of its name matches; Q245717 Saliceto is close behind; a one-word name for an item known to 38 sites
+  0.57  Q685409    person       490–588     Marculfus (19)                                  Saint Marcouf — Abbot of Nantus in the Cotentin
+        only the start of its name matches; 490–588, before the era; 14 sitelinks; 19 mentions; next: Q3290236 Marcolfo; held: only the start of its name matches; a one-word name for an item known to 14 sites
   0.66  Q2057293   person       401–499     Papian (19)                                     Papianilla — daughter of Roman emperor Avitus and wife of Sidonius Apollinaris
         only the start of its name matches; 401–499, before the era; 7 sitelinks; 19 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 7 sites
   0.80  Q530670    polity       411–1030    Burgundy (18)                                   Kingdom of Burgundy — history of all the kingdoms and others states named Burgundy
         the name is one of its aliases; 411–1030, before the era; 36 sitelinks; 18 mentions; next: Q357201 Burgundy; held: a one-word name for an item known to 36 sites
-  0.57  Q685409    person       490–588     Marculfus (18)                                  Saint Marcouf — Abbot of Nantus in the Cotentin
-        only the start of its name matches; 490–588, before the era; 14 sitelinks; 18 mentions; next: Q3290236 Marcolfo; held: only the start of its name matches; a one-word name for an item known to 14 sites
   0.63  Q157109    polity       1384–1482   Burgundian (13)                                 Burgundian Netherlands — portion of the Low Countries ruled by the Dukes of Burgundy in the period
         the name is one word of its name; 1384–1482, before the era; 41 sitelinks; 13 mentions; next: Q315342 Burgundian Wars; held: Q315342 Burgundian Wars is close behind
-  0.68  Q495540    person       700–685     Clotharius (13)                                 Hlothhere of Kent — 7th-century English monarch
-        only the start of its name matches; 700–685, before the era; 19 sitelinks; 13 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 19 sites
-  0.62  Q212852    person       497–558     Childebert (12)                                 Childebert I — Frankish King
-        the name is one word of its name; 497–558, before the era; 53 sitelinks; 12 mentions; next: Q109223 Childebert III; held: Q109223 Childebert III is close behind
-  0.50  Q60493439  work         1632–       Tartars (11)                                    Tartars Hunting in a Mountain Landscape — painting by unknown artist (2015.504)
-        the name is one word of its name; 1632, before the era; 0 sitelinks; 11 mentions; next: Q78848212 Tartars Playing Polo; held: Q78848212 Tartars Playing Polo is close behind; a one-word name for an item known to 0 sites
+  0.67  Q495540    person       700–685     Clotharius (12)                                 Hlothhere of Kent — 7th-century English monarch
+        only the start of its name matches; 700–685, before the era; 19 sitelinks; 12 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 19 sites
+  0.51  Q60493439  work         1632–       Tartars (12)                                    Tartars Hunting in a Mountain Landscape — painting by unknown artist (2015.504)
+        the name is one word of its name; 1632, before the era; 0 sitelinks; 12 mentions; next: Q78848212 Tartars Playing Polo; held: Q78848212 Tartars Playing Polo is close behind; a one-word name for an item known to 0 sites
+  0.62  Q212852    person       497–558     Childebert (11)                                 Childebert I — Frankish King
+        the name is one word of its name; 497–558, before the era; 53 sitelinks; 11 mentions; next: Q109223 Childebert III; held: Q109223 Childebert III is close behind
+  0.62  Q928       polity       1565–       Philip (11)                                     Philippines — archipelagic country in Southeast Asia
+        only the start of its name matches; 1565–, in the era 1748–1748; 335 sitelinks; 11 mentions; next: Q130969 Philip IV of France; held: only the start of its name matches; Q130969 Philip IV of France is close behind
   0.65  Q47716     polity       1670–       Charles (10)                                    Charleston — largest city in the U.S. state of South Carolina
         the name is one word of its name; 1670–, in the era 1748–1748; 91 sitelinks; 10 mentions; next: Q3301 Charles Martel; held: Q3301 Charles Martel is close behind; the book's longer names give "Charles" to Q71231 Charles the Bald (Charles the Bald) and Q3301 Charles Martel (Charles Martel) and Q134309 Charles IX of France (Charles IX) and Q187519 Charles the Simple (Charles the Simple) and Q133372 Charles VII of France (Charles VII)
   0.61  Q243118    person       –584        Chilperic (10)                                  Chilperic I — king of Neustria from 561 to 584 (537-584)
         the name is one word of its name; 514–584, before the era; 51 sitelinks; 10 mentions; next: Q109240 Chilperic II; held: Q109240 Chilperic II is close behind
   0.55  Q89917     place                    Theodosian (10)                                 Walls of Constantinople — city walls of Constantinople (modern Istanbul, Turkey)
         the name is one word of its name; undated; 41 sitelinks; 10 mentions; next: Q854070 Theodosian dynasty; held: Q854070 Theodosian dynasty is close behind
-  0.70  Q213137    place                    Indies (9)                                      East Indies — region encompassing Southeast and South Asia
-        the name is one of its aliases; undated; 59 sitelinks; 9 mentions; next: Q669037 West Indies
+  0.67  Q3048935   work                     Voyages (10)                                    Voyages Extraordinaires — collection of novels and short stories by Jules Verne
+        the name is one word of its name; undated; 21 sitelinks; 10 mentions; no other candidate; held: a one-word name for an item known to 21 sites
   0.65  Q41876     place                    Rheims (9)                                      Reims — city in Marne, France
         only the start of its name matches; undated; 124 sitelinks; 9 mentions; no other candidate; held: only the start of its name matches
   0.61  Q132990    polity                   Alemans (8)                                     Alamanni — Germanic people
@@ -125,16 +137,10 @@ Review: not fed until a human flips them (overrides): 120
         only the start of its name matches; 1641–, in the era 1748–1748; 89 sitelinks; 8 mentions; no other candidate; held: only the start of its name matches
   0.65  Q12146431  place        1597–       Pistes (8)                                      Pișteștii din Deal — village in Gorj County, Romania
         only the start of its name matches; 1597–, in the era 1748–1748; 10 sitelinks; 8 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 10 sites
-  0.66  Q3048935   work                     Voyages (8)                                     Voyages Extraordinaires — collection of novels and short stories by Jules Verne
-        the name is one word of its name; undated; 21 sitelinks; 8 mentions; no other candidate; held: a one-word name for an item known to 21 sites
-  0.72  Q152256    person       990–1039    Conrad (7) + Emperor Conrad II                  Conrad II — Holy Roman Emperor
-        the name is one word of its name; 990–1039, before the era; 54 sitelinks; 5 mentions; no other candidate; also as Emperor Conrad II (2)
   0.71  Q109860    person       611–639     Dagobert (7)                                    Dagobert I — Frankish king
         the name is one word of its name; 611–639, before the era; 52 sitelinks; 7 mentions; next: Q141681666 Dagobert
   0.73  Q6548      place                    Orleans (7)                                     Orléans — large city and commune in Loiret, Centre-Val de Loire, France
         the name is its label; undated; 123 sitelinks; 7 mentions; next: Q997147 Orleans; held: Q997147 Orleans is close behind
-  0.60  Q928       polity       1565–       Philip (7)                                      Philippines — archipelagic country in Southeast Asia
-        only the start of its name matches; 1565–, in the era 1748–1748; 335 sitelinks; 7 mentions; next: Q130969 Philip IV of France; held: only the start of its name matches; Q130969 Philip IV of France is close behind
   0.64  Q33923     person       1 BC–65     Pope (7)                                        Saint Peter — apostle of Jesus Christ
         the name is one word of its name; 1 BC–65, before the era; 155 sitelinks; 7 mentions; next: Q42827 Gregory I; held: Q42827 Gregory I is close behind
   0.65  Q181488    work         1726–       Travels (7)                                     Gulliver's Travels — 1726 novel by Jonathan Swift
@@ -143,24 +149,30 @@ Review: not fed until a human flips them (overrides): 120
         the name is one word of its name; 410–410, before the era; 39 sitelinks; 7 mentions; next: Q126936 Visigothic Kingdom; held: Q126936 Visigothic Kingdom is close behind; a one-word name for an item known to 39 sites
   0.71  Q1552899   place        293–626     Aquitaine (6)                                   Novempopulania — administrative region
         the name is one word of its name; 293–626, before the era; 21 sitelinks; 6 mentions; no other candidate; held: a one-word name for an item known to 21 sites
-  0.62  Q1048      person       100 BC–44 BC Caesar (6)                                      Julius Caesar — Roman general and dictator
-        the name is one word of its name; 100 BC–44 BC, before the era; 285 sitelinks; 6 mentions; next: Q1405 Augustus; held: Q1405 Augustus is close behind
+  0.71  Q152256    person       990–1039    Conrad (6) + Emperor Conrad II                  Conrad II — Holy Roman Emperor
+        the name is one word of its name; 990–1039, before the era; 54 sitelinks; 4 mentions; no other candidate; also as Emperor Conrad II (2)
   0.83  Q1442723   person                   Francus (6)                                     Francus — legendary figure, eponymous king of the Franks
         the name is its label; of legend; 6 sitelinks; 6 mentions; no other candidate; held: a one-word name for an item known to 6 sites
+  0.70  Q3034746   person       1662–1744   Muratori (6)                                    Domenico Maria Muratori — Italian painter (1662-1744)
+        the name is one of its aliases; 1662–1744, before the era; 7 sitelinks; 6 mentions; next: Q692665 Muratorian fragment; held: a one-word name for an item known to 7 sites
+  0.68  Q35550     place                    Verres (6)                                      Verrès — Italian municipality in the Aosta Valley
+        the name is its label; undated; 52 sitelinks; 6 mentions; next: Q368219 Verres; held: Q368219 Verres is close behind
   0.64  Q9592      organisation 1–          Catholic (5)                                    Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
-        the name is one word of its name; 1–, in the era 1748–1748; 207 sitelinks; 5 mentions; next: Q1841 Catholicism; held: Q1841 Catholicism is close behind
+        the name is one word of its name; 1–, in the era 1748–1748; 209 sitelinks; 5 mentions; next: Q1841 Catholicism; held: Q1841 Catholicism is close behind
   0.72  Q845168    place                    East (5)                                        East — region of Cameroon
         the name is its label; undated; 46 sitelinks; 5 mentions; next: Q213137 East Indies
-  0.67  Q35550     place                    Verres (5)                                      Verrès — Italian municipality in the Aosta Valley
-        the name is its label; undated; 52 sitelinks; 5 mentions; next: Q368219 Verres; held: Q368219 Verres is close behind
-  0.50  Q1017      place                    Ai (4) + AI, Aix-la-Chapelle                    Aachen — city in North Rhine-Westphalia, Germany
-        the name is one word of its name; undated; 144 sitelinks; 2 mentions; next: Q2629137 Free Imperial City of Aachen; held: Q2629137 Free Imperial City of Aachen is close behind; also as Aix-la-Chapelle (2)
+  0.58  Q38723     organisation             Instit (5)                                      higher education institution — institution that provides higher education (e.g., universities, voc
+        only the start of its name matches; undated; 31 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 31 sites
+  0.49  Q6423963   organisation             Angli (4)                                       Anglicanism — Christian tradition developing out of the practices, liturgy and identity of the Chu
+        only the start of its name matches; undated; 87 sitelinks; 4 mentions; next: Q1147429 Angliers; held: only the start of its name matches
   0.67  Q462534    place                    Clermont (4)                                    Clermont — commune in Oise, France
         the name is its label; undated; 54 sitelinks; 4 mentions; next: Q1048675 Clermont; held: Q1048675 Clermont is close behind
   0.69  Q66823496  work         1677–       Establishment of the French (4)                 Establishment of the French Academy of Sciences and of Paris Observatory — painting by Henri Teste
         the name’s words are in its name; 1677, before the era; 1 sitelinks; 4 mentions; no other candidate
-  0.67  Q3034746   person       1662–1744   Muratori (4)                                    Domenico Maria Muratori — Italian painter (1662-1744)
-        the name is one of its aliases; 1662–1744, before the era; 7 sitelinks; 4 mentions; next: Q692665 Muratorian fragment; held: a one-word name for an item known to 7 sites
+  0.65  Q5646468   work         1386–       Life of St (4)                                  St Erkenwald — alliterative poem of the fourteenth century about Erkenwald, bishop of London
+        the name’s words are in its name; 1386, before the era; 8 sitelinks; 4 mentions; next: Q4014867 Vita sancti Wilfrithi
+  0.51  Q150735    person       795–855     Lotharius I (4)                                 Lothair I — Emperor of the Carolingian Empire from 817 to 855
+        only the start of its name matches; 795–855, before the era; 68 sitelinks; 4 mentions; next: Q242832 Lothair of France; held: only the start of its name matches; Q242832 Lothair of France is close behind
   0.57  Q274084    place                    Novell (4)                                      Novella — commune in Haute-Corse, France
         only the start of its name matches; undated; 38 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 38 sites
   0.57  Q710522    place                    Pepins (4)                                      Pepinster — municipality in Wallonia, Belgium
@@ -171,10 +183,8 @@ Review: not fed until a human flips them (overrides): 120
         the name is its label; undated; 24 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 24 sites
   0.82  Q474854    person                   Amphictyon (3)                                  Amphictyon — son of Deucalion in Greek mythology
         the name is its label; of legend; 31 sitelinks; 3 mentions; next: Q17521225 Amphictyon; held: a one-word name for an item known to 31 sites
-  0.47  Q6423963   organisation             Angli (3)                                       Anglicanism — Christian tradition developing out of the practices, liturgy and identity of the Chu
-        only the start of its name matches; undated; 87 sitelinks; 3 mentions; next: Q1147429 Angliers; held: only the start of its name matches
-  0.58  Q143487    place                    Arabs (3)                                       Arab world — geocultural region in Asia and Africa
-        only the start of its name matches; undated; 107 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches
+  0.59  Q143487    place                    Arabs (3)                                       Arab world — geocultural region in Asia and Africa
+        only the start of its name matches; undated; 108 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches
   0.71  Q283676    person       1746–1813   Cato (3)                                        Robert R. Livingston — (1746-1813) American lawyer, politician, diplomat and founding father
         the name is one of its aliases; 1746–1813, in the era 1748–1748; 26 sitelinks; 3 mentions; next: Q3028750 Dionysius Cato; held: a one-word name for an item known to 26 sites
   0.55  Q193869    person       436–481     Childeric (3)                                   Childeric I — Frankish king
@@ -187,14 +197,16 @@ Review: not fed until a human flips them (overrides): 120
         the name is one word of its name; 1713–1784, in the era 1748–1748; 150 sitelinks; 3 mentions; no other candidate
   0.51  Q34640     place                    English (3)                                     English Channel — arm of the Atlantic Ocean that separates southern England from northern France
         the name is one word of its name; undated; 130 sitelinks; 3 mentions; next: Q2017605 English; held: Q2017605 English is close behind
-  0.63  Q5646468   work         1386–       Life of St (3)                                  St Erkenwald — alliterative poem of the fourteenth century about Erkenwald, bishop of London
-        the name’s words are in its name; 1386, before the era; 8 sitelinks; 3 mentions; next: Q4014867 Vita sancti Wilfrithi
-  0.50  Q150735    person       795–855     Lotharius I (3)                                 Lothair I — Emperor of the Carolingian Empire from 817 to 855
-        only the start of its name matches; 795–855, before the era; 68 sitelinks; 3 mentions; next: Q242832 Lothair of France; held: only the start of its name matches; Q242832 Lothair of France is close behind
-  0.55  Q628733    place                    Moors (3)                                       Moorslede — municipality in West Flanders, Belgium
-        only the start of its name matches; undated; 32 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 32 sites
+  0.64  Q166876    person       560–636     Isidorus (3)                                    Isidore of Seville — Hispano-Roman scholar, theologian and bishop (c. 560–636)
+        the name is one word of its name; 560–636, before the era; 84 sitelinks; 3 mentions; next: Q4203785 Isidorus
+  0.58  Q272530    work         90 BC–      Memoirs (3)                                     Records of the Grand Historian — historical record of ancient China by Sima Qian
+        the name is one word of its name; 90 BC, before the era; 61 sitelinks; 3 mentions; next: Q2963729 China Illustrata; held: Q2963729 China Illustrata is close behind
+  0.73  Q22690     place                    Metz (3)                                        Metz — city in Grand Est, France
+        the name is its label; undated; 123 sitelinks; 3 mentions; next: Q1146113 Metz-Robert
   0.68  Q403       polity       780–        Repub (3)                                       Serbia — country in Southeast Europe
         only the start of its name matches; 780–, in the era 1748–1748; 351 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches
+  0.56  Q3340249   person       1520–1580   Salicae (3)                                     Nicolas des Gallars — Genevan theologian
+        only the start of its name matches; 1520–1580, before the era; 4 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 4 sites
   0.53  Q85512828  person       700–        Warnacharius (3)                                Warnachar of Langres — author
         only the start of its name matches; 700–790, before the era; 1 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 1 sites
   0.70  Q41604     place                    Amiens (2)                                      Amiens — commune in Somme, France
@@ -217,12 +229,8 @@ Review: not fed until a human flips them (overrides): 120
         only the start of its name matches; 529–, in the era 1748–1748; 75 sitelinks; 2 mentions; next: Q572102 Olivetans; held: only the start of its name matches
   0.69  Q188411    person       1090–1153   Bernard (2)                                     Bernard of Clairvaux — Burgundian saint, abbot and theologian (1090–1153)
         the name is one word of its name; 1090–1153, before the era; 91 sitelinks; 2 mentions; no other candidate
-  0.63  Q627217    place                    Boe (2)                                         Boé — commune in Lot-et-Garonne, France
-        the name is its label; undated; 36 sitelinks; 2 mentions; next: Q102851 Boethius; held: Q102851 Boethius is close behind; a one-word name for an item known to 36 sites
   0.70  Q132404    place                    Bourges (2)                                     Bourges — French commune and prefecture of Cher, Centre-Val de Loire
         the name is its label; undated; 100 sitelinks; 2 mentions; next: Q207985 Bourges Cathedral
-  0.74  Q736905    polity                   Buta (2)                                        Buta — Buta is the capital of the Bas-Uele province in the Democratic Republic of Congo since the 
-        the name is its label; undated; 37 sitelinks; 2 mentions; next: Q4380881 Butautas; held: a one-word name for an item known to 37 sites
   0.57  Q1728627   work         1492–       Capitul (2)                                     Capitulations of Santa Fe — signed document between Christopher Columbus and the rulers of Spain
         only the start of its name matches; 1492, before the era; 18 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 18 sites
   0.65  Q191003    person       751–771     Carloman (2)                                    Carloman I — King of the Franks (r. 768–771)
@@ -237,12 +245,8 @@ Review: not fed until a human flips them (overrides): 120
         only the start of its name matches; undated; 81 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
   0.52  Q699602    war          1645–1669   Cretan (2)                                      Cretan War of 1645-1669 — conflict between the Republic of Venice against the Ottoman Empire from 
         the name is one word of its name; 1645–1669, before the era; 36 sitelinks; 2 mentions; next: Q193149 Sea of Crete; held: Q193149 Sea of Crete is close behind; a one-word name for an item known to 36 sites
-  0.69  Q43974     person       778–840     Debonnaire (2)                                  Louis the Pious — King of the Franks
-        the name is one word of its name; 778–840, before the era; 86 sitelinks; 2 mentions; next: Q3261832 Louis Débonnaire
   0.60  Q475885    place                    Deus (2)                                        Deaux — commune in Gard, France
         the name is one of its aliases; undated; 40 sitelinks; 2 mentions; next: Q170550 Adeodatus I; held: Q170550 Adeodatus I is close behind
-  0.52  Q672803    work                     Diod (2)                                        Bibliotheca historica — world history written by Diodorus Siculus
-        only the start of its name matches; undated; 22 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 22 sites
   0.62  Q2959023   person       1744–1810   Echard (2)                                      Charles Eschard — French painter, draftsman and engraver (1748-1810)
         the name is one of its aliases; 1744–1810, in the era 1748–1748; 5 sitelinks; 2 mentions; next: Q237901 Tarim River; held: Q237901 Tarim River is close behind; a one-word name for an item known to 5 sites
   0.57  Q173959    organisation 970–        Egyptian (2)                                    Al-Azhar University — public university in Cairo, Egypt
@@ -277,28 +281,30 @@ Review: not fed until a human flips them (overrides): 120
         the name is its label; 384–423, before the era; 76 sitelinks; 2 mentions; next: Q170502 Honorius I; held: Q170502 Honorius I is close behind
   0.53  Q1361      polity       1592–       Hyde (2)                                        Hyderabad — capital of Telangana, India
         only the start of its name matches; 1592–, in the era 1748–1748; 149 sitelinks; 2 mentions; next: Q2080165 Hyde; held: only the start of its name matches
-  0.70  Q956       place                    JI (2)                                          Beijing — capital city of China
-        the name is one of its aliases; undated; 307 sitelinks; 2 mentions; next: Q272530 Records of the Grand Historian
+  0.76  Q1076306   place                    Lauriere (2) + Lauriére                         Laurière — commune in Haute-Vienne, France
+        the name is its label; undated; 36 sitelinks; 2 mentions; next: Q22693067 Eusèbe de Laurière; held: a one-word name for an item known to 36 sites
   0.61  Q908495    place                    Lombard (2)                                     Lombard — commune in Doubs, France
         the name is its label; undated; 36 sitelinks; 2 mentions; next: Q1221886 Lombard; held: Q1221886 Lombard is close behind; a one-word name for an item known to 36 sites
   0.70  Q64857     place                    Maur (2)                                        Maur — municipality in the canton of Zürich in Switzerland
         the name is its label; undated; 32 sitelinks; 2 mentions; next: Q510572 Mauricie; held: a one-word name for an item known to 32 sites
-  0.64  Q13989     place                    Meaco (2)                                       Honshu — largest island of Japan
-        the name is one of its aliases; undated; 148 sitelinks; 2 mentions; next: Q751907 Heian-kyō; held: Q751907 Heian-kyō is close behind; "Japan" tags Q205662 in the book now
-  0.56  Q272530    work         90 BC–      Memoirs (2)                                     Records of the Grand Historian — historical record of ancient China by Sima Qian
-        the name is one word of its name; 90 BC, before the era; 61 sitelinks; 2 mentions; next: Q2963729 China Illustrata; held: Q2963729 China Illustrata is close behind
+  0.65  Q13989     place                    Meaco (2)                                       Honshu — largest island of Japan
+        the name is one of its aliases; undated; 149 sitelinks; 2 mentions; next: Q751907 Heian-kyō; held: Q751907 Heian-kyō is close behind; "Japan" tags Q205662 in the book now
   0.61  Q184742    work         1–          Metam (2)                                       Metamorphoses — narrative poem by Ovid
         only the start of its name matches; 1, before the era; 78 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
-  0.71  Q22690     place                    Metz (2)                                        Metz — city in Grand Est, France
-        the name is its label; undated; 123 sitelinks; 2 mentions; next: Q1146113 Metz-Robert
   0.70  Q1386896   place                    Mire (2)                                        Miré — commune in Maine-et-Loire, France
         the name is its label; undated; 33 sitelinks; 2 mentions; next: Q659969 Mirecourt; held: a one-word name for an item known to 33 sites
+  0.53  Q628733    place                    Moors (2)                                       Moorslede — municipality in West Flanders, Belgium
+        only the start of its name matches; undated; 32 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 32 sites
   0.63  Q585873    place                    Nesle (2)                                       Nesle — commune in Somme, France
         the name is its label; undated; 43 sitelinks; 2 mentions; next: Q682881 Nesle-la-Reposte; held: Q682881 Nesle-la-Reposte is close behind
   0.45  Q6046      place                    Nov (2)                                         Novara — Italian comune
         only the start of its name matches; undated; 107 sitelinks; 2 mentions; next: Q3584 Nový Jičín; held: only the start of its name matches
+  0.46  Q133602    organisation             Pippini (2)                                     Carolingian dynasty — Frankish noble family founded by Charles Martel
+        only the start of its name matches; undated; 80 sitelinks; 2 mentions; next: Q931785 Pippinids; held: only the start of its name matches
   0.76  Q3389116   person       –840        Pirard (2)                                      Pirard — cleric, prelate b. 840
         the name is its label; 770–840, before the era; 4 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 4 sites
+  0.49  Q7242845   person       1747–1813   Prideaux (2)                                    Prideaux Selby — Canadian politician (1747-1813)
+        the name is one word of its name; 1747–1813, in the era 1748–1748; 1 sitelinks; 2 mentions; next: Q75725967 Prideaux Selby; held: a one-word name for an item known to 1 sites
   0.59  Q18280616  person       450–        Romano (2)                                      Romano
         the name is its label; 450–540, before the era; 1 sitelinks; 2 mentions; next: Q18280620 Romano; held: Q18280620 Romano is close behind; a one-word name for an item known to 1 sites
   0.63  Q181765    polity       962–1806    Romanorum (2)                                   Holy Roman Emperor — emperor of the Holy Roman Empire
@@ -311,12 +317,14 @@ Review: not fed until a human flips them (overrides): 120
         the name is one of its aliases; 146–211, before the era; 93 sitelinks; 2 mentions; next: Q46814 Severus; held: Q46814 Severus is close behind
   0.54  Q309946    person       535–575     Sigebert (2)                                    Sigebert I — Frankish king
         the name is one word of its name; 535–575, before the era; 43 sitelinks; 2 mentions; next: Q670819 Sigebert of Gembloux; held: Q670819 Sigebert of Gembloux is close behind
-  0.70  Q8733      war          1636–1912   Ta (2)                                          Qing dynasty — Manchu-led dynasty of China (1644–1912)
-        the name is one word of its name; 1636–1636, before the era; 155 sitelinks; 2 mentions; no other candidate
+  0.52  Q2161      person       56–120      Tacit (2)                                       Tacitus — Roman historian and senator (c. 56 – c. 120)
+        only the start of its name matches; 56–120, before the era; 146 sitelinks; 2 mentions; next: Q177988 Tacitus; held: only the start of its name matches
+  0.59  Q3098793   person       1631–1702   Thaumassiére (2)                                Gaspard Thaumas de la Thaumassière — French historian, jurist-consultant and numismatist
+        the name is one word of its name; 1631–1702, before the era; 2 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 2 sites
   0.54  Q46696     person       347–395     Theodosius (2)                                  Theodosius I — Roman emperor from 379 to 395
         the name is one word of its name; 347–395, before the era; 95 sitelinks; 2 mentions; next: Q354997 Theodosius; held: Q354997 Theodosius is close behind
   0.74  Q7880      place                    Toulouse (2)                                    Toulouse — French commune and city in Haute-Garonne, Occitania
-        the name is its label; undated; 176 sitelinks; 2 mentions; next: Q1470517 Toulouse-le-Château
+        the name is its label; undated; 177 sitelinks; 2 mentions; next: Q1470517 Toulouse-le-Château
   0.59  Q328755    person       1057–1101   Vermandois (2)                                  Hugh I, Count of Vermandois — French noble
         only the start of its name matches; 1057–1101, before the era; 34 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 34 sites
   0.48  Q134411    place                    West (2)                                        West Azerbaijan Province — province of Iran
@@ -327,316 +335,305 @@ Book-only names: 3, names the lake does not get as aliases, since they would tag
   "Justinian": 'Q41866', // Justinian I (in the shelf)
   "Numa": 'Q200031', // Numa Pompilius (in the shelf)
 
-Skipped by the overrides: 12
-  "Christian" (20) → Q23540 Protestantism: an adjective (“the Christian religion”), not Protestantism the run picked (24 December 2026)
+Skipped by the overrides: 11
+  "Christian" (21) → Q23540 Protestantism: an adjective (“the Christian religion”), not Protestantism the run picked (24 December 2026)
   "Theodoric" (8) → Q105105 Theodoric the Great: several kings: Theodoric, King of Austrasia, and Theodoric, King of Italy (24 December 2026)
   "Greek" (7) → Q9129 Greek: the language or an adjective, left as the earlier books leave it (24 December 2026)
   "Chinese" (6) → Q8733 Qing dynasty: the people or an adjective (“the Chinese”), not the Qing dynasty (24 December 2026)
   "Latin" (5) → Q19814 Romance langages: the language (“the Latin tongue”), not the Romance languages the run picked (24 December 2026)
+  "Paul" (4) → Q9200 Paul the Apostle: the jurist Paulus (“Paul, the jurist, says”), a man in an example (“whether Peter is the son of Paul”) and St. Paul, a place; not the apostle (24 December 2026)
   "Louis the Young" (3) → Q160190 Louis III the Younger: Louis VII of France (le Jeune), not Louis III the Younger of East Francia the run picked (24 December 2026)
-  "Paul" (3) → Q9200 Paul the Apostle: the jurist Paulus (“Paul, the jurist, says”), a man in an example (“whether Peter is the son of Paul”) and St. Paul, a place; not the apostle (24 December 2026)
   "Persian" (3) → Q9168 Persian: an adjective (“Persian pay”), not the language (24 December 2026)
   "Thomas Gage" (3) → Q581935 Thomas Gage: the traveller of “A New Survey of the West Indies” (Thomas Gage, died 1656), not the British general of 1721–1787 the run picked (24 December 2026)
   "Avitus" (2) → Q203198 Avitus: St. Avitus, bishop of Vienne (“Agobard and St. Avitus made such loud complaints”), not the Roman emperor (24 December 2026)
   "Civil War" (2) → Q8465 civil war: civil wars in general and the title of a book cited in a note (24 December 2026)
-  "Otho" (2) → Q1416 Otho: the Emperor Otho II (“the constitution of Otho II”), not the Roman emperor of 69 (24 December 2026)
 
-Unresolved: 149
-  "Beaumanoir" (64): no candidate fits: Q3065671 Beaumanoir family (undated and little known (1 sitelinks): a namesake); Q2968477 Château de Beaumanoir (Évran) (undated and little known (2 sitelinks): a namesake); Q3288649 Marcel Baudot (first dated 1902, after 1748)
-        c2608-n05: [2] [Beaumanoir] “on the ancient customs of Beauvoisis,” chap…
-  "Lombards" (61): no candidate fits: Q2599318 Lombardsijde (undated and little known (8 sitelinks): a namesake)
-        c2606-p07: …females nothing, and why, by the laws of the [Lombards], the sisters, the natural children, the othe…
-  "Burgundians" (49): no candidate is a person, place, polity, battle, war, organisation or work
+Unresolved: 144
+  "Beaumanoir" (73): no candidate fits: Q3065671 Beaumanoir family (undated and little known (1 sitelinks): a namesake); Q2968477 Château de Beaumanoir (Évran) (undated and little known (2 sitelinks): a namesake); Q3288649 Marcel Baudot (first dated 1902, after 1748)
+        c2608-n06: [3] [Beaumanoir] “on the ancient customs of Beauvoisis,” chap…
+  "Lombards" (64): no candidate fits: Q2599318 Lombardsijde (undated and little known (8 sitelinks): a namesake)
+        c2606-p08: …females nothing, and why, by the laws of the [Lombards],[4] the sisters, the natural children, the o…
+  "Burgundians" (51): no candidate is a person, place, polity, battle, war, organisation or work
         c2604-n02: [1] Law of the [Burgundians], tit. 47.
-  "French" (47): no candidate fits: Q142 France (first dated 1958, after 1748); Q30971 French Polynesia (first dated 1842, after 1748); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+  "French" (49): no candidate fits: Q142 France (first dated 1958, after 1748); Q30971 French Polynesia (first dated 1842, after 1748); Q691791 French River (undated and little known (14 sitelinks): a namesake)
         c2625-p02: …rved by the Portuguese, though it was by the [French]. Men who are together only for a short time,…
-  "Défontaines" (36): no candidate is a person, place, polity, battle, war, organisation or work
+  "Défontaines" (40): no candidate is a person, place, polity, battle, war, organisation or work
         c2823-p02: …e such great changes in the judiciary order. [Défontaines] was contemporary with that prince; Beaumanoi…
   "Louis the Debonnaire" (35): Wikidata has no item of that name
         c2818-p01: From Agobard’s letter to [Louis the Debonnaire] it might be inferred that the custom of judi…
+  "Ripuarians" (23): Wikidata has no item of that name
+        c2802-p04: …he barbarians, but chiefly in the law of the [Ripuarians][3] and the decrees of the kings of the first…
   "Germans" (22): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
-        c2322-p06: “The [Germans],” says Tacitus,[2] “never expose their child…
-  "Ripuarians" (22): Wikidata has no item of that name
-        c2802-p05: …he barbarians, but chiefly in the law of the [Ripuarians] /P and the decrees of the kings of the first…
+        c2322-p09: “The [Germans],” says Tacitus,[5] “never expose their child…
   "Voconian" (22): Wikidata has no item of that name
         c2606-p02: The [Voconian] law ordained that no woman should be left he…
   "Greeks" (19): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
         c2317-p01: … Greece by the nature of the government. The [Greeks] were a great nation, composed of cities, eac…
+  "Bavarians" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c2801-p01: …. He collected likewise the customs of those [Bavarians] and Germans, who were dependent on his kingd…
+  "Frag" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c2321-n46: [32] “[Frag]. of Ulpian,” tit. 29, sec. 3.
   "German" (16): no candidate fits: Q16957 East Germany (first dated 1949, after 1748); Q183 Germany (first dated 1949, after 1748); Q189266 Eastern Front (first dated 1941, after 1748)
         c2801-p08: …t of their empire, so that they had none but [German] laws. The same cannot be said of the laws of…
-  "Bavarians" (15): no candidate is a person, place, polity, battle, war, organisation or work
-        c2801-p01: …. He collected likewise the customs of those [Bavarians] and Germans, who were dependent on his kingd…
-  "Frag" (15): no candidate is a person, place, polity, battle, war, organisation or work
-        c2321-n42: … They could receive from their relatives.—‘t [Frag]. of Ulpian,” tit. 16, sec. 1. « € tbid.; and…
-  "Jews" (14): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1748)
-        c2321-p89: …ometimes they have promoted it, as among the [Jews], the Mahommedans, the Gaurs, and the Chinese…
+  "Jews" (15): no candidate fits: Q104635702 Jews (undated and little known (0 sitelinks): a namesake); Q78691551 People (first dated 1919, after 1748)
+        c2321-p106: …ometimes they have promoted it, as among the [Jews], the Mahommedans, the Gaurs, and the Chinese…
   "Saxons" (14): no candidate is a person, place, polity, battle, war, organisation or work
-        c2801-p01: ….[5] Charlemagne, the first that reduced the [Saxons], gave them the law still extant; and we need…
+        c2801-p01: ….[6] Charlemagne, the first that reduced the [Saxons], gave them the law still extant; and we need…
   "Ripuarian" (13): no candidate is a person, place, polity, battle, war, organisation or work
-        c2801-p01: … sages of their own nation. The tribe of the [Ripuarian] Franks having joined itself under Clovis[1] …
+        c2801-p01: …ges of their own nation.[1] The tribe of the [Ripuarian] Franks having joined itself under Clovis[2] …
+  "Boutillier" (11): no candidate fits: Q131792252 Q131792252 (first dated 1955, after 1748)
+        c2832-n05: [3] See the situation of things in [Boutillier]’s time, who lived in the year 1402.—“Somme R…
   "Mahommedan" (11): no candidate is a person, place, polity, battle, war, organisation or work
         c2325-n03: [1] [Mahommedan] countries surround it almost on every side.
-  "Boutillier" (10): no candidate fits: Q131792252 Q131792252 (first dated 1955, after 1748)
-        c2832-n03: [2] See the situation of things in [Boutillier]’s time, who lived in the year 1402.—* Somme …
+  "Capitulary of Charles the Bald" (10): Wikidata has no item of that name
+        c2828-n08: [4] See the [Capitulary of Charles the Bald], added to the law of the Lombards, book II. …
+  "Annals of Metz" (9): no candidate fits: Q1163463 Annals of Metz (undated and little known (12 sitelinks): a namesake)
+        c3011-p14: …number of bondmen, as we are informed by the [Annals of Metz].[6]
+  "Clotharius II" (9): Wikidata has no item of that name
+        c3019-p35: [Clotharius II] made a very wise decree; he forbade the pers…
+  "Edict of Pistes" (9): Wikidata has no item of that name
+        c2804-n24: [13] See art. 12 and 16 of the “[Edict of Pistes],” “in Cavilono,” “in Narbona,” etc.
   "Frisians" (9): no candidate is a person, place, polity, battle, war, organisation or work
-        c2801-p01: …huringians were also his subjects.[4] As the [Frisians] were subdued by Charles Martel and Pepin, th…
+        c2801-p01: …huringians were also his subjects.[5] As the [Frisians] were subdued by Charles Martel and Pepin, th…
   "Julian" (9): no candidate fits: Q188045 Julian Andretti (first dated 1970, after 1748); Q154946 Juliana of the Netherlands (first dated 1909, after 1748); Q250148 Julian Alfred Steyermark (first dated 1909, after 1748)
-        c2321-p11: … those who had children. Tacitus calls these [Julian] laws; to all appearance they were founded on…
+        c2321-p12: … those who had children. Tacitus calls these [Julian] laws;[13] to all appearance they were founde…
   "Mahommedans" (9): Wikidata has no item of that name
         c2305-p01: …conjunctions; and this is the case among the [Mahommedans], where there are several orders of wives, th…
-  "Annals of Metz" (8): no candidate fits: Q1163463 Annals of Metz (undated and little known (12 sitelinks): a namesake)
-        c3011-p23: …number of bondmen, as we are informed by the [Annals of Metz].[5]
-  "Edict of Pistes" (8): Wikidata has no item of that name
-        c2804-n23: [12] See art. 12 and 16 of the “[Edict of Pistes],” “in Cavilono,” “in Narbona,” etc,
-  "Ixiv" (8): no candidate fits: Q125714914 Q125714914 (undated and little known (0 sitelinks): a namesake)
-        c2820-p05: …Pp Book II. tit. 5, sec. 23., 308, and chap. [Ixiv]. p. 328.
-  "Ixvii" (8): Wikidata has no item of that name
-        c2827-n10: [4] Ibid., chap. 1xi. p. 312, aaa chap. [Ixvii]. p. 338.
+  "Hebo" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c3025-p25: …n among the barbarians. Tegan thus addresses [Hebo], whom this prince had drawn from the state o…
+  "Moribus Germanorum" (8): Wikidata has no item of that name
+        c2322-n10: [5] “De [Moribus Germanorum].”
   "Recessuinthus" (8): Wikidata has no item of that name
         c2604-p03: The law of [Recessuinthus] permits the children of the adulteress, or t…
   "Tegan" (8): no candidate fits: Q98740205 Sleepy Hallow (first dated 1999, after 1748); Q9356347 Q9356347 (first dated 1980, after 1748); Q110494634 Tegan K. Boehmer (undated and little known (0 sitelinks): a namesake)
-        c3025-p21: …ife of Louis the Debonnaire,”[12] written by [Tegan], that the bishops were the principal cause o…
-  "Capitulary of Charles the Bald" (7): Wikidata has no item of that name
-        c3013-n03: …ear 815, chap. i., which is agreeable to the [Capitulary of Charles the Bald], in the year 844, arts. 1 and 2.
+        c3025-p25: …ife of Louis the Debonnaire,”[17] written by [Tegan], that the bishops were the principal cause o…
   "Capitulary of Louis the Debonnaire" (7): Wikidata has no item of that name
         c2814-n04: … 59, sec. 4, and tit. 67, sec. 5, and in the [Capitulary of Louis the Debonnaire], added to the law of the Ripuarians in the y…
-  "Clotharius II" (7): Wikidata has no item of that name
-        c3019-p31: [Clotharius II] made a very wise decree; he forbade the pers…
-  "Collection of Voyages" (7): Wikidata has no item of that name
-        c2415-n02: [1] ‘* [Collection of Voyages] that Contributed to the establishment of the…
+  "Francorum" (7): Wikidata has no item of that name
+        c2818-n02: …et Domino nostro ut eos transferret ad legem [Francorum].”
   "Gothic" (7): no candidate is a person, place, polity, battle, war, organisation or work
         c2323-p01: …deliver it up defenceless to barbarians. The [Gothic] nations, the Getes, the Saracens and Tartars…
-  "Hebo" (7): no candidate is a person, place, polity, battle, war, organisation or work
-        c3025-p24: …the Debonnaire, was incapable of introducing [Hebo] into the order of the nobility. Hebo, as Arc…
   "Indians" (7): no candidate is a person, place, polity, battle, war, organisation or work
-        c2307-p04: …, the set time of marriage appointed for the [Indians] is at fourteen years for the man, and thirte…
+        c2307-p05: …, the set time of marriage appointed for the [Indians] is at fourteen years for the man, and thirte…
+  "Lacedaemonians" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c2317-p04: …to provide subsistence for the citizens. The [Lacedaemonians] were fed by the Helotes, the Cretans by the …
+  "Life of Louis the Debonnaire" (7): Wikidata has no item of that name
+        c2804-n20: …Languedoc.” And the uncertain author of the “[Life of Louis the Debonnaire],” upon the demand made by the people of Sept…
   "Lindembrock" (7): Wikidata has no item of that name
         c2804-n12: …e the Capitularies added to the Salic law in [Lindembrock], at the end of that law, and the different c…
   "Somme Rurale" (7): Wikidata has no item of that name
-        c2832-n03: …illier’s time, who lived in the year 1402.—* [Somme Rurale],” book I. pp. Ig and 20.
+        c2832-n05: …tillier’s time, who lived in the year 1402.—“[Somme Rurale],” book I. pp. 19 and 20.
+  "Chaindasuinthus" (6): Wikidata has no item of that name
+        c2801-n10: …ed by Leovigildus. See Isidorus’s chronicle. [Chaindasuinthus] and Recessuinthus reformed them. Egigas orde…
   "Clotharius I" (6): Wikidata has no item of that name
         c3102-p11: …e place where it was given, attributes it to [Clotharius I]. But I say it belongs to Clotharius II, for …
   "Institutions of St" (6): no candidate is a person, place, polity, battle, war, organisation or work
-        c2834-p06: …t form of judging, and that derived from the [Institutions of St]. Louis was improved. And, indeed, Beaumanoir…
-  "Life of Louis the Debonnaire" (6): Wikidata has no item of that name
-        c2804-n19: …Languedoc.” And the uncertain author of the “[Life of Louis the Debonnaire],” upon the demand made by the people of Sept…
+        c2834-p08: …t form of judging, and that derived from the [Institutions of St]. Louis was improved. And, indeed, Beaumanoir…
+  "Lacedaemonian" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c2307-p02: …iages regulated by the magistrates: this the [Lacedaemonian] magistrates performed.
   "Saracens" (6): no candidate fits: Q20264132 Saracens and Crusaders (first dated 1846, after 1748)
         c2323-p01: …rbarians. The Gothic nations, the Getes, the [Saracens] and Tartars by turns harassed them; and soon…
+  "Spaniards" (6): no candidate fits: Q19170352 Ispantsy (first dated 1830, after 1748); Q66107741 Spaniards (first dated 1879, after 1748)
+        c2307-p03: …as Gage says in regard to the conduct of the [Spaniards] in the West Indies.[1]
   "Thuringians" (6): no candidate is a person, place, polity, battle, war, organisation or work
-        c2801-p01: …e was given by the same Theodoric, since the [Thuringians] were also his subjects.[4] As the Frisians w…
-  "Foe" (5): no candidate fits: Q196232 Friends of the Earth (first dated 1971, after 1748); Q895467 Arnold Förster (first dated 1810, after 1748)
-        c2411-n02: …This is the inconvenience of the doctrine of [Foe] and Laockium.
+        c2801-p01: …e was given by the same Theodoric, since the [Thuringians] were also his subjects.[5] As the Frisians w…
+  "Collection of Voyages" (5): Wikidata has no item of that name
+        c2316-n05: [3] See the “[Collection of Voyages] that contributed to the establishment of the…
+  "Edifying Letters" (5): Wikidata has no item of that name
+        c2403-n07: …pia,” by M. Ponce, Physician. “Collection of [Edifying Letters].”
   "Hist" (5): no candidate is a person, place, polity, battle, war, organisation or work
-        c2502-n08: …e religion of Sintos has not. horse’s feet.—“[Hist]. of the Tartars,”’ p. 73a) =
-  "Moribus Germanorum" (5): Wikidata has no item of that name
-        c2322-n05: [1] Lib. ILI. “de legib.” 2‘* De [Moribus Germanorum].”
+        c2503-n05: …Koran, and threw it under his horse’s feet.—“[Hist]. of the Tartars,” p. 273.
+  "Lives of the Saints" (5): no candidate fits: Q139073526 Lives of the Saints (undated and little known (1 sitelinks): a namesake); Q1416359 Lives of the Saints (dated 1990, after 1748)
+        c2836-n29: [19] See these laws in the “[Lives of the Saints],” of the month of June, tom. iii. p. 26.
   "Ostrogoths" (5): no candidate is a person, place, polity, battle, war, organisation or work
-        c2818-p11: …taly, suppressed the single combat among the [Ostrogoths]; ¥ and the laws of Chaindasuinthus and Reces…
-  "Spaniards" (5): no candidate fits: Q19170352 Ispantsy (first dated 1830, after 1748); Q66107741 Spaniards (first dated 1879, after 1748)
-        c2307-p03: …as Gage says in regard to the conduct of the [Spaniards] in the West Indies.»
+        c2818-p18: …taly, suppressed the single combat among the [Ostrogoths];[12] and the laws of Chaindasuinthus and Rec…
   "Turks" (5): no candidate fits: Q18221 Turks and Caicos Islands (first dated 1973, after 1748); Q2590736 Ruud Feltkamp (first dated 1989, after 1748); Q2670634 Turks Fruit (dated 1969, after 1748)
-        c2502-n08: … remarked all over the world. See, as to the [Turks], the “Missions of the Levant’; the “Collecti…
-  "Chaindasuinthus" (4): Wikidata has no item of that name
-        c2801-n11: …s for that purpose; nevertheless the laws of [Chaindasuinthus] and Recessuinthus were preserved, as appears…
-  "Czesar" (4): no candidate fits: Q121600775 Czesare (undated and little known (0 sitelinks): a namesake)
-        c2321-p11: …orship, and would even be censors themselves [Czesar] gave rewards to those who had many children.…
-  "Edifying Letters" (4): Wikidata has no item of that name
-        c2415-n03: [2] [Edifying Letters],” collect. 15,
+        c2502-n09: … remarked all over the world. See, as to the [Turks], the “Missions of the Levant”; the “Collecti…
+  "Annal" (4): no candidate fits: Q275655 Annalen der Physik (first dated 1790, after 1748)
+        c2321-n19: [13] “Julias rogationes.”—“[Annal].” lib. III.
+  "Custom of Beauvoisis" (4): Wikidata has no item of that name
+        c2817-n13: [6] See Beaumanoir on the “[Custom of Beauvoisis],” chap. lxi. See also the law of the Angli, …
   "Egyptians" (4): no candidate fits: Q140286746 Egyptians (undated and little known (0 sitelinks): a namesake); Q19923925 Egyptians Raising Water from the Nile (first dated 1890, after 1748); Q406382 Egyptians Party (first dated 2011, after 1748)
-        c2504-p08: …e clergy as a separate body. Thus, among the [Egyptians], the Jews, and the Persians,[3] they consecr…
-  "Gauls" (4): no candidate fits: Q15056276 Gaulsbach (undated and little known (4 sitelinks): a namesake); Q1290014 Gaulskopf (undated and little known (3 sitelinks): a namesake); Q1450058 Gaulskopf (undated and little known (2 sitelinks): a namesake)
-        c2317-n05: [3] The [Gauls], who were in the same circumstances i ner. B…
-  "Ixiii" (4): Wikidata has no item of that name
-        c2819-n12: [5] See Beaumanoir, chap. [Ixiii]. p. 32s.
-  "Lacedaemonian" (4): no candidate is a person, place, polity, battle, war, organisation or work
-        c2307-p02: …iages regulated by the magistrates: this the [Lacedaemonian] magistrates performed.
-  "Lacedaemonians" (4): no candidate is a person, place, polity, battle, war, organisation or work
-        c2317-p04: …to provide subsistence for the citizens. The [Lacedaemonians] were fed by the Helotes, the Cretans by the …
-  "Lives of the Saints" (4): no candidate fits: Q139073526 Lives of the Saints (undated and little known (1 sitelinks): a namesake); Q1416359 Lives of the Saints (dated 1990, after 1748)
-        c2836-n17: [7] See these laws in the “‘[Lives of the Saints],” of the month of June, tom. iii. p. 26.:
+        c2504-p08: …e clergy as a separate body. Thus, among the [Egyptians], the Jews, and the Persians,[4] they consecr…
+  "Foe" (4): no candidate fits: Q196232 Friends of the Earth (first dated 1971, after 1748); Q895467 Arnold Förster (first dated 1810, after 1748)
+        c2411-n02: …This is the inconvenience of the doctrine of [Foe] and Laockium.
+  "Marsnam" (4): no candidate fits: Q2452442 Meerssen (undated and little known (9 sitelinks): a namesake)
+        c3123-n07: …so the Capitulary of the assembly held “apud [Marsnam]” in the year 847, art. 4, wherein the clergy…
+  "Otho II" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c2818-p05: …d,” says the preamble to the constitution of [Otho II]:[3] “this is, that if the title to an estate…
   "Pactus" (4): no candidate is a person, place, polity, battle, war, organisation or work
-        c2813-n06: …eater degree of liberty. See tit. 76 of the “[Pactus] legis Salicz.’”’
+        c2813-n08: …eater degree of liberty. See tit. 76 of the “[Pactus] legis Salicae.”
   "Persians" (4): no candidate is a person, place, polity, battle, war, organisation or work
         c2420-p01: The sacred books[1] of the ancient [Persians] say, “If you would be holy instruct your chi…
-  "Tf" (4): no candidate fits: Q129003 French Southern and Antarctic Lands (first dated 1955, after 1748)
-        c2513-p06: “[Tf] you are cruel to us, you are much more so to…
+  "Polit" (4): no candidate fits: Q392897 Polytechnic University of Turin (first dated 1906, after 1748); Q522109 Wrocław University of Science and Technology (first dated 1910, after 1748); Q1424978 Silesian University of Technology (first dated 1945, after 1748)
+        c2306-n05: [1] Aristotle, “[Polit].” lib. VI. cap. iv.
   "Theod" (4): no candidate fits: Q33866 Theodore Roosevelt (first dated 1858, after 1748); Q76632 Theodor Fontane (first dated 1819, after 1748); Q184212 Théodore Géricault (first dated 1791, after 1748)
-        c2321-n42: …. 16, sec. 1. « € tbid.; and leg. unic. cod. [Theod].
-  "Annal" (3): no candidate fits: Q275655 Annalen der Physik (first dated 1790, after 1748)
-        c2321-n22: [12] t f i a Julias rogationes.”—” [Annal].” lib. a:
+        c2321-n51: [36] Ibid.; and leg. unic. cod. [Theod]. “de Infirm. poenis caelib. et orbit.”
+  "Treaty of Andely" (4): Wikidata has no item of that name
+        c3124-p02: …the comparison which may be made between the [Treaty of Andely],[2] by Gontram, Childebert, and Queen Bruneh…
+  "Villa Sparnaco" (4): Wikidata has no item of that name
+        c3114-n05: …les the Bald, in the year 846, chap. xx. “in [Villa Sparnaco],” Baluzius’s edition, tom. ii. p. 31, and th…
   "Bayle" (3): no candidate fits: Q5279406 Bayley (first dated 1989, after 1748); Q357476 Blaze Bayley (first dated 1963, after 1748); Q4874556 Bayle St. John (first dated 1822, after 1748)
         c2402-p01: Mr. [Bayle] has pretended to prove[1] that it is better …
   "Beauvoisis" (3): no candidate fits: Q2893359 Beauvaisis (undated and little known (4 sitelinks): a namesake); Q41618443 Jean Thierry (undated and little known (1 sitelinks): a namesake)
-        c2608-n05: [2] Beaumanoir “on the ancient customs of [Beauvoisis],” chap. xviii.
+        c2608-n06: [3] Beaumanoir “on the ancient customs of [Beauvoisis],” chap. xviii.
   "Burgundionibus" (3): Wikidata has no item of that name
-        c3008-n03: [1] “Ut non ampli ioni ea plius a [Burgundionibus] qui infra venerunt requiratur pepe presens n…
+        c3008-n04: [2] “Ut non amplius a [Burgundionibus] qui infra venerunt requiratur quam ad praese…
   "Capitulary de Villis" (3): Wikidata has no item of that name
         c3015-p01: … I prove it with respect to the king, by the [Capitulary de Villis]; with regard to the clergy, by the codes of …
   "Carisiaco" (3): Wikidata has no item of that name
-        c2804-n19: …the people of Septimania, at the assembly in [Carisiaco], in Duchesne’s “Collec tion,” tom. ii. p. 31…
+        c2804-n20: …the people of Septimania, at the assembly in [Carisiaco], in Duchesne’s “Collection,” tom. ii. p. 316…
   "Collection of Ordinances" (3): Wikidata has no item of that name
-        c2819-n08: …er of Tous the Fat, in the year 1145, in the [Collection of Ordinances].
+        c2819-n08: …r of Louis the Fat, in the year 1145, in the [Collection of Ordinances].
   "Consul" (3): no candidate fits: Q372690 consulate general (undated and little known (10 sitelinks): a namesake)
-        c2321-p34: …he pursuit or in the exercise of honors.“The [Consul] who had the most numerous offspring was the …
-  "Custom of Beauvoisis" (3): Wikidata has no item of that name
-        c2819-n13: [6] See the “[Custom of Beauvoisis],” chap. xxviii. p. 203.
+        c2321-p39: …ursuit or in the exercise of honors.[26] The [Consul] who had the most numerous offspring was the …
   "Falcidian" (3): no candidate is a person, place, polity, battle, war, organisation or work
-        c2916-p35: The [Falcidian] law ordained among the Romans, that the heir…
+        c2916-p40: The [Falcidian] law ordained among the Romans, that the heir…
   "Forbin" (3): no candidate is a person, place, polity, battle, war, organisation or work
-        c2417-n04: …ii. p. 303. See also “Memoirs”? of the C. de [Forbin], and what he says of the people of Ma: cassa…
+        c2417-n07: …vii. p. 303. See also “Memoirs” of the C. de [Forbin], and what he says of the people of Macassar.
   "Fragments of Ulpian" (3): Wikidata has no item of that name
-        c2321-n21: [11] The 14th title of the “[Fragments of Ulpian] “distinguishes very rightly between the Juli…
-  "Francorum" (3): Wikidata has no item of that name
-        c2818-n03: …et Domino nostro ut eos transferret ad legem [Francorum].” nie Ee Lombards, book II. tit.
+        c2321-n28: [18] The 14th title of the “[Fragments of Ulpian]” distinguishes very rightly between the Juli…
+  "Gauls" (3): no candidate fits: Q15056276 Gaulsbach (undated and little known (4 sitelinks): a namesake); Q1290014 Gaulskopf (undated and little known (3 sitelinks): a namesake); Q1450058 Gaulskopf (undated and little known (2 sitelinks): a namesake)
+        c2317-n03: [2] The [Gauls], who were in the same circumstances acted in…
   "Gaurs" (3): no candidate fits: Q60443180 Gaursanda (undated and little known (1 sitelinks): a namesake); Q17053415 Gaursons India (first dated 1995, after 1748)
-        c2321-p89: … it, as among the Jews, the Mahommedans, the [Gaurs], and the Chinese; at others they have put a …
+        c2321-p106: … it, as among the Jews, the Mahommedans, the [Gaurs], and the Chinese; at others they have put a …
   "Indian" (3): no candidate fits: Q1415 Indiana (first dated 1816, after 1748); Q6346 Indianapolis (first dated 1821, after 1748); Q1091034 Indian Motorcycle (first dated 1901, after 1748)
         c2422-p04: The Mahommedan and [Indian] religions embrace an infinite number of peop…
+  "Inst" (3): no candidate fits: Q859363 Paris Institute of Political Studies (first dated 1872, after 1748); Q156616 National Institute of Statistics and Economic Studies (first dated 1946, after 1748); Q391083 Pasteur Institute (first dated 1887, after 1748)
+        c2701-n08: …See the “Frag. of Ulpian,” sec. 8, tit. 26. “[Inst].” tit. 3, “in praemio ad S. C. Tertullianum.…
   "Italian" (3): no candidate fits: Q38 Italy (first dated 1946, after 1748); Q214195 Italian National Institute of Statistics (first dated 1926, after 1748)
-        c2624-p03: Hence it follows, that the laws of an [Italian] republic where bearing fire-arms is punished…
-  "Ixxviii" (3): Wikidata has no item of that name
-        c2829-n08: [4] Ibid. book II. chap. xv. qibid. book I. [Ixxviii]., and chap. book II. chap. xv.
-  "Ixxxix" (3): Wikidata has no item of that name
-        c3020-p10: chap. [Ixxxix]., which is explained by Lombards, book I, ch…
+        c2624-p03: Hence it follows, that the laws of an [Italian] republic,[1] where bearing fire-arms is puni…
+  "Japanese" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c2503-n08: …osition of mind has been communicated to the [Japanese], who, as it may be easily proved, derive the…
   "Juliam" (3): no candidate fits: Q75525390 Juliam Mario Caccia-Birch (undated and little known (0 sitelinks): a namesake); Q109692640 Juliaman Saragih (undated and little known (0 sitelinks): a namesake); Q124705041 Júlia Mérida Coli (first dated 1995, after 1748)
-        c2608-n03: [1] Leg. ff. “ad leg. [Juliam] peculatus.”’
-  "Lacedemonians" (3): Wikidata has no item of that name
-        c2317-p04: … limit the number of regular troops: now the [Lacedemonians] were an army maintained by the peasants: it …
+        c2608-n03: [1] Leg. ff. “ad leg. [Juliam] peculatus.”
   "Leger" (3): no candidate fits: Q157183 Fernand Léger (first dated 1881, after 1748); Q21390700 Jane St. Leger (undated and little known (1 sitelinks): a namesake); Q22111232 Théo Léger (first dated 1989, after 1748)
-        c2812-n03: [2] “Life of St. [Leger].
+        c2812-n05: [4] “Life of St. [Leger].”
   "Loyseau" (3): no candidate is a person, place, polity, battle, war, organisation or work
-        c3020-p27: Whoever has the curiosity to look into [Loyseau] o will be surprised at the manner in which t…
+        c3020-p27: Whoever has the curiosity to look into [Loyseau][14] will be surprised at the manner in which…
   "Othos" (3): no candidate fits: Q2037007 Othos (undated and little known (5 sitelinks): a namesake)
         c2818-p05: …the popes inconsiderable; at a time when the [Othos] came to revive the dignity of the empire in …
-  "Polit" (3): no candidate fits: Q392897 Polytechnic University of Turin (first dated 1906, after 1748); Q522109 Wrocław University of Science and Technology (first dated 1910, after 1748); Q1424978 Silesian University of Technology (first dated 1945, after 1748)
-        c2306-n05: [1] Aristotle, “[Polit].” lib. VI. cap. iv. { #Ibid. lib. III. cap. …
   "Romanis" (3): no candidate is a person, place, polity, battle, war, organisation or work
-        c3010-n04: …us personis ingenuis tam Burgundionibus quam [Romanis].”—Ibid. sec. 2. # Tit. 57.
+        c3010-n05: …us personis ingenuis tam Burgundionibus quam [Romanis].”—Ibid. sec. 2.
   "Salian" (3): no candidate fits: Q5813478 Salian (undated and little known (6 sitelinks): a namesake); Q11078535 Salian Town (undated and little known (1 sitelinks): a namesake)
-        c2812-p05: …almost generally, in places inhabited by the [Salian] Franks, this Salic law, how personal soever,…
+        c2812-p07: …almost generally, in places inhabited by the [Salian] Franks, this Salic law, how personal soever,…
+  "Second Oration" (3): Wikidata has no item of that name
+        c2701-n44: …conius, Tribune of the people. See Cicero’s “[Second Oration] against Verres.” In the “Epitome” of T. Livy…
   "Sextilius" (3): no candidate is a person, place, polity, battle, war, organisation or work
-        c2701-p65: …my younger days,” says he, “I was desired by [Sextilius] to accompany him to his friends, in order to…
+        c2701-p73: …my younger days,” says he, “I was desired by [Sextilius] to accompany him to his friends, in order to…
   "Sicut" (3): no candidate fits: Q141689691 Privilege of Poverty (undated and little known (1 sitelinks): a namesake); Q136921010 P (undated and little known (0 sitelinks): a namesake); Q24007503 Sicuța Murgu (undated and little known (0 sitelinks): a namesake)
-        c3021-n17: …858, art. 7, in the Capitularies, p. 108. ‘* [Sicut] ille res et facultates, in quibus vivunt cle…
+        c3021-n17: …r 858, art. 7, in the Capitularies, p. 108. “[Sicut] ille res et facultates, in quibus vivunt cle…
   "South Gaul" (3): no candidate fits: Q102764958 South Gaulish (Samian Ware Kilnregion) (undated and little known (0 sitelinks): a namesake)
-        c2807-p05: … subsisted in the demesnes they possessed in [South Gaul].» These countries being distant from the cen…
-  "Treaty of Andely" (3): Wikidata has no item of that name
-        c3124-p02: …the comparison which may be made between the [Treaty of Andely],[1] by Gontram, Childebert, and Queen Bruneh…
-  "Villa Sparnaco" (3): Wikidata has no item of that name
-        c3114-n04: …rles the Bald, in the ear 846, chap. xx. “in [Villa Sparnaco],”’ Balusins’s edition, tom. ii. p, 31, and t…
+        c2807-p05: … subsisted in the demesnes they possessed in [South Gaul].[4] These countries being distant from the c…
   "Additio" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2820-p05: … fought on foot and with bastons. Hence it n“[Additio] sapientium Willemari,” t See Beaumanoir, iii…
+        c2820-n02: [1] “[Additio] sapientium Willemari,” tit. 5.
   "Agricolis" (2): Wikidata has no item of that name
-        c3010-n02: …confirmed by the whole title of the code “de [Agricolis] et Censitis et Colonis.”
+        c3010-n03: …confirmed by the whole title of the code “de [Agricolis] et Censitis et Colonis.”
   "Anglorum" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c3018-n13: …n the Collection te Wiliem Lea tecs teen eee [Anglorum] legibus.”
+        c3018-n06: …e Collection of William Lambard, “de priscis [Anglorum] legibus.”
+  "Anonymous Continuator" (2): Wikidata has no item of that name
+        c3103-n04: …icle,” chap. liv., in the year 626, and his “[Anonymous Continuator],” chap. ci., in the year 695, and chap. cv.,…
   "Argobastes" (2): Wikidata has no item of that name
-        c3104-p04: …e have only to cast an eye on the conduct of [Argobastes], a Frank by nation, on whom Valentinian had …
+        c3104-p05: …e have only to cast an eye on the conduct of [Argobastes],[2] a Frank by nation, on whom Valentinian h…
   "Armoricans" (2): Wikidata has no item of that name
         c3024-p02: … one. Does he prove that the republic of the [Armoricans] invited Clovis; or even concluded any treaty…
   "Attiniacum" (2): Wikidata has no item of that name
-        c3015-n11: …of Charles the Bald, in the year 854, “‘apud [Attiniacum],” art. 6: ‘
+        c3015-n16: … of Charles the Bald, in the year 854, “apud [Attiniacum],” art. 6.
   "Auth" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2609-n10: [3] [Auth]. hodie quantiscumque cod. “de repudiis.” d A…
-  "Balu" (2): no candidate fits: Q2049688 S. P. Balasubrahmanyam (first dated 1946, after 1748); Q163239 Balochistan (first dated 1970, after 1748); Q11764385 Balu (first dated 1961, after 1748)
-        c3018-n12: …nnaire ° Ss See bat 819, pase 14, edition of [Balu]- . - 1. p. 615.
+        c2609-n11: [4] [Auth]. hodie quantiscumque cod. “de repudiis.”
   "Bonoilum" (2): Wikidata has no item of that name
-        c3111-n21: [13] “Concilium apud [Bonoilum],” the 16th year of Charles the Bald, in the …
+        c3111-n23: [15] “Concilium apud [Bonoilum],” the 16th year of Charles the Bald, in the …
   "Burgundioni" (2): Wikidata has no item of that name
-        c3010-n04: [2] ‘Si dentem optimati [Burgundioni] vel Romano nobili excusserit.” Tit. 26, sec.…
+        c3010-n05: [3] “Si dentem optimati [Burgundioni] vel Romano nobili excusserit.” Tit. 26, sec.…
   "Capitulare" (2): no candidate fits: Q700924 end of World War II in Europe (first dated 1945, after 1748)
-        c3020-n19: [6] “[Capitulare] incerti anni,” chap. Alig 4 luzius, tom. i. …
+        c3020-n16: [8] “[Capitulare] incerti anni,” chap. lvii., in Baluzius, tom…
   "Capitulary of Compiegne" (2): Wikidata has no item of that name
-        c3111-p18: By the [Capitulary of Compiégne] it is enacted that the king’s commissary sha…
+        c3111-p19: By the [Capitulary of Compiegne][13] it is enacted that the king’s commissary…
   "Capitulary of Pepin" (2): Wikidata has no item of that name
-        c3111-n12: …As appears by the preceding note, and by the [Capitulary of Pepin], King of tialy, where it says that the King …
+        c3111-n14: …As appears by the preceding note, and by the [Capitulary of Pepin], King of Italy, where it says that the King …
   "Catholics" (2): no candidate fits: Q1736306 Catholics (dated 1972, after 1748)
-        c2423-n04: …was doatileas made only for the Pagans,; The [Catholics] lie more towards the Bay and the Protestants…
+        c2423-n07: [3] The [Catholics] lie more towards the south, and the Protesta…
   "Censitis" (2): Wikidata has no item of that name
-        c3010-n02: …the whole title of the code “de Agricolis et [Censitis] et Colonis.”
-  "Chron" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c3006-n04: … Gallicis senatoribus diviserunt.”—Marius’s “[Chron] icle”’ in the year 456.
+        c3010-n03: …the whole title of the code “de Agricolis et [Censitis] et Colonis.”
+  "Collection of Angezise" (2): Wikidata has no item of that name
+        c3015-n16: …e year 805, arts. 20 and 23, inserted in the [Collection of Angezise], book III. art. xv. This is agreeable to tha…
   "Colonis" (2): no candidate fits: Q382116 Caucasian War (first dated 1763, after 1748)
-        c3010-n02: …tle of the code “de Agricolis et Censitis et [Colonis].”
+        c3010-n03: …tle of the code “de Agricolis et Censitis et [Colonis].”
   "Comites" (2): no candidate fits: Q115519385 Comites (first dated 1985, after 1748)
-        c3003-n03: [2] ‘* [Comites],’
+        c3003-n04: [3] “[Comites].”
   "Council of Paris" (2): no candidate fits: Q2992015 Council of Paris (undated and little known (3 sitelinks): a namesake); Q775994 Council of Paris (first dated 1968, after 1748); Q2992021 Council of Paris (614) (undated and little known (4 sitelinks): a namesake)
-        c3021-n14: [9] In the [Council of Paris], in the year 615. Episcopi vel potentes, qui…
+        c3021-n12: [7] In the [Council of Paris], in the year 615. “Episcopi vel potentes, qu…
   "Count de Boulainvilliers" (2): Wikidata has no item of that name
-        c3010-p07: The [Count de Boulainvilliers]@ is mistaken in the capital point of his sys…
-  "Customs of Beauvoisis" (2): Wikidata has no item of that name
-        c2817-n03: …r disputes by the sword. Beaumanoir on the “‘[Customs of Beauvoisis].”
-  "Dp" (2): no candidate fits: Q423 North Korea (first dated 1948, after 1748); Q1142007 Labour Party (first dated 2003, after 1748); Q4157645 Democratic Party (first dated 1954, after 1748)
-        c2321-n70: … Papia Poppea.”—Tacit. ** Annal.’”’ lib. lt. [Dp]» 117:
+        c3010-p09: The [Count de Boulainvilliers] is mistaken in the capital point of his syst…
+  "Dagoberto" (2): no candidate fits: Q943432 Dagoberto (first dated 1983, after 1748); Q2019876 Dagoberto Fontes (first dated 1943, after 1748); Q1157363 Dagoberto Sosa Arriaga (first dated 1955, after 1748)
+        c3103-n11: …ementatio Austrasiorum, dum se cernebant cum [Dagoberto] odium incurrisse, et assidue expoliarentur.”…
   "Du Tillet" (2): no candidate fits: Q3066132 Du Tillet (undated and little known (2 sitelinks): a namesake); Q4945286 Du Tillet (undated and little known (1 sitelinks): a namesake)
-        c2840-n04: [3] See [Du Tillet] on the as a Paes: in, book I. chap. pee Pe e…
+        c2839-n05: [1] See [Du Tillet] on the court of peers. See also Laroche, Fla…
   "Egigas" (2): Wikidata has no item of that name
-        c2801-n11: …ndacuintind and Recessuinthus reformed them. [Egigas] ordered the code now extant to be made, and …
+        c2801-n10: …ndasuinthus and Recessuinthus reformed them. [Egigas] ordered the code now extant to be made, and …
+  "Emperor Otho I" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c2818-p05: …elves were sure of gaining their point.” The [Emperor Otho I] having caused himself to be crowned at Rome[…
+  "Father Sirmond" (2): Wikidata has no item of that name
+        c2916-n09: …o the Theodosian code in the first volume of [Father Sirmond]’s works, p. 737.
   "Floachatus" (2): Wikidata has no item of that name
-        c3103-p14: …ldis engaged the lords of Burgundy to choose [Floachatus] for their mayor.[3] The latter despatched le…
+        c3103-p18: …ldis engaged the lords of Burgundy to choose [Floachatus] for their mayor.[12] The latter despatched l…
+  "Galliae" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c3007-n02: [1] “Burgundiones partem [Galliae] occuparunt, terrasque cum Gallicis senatorib…
   "Gothi" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2804-n19: … 366. Facta pactione cum Francis, quod illic [Gothi] patriis legibus, moribus paternis vivant. Et…
+        c2804-n20: … 366. Facta pactione cum Francis, quod illic [Gothi] patriis legibus, moribus paternis vivant. Et…
   "Hispanis" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c3013-n04: [2] “‘Pro [Hispanis] inpartibus Aquitaniz, Septimanie, et Provinc…
-  "Ifa" (2): no candidate fits: Q1475056 Iraq Football Association (first dated 1948, after 1748); Q3339070 New York University Institute of Fine Arts (first dated 1925, after 1748); Q15930881 Irish Farmers' Association (first dated 1955, after 1748)
-        c2825-p09: [Ifa] man who had been mortally wounded had exculp…
+        c3013-n04: [2] “Pro [Hispanis] in partibus Aquitaniae, Septimaniae, et Prov…
   "Infirm" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2321-n43: [28] [Infirm]. pcenis czlib. et orbit.”
+        c2321-n51: [36] Ibid.; and leg. unic. cod. Theod. “de [Infirm]. poenis caelib. et orbit.”
   "Institutes of Justinian" (2): no candidate fits: Q142034243 Institutes of Justinian (undated and little known (0 sitelinks): a namesake)
-        c2701-p50: In the [Institutes of Justinian] a and Theophilus,[21] mention is made of a c…
-  "Ixii" (2): Wikidata has no item of that name
-        c2827-n31: [17] Beaumanoir, chap. [Ixii]. p. 322, Défontaines, chap. xxii. j
-  "Ixxx" (2): Wikidata has no item of that name
-        c3103-n11: …oscuntur.” —Fredegarius’s “Chronicle,” chap. [Ixxx]., in the year 632, Nate
-  "Japanese" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2514-p02: Punishments among the [Japanese] are considered as the revenge of an insult d…
+        c2701-p54: In the [Institutes of Justinian][28] and Theophilus,[29] mention is made of a…
+  "Italiam" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c3134-p11: [Italiam], Italiam[7]
   "Julius Capitolinus" (2): no candidate is a person, place, polity, battle, war, organisation or work
         c2917-p01: …slator; the facts are always wrongly stated. [Julius Capitolinus] says,[1] that Trajan often refused to give t…
-  "Lacedemonian" (2): no candidate fits: Q19090064 Lacedemonian Instruction (undated and little known (1 sitelinks): a namesake)
-        c2909-p03: Plato’s law was formed upon the [Lacedemonian] institutions, where the orders of the magist…
+  "Kempfer" (2): no candidate fits: Q33266155 Kempfer Lake (undated and little known (1 sitelinks): a namesake)
+        c2312-n03: [2] See [Kempfer], who gives a computation of the people of Me…
+  "Law of the Lombards" (2): Wikidata has no item of that name
+        c2818-n08: …s mutata lege, facinus indignum destrueret.”—[Law of the Lombards], book II. tit. 55, chap. xxxiv.
   "Life of Numa" (2): no candidate fits: Q87210389 Life of Numa Pompilius (undated and little known (2 sitelinks): a namesake)
-        c2321-n52: [33] Plutarch, “[Life of Numa].”
+        c2321-n47: [33] Plutarch, “[Life of Numa].”
+  "Life of Solon" (2): no candidate fits: Q87208306 Life of Solon (undated and little known (2 sitelinks): a namesake)
+        c2605-n03: [2] Plutarch, “[Life of Solon].”
+  "Louis the Fat" (2): Wikidata has no item of that name
+        c2819-p07: …is thy contempt.” Upon which they fought.[2] [Louis the Fat] reformed this custom.[3]
   "Luitprandus" (2): Wikidata has no item of that name
         c2801-p09: …tharis were followed by those of Grimoaldus, [Luitprandus], Rachis, and Astulphus, but did not assume a…
-  "Marsnam" (2): no candidate fits: Q2452442 Meerssen (undated and little known (9 sitelinks): a namesake)
-        c3123-n06: …also the Capitulary of the year 851, “‘aptud [Marsnam], arts. 6 and 7, which confirms the nobility …
   "Nentechildis" (2): Wikidata has no item of that name
-        c3103-p12: …g himself near his end, recommended his wife [Nentechildis] and his son Clovis to the care of Aig.[2] Th…
-  "Otho II" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2818-p05: …e of the absence of particular persons. When [Otho II] and Conrad, King of Burgundy, arrived in Ita…
+        c3103-p14: …g himself near his end, recommended his wife [Nentechildis] and his son Clovis to the care of Aega. The …
+  "New Survey of the West Indies" (2): Wikidata has no item of that name
+        c2307-n04: [1] “A [New Survey of the West Indies],” by Thomas Gage, p. 345, 3d edit.
+  "Novelle" (2): Wikidata has no item of that name
+        c2842-p01: … they had already the Justinian code and the [Novelle]. I mentioned before, that this code had been…
+  "Papia Poppaea" (2): Wikidata has no item of that name
+        c2321-p24: …, which was called after his name, Julia and [Papia Poppaea], from the names of the Consuls for part of t…
   "Pippino" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2804-n19: …aternis vivant. Et sic Narbonensis provincia [Pippino] subjicitur. And a chronicle of . the year 75…
+        c2804-n20: …aternis vivant. Et sic Narbonensis provincia [Pippino] subjicitur. And a chronicle of the year 759,…
   "Porcian" (2): no candidate fits: Q3908467 Porciano (undated and little known (7 sitelinks): a namesake); Q18491133 Porciano (undated and little known (6 sitelinks): a namesake); Q18485868 Porciano (undated and little known (5 sitelinks): a namesake)
         c2913-p03: When the [Porcian] laws abolished the custom of whipping the ci…
   "Protarius" (2): Wikidata has no item of that name
-        c3101-p10: …e to those troops. Fredegarius relates, that [Protarius],[6] Brunehaut’s favorite, stripped the lords…
+        c3101-p11: …e to those troops. Fredegarius relates, that [Protarius],[7] Brunehaut’s favorite, stripped the lords…
   "Receptatoribus" (2): Wikidata has no item of that name
-        c2912-n02: [1] Leg. 1 ff. “‘de [Receptatoribus].”
+        c2912-n02: [1] Leg. 1 ff. “de [Receptatoribus].”
   "Sabbath" (2): no candidate fits: Q111148364 Sabbath Sandy Obot (undated and little known (4 sitelinks): a namesake); Q106857265 Sabbath (first dated 1944, after 1748)
-        c2423-p03: … ordained that the people should rest on the [Sabbath], he made this decree for the cities,[1] and …
-  "Salicz" (2): Wikidata has no item of that name
-        c2813-n06: …of liberty. See tit. 76 of the “Pactus legis [Salicz].’”’
+        c2423-p04: … ordained that the people should rest on the [Sabbath], he made this decree for the cities,[2] and …
   "Scythians" (2): no candidate fits: Q135906279 Scythians in Donbass (undated and little known (1 sitelinks): a namesake)
         c2421-p01: …s, the system of the Christians, that of the [Scythians], and that of the Indians. We have just been …
-  "Second Oration" (2): Wikidata has no item of that name
-        c2701-n45: …conius, Tribune of the people. See Cicero’s “[Second Oration] against Verres.” In the “Epitome “of T. Livy…
   "Spanish" (2): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1748); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1748)
-        c2804-n07: [3] The year 504, of the [Spanish] era, the “Chronicle of Isidorus.”:
-  "Stoics" (2): no candidate fits: Q135339818 Judit Stoics (first dated 1968, after 1748)
+        c2804-n08: [4] The year 504, of the [Spanish] era, the “Chronicle of Isidorus.”
+  "Stoics" (2): no candidate is a person, place, polity, battle, war, organisation or work
         c2410-p01: …oper to form the good man, than those of the [Stoics]; and if I could for a moment cease to think …
   "Synod of Soissons" (2): Wikidata has no item of that name
-        c3114-n04: … of the year 853, chaps. iii. and v., in the [Synod of Soissons], Baluzius’s edition, bing ii. p. 543. and th…
+        c3114-n05: … of the year 853, chaps. lii. and v., in the [Synod of Soissons], Baluzius’s edition, tom. ii. p. 54; and tha…
   "Teudonis" (2): Wikidata has no item of that name
-        c3122-n08: …hops say in the Synod of the year 845, “apud [Teudonis] villam,”’ art. 4.
-  "Thaumassiere" (2): Wikidata has no item of that name
-        c2809-n05: [2] M. de la [Thaumassiére] has many of them. See, for aotace cece lxi.,…
-  "Tl" (2): no candidate fits: Q574 Timor-Leste (first dated 1975, after 1748); Q33935 Tel Aviv (first dated 1909, after 1748)
-        c2803-n02: [1] “* Qui res in pago ubi remanet pro- [Tl]. tit. 41, cap. vii. and tit. 56, cap. i. | p…
-  "Tnstit" (2): Wikidata has no item of that name
-        c2701-n34: …e time of the siege of ven ee 20, sec. I 3. “[Tnstit].” lib. II. tit. 10, sec. 1.
+        c3123-n02: …hops say in the Synod of the year 845, “apud [Teudonis] villam,” art. 4.
   "Undecunque" (2): Wikidata has no item of that name
-        c3015-n14: [7] [Undecunque] legitime exigebatur.” oid .
+        c3015-n17: [10] “[Undecunque] legitime exigebatur.”—Ibid.
   "Voconia" (2): no candidate is a person, place, polity, battle, war, organisation or work
-        c2701-n51: …t plus Fadie dandum; quam posset ad eam lege [Voconia] pergenre: —‘“De finibus boni et mali,” lib.
+        c2701-n58: …t plus Fadiae dandum quam posset ad eam lege [Voconia] pervenire.”—“De finibus boni et mali,” lib.
   "War of the Vandals" (2): Wikidata has no item of that name
-        c3007-n07: [4] Ibid., “[War of the Vandals].”
+        c3007-n08: [5] Ibid., “[War of the Vandals].”

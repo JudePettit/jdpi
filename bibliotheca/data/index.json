@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:45:19.236Z",
+ "generated": "2026-12-25T20:08:03.081Z",
  "books": [
   {
    "slug": "the-prince",
@@ -47,11 +47,11 @@
     1748,
     1748
    ],
-   "words": 154370,
+   "words": 154039,
    "chapters": 389,
-   "paragraphs": 2808,
-   "terms": 3841,
-   "generated": "2026-12-25T02:05:28.502Z",
+   "paragraphs": 3029,
+   "terms": 3888,
+   "generated": "2026-12-25T20:07:46.980Z",
    "set": {
     "slug": "spirit-of-laws",
     "title": "The Spirit of Laws",
@@ -85,11 +85,11 @@
     1748,
     1748
    ],
-   "words": 107544,
+   "words": 107474,
    "chapters": 220,
-   "paragraphs": 2035,
-   "terms": 2032,
-   "generated": "2026-12-25T02:05:32.762Z",
+   "paragraphs": 2285,
+   "terms": 2105,
+   "generated": "2026-12-25T20:07:53.663Z",
    "set": {
     "slug": "spirit-of-laws",
     "title": "The Spirit of Laws",
@@ -826,8 +826,8 @@
    "words": 286764,
    "chapters": 68,
    "paragraphs": 2094,
-   "terms": 5352,
-   "generated": "2026-12-25T13:45:09.261Z",
+   "terms": 5327,
+   "generated": "2026-12-25T20:08:01.390Z",
    "positionNone": "applies-none"
   },
   {

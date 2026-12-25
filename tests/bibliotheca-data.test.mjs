@@ -701,6 +701,13 @@ const STATED = {
   'second-treatise-of-government': { n: range(0, 19), notes: 0, verse: 1, words: [55800, 56600] },
   'discourses-on-livy': { n: [0, 1, ...range(100, 160), ...range(200, 233), ...range(301, 349)], books: 3, notes: 17, verse: 6, words: [134400, 135800] },
   'representative-government': { n: range(0, 18), notes: 11, verse: 0, words: [94300, 95300] },
+  // Tocqueville in Reeve's translation: Democracy in America's first part, the introduction (0) and eighteen chapters
+  // with the conclusion (19); its second, the preface (0), the four books and the appendix (500); the Old Regime, Reeve's
+  // preface (0), the preliminary notice (1), the three books with the supplementary chapter of Book II (299) and
+  // Book III's note (300), and the notes and illustrations (400), whose note 26 Reeve set on a title (unmarked).
+  'democracy-in-america-1': { n: range(0, 19), notes: 293, verse: 0, words: [184200, 185200] },
+  'democracy-in-america-2': { n: [0, ...range(101, 121), ...range(201, 220), ...range(301, 326), ...range(401, 408), 500], books: 4, notes: 38, verse: 0, words: [133400, 134400] },
+  'old-regime-and-the-revolution': { n: [0, 1, ...range(101, 105), ...range(201, 220), 299, 300, ...range(301, 307), 400], books: 3, notes: 141, unmarked: 1, verse: 0, words: [136500, 137500] },
   'economic-consequences-of-the-peace': { n: range(0, 7), notes: 170, verse: 21, words: [69400, 70300] },
   'what-is-property': { n: range(0, 6), notes: 79, verse: 4, words: [151900, 153300] },
   // The three of 16 December 2026. Burke's letter undivided in the edition but for twelve rows of asterisks, so its
@@ -1059,7 +1066,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and step 8's ready list, batch 3 (24 December 2026): Hobbes's Leviathan.
   // and step 8's Batch 6 (24 December 2026): Ricardo's Principles, Malthus's Essay of 1798, Smith's Theory of Moral
   // Sentiments, George's Protection or Free Trade, the Importation Act 1846.
-  assert.equal(files.length, 104);
+  // and step 8's Tocqueville (24 December 2026): Democracy in America in its two parts, the Old Regime and the Revolution.
+  assert.equal(files.length, 107);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1107,6 +1115,12 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('second-treatise-of-government', 19, /^Sect\. 211\. HE that will with any clearness speak of the dissolution of/, /place it in new hands, as they think good\.$/);
   ends('discourses-on-livy', 349, /^It must happen, as I have already said, in every great city/, /the well-deserved name of Maximus\.$/);
   ends('representative-government', 18, /^Free states, like all others, may possess dependencies/, /have hitherto shown any willingness to undertake\.$/);
+  ends('democracy-in-america-1', 1, /^North America divided into two vast regions/, /had not been prepared by the history of the past\.$/);
+  ends('democracy-in-america-1', 19, /^I have now nearly reached the close of my inquiry/, /in which population increases most rapidly in proportion\.$/);
+  ends('democracy-in-america-2', 101, /^I think that in no country in the civilized world/, /I shall proceed to point out this cause in the next chapter\.$/);
+  ends('democracy-in-america-2', 408, /^Before I close forever the theme that has detained me so long/, /to prosperity or to wretchedness\.$/);
+  ends('old-regime-and-the-revolution', 101, /^Nothing is better fitted to give a lesson in modesty/, /render them unintelligible to later generations\.$/);
+  ends('old-regime-and-the-revolution', 307, /^Two questions had thus far divided all classes/, /to heights which no other people will ever reach\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);

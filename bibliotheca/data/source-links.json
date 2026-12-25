@@ -3487,6 +3487,126 @@
    "entry": true
   },
   {
+   "work": "democracy-in-america-1",
+   "wq": "Q784882",
+   "part": null,
+   "subject": {
+    "q": "Q140694",
+    "label": "Alexis de Tocqueville",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Tocqueville as the author, and the introduction opens in his own voice with what struck him most during his stay in the United States, the general equality of conditions.",
+   "source": [
+    {
+     "book": "democracy-in-america-1",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "democracy-in-america-1",
+   "wq": "Q784882",
+   "part": null,
+   "subject": {
+    "q": "Q922903",
+    "label": "tyranny of the majority",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The fifteenth chapter, on the unlimited power of the majority in the United States, sets out in the author’s own voice the tyranny of the majority and its effects on the national character, and the sixteenth the causes that mitigate it.",
+   "source": [
+    {
+     "book": "democracy-in-america-1",
+     "ch": 15
+    }
+   ],
+   "confidence": "high",
+   "why": "The idea is set out and named in this book, in his own voice.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "democracy-in-america-2",
+   "wq": "Q784882",
+   "part": null,
+   "subject": {
+    "q": "Q140694",
+    "label": "Alexis de Tocqueville",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Tocqueville as the author, and his preface to this second part speaks in his own voice of the democratic state of society of the Americans and warns the reader how he means the principle of equality.",
+   "source": [
+    {
+     "book": "democracy-in-america-2",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "democracy-in-america-2",
+   "wq": "Q784882",
+   "part": null,
+   "subject": {
+    "q": "Q773009",
+    "label": "equality",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The preface says in the author’s own voice that he traces many consequences to the principle of equality, and the four books follow its influence on opinion, feelings, manners and political society.",
+   "source": [
+    {
+     "book": "democracy-in-america-2",
+     "ch": 0
+    }
+   ],
+   "confidence": "high",
+   "why": "Equality of conditions is the principle the whole part studies.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
+   "work": "old-regime-and-the-revolution",
+   "wq": "Q3178724",
+   "part": null,
+   "subject": {
+    "q": "Q140694",
+    "label": "Alexis de Tocqueville",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The shelf names Tocqueville as the author, and the preliminary notice opens in his own voice: the book he now publishes is not a history of the French Revolution but a study on it.",
+   "source": [
+    {
+     "book": "old-regime-and-the-revolution",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, in his own voice throughout.",
+   "judged": "2026-12-24",
+   "entry": true
+  },
+  {
    "work": "economic-consequences-of-the-peace",
    "wq": "Q2299605",
    "part": null,

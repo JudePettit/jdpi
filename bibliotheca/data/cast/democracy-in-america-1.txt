@@ -1,0 +1,359 @@
+Democracy in America, Volume I: the cast — 252 names the lake does not know, seen at least twice (Wikidata: 0 requests, 2350 answers from the cache)
+  resolved 113 into 98 records: 98 auto (fed to the lake), 0 review (fed once a human flips them); 83 unresolved; 56 skipped by the overrides
+  threshold 0.75; 129 overrides; era 1831–1835, names bound to 1835 (1835 for a name only a note uses)
+
+Auto: fed to the lake: 98
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q46        place                    Europe (248) + European                         Europe — terrestrial continent located in north-western Eurasia
+  0.73  Q8463      null                     slavery (119)                                   slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.90  Q123432    polity                   aristocracy (72)                                aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.53  Q48525     null         1789–       Federal Government (61)                         Federal Government of the United States — national government of the United States
+  0.75  Q828       place                    New World (54)                                  Americas — North America and South America taken together as a single continent or landmass
+  0.59  Q773009    null                     equality (52)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.83  Q66096     organisation 1789–       Senate (42)                                     United States Senate — upper house of the United States Congress
+  0.73  Q1497      place                    Mississippi (41)                                Mississippi River — primary river of the largest drainage basin in the United States
+  0.76  Q22082330  null                     tyranny (39)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.86  Q11698     work         1787–       Federal Constitution (38) + American Constitut  United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.97  Q1384      polity       1788–       State of New York (35) + New York               New York — state of the United States of America
+  0.77  Q179352    null                     despotism (34)                                  despotism — form of government
+  0.98  Q771       polity       1788–       Massachusetts (34) + State of Massachusetts     Massachusetts — state of the United States of America
+  1.00  Q1397      polity       1803–       Ohio (34) + State of Ohio                       Ohio — state of the United States of America
+  0.77  Q17946     null                     public opinion (32)                             public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.79  Q97        null                     Atlantic (29) + Atlantic Ocean                  Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.53  Q285950    null                     sovereignty of the people (26)                  popular sovereignty — principle that the legitimacy of state authority and ultimate political sove
+  0.54  Q11701     null         1789–       House of Representatives (25)                   United States House of Representatives — lower house of the United States Congress
+  0.74  Q11201     null         1789–       Supreme Court (23)                              Supreme Court of the United States — highest court of jurisdiction in the United States of America
+  0.95  Q779       polity       1788–       Connecticut (20) + State of Connecticut         Connecticut — state of the United States of America
+  0.55  Q22688     null                     liberty of the press (20)                       freedom of the press — freedom of communication and expression through mediums including various e
+  0.96  Q1400      polity       1787–       Pennsylvania (20) + State of Pennsylvania       Pennsylvania — state of the United States of America
+  0.78  Q1368374   person       1779–1845   Story (18)                                      Joseph Story — American jurist (1779–1845); US Supreme Court justice from 1812 to 1845
+  0.67  Q11812     person       1743–1826   Jefferson (17)                                  Thomas Jefferson — Founding Father, U.S. president from 1801 to 1809 (1743–1826)
+  0.81  Q858036    work         1788–       Federalist (16)                                 Federalist Papers — series of 85 essays arguing in favor of the ratification of the US Constitutio
+  0.67  Q23        person       1732–1799   Washington (14)                                 George Washington — Founding Father and first U.S. president (1732–1799)
+  0.74  Q11817     person       1767–1845   General Jackson (13) + Jackson                  Andrew Jackson — president of the United States from 1829 to 1837
+  0.88  Q174807    place                    Old World (12)                                  Old World — collectively Africa, Asia and Europe
+  0.60  Q1141373   place                    Alleghanies (11) + Alleghany                    Allegheny Mountains — Subrange of the Appalachian Mountains
+  0.59  Q725292    person       1763–1847   Kent (11) + Chancellor Kent                     James Kent — American lawyer and legal scholar (1763-1847)
+  0.90  Q724       polity       1820–       Maine (11) + State of Maine                     Maine — state of the United States of America
+  0.88  Q1345      polity       1682–       Philadelphia (10)                               Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.95  Q1456      polity       1788–       South Carolina (10)                             South Carolina — state of the United States of America
+  0.68  Q13368786  null                     trial by jury (10)                              jury trial — type of legal trial
+  0.71  Q178074    null                     veto (10)                                       veto power — power to unilaterally stop an official action
+  0.90  Q1588      polity       1812–       Louisiana (9)                                   Louisiana — state of the United States of America
+  0.88  Q15        place                    Africa (8)                                      Africa — continent
+  0.86  Q42189     organisation 1792–1824   Federalists (8)                                 Federalist Party — first political party in the United States
+  0.96  Q1603      polity       1792–       Kentucky (8)                                    Kentucky — state of the United States of America
+  0.89  Q7742      person       1638–1715   Louis XIV (8)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.60  Q503119    person       1782–1866   Cass (7)                                        Lewis Cass — American politician (1782-1866)
+  0.71  Q1892842   person       1711–1780   Hutchinson (7)                                  Thomas Hutchinson — last civilian Governor of the Province of Massachusetts Bay, historian (1711-1
+  0.67  Q543       null                     censorship (6)                                  censorship — practice of suppressing speech or other public communication which is illegal or agai
+  0.93  Q1204      polity       1818–       Illinois (6) + State of Illinois                Illinois — state of the United States of America
+  0.72  Q480498    null                     impeachment (6)                                 impeachment — process for charging a public official with legal offenses by the legislature(s)
+  0.78  Q980235    person       1775–1826   Malte Brun (6)                                  Conrad Malte-Brun — Dano-French geographer
+  0.93  Q1391      polity       1788–       Maryland (6)                                    Maryland — state of the United States of America
+  0.94  Q34404     polity       1718–       New Orleans (6)                                 New Orleans — largest city of the state of Louisiana, United States
+  0.86  Q5463      place                    Rocky Mountains (6)                             Rocky Mountains — major mountain range in western North America
+  0.90  Q100       polity       1630–       Boston (5)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.55  Q8676      war          1861–1865   Civil War (5)                                   American Civil War — 1861–1865 civil war in the United States between the North and the South over
+  0.71  Q580750    null                     conscription (5)                                conscription — compulsory enlistment into national or military service
+  0.67  Q11813     person       1751–1836   Madison (5)                                     James Madison — President of the United States from 1809 to 1817 (1751–1836)
+  0.53  Q2435293   person       1766–1847   Pitkin (5)                                      Timothy Pitkin — American lawyer, politician and historian (1766-1847)
+  0.85  Q1387      polity       1790–       Rhode Island (5) + State of Rhode Island        Rhode Island — state of the United States of America
+  0.80  Q40949     war          1775–1783   War of Independence (5)                         American Revolutionary War — 1775–1783 war between Great Britain and the Thirteen Colonies, which 
+  0.85  Q173       polity       1819–       Alabama (4) + State of Alabama                  Alabama — state of the United States of America
+  0.50  Q355348    person       1770–1838   Clarke (4)                                      William Clark — American explorer, soldier, Indian agent, and territorial governor (1770-1838)
+  0.47  Q241588    null                     middle classes (4)                              middle class — class of people in the middle of a societal hierarchy
+  0.64  Q5419      place                    Missouri (4)                                    Missouri River — major river in central United States
+  0.92  Q1454      polity       1789–       North Carolina (4)                              North Carolina — state of the United States of America
+  0.63  Q98        null                     Pacific Ocean (4)                               Pacific Ocean — ocean between Asia, Australia and the Americas
+  0.86  Q11010     organisation 1801–       Parliament (4)                                  Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.68  Q250843    null                     primogeniture (4)                               primogeniture — type of inheritance or succession in which the first-born qualifying child inherit
+  0.75  Q585857    polity       1732–       Vincennes (4)                                   Vincennes — county seat of Knox County, Indiana, United States
+  0.69  Q327       polity                   Brittany (3)                                    Brittany — cultural area located in northwestern France
+  0.62  Q1379099   person       1682–1761   Charlevoix (3)                                  Pierre François Xavier de Charlevoix — French Jesuit priest and historian
+  0.82  Q769657    polity       1799–       Conseil d’Etat (3)                              Conseil d'État — French administrative justice institution and legal counsel to the government
+  0.68  Q102911    place                    Holland (3)                                     Holland — region and former province in the western Netherlands
+  0.81  Q1066      place                    Lake Superior (3)                               Lake Superior — largest of the Great Lakes of North America
+  0.56  Q310829    person       1755–1835   Marshall (3)                                    John Marshall — chief justice of the United States from 1801 to 1835, (1755-1835)
+  0.91  Q759       polity       1788–       New Hampshire (3)                               New Hampshire — state of the United States of America
+  0.82  Q49145     place        1638–       New Haven (3)                                   New Haven — city in Connecticut, United States
+  0.75  Q15878     place        –1790       Normandy (3)                                    Normandy — geographical and cultural region which extends over a part of France and the British Ch
+  0.87  Q1393      polity       1787–       State of Delaware (3)                           Delaware — state of the United States of America
+  0.78  Q466093    person       1757–1820   Volney (3)                                      Constantin-François Chassebœuf — French philosopher, historian, orientalist, and politician (1757-
+  0.69  Q48        place                    Asia (2)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.84  Q5092      place        1729–       Baltimore (2)                                   Baltimore — city in Maryland, United States
+  0.48  Q1663770   person       1673–1726   Beverley (2)                                    Robert Beverley, Jr. — American historian d. 1722
+  0.48  Q3298537   person       1760–1839   Carey (2)                                       Mathew Carey — American publisher and economist (1760-1839)
+  0.61  Q81506     person       1600–1649   Charles I (2)                                   Charles I of England — King of England, Scotland, and Ireland from 1625 to 1649 (1600–1649)
+  0.79  Q196171    polity       1779–       Constitution of Massachusetts (2)               Constitution of Massachusetts — state constitution
+  0.49  Q127912    null         1776–       Declaration of Independence (2)                 United States Declaration of Independence — 1776 assertion of colonial America's independence from
+  0.57  Q34969     person       1706–1790   Franklin (2)                                    Benjamin Franklin — American polymath and statesman (1706–1790)
+  0.63  Q151624    polity       1815–1866   Germanic Confederation (2)                      German Confederation — confederation of states in Germany from 1815 to 1866
+  0.84  Q101978    organisation 1485–1603   House of Tudor (2)                              House of Tudor — Welsh royal house
+  0.41  Q43631     place                    Leyden (2)                                      Leiden — city and municipality in South Holland, the Netherlands
+  0.89  Q24826     place        1207–       Liverpool (2)                                   Liverpool — city in Merseyside, England, United Kingdom
+  0.78  Q476033    place                    Low Countries (2)                               Low Countries — historical coastal landscape in north western Europe
+  0.69  Q15441072  person       1613–1685   Nathaniel Morton (2)                            Nathaniel Morton — American settler
+  0.81  Q90        place        300 BC–     Paris (2)                                       Paris — capital and most populous city in France
+  0.77  Q11816     person       1767–1848   Quincy Adams (2)                                John Quincy Adams — President of the United States from 1825 to 1829
+  0.62  Q156032    place                    Red River (2)                                   Red River — major river in the southern United States
+  0.89  Q1509      polity       1796–       Tennessee (2)                                   Tennessee — state of the United States of America
+  0.63  Q922903    null                     tyranny of the majority (2)                     tyranny of the majority — political concept
+  0.65  Q319891    null                     Universal Suffrage (2)                          universal suffrage — political concept, the right to vote for all adult citizens
+  0.87  Q16551     polity       1791–       Vermont (2)                                     Vermont — state of the United States of America
+  0.60  Q37739     null                     feudal system (1)                               feudalism — combination of legal and military customs and form of government in medieval Europe
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 24, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "European": 'Q46', // Europe (in the shelf)
+  "Federal Government": 'Q48525', // Federal Government of the United States (in the shelf)
+  "New World": 'Q828', // Americas (in the shelf)
+  "Mississippi": 'Q1497', // Mississippi River (in the shelf)
+  "House of Representatives": 'Q11701', // United States House of Representatives (in the shelf)
+  "liberty of the press": 'Q22688', // freedom of the press (in the shelf)
+  "Story": 'Q1368374', // Joseph Story (in the shelf)
+  "Jefferson": 'Q11812', // Thomas Jefferson (in the shelf)
+  "Washington": 'Q23', // George Washington (in the shelf)
+  "Jackson": 'Q11817', // Andrew Jackson (in the shelf)
+  "Alleghanies": 'Q1141373', // Allegheny Mountains (in the shelf)
+  "Alleghany": 'Q1141373', // Allegheny Mountains (in the shelf)
+  "Kent": 'Q725292', // James Kent (in the shelf)
+  "Cass": 'Q503119', // Lewis Cass (in the shelf)
+  "Hutchinson": 'Q1892842', // Thomas Hutchinson (in the shelf)
+  "Madison": 'Q11813', // James Madison (in the shelf)
+  "Clarke": 'Q355348', // William Clark (in the shelf)
+  "middle classes": 'Q241588', // middle class (in the shelf)
+  "Marshall": 'Q310829', // John Marshall (in the shelf)
+  "Beverley": 'Q1663770', // Robert Beverley, Jr. (in the shelf)
+  "Carey": 'Q3298537', // Mathew Carey (in the shelf)
+  "Franklin": 'Q34969', // Benjamin Franklin (in the shelf)
+  "Germanic Confederation": 'Q151624', // German Confederation (in the shelf)
+  "Leyden": 'Q43631', // Leiden (in the shelf)
+
+Skipped by the overrides: 56
+  "American" (211) → Q23 George Washington: the adjective, not the Constitution (24 December 2026)
+  "President" (92) → Q11813 James Madison: the office, the President of the United States, not Madison (24 December 2026)
+  "English" (73) → Q34640 English Channel: the adjective and the people, not the English Channel (24 December 2026)
+  "Indian" (52) → Q1415 Indiana: the adjective of the American Indians, not Indiana (24 December 2026)
+  "British" (20) → Q6373 British Museum: the adjective, not the British Museum (24 December 2026)
+  "Providence" (16) → Q18383 Providence: divine providence (c00-p07, c00-p11, c00-p15), not the city (24 December 2026)
+  "Anglo-American" (15) → Q26013 War of 1812: the adjective of the Anglo-Americans, not the War of 1812 (24 December 2026)
+  "Christian" (14) → Q76349 Christian Gottfried Daniel Nees von Esenbeck: the adjective, not a botanist (24 December 2026)
+  "Commentaries" (13) → Q779311 Astronomia nova: Kent’s and Story’s Commentaries, not Kepler (24 December 2026)
+  "Christians" (7) → Q2415 Kristiansand Municipality: the people, not Kristiansand (24 December 2026)
+  "St" (7) → Q656 Saint Petersburg: St. Lawrence, St. Louis, not Saint Petersburg (24 December 2026)
+  "Carolina" (6) → Q1456 South Carolina: “South Carolina” or “North Carolina” cut short, and “the inhabitants of Carolina” (c18-p252), which the book does not settle (24 December 2026)
+  "Arkansas" (5) → Q8319 Arkansas River: the river (c01-p06) and the territory (c18-p74) both (24 December 2026)
+  "Catholic" (5) → Q9592 Catholic Church: the adjective (“a Catholic population”) (24 December 2026)
+  "Messrs" (5) → Q911673 Longman: a title, not Longman (24 December 2026)
+  "Darby" (4) → Q968363 Darby: William Darby’s “View of the United States”, whose item the cast’s client did not find (24 December 2026)
+  "Dutch" (4) → Q115148 Dutchess County: the adjective, not Dutchess County (24 December 2026)
+  "Michigan" (4) → Q1169 Lake Michigan: the Territory of Michigan (c18-n250), not the lake; the State is of 1837, after the book (24 December 2026)
+  "Pole" (4) → Q36 Poland: the North Pole, not Poland (24 December 2026)
+  "Presidency" (4) → Q1772596 Madras Presidency: the office, not the Madras Presidency (24 December 2026)
+  "Tanner" (4) → Q1173242 Tannerre-en-Puisaye: John Tanner the captive, whose memoirs c18-n61 cites; the cast’s client found no item for him (24 December 2026)
+  "Thou" (4) → Q1172202 Thou: the pronoun of the prayers, not a commune (24 December 2026)
+  "Carolinas" (3) → Q2747220 The Carolinas: the two States, not one entity (24 December 2026)
+  "Cherokee" (3) → Q2019238 Cherokee: the people, not the city in Oklahoma (24 December 2026)
+  "Christendom" (3) → Q1375200 Christendom or Europa: a word, not an essay by Novalis (24 December 2026)
+  "Creek" (3) → Q660969 Bell 206: the Creek people, not a helicopter (24 December 2026)
+  "Histoire" (3) → Q2635218 Histoire de Gil Blas de Santillane: a word of French titles (24 December 2026)
+  "Judicial Power" (3) → Q105985 judiciary: the judicial power in general (24 December 2026)
+  "Nord" (3) → Q49 North America: a word of a French title, not North America (24 December 2026)
+  "Poles" (3) → Q1027274 Polesí: the people, not a village (24 December 2026)
+  "Portuguese" (3) → Q45 Portugal: the people (24 December 2026)
+  "Psalm" (3) → Q41064 Psalms: a reference to a psalm (c02-p22) (24 December 2026)
+  "Regents" (3) → Q16166017 Regents of the Old Men's Almshouse: the Regents of the University of New York, not a painting (24 December 2026)
+  "Roman" (3) → Q202458 Roman: the adjective (24 December 2026)
+  "Russian" (3) → Q34266 Russian Empire: the adjective (24 December 2026)
+  "African" (2) → Q15 Africa: the adjective (24 December 2026)
+  "August" (2) → Q84 London: the month, not London (24 December 2026)
+  "Bell" (2) → Q101401 bell: “Mr. Bell”’s report on Indian affairs (c18-n37, c18-n87), whose author the book does not name further (24 December 2026)
+  "Etats-Unis" (2) → Q30 United States: a word of a French title (24 December 2026)
+  "German" (2) → Q151624 German Confederation: the adjective (24 December 2026)
+  "Iroquois" (2) → Q154106 Bell UH-1 Iroquois: the people, not a helicopter (24 December 2026)
+  "Lawrence" (2) → Q49163 Lawrence: the St. Lawrence cut short, not the Massachusetts city (24 December 2026)
+  "Legislative Body" (2) → Q727834 legislative body of the Consulate and the First Empire: the legislature of the Union or a State, not that of the Consulate (24 December 2026)
+  "Lettres" (2) → Q1050479 Persian Letters: a word of a French title (24 December 2026)
+  "Louis" (2) → Q529 Louis Pasteur: St. Louis cut short, not Pasteur (24 December 2026)
+  "Louisiane" (2) → Q1588 Louisiana: a word of a French title (“Histoire de la Louisiane”) (24 December 2026)
+  "Mexican" (2) → Q96 Mexico: the adjective (24 December 2026)
+  "Mongols" (2) → Q15903794 Mongols of Eight Banners: the people, not the Eight Banners (24 December 2026)
+  "North American" (2) → Q49 North America: the adjective (24 December 2026)
+  "Northern State" (2) → Q310118 Northern State: a phrase, not a state of Sudan (24 December 2026)
+  "October" (2) → Q116476883 October: the month (24 December 2026)
+  "Plymouth" (2) → Q43382 Plymouth: the town of Plymouth in New England (c02-p27) and its colony (c02-p40), not the city in Devon (24 December 2026)
+  "Potomac" (2) → Q511120 St. Mary's County: the river, whose item the run did not reach, not a county (24 December 2026)
+  "Tableau" (2) → Q3305213 painting: a word of a French title (24 December 2026)
+  "Williams" (2) → Q49166 Williams College: “Williams’ Register”, a New York register, not Williams College (24 December 2026)
+  "York" (2) → Q42462 York: “New York” cut at a line, not the English city (24 December 2026)
+
+Unresolved: 83
+  "Indians" (80): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: …ormerly called this river the St. Louis. The [Indians], in their pompous language, have named it th…
+  "Europeans" (58): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1835); Q110723730 Europeans Throughout The World (first dated 1984, after 1835)
+        c01-p13: When the [Europeans] first landed on the shores of the West Indie…
+  "French" (56): no candidate fits: Q142 France (first dated 1958, after 1835); Q30971 French Polynesia (first dated 1842, after 1835); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c01-p04: …l parts. In memory of their native land, the [French] formerly called this river the St. Louis. Th…
+  "Court of Sessions" (19): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p46: … ensures the administration of the townships—[Court of Sessions]—Its action—Right of inspection and indictmen…
+  "Cherokees" (17): no candidate fits: Q16961350 Cherokee Tribe of Northeast Alabama (undated and little known (1 sitelinks): a namesake); Q123117292 Cherokees of Central Florida (undated and little known (0 sitelinks): a namesake); Q123117317 Cherokees of Northern Central Valley (undated and little known (0 sitelinks): a namesake)
+        c18-p19: …at they desire it—Instance of the Creeks and [Cherokees]—Policy of the particular States towards thes…
+  "Appendix" (13): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c01-n10: [4] See [Appendix], A.
+  "Translator" (13): no candidate fits: Q65709487 Marillia Raeder Auar Oliveira (undated and little known (0 sitelinks): a namesake)
+        c02-n26: …ons, and to live under their natural prince.—[Translator]’s Note.
+  "February" (12): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n18: …sachusetts relative to the selectmen: Act of [February] 20, 1786, vol. i. p. 219; February 24, 1796,…
+  "Spaniards" (12): no candidate fits: Q19170352 Ispantsy (dated 1857, after 1835); Q66107741 Spaniards (first dated 1879, after 1835)
+        c02-p07: … only to the English, but to the French, the [Spaniards], and all the Europeans who successively esta…
+  "Convention" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p01: … to the Tariff—Legislative character of this [Convention]—Why the unlimited exercise of the right of a…
+  "Laws of Massachusetts" (10): Wikidata has no item of that name
+        c05-n20: [4] See [Laws of Massachusetts], vol. i. p. 150, Act of March 25, 1786.
+  "Act of February" (9): Wikidata has no item of that name
+        c05-n41: [6] See the [Act of February] 14, 1821, Laws of Massachusetts, vol. i. p. …
+  "Legislative Documents" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-n21: …there are only 6,273 Indians remaining. (See [Legislative Documents], 20th Congress, No. 117, p. 90.)
+  "Act of March" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n20: …] See Laws of Massachusetts, vol. i. p. 150, [Act of March] 25, 1786.
+  "Catholics" (7): no candidate fits: Q1736306 Catholics (dated 1972, after 1835)
+        c17-p42: …Arrival of the Catholics—For what reason the [Catholics] form the most democratic and the most republ…
+  "Creeks" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p52: …ns, and amongst others the Cherokees and the [Creeks],[14] were surrounded by Europeans, who had l…
+  "Ibid" (7): no candidate fits: Q5984045 Ibid (first dated 1928, after 1835)
+        c02-n53: [22] [Ibid]., p. 64.
+  "Id" (7): no candidate fits: Q252 Indonesia (first dated 1945, after 1835)
+        c05-n52: … of the State. See Act of February 24, 1796: [Id]., vol. i. p. 488.
+  "National Calendar" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-n61: [19] This number is extracted from the “[National Calendar]” for 1833. The “National Calendar” is an Ame…
+  "Thy" (6): no candidate fits: Q4548 Turkish Airlines (first dated 1933, after 1835)
+        c17-p52: …eness of the same image, let not tyranny mar [Thy] work, and establish inequality upon the eart…
+  "Choctaws" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p34: …s, Memphis, there arrived a numerous band of [Choctaws] (or Chactas, as they are called by the Frenc…
+  "Floridas" (5): no candidate fits: Q501758 University of Florida (first dated 1853, after 1835)
+        c03-p05: …t of that river, and in the direction of the [Floridas], the case was different. In most of the Stat…
+  "Nos" (5): no candidate fits: Q1515393 Nederlandse Omroep Stichting (first dated 1969, after 1835)
+        c08-n20: [8] See Constitution, sect. 8; “Federalist,” [Nos]. 41 and 42; Kent’s “Commentaries,” vol. i. p…
+  "Texas" (5): no candidate fits: Q1439 Texas (first dated 1845, after 1835); Q193412 Texas Instruments (first dated 1930, after 1835); Q49212 Texas A&M University (first dated 1876, after 1835)
+        c18-n65: …ands of the Anglo-Americans. But the case of [Texas] is still more striking: the State of Texas i…
+  "Africans" (4): no candidate fits: Q4689923 African Studies Association (first dated 1957, after 1835)
+        c18-p06: … one stroke, deprived the descendants of the [Africans] of almost all the privileges of humanity. Th…
+  "American Government" (4): no candidate fits: Q4743917 American Government (dated 2012, after 1835)
+        c08-p181: …n the Union and all other confederations—The [American Government] not a federal but an imperfect national Gove…
+  "Federal Courts" (4): no candidate fits: Q5440519 Federal courts of Switzerland (undated and little known (4 sitelinks): a namesake)
+        c08-n122: …ust attend. The jury was introduced into the [Federal Courts] in the same manner, and in the same cases, a…
+  "French Government" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p29: …or receives the taxes of the State. Thus the [French Government] lends its agents to the commune; in America …
+  "Indian Affairs" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-n37: … Mr. Bell, in his Report of the Committee on [Indian Affairs], February 24, 1830, has these words:—“To pay…
+  "November" (4): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c08-n79: …ice, after the election of Mr. Lincoln, from [November], 1860, to March, 1861, was that which enable…
+  "Puritans" (4): no candidate fits: Q114477301 Puritans and Yankees (dated 1962, after 1835)
+        c02-p19: …principles had acquired for them the name of [Puritans]. Puritanism was not merely a religious doctr…
+  "Revised Statutes" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n98: … of the State are necessarily of the number.—[Revised Statutes], vol. i. p. 455. The Regents of the Universi…
+  "September" (4): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1835); Q150812 1939 Invasion of Poland (first dated 1939, after 1835)
+        c02-n55: …cticut. See, for instance, the law which, on [September] 13, 1644, banished the Anabaptists from the …
+  "Act of June" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n53: … are a nuisance to the neighborhood. See the [Act of June] 7, 1785: Id., vol. i. p. 193.
+  "Almighty God" (3): no candidate fits: Q55995621 Almighty God (first dated 1950, after 1835)
+        c17-p52: “[Almighty God]! the God of Armies! Thou who didst strengthe…
+  "Amen" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p31: “In the name of God. [Amen]. We, whose names are underwritten, the loyal…
+  "American Almanac" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-n35: …umber was 69 in 1789, and 240 in 1833. (See “[American Almanac],” 1834, p. 194.) The Constitution decided th…
+  "American Confederation" (3): no candidate fits: Q60745939 American Confederation of Venezuela (undated and little known (5 sitelinks): a namesake)
+        c08-p171: …hat eleven new States have been added to the [American Confederation] since the promulgation of the Federal Consti…
+  "April" (3): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1835); Q2858967 April (first dated 1996, after 1835)
+        c05-p21: …ctmen are elected every year in the month of [April] or of May. The town-meeting chooses at the s…
+  "Chickasaws" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-n53: …nts of which still exist), the Choctaws, the [Chickasaws], the Creeks, and the Cherokees. The remnants…
+  "Colonization Society" (3): Wikidata has no item of that name
+        c18-n146: …n an American work, entitled “Letters on the [Colonization Society],” by Mr. Carey, 1833, “That for the last for…
+  "Departments" (3): no candidate fits: Q112572558 Departments of the Roman Curia (undated and little known (0 sitelinks): a namesake)
+        c13-n104: …ch smaller. If I contrast the budgets of the [Departments] with those of the States which constitute th…
+  "Divinity" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p71: …s own master, if it be not submissive to the [Divinity]?
+  "Puritanism" (3): no candidate fits: Q110730619 Puritanism and Theatre: Thomas Middleton and Opposition Drama under the Early Stuarts (undated and little known (0 sitelinks): a namesake); Q63978072 Puritanism and Revolution: Studies in Interpretation of the English Revolution of the 17th Century (dated 1958, after 1835)
+        c02-p19: … had acquired for them the name of Puritans. [Puritanism] was not merely a religious doctrine, but it …
+  "Secretary of War" (3): no candidate fits: Q7172014 Pete Hegseth (first dated 1980, after 1835); Q99535356 Secretary of War (first dated 1958, after 1835)
+        c18-n36: … Cass in February, 1829. Mr. Cass is now the [Secretary of War]. “The Indians,” says the report, “reach the …
+  "Town-Officer" (3): Wikidata has no item of that name
+        c05-n18: …nships, and nine in the large ones. See “The [Town-Officer],” p. 186. See also the principal laws of the…
+  "Virginian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p16: …plane, the catalpa, the sugar-maple, and the [Virginian] poplar mingled their branches with those of …
+  "Whosoever" (3): no candidate fits: Q54624805 Whosoever Gospel Mission (undated and little known (0 sitelinks): a namesake)
+        c02-p45: …heir provisions from the text of Holy Writ. “[Whosoever] shall worship any other God than the Lord,” …
+  "American of the Northern" (2): Wikidata has no item of that name
+        c18-p103: …ns the most imperious of human passions. The [American of the Northern] States would perhaps allow the negress to sh…
+  "American Republics" (2): no candidate fits: Q113493338 American Republics Corporation (first dated 1916, after 1835)
+        c12-p17: … to me to present such extreme perils to the [American Republics] that the dangerous measure which is used to …
+  "American State" (2): no candidate fits: Q16868930 American State Bank (undated and little known (1 sitelinks): a namesake); Q19864739 American State Legislators for Gun Violence Prevention (first dated 2014, after 1835); Q16974884 American States Water (first dated 1929, after 1835)
+        c05-p113: Office of Governor in an [American State]—The place he occupies in relation to the Leg…
+  "Caesars" (2): no candidate fits: Q105724045 Caesares (undated and little known (0 sitelinks): a namesake)
+        c14-n55: …same remark was made at Rome under the first [Caesars]. Montesquieu somewhere alludes to the excess…
+  "Canadian" (2): no candidate fits: Q461761 Canadian Broadcasting Corporation (first dated 1936, after 1835); Q624798 Canadian National Railway (first dated 1919, after 1835)
+        c17-p121: …h the earnings of a short term of labor, the [Canadian] paid as much for land as he would have done …
+  "Chief Magistrate" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p82: …re dangerous does the elective system of the [Chief Magistrate] become. The policy of the Americans in relat…
+  "Collection of the Laws of Massachusetts" (2): Wikidata has no item of that name
+        c13-n47: …] See the Act of February 27, 1813. “General [Collection of the Laws of Massachusetts],” vol. ii. p. 331. It should be added that t…
+  "Considered As A Political Institution" (2): Wikidata has no item of that name
+        c16-p34: Trial By Jury In The United States [Considered As A Political Institution]
+  "Constables" (2): no candidate fits: Q40890276 Constables in the United States (undated and little known (2 sitelinks): a namesake); Q105784534 Constables Expenses Act 1801 (undated and little known (0 sitelinks): a namesake); Q106157947 Constables (Ireland) Act 1824 (undated and little known (0 sitelinks): a namesake)
+        c05-n91: …ennsylvania, the words Assessors, Collector, [Constables], Overseer of the Poor, Supervisors of Highwa…
+  "December" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-n81: [27] [December] 18, 1829.
+  "Departement" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-n108: …44.) In the same year each inhabitant of the [Departement] du Nord paid 1 fr. 4 cent. to the revenue of…
+  "Digest of the Laws of Pennsylvania" (2): Wikidata has no item of that name
+        c05-n91: …Duties, and Privileges of Towns.” See in the [Digest of the Laws of Pennsylvania], the words Assessors, Collector, Constables,…
+  "English Government" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p34: The [English Government] was not dissatisfied with an emigration whic…
+  "Frenchman" (2): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c16-p32: It is curious for a [Frenchman], accustomed to a very different state of thi…
+  "Governments of the American" (2): Wikidata has no item of that name
+        c15-p61: …use of their power, and not by impotence—The [Governments of the American] republics are more centralized and more ener…
+  "Governor of the State" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p60: …ve functionaries were elected, including the [Governor of the State].[30] The citizens above the age of sixteen w…
+  "Historical Collection of State Papers" (2): Wikidata has no item of that name
+        c02-n39: [12] See the work entitled “[Historical Collection of State Papers] and other authentic Documents intended as ma…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c05-n18: …l. i. p. 488; March 7, 1801, vol. ii. p. 45; [June] 16, 1795, vol. i. p. 475; March 12, 1808, vo…
+  "Justice of the Peace" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p46: … elective principle to all functionaries—The [Justice of the Peace] in New England—By whom appointed—County offi…
+  "Justices of the Peace" (2): no candidate fits: Q100164975 Justices of the Peace Act 1949 (undated and little known (1 sitelinks): a namesake); Q100164976 Justices of the Peace Act 1968 (undated and little known (1 sitelinks): a namesake); Q100164977 Justices of the Peace Act 1979 (undated and little known (1 sitelinks): a namesake)
+        c05-p64: …continent of Europe: I allude to that of the [Justices of the Peace]. The Justice of the Peace is a sort of mezzo…
+  "Life of Washington" (2): no candidate fits: Q65051566 Life of Washington (undated and little known (2 sitelinks): a namesake)
+        c02-n11: …f all gold and silver mines. See Marshall’s “[Life of Washington],” vol. i. pp. 18–66.
+  "Mexicans" (2): no candidate fits: Q79287828 Mexicans and Texas Soldiers; Battle (San Jacinto) during Texas Revolution (undated and little known (0 sitelinks): a namesake); Q51490615 Mexicanos Contra la Corrupción y la Impunidad (first dated 2015, after 1835); Q58397957 Mexicans & Americans Thinking Together (MATT) (first dated 2006, after 1835)
+        c08-p217: …condition of Mexico at the present time. The [Mexicans] were desirous of establishing a federal syst…
+  "Nouvelle France" (2): no candidate fits: Q65130331 Nouvelle France (undated and little known (3 sitelinks): a namesake); Q27762595 Nouvelle France (undated and little known (2 sitelinks): a namesake); Q271570 Kingdom of Araucanía and Patagonia (first dated 1860, after 1835)
+        c01-n25: … Lepage Dupratz; Charlevoix, “Histoire de la [Nouvelle France]”; “Lettres du Rev. G. Hecwelder;” “Transacti…
+  "O Lord" (2): no candidate fits: Q50638911 O Lord, bow the heavens and come down. Psalm 143 (first dated 2004, after 1835)
+        c17-p52: …ple the benefits of liberty and peace; Turn, [O Lord], a favorable eye upon the other hemisphere; …
+  "Presidents" (2): no candidate fits: Q152004 War of the Pacific (first dated 1879, after 1835)
+        c08-p68: …her branches of the legislature. But several [Presidents] of the United States have been known to lose…
+  "Proceedings of the Indian Board" (2): Wikidata has no item of that name
+        c18-n53: …o-American Union about 300,000 Indians. (See [Proceedings of the Indian Board] in the City of New York.) The official docum…
+  "Register" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n15: …York were governed in this manner.—Williams’ [Register].
+  "Report of the Committee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-n37: … was invaded like the rest. Mr. Bell, in his [Report of the Committee] on Indian Affairs, February 24, 1830, has th…
+  "Revised Statutes of the State of New York" (2): Wikidata has no item of that name
+        c05-n91: [32] For details see the [Revised Statutes of the State of New York], part i. chap. xi. vol. i. pp. 336–364, enti…
+  "Secretary of State" (2): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1835)
+        c05-n102: …are directed to make an annual report to the [Secretary of State]. See Laws of Massachusetts, vol. i. p. 367.
+  "Secretary of the State" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-n52: …and transmit the result of the ballot to the [Secretary of the State]. See Act of February 24, 1796: Id., vol. i. …
+  "State Governments" (2): no candidate fits: Q7603690 state governments in Malaysia (undated and little known (4 sitelinks): a namesake)
+        c08-n16: …nd defined. Those which are to remain in the [State Governments] are numerous and indefinite. The former will…
+  "Supervisors of Highways" (2): Wikidata has no item of that name
+        c05-n91: …Collector, Constables, Overseer of the Poor, [Supervisors of Highways]; and in the Acts of a general nature of the …
+  "Thenceforward" (2): Wikidata has no item of that name
+        c18-p128: …od of prohibiting the importation of blacks. [Thenceforward] the number of negroes could only increase ac…
+  "Upper House" (2): no candidate fits: Q20861857 Upper House (first dated 1944, after 1835)
+        c07-p05: In both countries the [Upper House] may make use of all the existing penal laws …

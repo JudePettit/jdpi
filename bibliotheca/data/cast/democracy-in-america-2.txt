@@ -1,0 +1,191 @@
+Democracy in America, Volume II: the cast — 129 names the lake does not know, seen at least twice (Wikidata: 0 requests, 1256 answers from the cache)
+  resolved 71 into 69 records: 69 auto (fed to the lake), 0 review (fed once a human flips them); 32 unresolved; 26 skipped by the overrides
+  threshold 0.75; 70 overrides; era 1835–1840, names bound to 1840 (1840 for a name only a note uses)
+
+Auto: fed to the lake: 69
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.59  Q773009    null                     equality (237)                                  equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.90  Q123432    polity                   aristocracy (112)                               aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.92  Q46        place                    Europe (100) + European                         Europe — terrestrial continent located in north-western Eurasia
+  0.77  Q179352    null                     despotism (27)                                  despotism — form of government
+  0.77  Q17946     null                     public opinion (26)                             public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.90  Q1384      polity       1788–       New York (11) + State of New York               New York — state of the United States of America
+  0.74  Q22082330  null                     tyranny (11)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.97  Q1370      polity       1788–       Virginia (9)                                    Virginia — state of the United States of America
+  0.88  Q7742      person       1638–1715   Louis XIV (7)                                   Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.65  Q9191      person       1596–1650   Descartes (6)                                   René Descartes — French philosopher, mathematician, and scientist (1596–1650)
+  0.70  Q828       place                    New World (6)                                   Americas — North America and South America taken together as a single continent or landmass
+  0.89  Q11010     organisation 1801–       Parliament (6)                                  Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.90  Q100       polity       1630–       Boston (5)                                      Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.79  Q11268     organisation 1789–       Congress (5)                                    United States Congress — bicameral legislature of the United States
+  0.94  Q779       polity       1788–       Connecticut (5)                                 Connecticut — state of the United States of America
+  0.48  Q241588    null                     middle classes (5)                              middle class — class of people in the middle of a societal hierarchy
+  0.90  Q1400      polity       1787–       Pennsylvania (5)                                Pennsylvania — state of the United States of America
+  0.67  Q8463      null                     slavery (5)                                     slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.52  Q1663770   person       1673–1726   Beverley (4)                                    Robert Beverley, Jr. — American historian d. 1722
+  0.50  Q68529     person       1567–1635   Champlain (4)                                   Samuel de Champlain — 16/17th-century French explorer of North America
+  0.84  Q1393      polity       1787–       Delaware (4)                                    Delaware — state of the United States of America
+  0.60  Q11812     person       1743–1826   Jefferson (4)                                   Thomas Jefferson — Founding Father, U.S. president from 1801 to 1809 (1743–1826)
+  0.54  Q725292    person       1763–1847   Kent (4)                                        James Kent — American lawyer and legal scholar (1763-1847)
+  0.48  Q22688     null                     liberty of the press (4)                        freedom of the press — freedom of communication and expression through mediums including various e
+  0.82  Q84        place        47–         London (4)                                      London — capital and largest city of England and the United Kingdom
+  0.86  Q1588      polity       1812–       Louisiana (4)                                   Louisiana — state of the United States of America
+  0.70  Q380719    person       1663–1728   Mather (4)                                      Cotton Mather — American religious minister and scientific writer (1663–1728)
+  0.66  Q1497      place                    Mississippi (4)                                 Mississippi River — primary river of the largest drainage basin in the United States
+  0.92  Q1454      polity       1789–       North Carolina (4)                              North Carolina — state of the United States of America
+  0.71  Q97        null                     Atlantic Ocean (3)                              Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.62  Q1379099   person       1682–1761   Charlevoix (3)                                  Pierre François Xavier de Charlevoix — French Jesuit priest and historian
+  0.66  Q3383609   person       1760–1844   Duponceau (3)                                   Peter Stephen Du Ponceau — French-born American linguist, philosopher and jurist (1760-1844)
+  0.91  Q1204      polity       1818–       Illinois (3)                                    Illinois — state of the United States of America
+  0.82  Q1415      polity       1816–       Indiana (3)                                     Indiana — state of the United States of America
+  0.91  Q1603      polity       1792–       Kentucky (3)                                    Kentucky — state of the United States of America
+  0.86  Q237103    person       1626–1696   Madame de Sevigne (3)                           Madame de Sévigné — French noble and epistolarian writer (1626–1696)
+  0.61  Q2712366   person       1784–1864   Major Long (3)                                  Stephen Harriman Long — American explorer
+  0.91  Q771       polity       1788–       Massachusetts (3)                               Massachusetts — state of the United States of America
+  0.90  Q1397      polity       1803–       Ohio (3)                                        Ohio — state of the United States of America
+  0.83  Q90        place        300 BC–     Paris (3)                                       Paris — capital and most populous city in France
+  0.73  Q1290      person       1623–1662   Pascal (3)                                      Blaise Pascal — French mathematician, physicist, inventor, writer, and Christian philosopher (1623
+  0.81  Q1345      polity       1682–       Philadelphia (3)                                Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.80  Q41523     person       40–120      Plutarch (3)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.84  Q23540     organisation 1517–       Protestant (3)                                  Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.88  Q1456      polity       1788–       South Carolina (3)                              South Carolina — state of the United States of America
+  0.44  Q285950    null                     sovereignty of the people (3)                   popular sovereignty — principle that the legitimacy of state authority and ultimate political sove
+  0.91  Q1509      polity       1796–       Tennessee (3)                                   Tennessee — state of the United States of America
+  0.89  Q16551     polity       1791–       Vermont (3)                                     Vermont — state of the United States of America
+  0.82  Q173       polity       1819–       Alabama (2)                                     Alabama — state of the United States of America
+  0.78  Q166131    place                    Antilles (2)                                    Antilles — archipelago bordering the north and east of the Caribbean Sea
+  0.52  Q332449    person       1723–1780   Blackstone (2)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.79  Q228024    person       1580–1631   Captain John Smith (2)                          John Smith — English soldier, explorer, writer (1580–1631)
+  0.61  Q543       null                     censorship (2)                                  censorship — practice of suppressing speech or other public communication which is illegal or agai
+  0.63  Q116870    person       1740–1806   Delolme (2)                                     Jean-Louis de Lolme — Genevan and English political theorist and writer on constitutional matters
+  0.74  Q12612     place                    Far West (2)                                    Western United States — region comprising the westernmost states of the United States
+  0.64  Q1892842   person       1711–1780   Hutchinson (2)                                  Thomas Hutchinson — last civilian Governor of the Province of Massachusetts Bay, historian (1711-1
+  0.61  Q9554      person       1483–1546   Luther (2)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.82  Q724       polity       1820–       Maine (2)                                       Maine — state of the United States of America
+  0.89  Q1391      polity       1788–       Maryland (2)                                    Maryland — state of the United States of America
+  0.55  Q79759     person       1608–1674   Milton (2)                                      John Milton — English poet and civil servant (1608–1674)
+  0.82  Q1581      polity       1821–       Missouri (2)                                    Missouri — state of the United States of America
+  0.89  Q759       polity       1788–       New Hampshire (2)                               New Hampshire — state of the United States of America
+  0.78  Q174807    place                    Old World (2)                                   Old World — collectively Africa, Asia and Europe
+  0.87  Q5597      person       1483–1520   Raphael (2)                                     Raphael — Italian painter and architect (1483–1520)
+  0.72  Q66096     organisation 1789–       Senate (2)                                      United States Senate — upper house of the United States Congress
+  0.59  Q61        place        1790–       Washington (2)                                  Washington, D.C. — capital city of the United States of America
+  0.60  Q37739     null                     feudal system (1)                               feudalism — combination of legal and military customs and form of government in medieval Europe
+  0.55  Q13368786  null                     trial by jury (1)                               jury trial — type of legal trial
+  0.61  Q319891    null                     universal suffrage (1)                          universal suffrage — political concept, the right to vote for all adult citizens
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 17, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "European": 'Q46', // Europe (in the shelf)
+  "New World": 'Q828', // Americas (in the shelf)
+  "Congress": 'Q11268', // United States Congress (in the shelf)
+  "middle classes": 'Q241588', // middle class (in the shelf)
+  "Beverley": 'Q1663770', // Robert Beverley, Jr. (in the shelf)
+  "Jefferson": 'Q11812', // Thomas Jefferson (in the shelf)
+  "Kent": 'Q725292', // James Kent (in the shelf)
+  "liberty of the press": 'Q22688', // freedom of the press (in the shelf)
+  "Mather": 'Q380719', // Cotton Mather (in the shelf)
+  "Mississippi": 'Q1497', // Mississippi River (in the shelf)
+  "Duponceau": 'Q3383609', // Peter Stephen Du Ponceau (in the shelf)
+  "Pascal": 'Q1290', // Blaise Pascal (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Hutchinson": 'Q1892842', // Thomas Hutchinson (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "Milton": 'Q79759', // John Milton (in the shelf)
+  "Washington": 'Q61', // Washington, D.C. (in the shelf)
+
+Skipped by the overrides: 26
+  "American" (88) → Q11268 United States Congress: the adjective, not Congress (24 December 2026)
+  "English" (46) → Q34640 English Channel: the adjective and the people, not the English Channel (24 December 2026)
+  "God" (27) → Q302 Jesus Christ: God, not Jesus Christ (24 December 2026)
+  "Christian" (9) → Q23540 Protestantism: the adjective (“the Christian religion”), not Protestantism (24 December 2026)
+  "Roman" (9) → Q202458 Roman: the adjective (24 December 2026)
+  "North" (6) → Q1454 North Carolina: the North of the Union (24 December 2026)
+  "Providence" (6) → Q18383 Providence: divine providence (c105-p09, c117-p08), not the city (24 December 2026)
+  "Latin" (5) → Q19814 Romance langages: the language, not the Romance languages (24 December 2026)
+  "Chinese" (4) → Q8733 Qing dynasty: the people and the language, not the Qing dynasty (24 December 2026)
+  "Christians" (4) → Q2415 Kristiansand Municipality: the people, not Kristiansand (24 December 2026)
+  "Greek" (4) → Q9129 Greek: the language (24 December 2026)
+  "Hurons" (4) → Q1383 Lake Huron: the people, not Lake Huron (24 December 2026)
+  "Indian" (4) → Q1415 Indiana: the adjective, not Indiana (24 December 2026)
+  "Carolina" (3) → Q1456 South Carolina: one of the two Carolinas, not settled by the text (24 December 2026)
+  "Catholic" (3) → Q9592 Catholic Church: the adjective (24 December 2026)
+  "Commentaries" (3) → Q779311 Astronomia nova: Kent’s Commentaries, not Kepler (24 December 2026)
+  "Iroquois" (3) → Q154106 Bell UH-1 Iroquois: the people, not a helicopter (24 December 2026)
+  "James Franklin" (3) → Q740447 James Franklin: Benjamin Franklin’s brother, the printer of c500-p85, whose item the cast’s client did not find (24 December 2026)
+  "Lawson" (3) → Q965778 Lawson: John Lawson, the historian of Carolina of c500-p29, whose item the cast’s client did not find (24 December 2026)
+  "Smith" (3) → Q507606 Andrew Smith: Captain John Smith (c500-p27) and William Smith, the historian of New York of 1757 (c500-p49) (24 December 2026)
+  "Swiss" (3) → Q39 Switzerland: the people (c326-p04) (24 December 2026)
+  "Anglo-American" (2) → Q26013 War of 1812: the adjective, not the War of 1812 (24 December 2026)
+  "British" (2) → Q6373 British Museum: the adjective (24 December 2026)
+  "Memoirs" (2) → Q272530 Records of the Grand Historian: Lafayette’s and Jefferson’s memoirs (c120-p05, c500-p52), not Sima Qian (24 December 2026)
+  "Rev" (2) → Q1770 Tallinn: the title “Rev.”, not Tallinn (24 December 2026)
+  "Sire" (2) → Q587746 Siret: a word, not Siret (24 December 2026)
+
+Unresolved: 32
+  "French" (51): no candidate fits: Q142 France (first dated 1958, after 1840); Q30971 French Polynesia (first dated 1842, after 1840); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c101-p04: … that, after it had become popular among the [French], it has been ostensibly adopted or secretly …
+  "Indians" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c500-p02: …of buffaloes and wild horses. Some hordes of [Indians] are also found there, but in no great number…
+  "Deity" (6): no candidate fits: Q100355428 Deity (undated and little known (0 sitelinks): a namesake); Q100355527 Deity (undated and little known (0 sitelinks): a namesake); Q100366769 Deity (undated and little known (0 sitelinks): a namesake)
+        c103-p01: The [Deity] does not regard the human race collectively.…
+  "Europeans" (5): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1840); Q110723730 Europeans Throughout The World (first dated 1984, after 1840)
+        c109-p01: …, or celebrated writers been more rare. Many [Europeans], struck by this fact, have looked upon it as…
+  "Englishmen" (4): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c116-p03: [Englishmen] of education, and more competent judges than…
+  "Pound" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c500-p47: …ation of Plymouth, are found to have devoted [Pound] 400 sterling to the establishment of the Uni…
+  "Puritans" (4): no candidate fits: Q114477301 Puritans and Yankees (dated 1962, after 1840)
+        c119-p09: … a few words will suffice to remind him. The [Puritans] who founded the American republics were not …
+  "Revised Statutes" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c500-p21: … of New York, revised in 1827 and 1828. (See [Revised Statutes], Part I. chapter 20, p. 675.) In these it is…
+  "Sabbath" (4): no candidate fits: Q111148364 Sabbath Sandy Obot (undated and little known (4 sitelinks): a namesake); Q106857265 Sabbath (first dated 1944, after 1840)
+        c500-p14: …g law, to compel the citizens to observe the [Sabbath]. We give the preamble and the principal arti…
+  "Sunday" (4): no candidate fits: Q2366171 Sunday (first dated 1987, after 1840); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c119-p09: …ery day in the week in making money, and the [Sunday] in going to church, have nothing to invite t…
+  "Committee" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c500-p85: …ts of Massachusetts of January 14, 1722. The [Committee] appointed by the General Assembly (the legis…
+  "Greeks" (3): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c113-p03: …e to the Americans what the imitators of the [Greeks] and Romans were to us at the revival of lear…
+  "Appendix" (2): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c500-p55: …y 23, 1786. (See Revised Statutes, vol. iii. [Appendix], p. 48.) It has since then been adopted in t…
+  "Appendix S" (2): no candidate fits: Q620852 Appendix Sallustiana (undated and little known (2 sitelinks): a namesake)
+        c310-n06: [1] See [Appendix S].
+  "Appendix T" (2): no candidate fits: Q139836659 Appendix to the Baopuzi (undated and little known (1 sitelinks): a namesake); Q19037727 From the Crypts of Memory (dated 1917, after 1840)
+        c311-n03: [1] See [Appendix T].
+  "Appendix U" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c316-n02: [1] See [Appendix U].
+  "Appendix V" (2): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c324-n05: [1] See [Appendix V].
+  "Appendix W" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c403-n02: [1] See [Appendix W].
+  "Appendix X" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c403-n08: [3] See [Appendix X].
+  "Appendix Y" (2): Wikidata has no item of that name
+        c406-n04: [1] See [Appendix Y].
+  "Appendix Z" (2): Wikidata has no item of that name
+        c406-n08: [2] See [Appendix Z].
+  "Circus" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c212-p03: …ons of the emperors and the massacres of the [Circus]; I should rather say that it was by the luxu…
+  "Continent of Europe" (2): Wikidata has no item of that name
+        c201-p08: …ons, and especially amongst all those of the [Continent of Europe], the taste and the idea of freedom only bega…
+  "Englishman" (2): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c302-p03: …of the social position of those he meets, an [Englishman] prudently avoids all contact with them. Men …
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c500-p21: …rmer. (Same collection, vol. ii. p. 525.) On [February] 16, 1816, a new law confirmed these same mea…
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c107-p01: …part of Europe bear visible marks of it: the [Germans] introduce it into philosophy, and the French…
+  "Memoirs of the Philosophical Society" (2): Wikidata has no item of that name
+        c500-p07: … an example quoted by Mr. Duponceau, in the “[Memoirs of the Philosophical Society] of America”: A Delaware woman playing with a…
+  "Preserver" (2): no candidate fits: Q139568935 Preserver (undated and little known (0 sitelinks): a namesake); Q7241069 Preserver (dated 2001, after 1840)
+        c105-p09: …nued to worship an only God, the Creator and [Preserver] of all things; but every people, every city,…
+  "Revised Statutes of the State of New York" (2): Wikidata has no item of that name
+        c500-p21: …eft behind them in the American laws. In the [Revised Statutes of the State of New York], vol. i. p. 662, is the following clause:—
+  "River Platte" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c500-p02: …ginning from the Red River and ending at the [River Platte]. From this imaginary line to the Rocky Mount…
+  "Roman Catholics" (2): no candidate fits: Q121856651 Catholic Church in Tibet (undated and little known (4 sitelinks): a namesake); Q106255890 Roman Catholics Act 1844 (undated and little known (1 sitelinks): a namesake)
+        c105-p15: …culcated or more generally followed. Yet the [Roman Catholics] of America are very submissive and very sinc…
+  "Translator" (2): no candidate fits: Q65709487 Marillia Raeder Auar Oliveira (undated and little known (0 sitelinks): a namesake)
+        c202-n02: …es the meaning attached to it by the author.—[Translator]’s Note.]

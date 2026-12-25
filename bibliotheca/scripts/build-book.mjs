@@ -189,7 +189,10 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                four are sections: "Section I");
                titles: { number: title }, the chapters' titles in the work's own words from elsewhere in it (the Long
                Telegram's list of its five parts), where its heading line is a sentence of the text, not a title; with
-               keep: true that heading line stays, the chapter's first paragraph
+               keep: true that heading line stays, the chapter's first paragraph; with within, a title is looked up by
+               the chapter's n (part × 100 + chapter), and a chapter the list does not name takes its title as `title`
+               says (Democracy in America's volume II, three titles whose Title Case the text's usage cannot settle:
+               "United In America", "Less Stable"), and with title 'next' the block it would have come from goes
      sections  [{ heading, n, title, part, after, keep }]: pieces kept as chapters of their own (an introduction, a preface, a
                memoir) before the first chapter; with part: true one that follows a part's chapters (Smith's appendix to
                Book IV, n = 499: book × 100 + 99), its heading naming the part; with after: true one that follows the
@@ -230,7 +233,18 @@ export const bookText = (entry, raw) => (entry.scan || entry.wikisource || entry
                or 'label' (Smith's Theory of Moral Sentiments, as the Gutenberg file of the Dublin edition of 1777 sets
                its notes: step 8, 24 December 2026): a block "Footnote 12:" alone opens note 12, the blocks indented under
                it are its text (a paragraph each, on lines of their own), and it is set after the last paragraph before
-               it whose mark "[12]" cites it, the edition's own numbering through the book kept
+               it whose mark "[12]" cites it, the edition's own numbering through the book kept;
+               or 'lettered' (Tocqueville's Democracy in America as the Gutenberg files of Reeve's translation set it: step
+               8, 24 December 2026): a mark "*a" in the text (a letter or two; "**" for the note labelled "*"), and its
+               note a block opening on a line with the label alone, "a", and then "[ … ]", or a "[Footnote a: … ]", which
+               may run over blocks to its closing bracket, follow another note in one block, or close the paragraph that
+               cites it; each note becomes a 'note' "[n] …" where it stands, numbered 1, 2 … through each chapter (the
+               letters begin again at each part the file cuts a chapter into), its mark in the last paragraph before it
+               that has one becoming "[n]" (letteredNotes)
+     later     { keep }: with notes 'lettered', every bracket inside a note or in the text is a later hand's insertion
+               (the notes a reviser added to the translation, and the figures of later censuses inside the author's
+               notes): one whose words match `keep` stays as it is, any other is left out with the space before it, and
+               a note that was nothing else goes with its mark
      indent    the text's own left margin, so a file with every line indented (Smith, Gibbon) is not all verse
      verse     false: no block is verse by its indentation (Gibbon's and Darwin's indents are quotations and asides
                rewrapped as prose); otherwise a block with a line indented four spaces past the margin keeps its lines
@@ -441,11 +455,91 @@ function placeEndNotes(chapters, list, stats, inNotes = false) {
   }
 }
 
+/** The index just after the bracket that closes the one at `at` in `s` (-1 when the string ends first). */
+const closing = (s, at) => { let d = 0; for (let i = at; i < s.length; i++) { if (s[i] === '[') d++; else if (s[i] === ']' && --d === 0) return i + 1; } return -1; };
+/** A string less the bracketed insertions of a later hand (layout `later`): each bracket whose words do not match `keep`
+    goes, with the white space before it; a kept one stays whole. `stats.later` lists what went. */
+function dropLater(s, keep, stats) {
+  let out = '', i = 0;
+  while (i < s.length) {
+    const at = s.indexOf('[', i);
+    if (at < 0) { out += s.slice(i); break; }
+    const end = closing(s, at);
+    if (end < 0) { out += s.slice(i); break; }
+    const inner = s.slice(at, end);
+    if (keep?.test(inner)) out += s.slice(i, end);
+    else { out += s.slice(i, at).replace(/\s+$/, ''); (stats.later ||= []).push(inner.replace(/\s+/g, ' ')); }
+    i = end;
+  }
+  return out;
+}
+/** Notes 'lettered' (the layout keys above): the cut lines with each note made a block "[n] …" where it stands and its
+    mark "*a" made "[n]", so that the reader for notes 'bracket' takes them. The numbering begins again at each chapter
+    (a chapter heading that does not carry one on, a part, a section). */
+function letteredNotes(lines, layout, stats) {
+  const C = layout.chapter, P = layout.part;
+  const out = [], LABEL = /^(\*|[a-z]{1,2})$/, OPEN = /^\[Footnote \*?([a-z]{1,2}|\*):\s*/;
+  const later = s => (layout.later ? dropLater(s, layout.later.keep, stats) : s);
+  let count = 0;
+  const restarts = (l, w) => (C?.heading.test(l) && !(C.continued && (w.match(C.continued) || [])[1] && numeral(w.match(C.continued)[1]) > 1))
+    || P?.heading.test(l) || (layout.sections || []).some(x => x.heading.test(l));
+  const note = (label, body) => {
+    const text = later(body).replace(/\s+/g, ' ').trim();
+    const mark = new RegExp(`\\s*\\*${label === '*' ? '\\*' : label}(?![\\p{L}*])`, 'gu');
+    // the mark: the last one with this label in the nearest text block before the note that has one
+    let host = null, last = null;
+    for (let i = out.length - 1; i >= 0 && i >= out.length - 15 && !host; i--) {
+      if (out[i].note) continue;
+      const all = [...out[i].text.matchAll(mark)];
+      if (all.length) { host = out[i]; last = all.at(-1); }
+    }
+    stats.notes++;
+    if (!text) { // a note that was a later hand's alone: it goes, and so does its mark
+      if (host) host.text = host.text.slice(0, last.index) + host.text.slice(last.index + last[0].length);
+      stats.dropped = (stats.dropped || 0) + 1; stats.notes--;
+      return;
+    }
+    const num = ++count;
+    if (host) host.text = `${host.text.slice(0, last.index)}[${num}]${host.text.slice(last.index + last[0].length)}`;
+    else stats.unmarked.push(`note ${label} (${text.slice(0, 40)})`);
+    out.push({ note: true, text: `[${num}] ${text}` });
+  };
+  // the notes from `s`, which opens on one (its label given, or a "[Footnote a: …]"), and what follows the last of them
+  const notesOf = (s, label) => {
+    let rest = s.trim();
+    while (rest.startsWith('[')) {
+      const m = rest.match(OPEN), end = closing(rest, 0);
+      if (!m && !label) break;
+      if (end < 0) throw new Error(`a note "${rest.slice(0, 60)}" has no closing bracket`);
+      note(m ? m[1] : label, rest.slice(m ? m[0].length : 1, end - 1));
+      rest = rest.slice(end).trim();
+      label = null;
+    }
+    return rest;
+  };
+  const bl = blocks(lines);
+  for (let k = 0; k < bl.length; k++) {
+    const b = bl[k], first = b.lines[0].trim();
+    if (restarts(b.lines[0], joined(b))) count = 0;
+    const labelled = LABEL.test(first) && b.lines.length > 1 && b.lines[1].trim().startsWith('[');
+    let s = (labelled ? b.lines.slice(1) : b.lines).join('\n');
+    const at = labelled ? 0 : s.search(/\[Footnote [^:\]]{1,4}:/);
+    if (at < 0) { const t = later(s); if (t.trim()) out.push({ text: t }); continue; }
+    // a note may run over blocks to its closing bracket, and so may one that follows it in the block
+    while (bracketDepth(s.slice(at)) > 0 && bl[k + 1]) s += `\n\n${bl[++k].lines.join('\n')}`;
+    const before = s.slice(0, at);
+    if (before.trim()) out.push({ text: later(before) });
+    const rest = notesOf(s.slice(at), labelled ? first : null);
+    if (rest.trim()) { const t = later(rest); if (t.trim()) out.push({ text: t }); }
+  }
+  return out.flatMap((x, i) => [...(i ? [''] : []), ...x.text.split('\n')]);
+}
+
 /** The book's chapters from the stripped text by a layout of the keys above: [{ n, heading, title, part?, words,
     paragraphs: [{ id, kind, note?, text, terms: [] }] }] in reading order. `stats` (optional) counts the notes whose
     mark was not found in the text before them, for the build's report. */
 export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
-  const lines = cut(text, layout), endOf = layout.notesFrom ? lines.findIndex(l => layout.notesFrom.test(l)) : -1;
+  const lines = layout.notes === 'lettered' ? letteredNotes(cut(text, layout), layout, stats) : cut(text, layout), endOf = layout.notesFrom ? lines.findIndex(l => layout.notesFrom.test(l)) : -1;
   if (layout.notesFrom && endOf < 0) throw new Error('the layout\'s `notesFrom` line was not found: the source file has changed shape');
   const bl = blocks(endOf < 0 ? lines : lines.slice(0, endOf));
   const bookNotes = endOf < 0 ? null : listedNotes(blocks(lines.slice(endOf + 1)));
@@ -508,7 +602,8 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
       if (C.within && !part && division) part = { n: division.n * 10, heading: division.heading, ...(division.title ? { title: division.title } : {}) };
       if (C.within && !part) throw new Error(`chapter ${cm[1]} (line ${b.at + 1}) comes before any ${P?.label || 'part'}`);
       let title;
-      if (C.titles) title = C.titles[num];
+      if (C.titles && !C.within) title = C.titles[num];
+      else if (C.titles?.[part.n * 100 + num]) { title = C.titles[part.n * 100 + num]; if (C.title === 'next') k++; } // (its title block given way)
       else if (C.title === 'next') {
         let t = joined(bl[++k] || { lines: [''] });
         if (C.titleMore?.test(bl[k + 1]?.lines[0] ?? '')) t += ` ${joined(bl[++k])}`;
@@ -630,9 +725,9 @@ export function splitWork(text, layout, stats = { notes: 0, unmarked: [] }) {
         continue;
       }
     }
-    if (layout.notes === 'bracket' || (layout.notes === 'end' && !listing)) {
+    if (layout.notes === 'bracket' || layout.notes === 'lettered' || (layout.notes === 'end' && !listing)) {
       const m = line.match(BRACKET);
-      if (m) { stats.notes++; ch.ps.push({ kind: 'note', note: +m[1], text: normalise(whole) }); continue; }
+      if (m) { if (layout.notes !== 'lettered') stats.notes++; ch.ps.push({ kind: 'note', note: +m[1], text: normalise(whole) }); continue; }
     }
     // Prose, verse, a table.
     const table = isTable(b);
@@ -888,6 +983,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const words = chapters.reduce((n, c) => n + c.words, 0), paragraphs = chapters.reduce((n, c) => n + c.paragraphs.length, 0);
   console.log(`${chapters.length} chapters, ${paragraphs.toLocaleString('en-GB')} paragraphs, ${words.toLocaleString('en-GB')} words`);
   if (notes.notes) console.log(`${notes.notes.toLocaleString('en-GB')} notes, ${notes.unmarked.length} with no mark found in the text before them${notes.unmarked.length ? `: ${notes.unmarked.slice(0, 12).join('; ')}${notes.unmarked.length > 12 ? ' …' : ''}` : ''}`);
+  if (notes.later) console.log(`${notes.later.length} insertions of a later hand left out (layout \`later\`)${notes.dropped ? `, ${notes.dropped} of them a note's whole text, which went with its mark` : ''}`);
   if (!args.includes('--no-tag')) {
     const index = buildAliasIndex(bookLake(slug, { keep: shelfEntities(entry.decisions) }), { decisions: entry.decisions }); // the book's lake (tag-terms.mjs, BI-18)
     const stats = tagBook(book, index, { year: entry.work.published });

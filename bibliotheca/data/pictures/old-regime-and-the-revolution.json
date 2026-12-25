@@ -1,0 +1,90 @@
+{
+ "slug": "old-regime-and-the-revolution",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "estates-general-couder",
+   "place": "front",
+   "file": "File:Couder Stati generali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Couder_Stati_generali.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Couder_Stati_generali.jpg/500px-Couder_Stati_generali.jpg",
+   "width": 500,
+   "height": 277,
+   "title": "Opening session of the General Assembly, 5 May 1789",
+   "author": "Auguste Couder",
+   "date": "1839",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Auguste Couder",
+     "year": 1873,
+     "source": "https://www.wikidata.org/wiki/Q2067613"
+    }
+   ],
+   "bytes": 65325,
+   "read": "2026-12-17",
+   "alt": "The opening session of the Estates General at Versailles, 5 May 1789, painted by Auguste Couder in 1839",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "louis-xvi-callet",
+   "place": {
+    "chapters": [
+     216,
+     216
+    ]
+   },
+   "file": "File:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI%2C_roi_de_France_et_de_Navarre_%281754-1793%29%2C_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg/500px-Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI%2C_roi_de_France_et_de_Navarre_%281754-1793%29%2C_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 705,
+   "title": "Louis XVI, King of France and Navarre, wearing his grand royal costume in 1779",
+   "author": "Antoine-François Callet",
+   "date": "between 1778 and 1779",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Antoine-François Callet",
+     "year": 1823,
+     "source": "https://www.wikidata.org/wiki/Q585288"
+    }
+   ],
+   "bytes": 97534,
+   "read": "2026-12-24",
+   "alt": "Louis XVI in his coronation robes, painted by Antoine-François Callet in 1779",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     14,
+     1.04
+    ],
+    "to": [
+     50,
+     40,
+     1.13
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

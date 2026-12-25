@@ -518,7 +518,16 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 // does not see them (its first step reads the book against the lake less the cast, where the author's name is not yet
 // a term and the title is part of a longer name); the lake has no entry for any of the four works. Left in sight here for
 // the pass that gives the volume's works their entries.
-const KNOWN_GAPS = { 'decline-and-fall-1': ['Militia Romana', 'Edificiis', 'Magnitudine Romana', 'Periplus'] };
+// Democracy in America I's three (step 8, 24 December 2026), the same kind: the titles of the laws and records its
+// notes cite stand alone once the place after or before them is a term, "General Collection of the Laws of Massachusetts"
+// (twice) and the "Collection of the Laws of the United States" (once), the "Digest of the Laws of Pennsylvania" (twice) and
+// the "New Haven Antiquities" (twice). The cast sees the whole titles (two are unresolved in it, Wikidata having no item of
+// either name); the lake has no entry for any of the four works. Left in sight the same way.
+// The Old Regime's one (the same day): the "Provincial Assembly of Lower Normandy" (four times), whose last word is the
+// province (Q15878), a term; the cast has the whole name unresolved, Wikidata having no item of it.
+const KNOWN_GAPS = { 'decline-and-fall-1': ['Militia Romana', 'Edificiis', 'Magnitudine Romana', 'Periplus'],
+  'democracy-in-america-1': ['Collection of the Laws', 'Antiquities', 'Digest of the Laws'],
+  'old-regime-and-the-revolution': ['Provincial Assembly of Lower'] };
 test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
   assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
   const all = readLake(), feeds = castFeeds();

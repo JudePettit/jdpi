@@ -589,6 +589,27 @@
    "asked": "File:Anthonis van Dyck 005.jpg",
    "at": "2026-12-17T20:02:16.089Z"
   },
+  "File:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI%2C_roi_de_France_et_de_Navarre_%281754-1793%29%2C_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg/500px-Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI%2C_roi_de_France_et_de_Navarre_%281754-1793%29%2C_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 705,
+   "width": 3592,
+   "height": 5062,
+   "mime": "image/jpeg",
+   "artist": "Antoine-François Callet",
+   "credit": "Google Arts & Culture — 9gFrdyY6xDaHgw",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "between 1778 and 1779",
+   "object": "Louis XVI, King of France and Navarre, wearing his grand royal costume in 1779",
+   "description": null,
+   "pdSelf": false,
+   "title": "File:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg",
+   "asked": "File:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg",
+   "at": "2026-12-24T20:32:44.609Z"
+  },
   "File:Assignat de cinquante livres 1792.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Assignat_de_cinquante_livres_1792.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Assignat_de_cinquante_livres_1792.jpg/500px-Assignat_de_cinquante_livres_1792.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -5900,6 +5921,12 @@
    "bytes": 71536,
    "type": "image/jpeg",
    "at": "2026-12-06T01:42:09.743Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI%2C_roi_de_France_et_de_Navarre_%281754-1793%29%2C_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg/500px-Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI%2C_roi_de_France_et_de_Navarre_%281754-1793%29%2C_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg": {
+   "status": 200,
+   "bytes": 97534,
+   "type": "image/jpeg",
+   "at": "2026-12-24T20:32:44.609Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Sainte-Beuve.jpg/500px-Sainte-Beuve.jpg": {
    "status": 200,

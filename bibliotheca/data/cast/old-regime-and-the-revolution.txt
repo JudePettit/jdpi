@@ -1,0 +1,335 @@
+The State of Society in France Before the Revolution of 1789 (The Old Regime and the Revolution): the cast — 231 names the lake does not know, seen at least twice (Wikidata: 0 requests, 2038 answers from the cache)
+  resolved 108 into 104 records: 104 auto (fed to the lake), 0 review (fed once a human flips them); 71 unresolved; 52 skipped by the overrides
+  threshold 0.75; 127 overrides; era 1763–1789, names bound to 1856 (1856 for a name only a note uses)
+
+Auto: fed to the lake: 104
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.85  Q46        place                    Europe (74)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.88  Q207304    organisation 1302–1789   States-General (70) + États-Généraux            Estates General — unelected tricameral parliament in the Kingdom of France from 1302 to 1789
+  0.92  Q90        place        300 BC–     Paris (69)                                      Paris — capital and most populous city in France
+  0.90  Q123432    polity                   aristocracy (55)                                aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.54  Q241588    null                     middle classes (52)                             middle class — class of people in the middle of a societal hierarchy
+  0.96  Q206221    place        1271–1790   Languedoc (32)                                  Languedoc — historical province of France
+  0.59  Q773009    null                     equality (29)                                   equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.90  Q221303    person       1727–1781   Turgot (27)                                     Anne Robert Jacques Turgot — French economist and statesman (1727–1781)
+  0.77  Q179352    null                     despotism (26)                                  despotism — form of government
+  0.92  Q7742      person       1638–1715   Louis XIV (19)                                  Louis XIV of France — King of France and Navarre from 1643 to 1715 (1638-1715)
+  0.75  Q37739     null                     feudal system (17)                              feudalism — combination of legal and military customs and form of government in medieval Europe
+  0.90  Q7732      person       1754–1793   Louis XVI (16)                                  Louis XVI of France — King of France and Navarre from 1774 to 1791, then King of the French from 1
+  0.64  Q909656    polity                   Tiers-État (15) + Tiers-Etat                    Third Estate — one of the three main social strata of medieval and early modern Europe
+  0.69  Q165792    person       1729–1797   Burke (14)                                      Edmund Burke — Anglo-Irish statesman, political theorist and conservative philosopher (1729–1797)
+  0.52  Q721368    null                     capitation (14)                                 poll tax — tax which is the same for every liable individual
+  0.85  Q1242473   organisation             Parliament of Paris (14)                        Parliament of Paris — French institution from the Old Regime
+  0.76  Q17946     null                     public opinion (13)                             public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.67  Q33550     person       1712–1786   Frederick (11) + Great Frederick, Frederic the  Frederick II of Prussia — King of Prussia from 1740 to 1786 (1712-1786)
+  0.51  Q170161    null         1100–       guilds (11)                                     guild — association of persons in feudal Europe who oversee the practice of their craft/trade in a
+  0.74  Q22082330  null                     tyranny (11)                                    tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.75  Q103350    null                     serfdom (10)                                    serfdom — status of many peasants under feudalism
+  0.74  Q123062    person       1732–1804   Necker (9)                                      Jacques Necker — Genevan minister resident in France, French statesman, and finance minister of Lo
+  0.51  Q184664    null                     tithes (9)                                      tithe — tax of about 10% paid, in kind or in cash, to a civil or religious institution, known sinc
+  0.88  Q561670    person       1741–1820   Arthur Young (8)                                Arthur Young — English writer (1741-1820)
+  0.70  Q151999    place        1349–1790   Dauphiny (8)                                    Dauphiné — historical province of France
+  0.59  Q1340801   person       1758–1806   Mounier (8)                                     Jean Joseph Mounier — French politician and judge (1758-1806)
+  0.85  Q15878     place        –1790       Normandy (8)                                    Normandy — geographical and cultural region which extends over a part of France and the British Ch
+  0.86  Q162314    place                    Roman law (8)                                   Roman law — legal system of ancient Rome and later the Roman and Byzantine Empire
+  0.86  Q38380     place                    Angers (7)                                      Angers — commune in Maine-et-Loire, Pays de la Loire, France
+  0.70  Q58062     person       1754–1794   Forster (7) + George Forster                    Georg Forster — German naturalist, ethnologist, travel writer, journalist, and revolutionary (1754
+  0.87  Q1289      place                    Grenoble (7)                                    Grenoble — commune in Isère, France
+  0.83  Q7738      person       1710–1774   Louis XV (7)                                    Louis XV of France — King of France and Navarre 1715 to 1774 (1710–1774)
+  0.73  Q327       polity                   Brittany (6)                                    Brittany — cultural area located in northwestern France
+  0.50  Q22688     null                     liberty of the press (6)                        freedom of the press — freedom of communication and expression through mediums including various e
+  0.76  Q8058      person       1423–1483   Louis XI (6)                                    Louis XI of France — king of France from 1461 to 1483 (1423–1483)
+  0.77  Q288       place                    Tours (6)                                       Tours — city and commune in Indre-et-Loire, Centre-Val de Loire, France
+  0.59  Q332449    person       1723–1780   Blackstone (5)                                  William Blackstone — English jurist, judge, and politician (1723–1780)
+  0.86  Q640968    place        1357–       Hôtel de Ville (5)                              Hôtel de Ville, Paris — town hall of Paris, France
+  0.77  Q218747    person       1749–1791   Mirabeau (5)                                    Honoré Gabriel Riqueti, comte de Mirabeau — French writer, orator and statesman (1749-1791)
+  0.60  Q26702     person       1585–1642   Richelieu (5)                                   Armand-Jean du Plessis, duc de Richelieu — French clergyman, cardinal, noble and statesman (1585-1
+  0.80  Q107426    place        1482–1790   Anjou (4)                                       Anjou — province in the lower Loire Valley in France
+  0.66  Q705069    null                     Assembly of Notables (4)                        Assembly of Notables — Consultative assembly in the kingdom of France
+  0.82  Q1152      place        –2015       Auvergne (4)                                    Auvergne — cultural and historical region of France
+  0.90  Q1479      place        500 BC–     Bordeaux (4)                                    Bordeaux — city and commune in Gironde, New Aquitaine, France
+  0.72  Q591233    place        1327–1790   Bourbonnais (4)                                 Bourbonnais — historical province of France
+  0.69  Q448       person       1713–1784   Diderot (4)                                     Denis Diderot — French Enlightenment philosopher writer and encyclopædist (1713–1784)
+  0.70  Q936976    person       1553–1610   Henry IV (4)                                    Henry IV of France — King of Navarre from 1572 to 1610 and King of France from 1589 to 1610 (1553-
+  0.57  Q168004    person       1743–1819   Jacobi (4)                                      Friedrich Heinrich Jacobi — German philosopher (1743-1819)
+  0.47  Q955848    person       1728–1780   Letronne (4)                                    Guillaume-François Le Trosne — French economist
+  0.67  Q13575     person       1694–1774   Quesnay (4)                                     François Quesnay — French economist (1694–1774)
+  0.45  Q285950    null                     sovereignty of the people (4)                   popular sovereignty — principle that the legitimacy of state authority and ultimate political sove
+  0.77  Q140694    person       1805–1859   Tocqueville (4)                                 Alexis de Tocqueville — French political thinker and historian, minister of Foreign Affairs (1805-
+  0.69  Q319891    null                     universal suffrage (4)                          universal suffrage — political concept, the right to vote for all adult citizens
+  0.89  Q1865480   place        1370–1789   Bastille (3)                                    Bastille — former fortress in Paris, France
+  0.55  Q332470    person       1678–1751   Bolingbroke (3)                                 Henry St John, 1st Viscount Bolingbroke — English politician and Viscount (1678-1751)
+  0.69  Q52090     null                     bourgeoisie (3)                                 bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.72  Q188462    place                    canon law (3)                                   canon law — ordinances and regulations made by Church leadership for the government of a Christian
+  0.64  Q580750    null                     conscription (3)                                conscription — compulsory enlistment into national or military service
+  0.81  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.81  Q127834    place                    New World (3)                                   New World — Collective term for the Americas and Oceania
+  0.85  Q1468519   place        –1790       Nivernais (3)                                   Nivernais — geographic region
+  0.83  Q584       place                    Rhine (3)                                       Rhine — river in Western Europe to the North Sea
+  0.63  Q6527      person       1712–1778   Rousseau (3)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.79  Q561729    person       1746–1817   Abbé Maury (2)                                  Jean-Sifrein Maury — Catholic cardinal (1746-1817)
+  0.72  Q1108912   organisation 1788–       Assembly of Vizille (2)                         Assembly of Vizille — 1788 meeting in Grenoble, France
+  0.83  Q70326     person       1732–1799   Beaumarchais (2)                                Pierre-Augustin de Beaumarchais — French playwright, diplomat and polymath (1732–1799)
+  0.77  Q827169    place        1101–1790   Berri (2)                                       Berry — historical province of France, located in Centre-Val de Loire
+  0.64  Q577445    person       1796–1865   Buchez (2)                                      Philippe Buchez — French historian, sociologist, and politician (1796-1865)
+  0.56  Q437832    person       1734–1802   Calonne (2)                                     Charles Alexandre de Calonne — French statesman and art collector (1734-1802); his collection was 
+  0.61  Q543       null                     censorship (2)                                  censorship — practice of suppressing speech or other public communication which is illegal or agai
+  0.67  Q133372    person       1403–1461   Charles VII (2)                                 Charles VII of France — monarch of the House of Valois who ruled as King of France (1403-1461)
+  0.82  Q3667188   place        –2000       Cherbourg (2)                                   Cherbourg — former commune of Manche, France
+  0.53  Q188971    person       1619–1683   Colbert (2)                                     Jean-Baptiste Colbert — French statesman (1619–1683)
+  0.69  Q876424    organisation 1789–       Constituent Assembly (2)                        National Constituent Assembly — former political body formed from the National Assembly on 9 July 
+  0.69  Q438131    person       1749–1806   Fox (2)                                         Charles James Fox — British Whig statesman (1749–1806)
+  0.77  Q190302    person       1715–1771   Helvetius (2)                                   Claude Adrien Helvétius — French philosopher; (1715-1771)
+  0.66  Q11007     null         1801–       House of Lords (2)                              House of Lords — upper house in the Parliament of the United Kingdom
+  0.44  Q116032    person       1752–1809   Johann Müller (2)                               Johannes von Müller — Swiss historian (1752–1809)
+  0.61  Q9554      person       1483–1546   Luther (2)                                      Martin Luther — German priest and theologian (1483–1546)
+  0.87  Q687       person       1622–1673   Molière (2)                                     Molière — French playwright and actor (1622–1673)
+  0.49  Q3340335   person       1758–1850   Mollien (2)                                     Nicolas François, Count Mollien — French noble (1758–1850)
+  0.68  Q172593    place                    Montauban (2)                                   Montauban — commune in Tarn-et-Garonne, France
+  0.77  Q1384      polity       1788–       New York (2)                                    New York — state of the United States of America
+  0.79  Q42807     place                    Nîmes (2)                                       Nîmes — city and prefecture of the Gard department in the Occitanie region of Southern France
+  0.70  Q3365503   place                    Parliament of Besançon (2)                      Parliament of Besançon
+  0.49  Q97084     person       1772–1843   Perthes (2)                                     Friedrich Christoph Perthes — German bookseller, publisher
+  0.84  Q954076    place        –1790       Poitou (2)                                      Poitou — historical province of France
+  0.78  Q318718    person       299 BC–246 BC Regulus (2)                                     Marcus Atilius Regulus — 3rd-century BC Roman general and statesman
+  0.66  Q193547    null         1793–1794   Reign of Terror (2)                             Reign of Terror — 1793–94 period of political violence during the French Revolution
+  0.42  Q250843    null                     right of primogeniture (2)                      primogeniture — type of inheritance or succession in which the first-born qualifying child inherit
+  0.51  Q67667     person       1776–1861   Schlosser (2)                                   Friedrich Christoph Schlosser — German historian
+  0.79  Q81720     place                    Silesia (2)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.76  Q64406     person       1773–1845   Steffens (2)                                    Henrik Steffens — German philosopher, theologian, scientist and poet (1773-1845)
+  0.83  Q743376    work         414–        Te Deum (2)                                     Te Deum — early Christian hymn of praise
+  0.63  Q2487      war          1618–1648   Thirty-years (2)                                Thirty Years' War — war principally fought in Central Europe from 1618 to 1648
+  0.84  Q605051    place        1584–1790   Touraine (2)                                    Touraine — historical province of France
+  0.74  Q5489      place                    Troyes (2)                                      Troyes — commune in Aube, France
+  0.87  Q3806      place        1078–       Tübingen (2)                                    Tübingen — town in central Baden-Württemberg, Germany
+  0.74  Q621       place        1624–       Versailles (2)                                  Versailles — French city and commune in Yvelines, in Île-de-France
+  0.77  Q636262    place                    Vizille (2)                                     Vizille — commune in Isère, France
+  0.80  Q466093    person       1757–1820   Volney (2)                                      Constantin-François Chassebœuf — French philosopher, historian, orientalist, and politician (1757-
+  0.80  Q27496     place                    Western Europe (2)                              Western Europe — western part of the European continent
+  0.76  Q159626    polity       1083–1952   Würtemberg (2)                                  Württemberg — historical German territory in different forms from 1092 until 1945
+  0.62  Q157188    null                     usury (1)                                       usury — loans with unfairly high interest rate
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 22, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "middle classes": 'Q241588', // middle class (in the shelf)
+  "Burke": 'Q165792', // Edmund Burke (in the shelf)
+  "capitation": 'Q721368', // poll tax (in the shelf)
+  "Frederick": 'Q33550', // Frederick II of Prussia (in the shelf)
+  "guilds": 'Q170161', // guild (in the shelf)
+  "Necker": 'Q123062', // Jacques Necker (in the shelf)
+  "tithes": 'Q184664', // tithe (in the shelf)
+  "Dauphiny": 'Q151999', // Dauphiné (in the shelf)
+  "Forster": 'Q58062', // Georg Forster (in the shelf)
+  "liberty of the press": 'Q22688', // freedom of the press (in the shelf)
+  "Blackstone": 'Q332449', // William Blackstone (in the shelf)
+  "Richelieu": 'Q26702', // Armand-Jean du Plessis, duc de Richelieu (in the shelf)
+  "Jacobi": 'Q168004', // Friedrich Heinrich Jacobi (in the shelf)
+  "Letronne": 'Q955848', // Guillaume-François Le Trosne (in the shelf)
+  "Tocqueville": 'Q140694', // Alexis de Tocqueville (in the shelf)
+  "Bolingbroke": 'Q332470', // Henry St John, 1st Viscount Bolingbroke (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "Colbert": 'Q188971', // Jean-Baptiste Colbert (in the shelf)
+  "Fox": 'Q438131', // Charles James Fox (in the shelf)
+  "Luther": 'Q9554', // Martin Luther (in the shelf)
+  "right of primogeniture": 'Q250843', // primogeniture (in the shelf)
+  "Schlosser": 'Q67667', // Friedrich Christoph Schlosser (in the shelf)
+
+Skipped by the overrides: 52
+  "French" (139) → Q30971 French Polynesia: the adjective and the people, not French Polynesia; France is the shelf’s (24 December 2026)
+  "English" (40) → Q34640 English Channel: the adjective and the people (24 December 2026)
+  "God" (12) → Q302 Jesus Christ: God, not Jesus Christ (24 December 2026)
+  "General Assembly" (11) → Q1520966 New Zealand Parliament: the general assemblies of the towns and of the Third Estate (c305-p33, c400-p138), not New Zealand’s Parliament (24 December 2026)
+  "German" (11) → Q21200 Germanic languages: the adjective, not the Germanic languages (24 December 2026)
+  "Roi" (11) → Q1058168 Roissy-en-Brie: a French word (“le Roi”) (24 December 2026)
+  "Roman" (11) → Q202458 Roman: the adjective (24 December 2026)
+  "Council of State" (6) → Q1155243 Council of State: the King’s Council of the old monarchy (c202-p08), which the lake does not have, not a modern council (24 December 2026)
+  "Emperor" (6) → Q9746 Emperor Xuanzong of Tang: the title, not a Tang emperor (24 December 2026)
+  "Maine" (6) → Q724 Maine: the old province of Maine beside Anjou (c400-p121), whose item the cast’s client did not find, not the American State (24 December 2026)
+  "Providence" (6) → Q18383 Providence: divine providence, not the city (24 December 2026)
+  "Terrier" (6) → Q16679344 Terrier: a land register (French “terrier”), not a commune (24 December 2026)
+  "Burgundy" (5) → Q530670 Kingdom of Burgundy: the province of the eighteenth century (c400-p469) and the Duke of Burgundy’s title (c216-p01), not the early kingdom (24 December 2026)
+  "European" (5) → Q46 Europe: the adjective (24 December 2026)
+  "Germanic" (5) → Q21200 Germanic languages: the adjective (24 December 2026)
+  "Ponts" (5) → Q742473 Ponts: the Ponts et Chaussées, not a Spanish municipality (24 December 2026)
+  "Catholic" (4) → Q9592 Catholic Church: the adjective (24 December 2026)
+  "Christian" (4) → Q76349 Christian Gottfried Daniel Nees von Esenbeck: the adjective (24 December 2026)
+  "Monseigneur" (4) → Q7758 Charles X of France: a title, not Charles X (24 December 2026)
+  "Antoine" (3) → Q1865480 Bastille: the Faubourg St. Antoine cut short (24 December 2026)
+  "Corbeil" (3) → Q680575 Corbeil: Corbeil near Paris (c400-p197), not the commune in the Marne (24 December 2026)
+  "Faubourg St" (3) → Q2890900 Battle of the Faubourg St Antoine: the Faubourg St. Antoine, not the battle of 1652 (24 December 2026)
+  "Ivry" (3) → Q16305 Ivry-en-Montagne: a rural parish near Paris (c400-p189), not the commune in the Côte-d’Or (24 December 2026)
+  "Sire" (3) → Q587746 Siret: a word of address (24 December 2026)
+  "St" (3) → Q656 Saint Petersburg: a saint’s name cut short (24 December 2026)
+  "Bourg" (2) → Q133069 Bourg-en-Bresse: a word (“bourg”) (24 December 2026)
+  "British" (2) → Q6373 British Museum: the adjective (24 December 2026)
+  "Cette" (2) → Q191141 Sète: a French word (24 December 2026)
+  "Chamber" (2) → Q165090 Chambéry: a word (24 December 2026)
+  "Champagne" (2) → Q195110 Champagne: the province (c209-p18, c400-p444), whose item the cast’s client did not find, not a commune in the Ardèche (24 December 2026)
+  "Charles R" (2) → Q1035 Charles Darwin: not Darwin (24 December 2026)
+  "Chasse" (2) → Q926254 Chasse-sur-Rhône: a word (“chasse”) (24 December 2026)
+  "Chemins" (2) → Q541879 Chemins de fer du Nord: a word (“chemins”) (24 December 2026)
+  "Christians" (2) → Q2415 Kristiansand Municipality: the people (24 December 2026)
+  "Commissary" (2) → Q5082675 Charles Stewart: an office (24 December 2026)
+  "Cour" (2) → Q189715 Courbevoie: a French word (24 December 2026)
+  "Eaux" (2) → Q609744 Eaux-Bonnes: a word (Eaux et Forêts) (24 December 2026)
+  "Fleury" (2) → Q921272 Fleury: “his predecessor M. de Fleury” of an abbey’s leases (c400-p100), whom the book does not name further, not a commune (24 December 2026)
+  "Français" (2) → Q943826 François-Louis Français: a French word (24 December 2026)
+  "Grenier" (2) → Q1111716 Grenier-Montgon: a word (“grenier”) (24 December 2026)
+  "His Majesty" (2) → Q62378 Tower of London: the King, not the Tower of London (24 December 2026)
+  "König" (2) → Q180139 Hradec Králové: a German word (24 December 2026)
+  "Latin" (2) → Q19814 Romance langages: the language (24 December 2026)
+  "Marquis" (2) → Q123867 Marquis de Sade: a title, not de Sade (24 December 2026)
+  "Memoir" (2) → Q272530 Records of the Grand Historian: a word of titles (24 December 2026)
+  "Mint" (2) → Q1218 Jerusalem: the mint, not Jerusalem (24 December 2026)
+  "October" (2) → Q116476883 October: the month (24 December 2026)
+  "Pêche" (2) → Q1585799 Pecherskyi District: a French word (24 December 2026)
+  "Prussian" (2) → Q706042 Prussian Army: the adjective (24 December 2026)
+  "Roux" (2) → Q201157 George Roux: Buchez and Roux’s “Parliamentary History of the Revolution” (c302-n05): Prosper-Charles Roux, whose item the cast’s client did not find (24 December 2026)
+  "Sens" (2) → Q1172208 Sens-Beaujeu: the Archbishop of Sens’s see (c303-p55), not Sens-Beaujeu (24 December 2026)
+  "Waldemar" (2) → Q565434 Waldemar: Jacobi’s novel (c301-n09), not a margrave (24 December 2026)
+
+Unresolved: 71
+  "Comptroller-General" (25): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p10: …ntrusted to the care of one single agent—the [Comptroller-General]. On opening an almanack of France before the…
+  "Central Government" (21): no candidate fits: Q2767140 Government of India (first dated 1991, after 1856); Q111947720 Central Government Industrial Tribunal (undated and little known (2 sitelinks): a namesake)
+        c102-p14: …e diversities of authority by the unity of a [Central Government]. They labour at this revolutionary task with…
+  "Sub-delegate" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p13: …y himself, and removable at will, called the [Sub-delegate]. The Intendant was very commonly a newly-cre…
+  "Provincial Assemblies" (17): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …tings of the States, and subsequently of the [Provincial Assemblies], have supplied me with a large quantity of e…
+  "Frenchmen" (12): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c01-p12: …ssitudes of this long Revolution, these same [Frenchmen] with whom I have lived so familiarly under t…
+  "July" (10): no candidate fits: Q16183076 July (first dated 1980, after 1856)
+        c301-n16: [90] Fox to Mr. Fitzpatrick, [July] 30th, 1789. (‘Memorials and Correspondence o…
+  "Provincial Assembly" (9): no candidate fits: Q45113733 provincial assembly (undated and little known (5 sitelinks): a namesake); Q2597438 Provincial Assembly of Khyber Pakhtunkhwa Province (undated and little known (10 sitelinks): a namesake); Q2867116 Provincial Assembly of Balochistan (undated and little known (10 sitelinks): a namesake)
+        c212-p25: … relations,’ to recur to the language of the [Provincial Assembly], ‘or for his friends and neighbours, hatred …
+  "Subdélégué" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c400-p348: …abitants in an Assembly presided over by the [Subdélégué], the other chosen by the Intendant, and cons…
+  "Frenchman" (8): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c01-p17: …ofess to have written it without passion. No [Frenchman] should speak of his country and think of thi…
+  "Treasury" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c210-p14: …d in proportion as the demands of the public [Treasury] increased with the functions of the central …
+  "December" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-n13: …nstrance of the Parliament of Grenoble, 20th [December], 1787.
+  "Provincial Estates" (7): Wikidata has no item of that name
+        c209-p15: …urt did for the small rural proprietors, the [Provincial Estates], and subsequently the States-General, effect…
+  "Seigneur Haut Justicier" (6): Wikidata has no item of that name
+        c400-p480: …f general right, it is very certain that the [Seigneur Haut Justicier] had alone the right of erecting mills throug…
+  "April" (5): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1856); Q2858967 April (first dated 1996, after 1856)
+        c00-p09: [April] 1873.
+  "Chaussées" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p25: As in our days, the body of the Ponts et [Chaussées] was the great agent of the Central Governmen…
+  "French Government" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p15: …ly in order to render everything barren. The [French Government] frequently showed great intelligence as to i…
+  "June" (5): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c303-n06: [98] The Edicts of the 17th [June], 1787, were: 1. For the free transport of gr…
+  "September" (5): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1856); Q150812 1939 Invasion of Poland (first dated 1939, after 1856)
+        c303-n58: [117] Decree of [September] 25th, 1788. (Official documents). On the occ…
+  "Central Power" (4): no candidate fits: Q152283 Central Powers (first dated 1914, after 1856); Q153867 Triple Alliance (first dated 1882, after 1856); Q104851628 Central Power Purchasing Agency (undated and little known (3 sitelinks): a namesake)
+        c220-p09: …rt, or to provide for their own defence; the [Central Power] had alone assumed that duty, so that when th…
+  "Ducluzel" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c400-p382: …of the carriages required. The Intendant, M. [Ducluzel], refused to authorise this species of forced…
+  "First President" (4): no candidate fits: Q24204549 first presidential transition of Donald Trump (first dated 2016, after 1856)
+        c303-n58: …ow less ardour; they waited in a body on the [First President] to express the joy they felt on his return. …
+  "Haut Justicier" (4): Wikidata has no item of that name
+        c400-p469: … order to exercise it, the Seigneur, who was [Haut Justicier], did not need to possess any other title. Th…
+  "November" (4): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c303-p33: …their grievances. This sitting took place on [November] 19th, 1787. Having said thus much, every one…
+  "Parochial Assembly" (4): Wikidata has no item of that name
+        c219-p32: …a mere inhabitant, in the proceedings of the [Parochial Assembly]. Others consented, from mere public spirit, …
+  "Provincial Assembly of Lower Normandy" (4): Wikidata has no item of that name
+        c216-p11: …to infinite abuses and annoyances,’ said the [Provincial Assembly of Lower Normandy] in 1787; ‘we must, however, do justice to th…
+  "American" (3): no candidate fits: Q32396 American Airlines (first dated 1926, after 1856)
+        c214-p16: If the first [American] who might be met by chance, either in his ow…
+  "Comptrollers-General" (3): Wikidata has no item of that name
+        c206-p18: …ments in its application. The letters of the [Comptrollers-General] and the Intendants show that the Government …
+  "Contrôleur-Général" (3): no candidate fits: Q114804206 Rodellys Fanomezantsoa Randrianarison (undated and little known (0 sitelinks): a namesake); Q2996186 controller-general for places of deprivation of liberty (first dated 2007, after 1856)
+        c400-p348: It appears, from a memorial laid before the [Contrôleur-Général] in 1781, by the Intendant of the Généralité …
+  "Edicts of May" (3): Wikidata has no item of that name
+        c303-p60: …ested with the greatest violence against the [Edicts of May], was alternately presided over by the Archbi…
+  "Edmé de Fréminville" (3): Wikidata has no item of that name
+        c209-p15: …any parts of Germany. The learned feudalist, [Edmé de Fréminville], who, thirty years before the French Revolut…
+  "Eighteenth Century" (3): no candidate fits: Q139867328 Eighteenth-Century Aesthetics and the Reconstruction of Art (undated and little known (0 sitelinks): a namesake)
+        c203-n07: …XIX., Administration of a French Town in the [Eighteenth Century].
+  "Gazette" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p12: …(Louis XV.) had directed that in future the ‘[Gazette] de France’ should be drawn up under the insp…
+  "Germans" (3): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c103-p03: …the very heart of Germany in order to defend [Germans] of whose existence they had never heard unti…
+  "Île-de-France" (3): no candidate fits: Q13917 Île-de-France (first dated 1960, after 1856); Q1747944 Île-de-France Mobilités (first dated 2000, after 1856); Q107524106 Ile de France (first dated 1967, after 1856)
+        c01-n08: …n. Other districts, amongst them that of the [Île-de-France], have shown me that business was transacted …
+  "Intendancies" (3): Wikidata has no item of that name
+        c01-n08: …ially used the archives of some of the great [Intendancies], particularly that of Tours, which are very …
+  "January" (3): no candidate fits: Q223786 January Jones (first dated 1978, after 1856); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c303-n12: [101] Parliament of Grenoble, 5th [January], 1678. ‘Despotic measures,’ said the Parliam…
+  "Ministers of the Crown" (3): no candidate fits: Q6866526 Ministers of the Crown Act 1937 (undated and little known (3 sitelinks): a namesake); Q100161355 Ministers of the Crown Act 1975 (undated and little known (2 sitelinks): a namesake); Q100161352 Ministers of the Crown (Parliamentary Secretaries) Act 1960 (undated and little known (0 sitelinks): a namesake)
+        c206-p02: The [Ministers of the Crown] had already conceived the design of taking a…
+  "Renauldon" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c400-p449: … wrote about the year 1750, and from that of [Renauldon], written in 1765, and entitled ‘Traité histo…
+  "Rosicrucians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c301-p29: …ists, of the Freemasons, the Illuminati, the [Rosicrucians], the disciples of Strict Abstinence, the Mes…
+  "Seigneurs Hauts Justiciers" (3): Wikidata has no item of that name
+        c400-p480: …ing possessed upon the navigable rivers. All [Seigneurs Hauts Justiciers] were universally the lords of the non-naviga…
+  "Three Orders" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: …reat use of the Instructions drawn up by the [Three Orders] in 1789. These Instructions, which form in t…
+  "Upper Guienne" (3): Wikidata has no item of that name
+        c216-p12: … the State in this manner in the district of [Upper Guienne] alone in 1779; 40,000 in 1784 in that of Tou…
+  "Aides" (2): no candidate fits: Q2819198 AIDES (first dated 1984, after 1856)
+        c400-p87: …on, with the right of appeal to the Cour des [Aides].
+  "Appeal Courts" (2): Wikidata has no item of that name
+        c400-p416: …mencements of legal proceedings. Some of the [Appeal Courts] were also Courts of original jurisdiction—so…
+  "Avocats" (2): no candidate fits: Q2478166 Avocats Sans Frontières (first dated 1992, after 1856); Q136178482 Avocats Sans Frontieres (undated and little known (0 sitelinks): a namesake); Q131904003 Q131904003 (undated and little known (0 sitelinks): a namesake)
+        c400-p139: …tes; Two from the Mint; Two from the body of [Avocats] and Procureurs; Two from the Juges Consuls; …
+  "Basidow" (2): Wikidata has no item of that name
+        c301-p28: A certain unfrocked Lutheran priest, one [Basidow], ignorant, quarrelsome, and a drunkard, a ca…
+  "Courts of Common Law" (2): no candidate fits: Q106222187 Courts of Common Law, Sittings Act 1838 (undated and little known (0 sitelinks): a namesake)
+        c400-p411: 1. Eleven kinds of [Courts of Common Law], four of which, it is true, seem to have alr…
+  "Courts of Equity" (2): Wikidata has no item of that name
+        c400-p416: …the Courts of Common Law, at other times the [Courts of Equity]. There was a great diversity of Appeal Court…
+  "Courts of Justice" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c209-p51: … for precedency. The Intendant, and even the [Courts of Justice], were distracted by their quarrels. ‘It has …
+  "Despairing" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-p81: …ad dared to do might be imitated everywhere. [Despairing] at last of conquering the resistance opposed…
+  "Englishman" (2): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c206-p30: …te as follows:—‘It is perfectly true that an [Englishman] congratulates himself on having been robbed,…
+  "Erbgüter" (2): Wikidata has no item of that name
+        c400-p73: These [Erbgüter] of the peasantry were more or less common th…
+  "Fermiers-Généraux" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c400-p355: …e jurisdiction of Mayenne were farmed out to [Fermiers-Généraux], who took as Sous-Fermiers little miserable …
+  "Franc Alleu" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c400-p501: (1.) The [Franc Alleu].—This was a freehold estate, exempt from eve…
+  "Généralité of Tours" (2): Wikidata has no item of that name
+        c400-p429: …s 100,000 livres) upon the vingtièmes of the [Généralité of Tours]. It is evident that this measure caused M. D…
+  "History of the Eighteenth Century" (2): Wikidata has no item of that name
+        c301-p05: Every page of Schlosser’s ‘[History of the Eighteenth Century]’ reveals this general presentiment, that a g…
+  "Illuminati" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c301-p29: …g, of the Martinists, of the Freemasons, the [Illuminati], the Rosicrucians, the disciples of Strict A…
+  "Intendant of Paris" (2): Wikidata has no item of that name
+        c206-p08: …d even tender. A Sub-delegate laments to the [Intendant of Paris] ‘that in the exercise of his functions he of…
+  "Juges Consuls" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c400-p139: …body of Avocats and Procureurs; Two from the [Juges Consuls]; Two from the Notaries; Two from the body of…
+  "Lieutenant-general of Police" (2): Wikidata has no item of that name
+        c400-p139: …ésidial; One deputy from the University; One [Lieutenant-general of Police]; Four Échevins; Twelve Conseillers-échevins;…
+  "Parliament of Grenoble" (2): Wikidata has no item of that name
+        c303-n13: [102] Remonstrance of the [Parliament of Grenoble], 20th December, 1787.
+  "Parliament of Normandy" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-p18: … of annexation under Louis XIV. So again the [Parliament of Normandy] invoked the States-General of the kingdom ‘t…
+  "Parliament of Toulouse" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c217-p07: …he quarrel which arose, in 1772, between the [Parliament of Toulouse] and the King, with reference to the transpor…
+  "Pays d’État" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c212-n30: …e LVI., Superiority of Method adopted in the [Pays d’État].
+  "Péages" (2): no candidate fits: Q134328377 Q134328377 (undated and little known (2 sitelinks): a namesake); Q109041049 Q109041049 (undated and little known (1 sitelinks): a namesake)
+        c400-p472: [Péages].—According to our authors, there originally …
+  "Provincial Assembly of the Île-de-France" (2): Wikidata has no item of that name
+        c400-p444: … example:—The intermediate commission of the [Provincial Assembly of the Île-de-France] claimed the administration of the Dépôt de M…
+  "Régie" (2): no candidate fits: Q643290 RATP (first dated 1949, after 1856)
+        c400-p325: …g under the denomination of ‘Administration ([Régie]) of the Royal domains,’ upon the subject of …
+  "Servage" (2): no candidate fits: Q113585203 La Servagère (undated and little known (0 sitelinks): a namesake)
+        c400-p458: [Servage].—The customs that still possessed traces of …
+  "Sieur X" (2): Wikidata has no item of that name
+        c400-p201: … given by certain notable inhabitants to the [Sieur X]. to be present at the said adjudication, and…
+  "Sub-delegate of the Intendant" (2): Wikidata has no item of that name
+        c203-p33: …dic, placed under the daily direction of the [Sub-delegate of the Intendant], represented that personage in all matters r…
+  "Traites" (2): no candidate fits: Q139764192 Neidan (undated and little known (0 sitelinks): a namesake); Q42196715 Traites de Legislation (undated and little known (0 sitelinks): a namesake)
+        c400-p139: …?); Two from the Grenier à sel; Two from the [Traites]; Two from the Mint; Two from the body of Avo…

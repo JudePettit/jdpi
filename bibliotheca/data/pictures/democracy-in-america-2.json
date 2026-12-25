@@ -1,0 +1,46 @@
+{
+ "slug": "democracy-in-america-2",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "tocqueville-chasseriau-versailles",
+   "place": "front",
+   "file": "File:Alexis de Tocqueville (Théodore Chassériau - Versailles).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexis_de_Tocqueville_(Th%C3%A9odore_Chass%C3%A9riau_-_Versailles).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Alexis_de_Tocqueville_%28Th%C3%A9odore_Chass%C3%A9riau_-_Versailles%29.jpg/500px-Alexis_de_Tocqueville_%28Th%C3%A9odore_Chass%C3%A9riau_-_Versailles%29.jpg",
+   "width": 500,
+   "height": 675,
+   "title": "Alexis de Tocqueville",
+   "author": "Théodore Chassériau",
+   "date": "1850",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Théodore Chassériau",
+     "year": 1856,
+     "source": "https://www.wikidata.org/wiki/Q342467"
+    }
+   ],
+   "bytes": 76184,
+   "read": "2026-12-17",
+   "alt": "Portrait of Alexis de Tocqueville, painted by Théodore Chassériau in 1850",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  }
+ ]
+}

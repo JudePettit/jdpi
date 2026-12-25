@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:51:04.922Z",
+ "generated": "2026-12-24T22:29:03.121Z",
  "books": [
   {
    "slug": "the-prince",
@@ -553,6 +553,86 @@
    "paragraphs": 300,
    "terms": 891,
    "generated": "2026-12-24T10:24:10.514Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "democracy-in-america-1",
+   "title": "Democracy in America, Volume I",
+   "shelf": "books",
+   "author": "Alexis de Tocqueville",
+   "translator": "Henry Reeve",
+   "year": 1835,
+   "era": [
+    1831,
+    1835
+   ],
+   "words": 184707,
+   "chapters": 20,
+   "paragraphs": 1567,
+   "terms": 4389,
+   "generated": "2026-12-24T22:28:53.995Z",
+   "set": {
+    "slug": "democracy-in-america",
+    "title": "Democracy in America",
+    "volume": 1,
+    "volumes": 2
+   },
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "the present and probable future condition of the three races which inhabit the territory of the United States",
+     "source": {
+      "name": "Democracy in America, Volume I, in Henry Reeve’s translation (Project Gutenberg EBook #815)",
+      "url": "https://www.gutenberg.org/ebooks/815",
+      "read": "2026-12-24",
+      "locator": "the title of chapter XVIII"
+     }
+    }
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "democracy-in-america-2",
+   "title": "Democracy in America, Volume II",
+   "shelf": "books",
+   "author": "Alexis de Tocqueville",
+   "translator": "Henry Reeve",
+   "year": 1840,
+   "era": [
+    1835,
+    1840
+   ],
+   "words": 133944,
+   "chapters": 77,
+   "paragraphs": 730,
+   "terms": 1474,
+   "generated": "2026-12-24T22:28:57.957Z",
+   "set": {
+    "slug": "democracy-in-america",
+    "title": "Democracy in America",
+    "volume": 2,
+    "volumes": 2
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "old-regime-and-the-revolution",
+   "title": "The State of Society in France Before the Revolution of 1789 (The Old Regime and the Revolution)",
+   "shelf": "books",
+   "author": "Alexis de Tocqueville",
+   "translator": "Henry Reeve",
+   "year": 1856,
+   "era": [
+    1763,
+    1789
+   ],
+   "words": 137060,
+   "chapters": 37,
+   "paragraphs": 1526,
+   "terms": 1931,
+   "generated": "2026-12-24T22:29:02.198Z",
    "positionNone": "applies-none"
   },
   {

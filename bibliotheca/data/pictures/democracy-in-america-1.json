@@ -1,0 +1,90 @@
+{
+ "slug": "democracy-in-america-1",
+ "built": "2026-12-24",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "tocqueville-chasseriau",
+   "place": "front",
+   "file": "File:Alexis de tocqueville.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexis_de_tocqueville.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Alexis_de_tocqueville.jpg/500px-Alexis_de_tocqueville.jpg",
+   "width": 500,
+   "height": 670,
+   "title": "Alexis de Tocqueville",
+   "author": "Théodore Chassériau",
+   "date": "1850",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Théodore Chassériau",
+     "year": 1856,
+     "source": "https://www.wikidata.org/wiki/Q342467"
+    }
+   ],
+   "bytes": 95513,
+   "read": "2026-12-24",
+   "alt": "Portrait of Alexis de Tocqueville, painted by Théodore Chassériau",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     22,
+     1.04
+    ],
+    "to": [
+     50,
+     34,
+     1.13
+    ],
+    "seconds": 23
+   }
+  },
+  {
+   "id": "signing-constitution-christy",
+   "place": {
+    "chapters": [
+     8,
+     8
+    ]
+   },
+   "file": "File:Scene at the Signing of the Constitution of the United States.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg/500px-Scene_at_the_Signing_of_the_Constitution_of_the_United_States.jpg",
+   "width": 500,
+   "height": 322,
+   "title": "Scene at the Signing of the Constitution of the United States",
+   "author": "Howard Chandler Christy",
+   "date": "1940",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Howard Chandler Christy",
+     "year": 1952,
+     "source": "https://www.wikidata.org/wiki/Q3141534"
+    }
+   ],
+   "bytes": 64239,
+   "read": "2026-12-17",
+   "alt": "The signing of the Constitution of the United States, painted by Howard Chandler Christy in 1940",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     68,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

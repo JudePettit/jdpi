@@ -8708,6 +8708,399 @@ export const SHELF = [
       Mohammed: 'Q9458', Richard: 'Q81000',
     },
   },
+  /* Tocqueville's De la démocratie en Amérique (Paris: Charles Gosselin; the first part 1835, the second 1840) in Henry
+     Reeve's English, Democracy in America (London: Saunders and Otley; volumes I–II 1835, "Part the Second" 1840: English
+     Wikipedia, Henry Reeve (journalist), revision 1387630467, read 24 December 2026), shelved as Project Gutenberg sets
+     it: two files, eBook #815 (the first part of 1835) and #816 (the second part of 1840, with the appendix to the
+     first), tied by `set` (step 8, 24 December 2026). The Gutenberg files do not name the printing they were made from:
+     #815's title page is Reeve's of 1835, but it carries Reeve's notes dated 1874 and 1875, and in square brackets inside
+     Tocqueville's notes and text the figures and remarks of later hands, signed by no one, some citing the census of
+     1890. Those unsigned insertions are left out (layout `later`: no named person stands behind them, so no death year
+     can clear them), with the notes that were nothing else and their marks; Reeve's own notes, each signed
+     "Translator's Note", stay. The words kept are Tocqueville's and Reeve's. */
+  {
+    slug: 'democracy-in-america-1',
+    title: 'Democracy in America, Volume I',
+    author: { name: 'Alexis de Tocqueville', qid: 'Q140694', born: 1805, died: 1859 },
+    translator: { name: 'Henry Reeve', died: 1895 },
+    set: { slug: 'democracy-in-america', title: 'Democracy in America', volume: 1, volumes: 2 },
+    // The work: Wikidata Q784882, which gives no publication date (read through the cast's client, 24 December 2026);
+    // English Wikipedia's Democracy in America (revision 1393018133, read the same day) gives the first volume 1835 and
+    // the second 1840. Its era runs from 1831, the year of Tocqueville's journey ("In 1831 I happened to be beyond Lake
+    // Michigan", chapter XVIII), to the first part's publication.
+    work: { qid: 'Q784882', written: 1835, published: 1835 },
+    era: [1831, 1835],
+    gutenberg: 815,
+    // The edition's year: the latest the words kept carry, Reeve's notes "Translator's Note, 1874" and "There are now
+    // (1875) 283 members" (chapter VIII); the printing itself is not named.
+    published: 1875,
+    edition: 'Henry Reeve’s translation with his notes to 1875, the Project Gutenberg text, without the unsigned later insertions',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Alexis de Tocqueville died on 16 April 1859 and his translator Henry Reeve on 21 October 1895 (Project Gutenberg, eBook #815, '
+        + 'gives Tocqueville, Alexis de, 1805-1859, and Reeve, Henry, 1813-1895; Wikidata Q140694 and Q5727465; English Wikipedia, Henry Reeve '
+        + '(journalist), revision 1387630467; all read 24 December 2026), so the last term in Ireland and the UK (life plus 70 years: Copyright '
+        + 'and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1965. Reeve’s translation of this first part was published in '
+        + '1835 (London: Saunders and Otley) and his notes in it are dated to 1875, and every work published before 1931 is in the public '
+        + 'domain in the United States. The bracketed insertions of later hands that the Gutenberg file carries, signed by no one, are left '
+        + 'out. The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // The context mark (BI-32), as the card asks: chapter XVIII, on "the three races" of the United States, describes the
+    // Indians and the enslaved Black people of 1835 in the terms of its day. English Wikipedia's article (revision
+    // 1393018133, read 24 December 2026) gives the chapter no class, so the words that describe it are the chapter's own
+    // title in this edition.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'the present and probable future condition of the three races which inhabit the territory of the United States', source: { name: 'Democracy in America, Volume I, in Henry Reeve’s translation (Project Gutenberg EBook #815)', url: 'https://www.gutenberg.org/ebooks/815', read: '2026-12-24', locator: 'the title of chapter XVIII' } },
+    },
+    // No position: the site's course does not teach Tocqueville or the book (fe/learning and kino searched 24 December
+    // 2026: no mention), and no source read for this entry places it on the line from left to right (the suggestions
+    // file gives none).
+    positionNone: 'applies-none',
+    // The layout. The text starts at the Introduction (the second "Introductory Chapter": the contents list has the first);
+    // the Gutenberg's "Book One" over it goes with the contents. Eighteen chapters, which the file cuts into "Part I",
+    // "Part II" … (`continued`: no divisions of Tocqueville's), their headings shortened; the titles are the contents
+    // list's of Reeve's edition (English Wikisource, Democracy in America (Reeve, v. 1).djvu/45–47, revisions 15381721,
+    // 7341335 and 7341366, for chapters I–VIII; Democracy in America (Reeve).djvu/24–26, the edition of 1848, revisions
+    // 9823044, 9828123 and 10268561, for IX–XVIII; read 24 December 2026), in sentence case. Under each title Reeve's
+    // edition prints the chapter's summary (Wikisource, v. 1, djvu/49, revision 15381722): the file sets it under a label
+    // "Chapter Summary", which goes, and repeats the title in Title Case after it, which goes too (`drop`); the headings
+    // inside chapters ("The Executive Power Of The State") are paragraphs. Chapter IX's heading runs over a gap (`fix`).
+    // The Conclusion follows chapter XVIII (19). The notes are lettered (`notes`: 'lettered'): a mark "*a" in the text,
+    // the note a block "a" and "[ … ]" or a "[Footnote a: … ]"; and the bracketed insertions of later hands go
+    // (`later`), Reeve's signed notes kept. "[See Benjamin Franklin]" is the Gutenberg's picture link.
+    layout: {
+      start: { line: /^ ?Introductory Chapter$/, nth: 2 },
+      // (Chapter XVIII's note e, the census, stands before the paragraph that cites it, and a later hand has run the
+      // censuses of 1860, 1870 and 1890 on after Tocqueville's two, unbracketed: the note goes after its paragraph, with
+      // his figures alone.)
+      fix: [
+        [' Chapter IX: Why The People May Strictly Be Said To Govern In The\n United\n\n\nStates\n', ' Chapter IX: Why The People May Strictly Be Said To Govern In The United States\n'],
+        ['\ne\n[ Census of 1790, 3,929,328; 1830, 12,856,165; 1860, 31,443,321; 1870,\n38,555,983; 1890, 62,831,900.]\n', '\n'],
+        ['13,000,000. *e Changes of such magnitude cannot take place without some\ndanger.\n', '13,000,000. *e Changes of such magnitude cannot take place without some\ndanger.\n\ne\n[ Census of 1790, 3,929,328; 1830, 12,856,165.]\n'],
+      ],
+      sections: [
+        { heading: /^ ?Introductory Chapter$/, n: 0, title: 'Introduction' },
+        { heading: /^ ?Conclusion$/, n: 19, title: 'Conclusion', after: true },
+      ],
+      chapter: {
+        heading: /^ ?Chapter ([IVXL]+):/, continued: /—Part ([IVX]+)$/, count: 18,
+        titles: {
+          1: 'Exterior form of North America',
+          2: 'Origin of the Anglo-Americans, and its importance in relation to their future condition',
+          3: 'Social condition of the Anglo-Americans',
+          4: 'The principle of the sovereignty of the people in America',
+          5: 'Necessity of examining the condition of the States before that of the Union at large',
+          6: 'Judicial power in the United States, and its influence on political society',
+          7: 'Political jurisdiction in the United States',
+          8: 'The Federal Constitution',
+          9: 'Why the people may strictly be said to govern in the United States',
+          10: 'Parties in the United States',
+          11: 'Liberty of the press in the United States',
+          12: 'Political associations in the United States',
+          13: 'Government of the democracy in America',
+          14: 'What the real advantages are which American society derives from the government of the democracy',
+          15: 'Unlimited power of the majority in the United States, and its consequences',
+          16: 'Causes which mitigate the tyranny of the majority in the United States',
+          17: 'Principal causes which tend to maintain the democratic republic in the United States',
+          18: 'The present and probable future condition of the three races which inhabit the territory of the United States',
+        },
+      },
+      drop: [
+        /^Chapter Summary$/, /^\[See Benjamin Franklin\]$/,
+        /^Exterior Form Of North America$/, /^Origin Of The Anglo-Americans, And Its Importance In Relation To Their Future Condition\.$/,
+        /^The Principle Of The Sovereignty Of The People In America$/,
+        /^Necessity Of Examining The Condition Of The States Before That Of The Union At Large\.$/,
+        /^Judicial Power In The United States And Its Influence On Political Society\.$/, /^Political Jurisdiction In The United States$/,
+        /^Parties In The United States$/, /^Liberty Of The Press In The United States$/, /^Political Associations In The United States$/,
+        /^What The Real Advantages Are Which American Society Derives From The Government Of The Democracy$/,
+        /^Unlimited Power Of The Majority In The United States, And Its Consequences$/,
+        /^Principal Causes Which Tend To Maintain The Democratic Republic In The United States$/,
+        /^The Present And Probable Future Condition Of The Three Races Which Inhabit The Territory Of The United States$/,
+      ],
+      notes: 'lettered', later: { keep: /Translator[’']s\s+Note/ }, verse: false,
+    },
+    // The states of 1835, as in the other books of the United States (the Federalist, Bryce): America, the Union, the
+    // Americans and Tocqueville's Anglo-Americans are the United States, Congress its Congress, England the country,
+    // Great Britain the United Kingdom of 1801, Russia the Empire and Georgia the State. France stays untagged (the
+    // data test's present-day-state rule): the book's France is the kingdom of seven hundred years before (c00-p03), of
+    // Louis XIV (c05-p121) and its thirteen parlements (c08-p26), the Republic of the year VIII (c06-p21) and the
+    // monarchy of the Charter of 1830 by turns, and the lake has none of the July Monarchy's own. Canada is the British
+    // colony of 1835, the lake's Canada the Dominion of 1867; Switzerland, the Germanic Empire and Poland keep the
+    // lake's historical states, which the sentences name (c08-p74, c08-p182). "Constitution" alone is the Union's, a
+    // State's, England's, France's of the year VIII or Mexico's of 1824 (chapters VI and VIII), so it stays untagged,
+    // and the Federal Constitution keeps the cast's entry. Rome is Ancient Rome, but not in "the Church of Rome"
+    // (c17-p44). The lake's Hamilton is the mathematician: here he is Alexander Hamilton of the Federalist.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Canada'),
+      England: 'Q21', 'Great Britain': 'Q174193', Russia: 'Q34266', Georgia: 'Q1428',
+      America: 'Q30', Americans: 'Q30', 'Anglo-Americans': 'Q30', 'American Union': 'Q30', 'Anglo-American Union': 'Q30',
+      Union: 'Q30', Congress: 'Q11268', 'New England': 'Q18389', Hamilton: 'Q178903',
+      Rome: 'Q1747689', Romans: 'Q1747689', ...at('Rome', null, 'c17-p44'),
+      // The longer names those words stand in keep their own entries.
+      'North America': 'Q49', 'South America': 'Q18', 'British America': 'Q258532', 'American Revolution': 'Q192769',
+      'American Constitution': 'Q11698', 'Spanish America': null, 'North American Indians': null,
+      // Untagged: the year VIII "of the French Republic" (c06-p21; the lake has only today's), the Republicans of 1801
+      // (chapter X; the lake's are a French party of 2015), Jefferson "the greatest Democrat" (c13-p32: a man, not the
+      // party), "the King’s Government" (c08-p18, c08-p59: not King's College), the Pennsylvania counties of c13-n102
+      // (Columbia, Franklin, Alleghany), the American General Post Office of c18-n263 (the lake's is London's), and the
+      // common words the lake has as other things: a nucleus of men (c02-p65, c05-p107), a paper nobility (c13-n158),
+      // "Homo puer robustus" (c14-p37).
+      'French Republic': null, Republicans: null, Democrat: null, 'King’s': null, Columbia: null,
+      ...at('Franklin', null, 'c13-n102'), ...at('Alleghany', null, 'c13-n102'),
+      'General Post Office': null, nucleus: null, paper: null, Homo: null,
+      // New Jersey is the State (c02-n38), not the island; William Penn (c18-p20) is not the University; the Civil War
+      // of Reeve's notes of 1875 (c05-n125, c06-n09, c08-n79) is the American, which the tagger's era rule would skip.
+      'New Jersey': 'Q1408', Penn: null, 'Civil War': 'Q8676', ...at('Civil War', null, 'c08-p190'),
+      // Tocqueville's own "Civil War" of c08-p190 is any union's; the Parliament of Paris and the parlements before the
+      // Revolution (c06-p03, c06-p21) are not the Parliament of the United Kingdom, nor the "Chambre des Paris" (the
+      // Chamber of Peers, c07-p04) the city; New York in c17-n10 is the city, not the State. The Mississippi and the
+      // Missouri are the rivers (the cast's overrides) but for the State of c18-n53 and the State's capital of c18-n242,
+      // and the Ohio the State but where the river runs (c01-p28, c18-p52, c18-p90, c18-p110, c18-p112, c18-n113 and
+      // the banks of c18-p116 and c18-p119).
+      ...at('Parliament', null, 'c06-p03', 'c06-p21'), ...at('Paris', null, 'c06-p03', 'c07-p04'),
+      ...at('New York', null, 'c17-n10#1', 'c17-n10#2'), ...at('Mississippi', null, 'c18-n53'),
+      ...at('Missouri', null, 'c18-n242'),
+      ...at('Ohio', null, 'c01-p28', 'c18-p52', 'c18-p90', 'c18-p110#1', 'c18-p110#2', 'c18-p110#3', 'c18-p110#4',
+        'c18-n113#2', 'c18-p112', 'c18-p116#1', 'c18-p119#1'),
+      // The book's own names, which the cast feeds without them (its report's "Book-only names", each the man or place
+      // the cast's record says, bibliotheca/data/cast/democracy-in-america-1.json).
+      Story: 'Q1368374', Jefferson: 'Q11812', Washington: 'Q23', Jackson: 'Q11817', Madison: 'Q11813', Kent: 'Q725292',
+      Cass: 'Q503119', Clarke: 'Q355348', Hutchinson: 'Q1892842', Marshall: 'Q310829', Beverley: 'Q1663770',
+      Carey: 'Q3298537', Leyden: 'Q43631', Alleghany: 'Q1141373', Alleghanies: 'Q1141373',
+      'Germanic Confederation': 'Q151624',
+      // Names the lake's entities have, which other books' casts feed: fed from this cast as well they would be taken from
+      // those books (the proof of 24 December 2026: Mahan's Hudson, Dred Scott's State of Virginia), so the cast skips them
+      // and the shelf gives them here.
+      Hudson: 'Q3140', Virginia: 'Q1370', 'State of Virginia': 'Q1370',
+      // Names this book keeps to itself, as the other books that have them do (each local in its cast; the name-clashes
+      // check of 24 December 2026): the shelf gives them here.
+      European: 'Q46', 'Federal Government': 'Q48525', Franklin: 'Q34969', 'House of Representatives': 'Q11701',
+      Mississippi: 'Q1497', 'New World': 'Q828',
+    },
+  },
+  // The second part (1840), and the appendix to the first, as the Gutenberg file #816 has them (see volume I).
+  {
+    slug: 'democracy-in-america-2',
+    title: 'Democracy in America, Volume II',
+    author: { name: 'Alexis de Tocqueville', qid: 'Q140694', born: 1805, died: 1859 },
+    translator: { name: 'Henry Reeve', died: 1895 },
+    set: { slug: 'democracy-in-america', title: 'Democracy in America', volume: 2, volumes: 2 },
+    // The work as for volume I; this part was published in 1840 (English Wikipedia, Democracy in America, revision
+    // 1393018133; Tocqueville's preface is dated "March, 1840"), and its era runs from the first part ("the work on the
+    // Democracy of America, which I published five years ago", the preface) to its own publication.
+    work: { qid: 'Q784882', written: 1840, published: 1840 },
+    era: [1835, 1840],
+    gutenberg: 816,
+    // Reeve's translation of this part appeared in 1840 (London: Saunders and Otley, "Democracy in America, Part the
+    // Second": English Wikipedia, Henry Reeve (journalist), revision 1387630467); the file names no printing, and the
+    // words kept carry no later date.
+    published: 1840,
+    edition: 'Henry Reeve’s translation, the Project Gutenberg text, without the unsigned later insertions',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Alexis de Tocqueville died on 16 April 1859 and his translator Henry Reeve on 21 October 1895 (Project Gutenberg, eBook #816, '
+        + 'gives Tocqueville, Alexis de, 1805-1859, and Reeve, Henry, 1813-1895; Wikidata Q140694 and Q5727465; English Wikipedia, Henry Reeve '
+        + '(journalist), revision 1387630467; all read 24 December 2026), so the last term in Ireland and the UK (life plus 70 years: Copyright '
+        + 'and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1965. Reeve’s translation of this second part was published in '
+        + '1840 (London: Saunders and Otley), and every work published before 1931 is in the public domain in the United States. The '
+        + 'bracketed insertions of later hands that the Gutenberg file carries, signed by no one, are left out, and so is the Constitution '
+        + 'of the United States at the file’s end, with amendments of 1865 to 1870 and a note of the Department of State (a later '
+        + 'edition’s addition; the shelf has the Constitution as a work of its own). The Project Gutenberg licence allows the text to be '
+        + 'used freely once its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position, as for volume I.
+    positionNone: 'applies-none',
+    // The layout. Chapter 0 is Tocqueville's preface to the second part (the Gutenberg's "Book Two" over it goes). Four
+    // books of chapters numbered within each (n = book × 100 + chapter), each title on its heading's line and the next,
+    // in Title Case (`case`: 'text'). The file heads the books "Section I", "Section 2", "Book Three" and "Book Four"; they
+    // are Books I to IV, as Reeve's edition numbers them ("First Book" to "Fourth Book"), with the titles of its contents list
+    // (English Wikisource, Democracy in America (Reeve, v. 2).djvu/15, /17, /19 and /21, the edition of 1862, revisions
+    // 15381751, 10143568, 10143565 and 10143555, read 24 December 2026) (`fix`). After Book IV, the appendix to the
+    // first part, its notes A to Z (no J) under the file's "Part I." and "Part II.", is one piece (500) whose headings
+    // "Appendix A" … are paragraphs; volume I's "See Appendix, H." cites it. The notes are lettered as in volume I,
+    // "[Footnote a: … ]", and the later hands' insertions go (`later`). The Constitution at the end goes (`end`).
+    layout: {
+      start: /^De Tocqueville's Preface To The Second Part$/,
+      end: /^Constitution Of The United States Of America$/,
+      fix: [
+        ['Section I: Influence of Democracy on the Action of Intellect in The\nUnited States.\n', 'Book I: Influence of democracy on the progress of opinion in the United States\n'],
+        ['Section 2: Influence of Democracy on the Feelings of Americans\n', 'Book II: Influence of democracy on the feelings of the Americans\n'],
+        ['Book Three: Influence Of Democracy On Manners, Properly So Called\n', 'Book III: Influence of democracy on manners, properly so called\n'],
+        ['Book Four: Influence Of Democratic Opinions On Political Society\n', 'Book IV: Influence of democratic opinions and sentiments on political society\n'],
+      ],
+      sections: [
+        { heading: /^De Tocqueville's Preface To The Second Part$/, n: 0, title: 'Preface' },
+        { heading: /^Part I\.$/, n: 500, title: 'Appendix', after: true },
+      ],
+      drop: [/^Part II\.$/],
+      part: { heading: /^Book ([IV]+): (.+)$/, label: 'Book', title: 'line', count: 4 },
+      // (Three titles whose Title Case the text's usage cannot settle, "United In America", "And Shorten", "Less
+      // Stable", are given in sentence case, their words the heading's: `titles`.)
+      chapter: {
+        heading: /^ ?Chapter ([IVXL]+): (.+)$/, title: 'line', within: true, count: 75, case: 'text',
+        titles: {
+          214: 'Taste for physical gratifications united in America to love of freedom and attention to public affairs',
+          306: 'That democratic institutions and manners tend to raise rents and shorten the terms of leases',
+          405: 'That amongst the European nations of our time the power of governments is increasing, although the persons who govern are less stable',
+        },
+      },
+      notes: 'lettered', later: { keep: /Translator[’']s\s+Note/ }, verse: false,
+    },
+    // The states of 1840 as in volume I: America, the Union and the Americans are the United States, England the
+    // country, Great Britain the United Kingdom of 1801, Rome and the Romans Ancient Rome; France, the book's France of
+    // the old monarchy, the Revolution and the 1830s by turns, stays untagged (the present-day-state rule), and so does
+    // Canada, the British colony.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Canada'),
+      England: 'Q21', 'Great Britain': 'Q174193', Russia: 'Q34266', Georgia: 'Q1428',
+      America: 'Q30', Americans: 'Q30', 'Anglo-Americans': 'Q30', 'American Union': 'Q30', Union: 'Q30',
+      'New England': 'Q18389', Hamilton: 'Q178903', Rome: 'Q1747689', Romans: 'Q1747689',
+      'North America': 'Q49', 'South America': 'Q18', 'American Revolution': 'Q192769', 'Spanish America': null,
+      // The Parliament Chancellor Maupeou set up (c500-p76) is a French parlement; the State of Mississippi of c500-p65
+      // is not the river.
+      ...at('Parliament', null, 'c500-p76'), ...at('Mississippi', null, 'c500-p65'),
+      // Untagged as well: the Church of Rome (c106-p01); "the University of Cambridge (Massachusetts)" of c500-p32 and
+      // c500-p47, which the lake has as the English university; William Smith, the historian of New York of 1757
+      // (c500-p49), whom the lake has as the geologist; William Penn (c500-p50), not the University of Pennsylvania; and
+      // the paper "The New England Courier" (c500-p85).
+      ...at('Rome', null, 'c106-p01'), 'University of Cambridge': null, 'William Smith': null, Penn: null, paper: null,
+      // The book's own names, which the cast feeds without them (its report's "Book-only names", each the man or place
+      // the cast's record says, bibliotheca/data/cast/democracy-in-america-2.json).
+      Beverley: 'Q1663770', Jefferson: 'Q11812', Kent: 'Q725292', Mather: 'Q380719', Duponceau: 'Q3383609', Pascal: 'Q1290',
+      // (Shakespeare is the lake's own, not this cast's: fed from here he would bring Seneca, by whom he was influenced,
+      // under the cast and take him from Gibbon and six other books, the proof of 24 December 2026; the cast skips him.)
+      Blackstone: 'Q332449', Hutchinson: 'Q1892842', Luther: 'Q9554', Milton: 'Q79759', Shakespeare: 'Q692', Washington: 'Q61',
+      // Names this book keeps to itself, as the other books that have them do (each local in its cast; the name-clashes
+      // check of 24 December 2026): the shelf gives them here.
+      Congress: 'Q11268', European: 'Q46', Mississippi: 'Q1497', 'New World': 'Q828',
+    },
+  },
+  /* Tocqueville's L'Ancien Régime et la Révolution (Paris, 1856), known in English as The Old Regime and the Revolution,
+     in Henry Reeve's translation as the shelf's edition titles it: The State of Society in France Before the Revolution of
+     1789 and the Causes Which Led to That Event (third edition, London: John Murray, 1888), Project Gutenberg eBook
+     #54187, made from the Internet Archive's scan of a copy (its note names archive.org's stateofsocietyin00tocquoft).
+     Reeve's preface to the second edition (April 1873) says why it has a Third Book: seven chapters of the work's
+     continuation, "found among his papers by his friend and literary executor, M. Gustave de Beaumont", published in the
+     seventh volume of Tocqueville's collected works and translated here for the first time; Reeve's own note before
+     Book III gives 1865 for their French publication. The words of the English are Tocqueville's, Reeve's (his preface,
+     his notes signed "H. R.") and, by Reeve's note to them, those of "the late Lady Duff Gordon", who translated the
+     Notes and Illustrations; none are Beaumont's. */
+  {
+    slug: 'old-regime-and-the-revolution',
+    title: 'The State of Society in France Before the Revolution of 1789 (The Old Regime and the Revolution)',
+    author: { name: 'Alexis de Tocqueville', qid: 'Q140694', born: 1805, died: 1859 },
+    translator: { name: 'Henry Reeve', died: 1895 },
+    // (Lady Duff Gordon is Wikidata's Lucie, Lady Duff-Gordon, Q6696946, the translator, who died in 1869: "the late" of
+    // a note printed in 1873 and after.)
+    editors: [{ name: 'Lucie Duff Gordon', died: 1869, role: 'translator of the Notes and Illustrations' }],
+    // The work: Wikidata Q3178724, which gives no date (read through the cast's client, 24 December 2026); English
+    // Wikipedia's The Old Regime and the Revolution (revision 1302072932, read the same day) gives 1856, and Reeve's
+    // preface speaks of "the volume published in 1856". Book III was left unfinished at Tocqueville's death in 1859.
+    // Its era is the old monarchy's last century and the Revolution's eve, from the Seven Years' War's end (1763) to the
+    // convocation of the States-General (1789), where Book III stops.
+    // The work's own years are 1856 and 1856, as for a book whose writing has no separate date: the chapters of
+    // Book III, which he was writing until 1859, belong to this edition, as its line says. (The main session's
+    // choice at the landing, 24 December 2026: the builder had written 1859, which the reader printed before 1856.)
+    work: { qid: 'Q3178724', written: 1856, published: 1856 },
+    era: [1763, 1789],
+    gutenberg: 54187,
+    published: 1888,
+    edition: 'Henry Reeve’s translation, third edition (London: John Murray, 1888), with the posthumous Book III',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Alexis de Tocqueville died on 16 April 1859, his translator Henry Reeve on 21 October 1895, and Lucie, Lady Duff-Gordon, who '
+        + 'translated the Notes and Illustrations (Reeve’s note to them), on 14 July 1869 (Project Gutenberg, eBook #54187, gives '
+        + 'Tocqueville, Alexis de, 1805-1859, and Reeve, Henry, 1813-1895; Wikidata Q140694, Q5727465 and Q6696946; English Wikipedia, Lucie, '
+        + 'Lady Duff-Gordon, revision 1392215532, gives 1869; all read 24 December 2026), so the last term in Ireland and the UK (life plus '
+        + '70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1965. Gustave de Beaumont, who published '
+        + 'the posthumous chapters of Book III in French, has no words in the English. This third edition was published in 1888 (London: '
+        + 'John Murray, its title page), and every work published before 1931 is in the public domain in the United States. The producers’ '
+        + 'note on the scan and the transcriber’s note are left out. The Project Gutenberg licence allows the text to be used freely once '
+        + 'its header, footer and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-24',
+    },
+    // No position: the site's course does not teach Tocqueville or the book (fe/learning and kino searched 24 December
+    // 2026), and no source read for this entry places it on the line from left to right (the suggestions file's "Centre"
+    // is a suggestion with no source and is not used).
+    positionNone: 'applies-none',
+    // The layout. Chapter 0 is Reeve's preface to the second edition, its heading's second line, "TO THE SECOND
+    // EDITION.", going (`drop`); 1 Tocqueville's Preliminary Notice. The half-title before Book I goes. Three books of
+    // chapters numbered within each (n = book × 100 + chapter), each "CHAPTER I." with its title in capitals in the
+    // next block; the books have no titles. Book II's Supplementary Chapter (299) follows its twentieth chapter, its
+    // title in the next block going (`drop`). Reeve's note on the posthumous chapters stands in the file before Book
+    // III's heading; it is set after it, as the book's own introduction (300: `fix`, `intro`). The Notes and
+    // Illustrations follow Book III (400), their heading the first paragraph, since a note of Reeve's cites it
+    // (`keep`); their headings ("Note (I.)--Page 12, line 18." and the subjects in capitals) are paragraphs, the pages
+    // those of the printed edition. The footnotes stand under "FOOTNOTES:" after each chapter and at the end, numbered
+    // through the book (`notes`: 'end'). The printer's line and the transcriber's note go (`drop`, `end`).
+    layout: {
+      start: /^TRANSLATOR’S PREFACE$/,
+      end: /^Transcriber’s note:$/,
+      fix: [
+        ['masters of France.\n\n\n\n\n [The chapters which follow', 'masters of France.\n\n_BOOK III._\n\n [The chapters which follow'],
+        [' adopted it.--H. R.]\n\n\n\n\n_BOOK III._\n', ' adopted it.--H. R.]\n'],
+      ],
+      sections: [
+        { heading: /^TRANSLATOR’S PREFACE$/, n: 0, title: 'Translator’s preface to the second edition' },
+        { heading: /^PRELIMINARY NOTICE$/, n: 1, title: 'Preliminary notice' },
+        { heading: /^SUPPLEMENTARY CHAPTER\.$/, n: 299, title: 'Supplementary chapter: on the Pays d’États, and especially on the constitutions of Languedoc', part: true },
+        { heading: /^NOTES AND ILLUSTRATIONS\.\[139\]$/, n: 400, title: 'Notes and illustrations', after: true, keep: true },
+      ],
+      drop: [
+        /^TO THE SECOND EDITION\.$/, /^STATE OF SOCIETY IN FRANCE$/, /^BEFORE THE$/, /^REVOLUTION OF 1789\.$/,
+        /^ON THE PAYS D’ÉTATS, AND ESPECIALLY ON THE CONSTITUTIONS OF LANGUEDOC\.$/,
+        /^PRINTED BY SPOTTISWOODE AND CO\., NEW-STREET SQUARE LONDON$/, /^\*( +\*)+$/,
+      ],
+      part: { heading: /^_BOOK ([IVX]+)\._$/, label: 'Book', title: 'none', count: 3 },
+      // (Five titles are given, in the words of the title blocks, where sentence case by the text's usage would read them
+      // wrongly: the Empire of Napoleon, Louis XVI, the States-General and the National Assembly as the contents list has
+      // them; and Book II, Chapter IV's title without the mark of Reeve's note on it, note 26, which is set at the
+      // chapter's end.)
+      chapter: {
+        heading: /^CHAPTER ([IVXL]+)\.$/, title: 'next', within: true, count: 32,
+        titles: {
+          202: 'Showing that administrative centralisation is an institution anterior in France to the Revolution of 1789, and not the product of the Revolution or of the Empire, as is commonly said',
+          204: 'Administrative jurisdiction and the immunity of public officers are institutions of France anterior to the Revolution',
+          216: 'Showing that the reign of Louis XVI. was the most prosperous epoch of the old French monarchy, and how this very prosperity accelerated the Revolution',
+          306: 'The preparation of the Instructions to the members of the States-General drove the conception of a radical Revolution home to the mind of the people',
+          307: 'How, on the eve of the convocation of the National Assembly, the mind of the nation was more enlarged, and its spirit raised',
+        },
+      },
+      intro: { title: 'Translator’s note' },
+      notes: 'end', verse: false,
+    },
+    // The book is the kingdom of France before 1789 and the Revolution that ended it, so its France is the Kingdom of
+    // France, as Gibbon's and Smith's are; its Germany the Empire, as Smith's; England the country, Rome and the Romans
+    // Ancient Rome, America the United States and Russia the Empire. Canada (the French colony) stays untagged.
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Canada'),
+      France: 'Q70972', Germany: 'Q12548', England: 'Q21', Rome: 'Q1747689', Romans: 'Q1747689', America: 'Q30',
+      Americans: 'Q30', Russia: 'Q34266',
+      // The elder Mirabeau, the economist (c206-p24, and "the Marquis de Mirabeau" of 1750, c207-p03), is not his son the
+      // orator. Untagged as well: the King's Council and the King's Intendant (c202-p08 and on: not King's College), the
+      // Republic of c219-p39 (the French Republic of 1792, which the lake does not have), the Algeria of 1856
+      // (c400-p222: French Algeria, not the state of 1962), the Swiss troops and Swiss Guards (c101-p08, c303-p76: not
+      // the present state), the "beste Mann" of a German verse (c301-p22: not the Isle of Man), the College of St. Martin
+      // (c400-p94: not the saint), and "paper" (c206-p04 and on: documents, not the material the lake has).
+      ...at('Mirabeau', null, 'c206-p24#1', 'c206-p24#2', 'c207-p03'), 'King’s': null, Republic: null, Algeria: null,
+      Swiss: null, 'Swiss Guards': null, ...at('Mann', null, 'c301-p22'), ...at('St. Martin', null, 'c400-p94'), paper: null,
+      // The book's own names, which the cast feeds without them (its report's "Book-only names", each the man or place
+      // the cast's record says, bibliotheca/data/cast/old-regime-and-the-revolution.json).
+      Burke: 'Q165792', Frederick: 'Q33550', Dauphiny: 'Q151999', Forster: 'Q58062', Blackstone: 'Q332449',
+      Jacobi: 'Q168004', Letronne: 'Q955848', Bolingbroke: 'Q332470', Rousseau: 'Q6527', Colbert: 'Q188971', Fox: 'Q438131',
+      Luther: 'Q9554',
+      // Henry III of France, whom Le Bon's cast feeds: fed from this cast as well the name would be taken from The
+      // Psychology of Revolution (the proof of 24 December 2026), so the cast skips it and the shelf gives it here.
+      'Henry III': 'Q53448',
+      // Names this book keeps to itself, as the other books that have them do (each local in its cast; the name-clashes
+      // check of 24 December 2026): the shelf gives them here.
+      Necker: 'Q123062', Richelieu: 'Q26702', Schlosser: 'Q67667', Tocqueville: 'Q140694',
+    },
+  },
   /* Keynes's Economic Consequences of the Peace (London: Macmillan, December 1919), in the first American edition (New
      York: Harcourt, Brace and Howe, 1920), whose figures are in dollars: Project Gutenberg eBook #15776. The words are
      Keynes's alone; his preface is dated November 1919. */
@@ -15672,6 +16065,9 @@ const DEATH_SOURCES = {
   // Step 8, the ready list's batch 2 (24 December 2026): each from the book's own Project Gutenberg page and Wikidata.
   'Ninian Hill Thomson': 'Project Gutenberg, eBook #10827, gives Thomson, Ninian Hill, 1830-1921; Wikidata Q18912360, date of death 1921, through the cast’s client; English Wikisource, Author:Ninian Hill Thomson, revision 14461101, lists his translation of the Discourses (1883); all read 24 December 2026',
   'John Locke': 'Project Gutenberg, eBook #7370, gives Locke, John, 1632-1704; Wikidata Q9353, date of death 28 October 1704, through the cast’s client; both read 24 December 2026',
+  'Alexis de Tocqueville': 'Project Gutenberg, eBooks #815, #816 and #54187, give Tocqueville, Alexis de, 1805-1859; Wikidata Q140694, date of death 16 April 1859, through the cast’s client; both read 24 December 2026',
+  'Henry Reeve': 'Project Gutenberg, eBooks #815, #816 and #54187, give Reeve, Henry, 1813-1895; Wikidata Q5727465, date of death 21 October 1895, through the cast’s client; English Wikipedia, Henry Reeve (journalist), revision 1387630467, gives 21 October 1895; all read 24 December 2026',
+  'Lucie Duff Gordon': 'Wikidata Q6696946 (Lucie, Lady Duff-Gordon), date of death 14 July 1869, through the cast’s client; English Wikipedia, Lucie, Lady Duff-Gordon, revision 1392215532, gives 1869; both read 24 December 2026',
   'John Maynard Keynes': wdDec('Q9317', 1946, 'Author:John Maynard Keynes'),
   'Pierre-Joseph Proudhon': wdDec('Q5749', 1865, 'Author:Pierre-Joseph Proudhon'),
   'Benjamin R. Tucker': wdDec('Q505871', 1939, 'Author:Benjamin Ricketson Tucker'),

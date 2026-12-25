@@ -523,6 +523,38 @@
           "motion": { "kind": "pan", "from": [50, 22, 1.04], "to": [50, 34, 1.13], "seconds": 23 } }
       ]
     },
+    "democracy-in-america-1": {
+      "pictures": [
+        { "id": "tocqueville-chasseriau", "place": "front", "file": "File:Alexis de tocqueville.jpg", "basis": "pd-art",
+          "alt": "Portrait of Alexis de Tocqueville, painted by Théodore Chassériau",
+          "died": [{ "name": "Théodore Chassériau", "year": 1856, "source": "https://www.wikidata.org/wiki/Q342467" }],
+          "motion": { "kind": "pan", "from": [50, 22, 1.04], "to": [50, 34, 1.13], "seconds": 23 } },
+        { "id": "signing-constitution-christy", "place": { "chapters": [8, 8] }, "file": "File:Scene at the Signing of the Constitution of the United States.jpg", "basis": "pd-art",
+          "alt": "The signing of the Constitution of the United States, painted by Howard Chandler Christy in 1940",
+          "died": [{ "name": "Howard Chandler Christy", "year": 1952, "source": "https://www.wikidata.org/wiki/Q3141534" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } }
+      ]
+    },
+    "democracy-in-america-2": {
+      "pictures": [
+        { "id": "tocqueville-chasseriau-versailles", "place": "front", "file": "File:Alexis de Tocqueville (Théodore Chassériau - Versailles).jpg", "basis": "pd-art",
+          "alt": "Portrait of Alexis de Tocqueville, painted by Théodore Chassériau in 1850",
+          "died": [{ "name": "Théodore Chassériau", "year": 1856, "source": "https://www.wikidata.org/wiki/Q342467" }],
+          "motion": { "kind": "pan", "from": [50, 22, 1.04], "to": [50, 34, 1.13], "seconds": 23 } }
+      ]
+    },
+    "old-regime-and-the-revolution": {
+      "pictures": [
+        { "id": "estates-general-couder", "place": "front", "file": "File:Couder Stati generali.jpg", "basis": "pd-art",
+          "alt": "The opening session of the Estates General at Versailles, 5 May 1789, painted by Auguste Couder in 1839",
+          "died": [{ "name": "Auguste Couder", "year": 1873, "source": "https://www.wikidata.org/wiki/Q2067613" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [68, 50, 1.12], "seconds": 26 } },
+        { "id": "louis-xvi-callet", "place": { "chapters": [216, 216] }, "file": "File:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg", "basis": "pd-art",
+          "alt": "Louis XVI in his coronation robes, painted by Antoine-François Callet in 1779",
+          "died": [{ "name": "Antoine-François Callet", "year": 1823, "source": "https://www.wikidata.org/wiki/Q585288" }],
+          "motion": { "kind": "pan", "from": [50, 14, 1.04], "to": [50, 40, 1.13], "seconds": 24 } }
+      ]
+    },
     "economic-consequences-of-the-peace": {
       "pictures": [
         { "id": "keynes-title-page-1920", "place": "front", "file": "File:The Economic consequences of peace.jpg", "basis": "pd-art",

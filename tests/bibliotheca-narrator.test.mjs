@@ -145,7 +145,9 @@ describe('narrate: the units', () => {
     // a minute. Held the same way.
     // Hobbes's Chapter IX is his table of the sciences, fifty-two short blocks after three paragraphs of prose (c09-v04
     // to c09-v55), each a unit of its own: 27 in a minute (24 December 2026). Held the same way.
-    const KNOWN_OVER = { 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22, 'leviathan 9': 27 };
+    // The Old Regime's notes and illustrations list the twelve bodies of a town's notables, one name a line (c400-p167
+    // to p178, the Présidial to the Burghers), each a unit of its own: 21 in a minute (24 December 2026). Held the same way.
+    const KNOWN_OVER = { 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22, 'leviathan 9': 27, 'old-regime-and-the-revolution 400': 21 };
     for (const b of BOOKS) for (const c of b.chapters) {
       let worst = 0;
       const starts = [];
@@ -605,7 +607,7 @@ describe('Screens only: pictures and screens in turn', () => {
       'reagan-brandenburg-gate': 'a work of the United States Government with no picture yet' };
     for (const slug of Object.keys(NO_PICTURES_YET)) assert.ok(!P.books[slug] && !existsSync(join(ROOT, `bibliotheca/data/pictures/${slug}.json`)), `${slug} now has pictures: take it out of NO_PICTURES_YET`);
     const STILLS_ONLY = { 'diocletian-edict': 'Kino scenes for translated books are not made in step 4', 'suwar-al-kawakib-columbia-ms-or-442': 'Kino scenes for translated books are not made in step 4', 'xunzi-four-chapters': 'Kino scenes for translated books are not made in step 4', 'salt-and-iron-1': 'Kino scenes for translated books are not made in step 4', 'weber-politik-als-beruf': 'Kino scenes for translated books are not made in step 4', 'weber-wissenschaft-als-beruf': 'Kino scenes for translated books are not made in step 4', 'zhenla-fengtu-ji': 'Kino scenes for translated books are not made in step 4', 'beyond-abyssal-thinking': 'Kino scenes for translated books are not made in step 4',
-      'on-liberty': 'no Kino film has its scenes yet', 'second-treatise-of-government': 'no Kino film has its scenes yet', 'discourses-on-livy': 'no Kino film has its scenes yet', 'representative-government': 'no Kino film has its scenes yet', 'economic-consequences-of-the-peace': 'no Kino film has its scenes yet', 'what-is-property': 'no Kino film has its scenes yet',
+      'on-liberty': 'no Kino film has its scenes yet', 'second-treatise-of-government': 'no Kino film has its scenes yet', 'discourses-on-livy': 'no Kino film has its scenes yet', 'representative-government': 'no Kino film has its scenes yet', 'democracy-in-america-1': 'no Kino film has its scenes yet', 'democracy-in-america-2': 'no Kino film has its scenes yet', 'old-regime-and-the-revolution': 'no Kino film has its scenes yet', 'economic-consequences-of-the-peace': 'no Kino film has its scenes yet', 'what-is-property': 'no Kino film has its scenes yet',
       'reflections-on-the-revolution-in-france': 'no Kino film has its scenes yet', 'the-federalist': 'no Kino film has its scenes yet', 'reflections-on-violence': 'no Kino film has its scenes yet',
       'influence-of-sea-power-upon-history': 'no Kino film has its scenes yet', 'treaty-of-versailles': 'no Kino film has its scenes yet', 'constitution-of-the-empire-of-japan': 'no Kino film has its scenes yet', 'urban-ii-at-clermont': 'no Kino film has its scenes yet', 'treaty-of-tordesillas': 'no Kino film has its scenes yet', 'fourteen-points-address': 'no Kino film has its scenes yet',
       'emancipation-proclamation': 'no Kino film has its scenes yet',

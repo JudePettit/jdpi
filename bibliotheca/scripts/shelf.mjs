@@ -1581,6 +1581,8 @@ export const SHELF = [
     // The cast's book-only names (its report, 24 December 2026): surnames and short names the lake does not give these
     // men as aliases, each read in the book's contexts (the cast's overrides say who each is).
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      Bismarck: null,
       Lincoln: 'Q91', Thiers: 'Q5738', Hare: 'Q2352949', Bright: 'Q176524', BRIGHT: 'Q176524', Mill: 'Q50020', Pitt: 'Q128902',
       Walpole: 'Q104190', Johnson: 'Q8612', Cromwell: 'Q44279', Grote: 'Q1364848', Bolingbroke: 'Q332470', Breckenridge: 'Q273212',
       Burke: 'Q165792', Canning: 'Q219731', Chadwick: 'Q1294480', Cobden: 'Q333072', 'King Leopold': 'Q12971', 'O’Connell': 'Q314917',
@@ -3320,6 +3322,10 @@ export const SHELF = [
       // tell them by; and Vadomair, the Alamannic king of chapter XXII who was "promoted from a barbarian kingdom" to a
       // Roman command (c22-n26), ruled no kingdom of the lake's entry.
       ...untag('time and the Normans', 'barbarian kingdom'),
+      // Left plain, as the book was: the name’s item came into the Master Index with Corbett’s Maritime Strategy (26 December 2026).
+      'Cape St. Vincent': null,
+      // Left plain, as the book was: the name’s item came into the Master Index with Gobineau’s Diversity of Races (26 December 2026).
+      Champollion: null,
       // The volume's own cast (step 7, 15 December 2026; bibliotheca/data/cast/decline-and-fall-2.json) feeds the men,
       // places and works its sentences settle. The names below are the book's alone: "Constantius" is Constantius II,
       // who fills the volume, "Valens", "Julian" and "Procopius" the emperors and the usurper, "Socrates" the church
@@ -10190,6 +10196,8 @@ export const SHELF = [
       notes: 'end', verse: false,
     },
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      Slovaks: null,
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
       // Places and states, as in On Liberty (Mill, 1859) where the two books meet: England is the country, Europe takes
       // "European" and "the Continent"; France and India, whose items in the lake are the modern states, stay untagged.
@@ -10349,6 +10357,8 @@ export const SHELF = [
     // and the Federal Constitution keeps the cast's entry. Rome is Ancient Rome, but not in "the Church of Rome"
     // (c17-p44). The lake's Hamilton is the mathematician: here he is Alexander Hamilton of the Federalist.
     decisions: {
+      // Names Franklin’s Autobiography brought into the index (26 December 2026): plain here as before, so that this book’s links stay as they were.
+      'William Penn': null, 'American Philosophical Society': null, 'Magnalia Christi Americana': null,
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Canada'),
       England: 'Q21', 'Great Britain': 'Q174193', Russia: 'Q34266', Georgia: 'Q1428',
       America: 'Q30', Americans: 'Q30', 'Anglo-Americans': 'Q30', 'American Union': 'Q30', 'Anglo-American Union': 'Q30',
@@ -10470,6 +10480,8 @@ export const SHELF = [
     // the old monarchy, the Revolution and the 1830s by turns, stays untagged (the present-day-state rule), and so does
     // Canada, the British colony.
     decisions: {
+      // Names Franklin’s Autobiography brought into the index (26 December 2026): plain here as before, so that this book’s links stay as they were.
+      'William Penn': null, 'James Franklin': null, 'Magnalia Christi Americana': null,
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS, 'Canada'),
       England: 'Q21', 'Great Britain': 'Q174193', Russia: 'Q34266', Georgia: 'Q1428',
       America: 'Q30', Americans: 'Q30', 'Anglo-Americans': 'Q30', 'American Union': 'Q30', Union: 'Q30',
@@ -11002,6 +11014,10 @@ export const SHELF = [
       // Left as it was when Sun Yat-sen's Memoirs brought the Great Wall in (25 December 2026), so that this book's terms stand;
       // it is the Wall that is meant, and the line can go when the book is next tagged.
       'Great Wall': null,
+      // Linked as before: Mackinder’s cast feeds this name to its item since 26 December 2026, and a name another book’s cast feeds is this book’s only by a decision.
+      Kieff: 'Q1899',
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      Slovenes: null, Yaroslavl: null,
       // Words that are not the thing the lake has: the ordinary senses, the ships, the namesakes and the figures of speech.
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
       ...untag('paper', 'States', 'Congress', 'Hamilton', 'Bulgaria', 'Georgia', 'Republic', 'Turkish', 'Roman Empire', 'Latin', 'Persian',
@@ -11980,6 +11996,10 @@ export const SHELF = [
     },
     // Tagging decisions (see the Prince's for the form).
     decisions: {
+      // Linked as before: Corbett’s cast feeds this name to its item since 26 December 2026, and a name another book’s cast feeds is this book’s only by a decision.
+      'Lord Nelson': 'Q83235',
+      // Left plain, as the book was: the name’s item came into the Master Index with Corbett’s Maritime Strategy (26 December 2026).
+      'Cape St. Vincent': null,
       // Names this book keeps to itself, since other books on the shelf hold them as their own too (the casts’ local names,
       // 18 December 2026): each is given back to its entity here.
       'New York': 'Q60', 'New World': 'Q828', Marlborough: 'Q153803', Choiseul: 'Q289149', Blenheim: 'Q154635',
@@ -12121,6 +12141,717 @@ export const SHELF = [
       // Four places the cast feeds that the era rule held back (their items are dated after 1890 by a later status: the
       // national park round the fortress, Puerto Rico as a territory, Sint Eustatius as a municipality): the places are meant.
       'Brimstone Hill': 'Q200521', 'Porto Rico': 'Q1183', 'St. Eustatius': 'Q26180',
+    },
+  },
+
+  /* Corbett's Some Principles of Maritime Strategy (London, 1911): Project Gutenberg eBook #15076. The words are Corbett's
+     alone: the Introduction, the three Parts and his footnotes. What stands after Part Three in the Gutenberg file is not
+     carried (the rights finding says why). */
+  {
+    slug: 'some-principles-of-maritime-strategy',
+    title: 'Some Principles of Maritime Strategy',
+    author: { name: 'Julian S. Corbett', qid: 'Q5611975', born: 1854, died: 1922 },
+    translator: null,
+    // The work: 1911 (the file's title page, "London 1911"). Wikidata's item of the title (Q42195739) has no description,
+    // author or date that would show it is this book, so none is given. Its era runs over the wars it reasons from, the
+    // Armada of 1588 to the war of Russia and Japan of 1904–05.
+    work: { qid: null, written: 1911, published: 1911 },
+    era: [1588, 1905],
+    gutenberg: 15076,
+    published: 1911,
+    edition: 'the edition of London, 1911',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Julian Stafford Corbett died in 1922 (on 21 September by English Wikipedia, on 21 November by Wikidata Q5611975), so the term '
+        + 'in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1992. '
+        + 'The book was published in London in 1911 (the title page as the Project Gutenberg file gives it; Wikisource’s page of the '
+        + 'author gives the same place and year); every work published before 1931 is in the public domain in the United States. Three things '
+        + 'in the Gutenberg file are not the book of 1911 and are left out: the portrait, lent by a scholar of our own day; the “Green Pamphlet”, '
+        + 'Corbett’s notes on strategical terms for the War Course, with the “Notes on Strategy” of January 1909, which English Wikipedia '
+        + '(Julian Corbett, revision 1383241490) calls “previously unpublished” until Eric J. Grove’s edition of 1988 (a work first published then may '
+        + 'still be protected in the United States: 17 U.S.C. § 303(a)); and the index, whose page numbers run on '
+        + 'through those notes. The Project Gutenberg licence allows the text to be used freely once its header, footer and licence are '
+        + 'removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-26',
+    },
+    // No position: the site's course does not teach Corbett, the Master Index gives him no place on the line from left to
+    // right, and no source read for this entry places this study of naval strategy on it.
+    positionNone: 'applies-none',
+    // The introduction, then three Parts whose chapters are numbered afresh in each (Part I, Chapter III is 103). The file
+    // numbers the Parts and chapters in words and its contents list in numerals, which is what is shown. Part III's chapters
+    // have numbered sections: each keeps its heading, in the file's capitals, as a paragraph of its own. The 27 notes are
+    // numbered through the book.
+    layout: {
+      start: /^\s+INTRODUCTION$/,
+      fix: [['PART ONE\n\n                  THEORY OF WAR', 'PART I\n\n                  THEORY OF WAR'],
+        ['PART TWO\n\n              THEORY OF NAVAL WAR', 'PART II\n\n              THEORY OF NAVAL WAR'],
+        ['PART THREE\n\n             CONDUCT OF NAVAL WAR', 'PART III\n\n             CONDUCT OF NAVAL WAR'],
+        // a rule of asterisks between the number and the title, in two chapters of Part II
+        ['CHAPTER TWO\n\n       *       *       *       *       *\n', 'CHAPTER TWO\n'], ['CHAPTER THREE\n\n       *       *       *       *       *\n', 'CHAPTER THREE\n']],
+      sections: [{ heading: /^\s+INTRODUCTION$/, n: 0, title: 'Introduction: the theoretical study of war—its use and limitations' }],
+      drop: [/^\*(\s+\*)+$/, /^The Theoretical Study of War--Its Use and Limitations$/, /^Development of Clausewitz's and Jomini's Theory of a Limited Territorial Object/],
+      part: { heading: /^\s+PART ([IVX]+)$/, label: 'Part', title: 'next', count: 3 },
+      chapter: {
+        heading: /^\s+CHAPTER (ONE|TWO|THREE|FOUR|FIVE|SIX)$/, numbering: 'words', title: 'next', within: true, count: 13,
+        titles: { 104: 'Limited war and maritime empires—Development of Clausewitz’s and Jomini’s theory of a limited territorial object, and its application to modern imperial conditions' },
+      },
+      end: /^APPENDIX$/,
+      notes: 'bracket', verse: false,
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      Channel: 'Q34640', Cornwallis: 'Q1935376', Frederick: 'Q33550', Rodney: 'Q332426', Blake: 'Q320959', 'Charles Middleton': 'Q1617371',
+      Nottingham: 'Q2619683', Peterborough: 'Q1065565', Calder: 'Q714425', Gardner: 'Q4706673', Howe: 'Q332616', Torrington: 'Q336660', Barham: 'Q1617371',
+      Monk: 'Q335106', Drake: 'Q36517', Norris: 'Q571807', Parma: 'Q312903', Admiralty: 'Q396266', Finisterre: 'Q1136198', Hardy: 'Q2959316',
+      Rupert: 'Q76930', Wolfe: 'Q379812', Killigrew: 'Q3132880', Moltke: 'Q44205', Pitt: 'Q208663', Persano: 'Q695861', Saxe: 'Q76723',
+      Chateaurenault: 'Q1345415', Holland: 'Q170072', Howard: 'Q954089', Lissa: 'Q158054', America: 'Q828', Barrington: 'Q941326', Cromwell: 'Q44279',
+      'Von der Goltz': 'Q57760', 'St. Helen': 'Q1860807', Montcalm: 'Q453589', Russell: 'Q333596', Strachan: 'Q3431247', Christian: 'Q5930375',
+      Bacon: 'Q37388', Boscawen: 'Q695276', 'Lord Melville': 'Q335351', Marlborough: 'Q153803', 'Medina-Sidonia': 'Q278954', Patton: 'Q18734035',
+      Saunders: 'Q534372', Tromp: 'Q470200', 'Admiral Sampson': 'Q2004801', Amherst: 'Q335063', Berry: 'Q3048460', 'Byam Martin': 'Q4282534', Byng: 'Q130261',
+      'Charles the Second': 'Q122553', Cotton: 'Q2958797', Craig: 'Q1372092', Daveluy: 'Q3426065', Deane: 'Q7325150', Decres: 'Q549100',
+      'Lord Ligonier': 'Q2070667', 'Lord Sandwich': 'Q335182', Mack: 'Q93489', Mahan: 'Q142988', Maitland: 'Q3104280', 'Marshal Belleisle': 'Q697511',
+      Montecuccoli: 'Q454789', Nicolas: 'Q7025516', 'Philip the Second': 'Q34417', 'Prince Ferdinand of Brunswick': 'Q215480', 'Prince Kraft': 'Q214156',
+      'Santa-Cruz': 'Q251441', Skelligs: 'Q794125', Vladivostock: 'Q959', Wallmoden: 'Q79135', Yalu: 'Q55498', Kempenfelt: 'Q4219274',
+      'Liaotung Peninsula': 'Q326917', Langara: 'Q2790369', 'Gulf of Pe-chi-li': 'Q181969', 'Admiral Togo': 'Q296785', 'Admiral Kamimura': 'Q725369',
+      'Anglo-Japanese Treaty': 'Q541195', 'Austro-Italian War': 'Q1248722', Belleisle: 'Q815838', 'Cape Clear': 'Q1034392', 'Captain Carkett': 'Q18527124',
+      'Civil Wars': 'Q80330', 'Colonel Graham': 'Q29584485', Colpoys: 'Q3181258', 'Commodore Warren': 'Q1750346', Dalny: 'Q74881',
+      'General Academy of War': 'Q144242', 'General Stakelberg': 'Q444008', 'Gulf of Lyons': 'Q210118', 'Isle de Batz': 'Q421927',
+      'Kuantung Peninsula': 'Q678658', Newchuang: 'Q75150', Pretender: 'Q312581', Sharnhorst: 'Q170340', Bluecher: 'Q153522',
+      'War of Spanish Succession': 'Q150701', 'St. James’s Fight': 'Q944506', 'Dutch wars': 'Q755170', 'General Abercromby': 'Q278399',
+      'Admiral Tegetthoff': 'Q310509', pirates: 'Q45393',
+      // The states by the items of the years the sentence is of, as the shelf's other books have them. England and Great Britain the kingdom of 1707 to
+      // 1800, the England of 1690 the kingdom before the union, and the United Kingdom where Corbett writes of his own day or after 1801; Germany the Empire of
+      // 1871 (plain where the wars are Napoleon's); Japan and Russia the empires; Austria the empire of 1804; Prussia the kingdom.
+      England: 'Q174193', ...at('England', 'Q161885', 'c304-p23#1', 'c304-p23#2'), ...at('England', 'Q179876', 'c303-p33'), 'Great Britain': 'Q174193',
+      Germany: 'Q43287', ...at('Germany', null, 'c101-p13', 'c103-p11'), Russia: 'Q34266', Austria: 'Q131964', Prussia: 'Q27306', Hanover: 'Q706018',
+      // France the state of the sentence's years, plain where the sentence is of all the wars with her: the kingdom of the wars from 1588 to 1783, the Republic Napoleon took over, his empire.
+      France: null, ...at('France', 'Q58202', 'c103-p18#1', 'c103-p18#2', 'c103-p18#3'), ...at('France', 'Q71092', 'c103-p18#4'), ...at('France', 'Q70802', 'c105-p21'),
+      ...at('France', 'Q70972', 'c303-p04', 'c202-p22', 'c203-p27', 'c203-p32', 'c301-p10', 'c303-p12', 'c303-p34#1', 'c304-p23#1', 'c304-p23#2', 'c304-p23#3', 'c304-p23#4', 'c304-p26'),
+      ...at('France', 'Q58296', 'c302-p53'), ...at('France', 'Q71084', 'c304-p85#1', 'c304-p85#2'),
+      // Holland the Dutch Republic, but not the Batavian one of 1796 (c302-p51); Canada the French colony taken in the Seven Years' War; India the subcontinent;
+      // Cuba the Spanish colony; Egypt the Ottoman province Napoleon invaded; Rome the city; Ireland the island.
+      ...at('Holland', null, 'c302-p51'), Canada: 'Q170604', India: 'Q60140', Cuba: 'Q2039931', Egypt: 'Q491507', Rome: 'Q220', Ireland: 'Q22890',
+      // Names with no item, or left plain because an item would mean another place in other books (Quebec the city, Santiago de Cuba), and longer names that
+      // must not be cut: the book of On War called On War Plans, Mahan's book on 1812, the Prussian army corps, the French East India convoy, Southern France.
+      Quebec: null, Santiago: null, Singapore: null, Malta: null, 'On War Plans': null, 'War of 1812': null, 'Prussian Army': null, 'French East India': null, 'North Italy': null,
+      'Marquis de Roquefeuil': null, Roquefeuil: null, Roquefeuille: null, Barraille: null, 'Southern France': null, 'Light Division': null, 'Great War': null,
+      // Adjectives and common words, no link: "States" is the common noun, and "liberty" room to act.
+      ...untag('States', 'Swiss', 'Norman', 'African', 'Cromwellian', 'nucleus', 'liberty', 'King’s'),
+      // Persons who share a name: the elder Pitt, but the younger in the letter of 1794; St. Vincent the admiral, but the cape where a station is meant;
+      // King Philip and King George II by their paragraphs; Henry VIII and James II where the name stands alone.
+      ...at('Pitt', 'Q128902', 'c302-p68'), ...at('St. Vincent', 'Q4103', 'c201-p23', 'c302-p27', 'c304-p73', 'c304-n76'),
+      ...at('King', 'Q34417', 'c304-p21'), ...at('King', 'Q131981', 'c304-p23#1', 'c304-p23#2', 'c304-p31'), ...at('Henry', 'Q38370', 'c202-p04#2'), ...at('James', 'Q126188', 'c303-p12'),
+      ...at('Cape', 'Q4092', 'c201-p34', 'c304-n119'), 'Empress-Queen': 'Q131706', 'Queen Maria Theresa': 'Q131706', Archduke: 'Q84201', Togo: 'Q296785',
+      // Lissa the battle of 1866 (plain where it is the island the Italians were sent to take), and battles by their whole phrases.
+      ...at('Lissa', null, 'c304-p114#1', 'c304-p114#2'), 'battle of Tsushima': 'Q208127', 'battle of the Boyne': 'Q644960', 'battle of Dettingen': 'Q402312', 'battle of Solebay': 'Q1808375',
+      'battle of Quiberon': 'Q450318', 'battle of the First of June': 'Q1083872', 'Walcheren expedition': 'Q1080899', 'Channel fleet': 'Q744224',
+      // Ideas the Master Index has, where the sentence means them.
+      'naval strategy': 'Q11559269', 'Naval strategy': 'Q11559269', 'Commerce destruction': 'Q986676', 'commerce destruction': 'Q986676', 'civil war': null,
+      // Revolution: the upheaval in a state only; a revolution in the naval art, in international law or in the conduct of war is not one; Napoleon’s is the French.
+      ...at('revolution', null, 'c101-p08', 'c201-p19', 'c202-p33'), ...at('Revolution', null, 'c101-p09'), ...at('Revolution', 'Q6534', 'c101-p10'),
+      // Words of longer names the cast could not place (the Barham Papers, Nelson's Despatches, an office's title), left standing once the rest is a link.
+      ...untag('Papers', 'Despatches', 'Director', 'Secretary'),
+      // Longer and shorter forms of names the Master Index or the cast has.
+      Scilly: 'Q180209', Quiberon: 'Q450318', 'St. Helena': 'Q34497', 'Francis Drake': 'Q36517', 'Glorious First of June': 'Q1083872', Nile: 'Q243979',
+      Sedan: 'Q156681', 'Lord Torrington': 'Q336660', 'Napoleonic wars': 'Q78994', 'Lord Barham': 'Q1617371', Dunkirk: 'Q45797', 'De Ruyter': 'Q316945',
+      'Cape Finisterre': 'Q1136198', 'Charles Hardy': 'Q2959316', 'Cloudesley Shovel': 'Q1102640', 'Marshal Saxe': 'Q76723', 'King William': 'Q129987',
+      'William the Third': 'Q129987', 'St. Malo': 'Q163108', 'Richard Strachan': 'Q3431247', Trafalgar: 'Q171416', 'Admiral Christian': 'Q5930375',
+      'Hugh Cloberry Christian': 'Q5930375', Austerlitz: 'Q134114', 'Cape of Good Hope': 'Q4092', 'Dover Strait': 'Q159898', 'Straits of Dover': 'Q159898',
+      'Gulf of Mexico': 'Q12630', Jervis: 'Q335254', 'John Norris': 'Q571807', 'Lord Howe': 'Q332616', Melville: 'Q335351', 'Philip Patton': 'Q18734035',
+      Walcheren: 'Q1080899', Alexander: 'Q8409', Boyne: 'Q644960', 'Rear Admiral Martin': 'Q4282534', Dettingen: 'Q402312', 'Admiral Dundas': 'Q509060',
+      Emperor: 'Q517', Jena: 'Q154426', 'La Hogue': 'Q2265686', 'Admiral Mahan': 'Q142988', 'General Maitland': 'Q3104280', 'Navy Record Society': 'Q6982680',
+      Tsushima: 'Q208127', 'West India': 'Q669037', 'Spanish Armada': 'Q179684', Tegethoff: 'Q310509', 'Capes Finisterre': 'Q1136198', 'Comte de Tourville': 'Q565409',
+      Stakelberg: 'Q444008', 'Isle of Batz': 'Q421927', 'Lower Elbe': 'Q1644', 'Sole Bay': 'Q1808375', 'second Dutch war': 'Q916495', 'war of 1812': 'Q26013',
+      'St. Vincent': 'Q335254', Lyons: 'Q335522', 'Admiral Cotton': 'Q2958797', 'Admiral Killigrew': 'Q3132880', 'Earl of Nottingham': 'Q2619683',
+      'Marshal Gneisenau': 'Q165519', 'Meanwhile Howe': 'Q332616',
+    },
+  },
+
+  /* Franklin's Autobiography (written 1771–1788 and after), in the text of The Harvard Classics, volume 1 (New York, 1909):
+     Project Gutenberg eBook #148. The memoir stops in 1757–58; the edition's own list of the chief events of his life,
+     which is in the printed volume, carries it to his death. */
+  {
+    slug: 'autobiography-of-benjamin-franklin',
+    title: 'The Autobiography of Benjamin Franklin',
+    author: { name: 'Benjamin Franklin', qid: 'Q34969', born: 1706, died: 1790 },
+    translator: null,
+    // Others' words besides Franklin's: the Introductory Note and the list of chief events are the edition's (the
+    // list signed “Editor”), and the notes signed “B.” are John Bigelow's, who first printed the original manuscript (1868).
+    editors: [
+      { name: 'Charles W. Eliot', died: 1926, role: 'editor of The Harvard Classics: the Introductory Note, the notes signed “Ed.” and the list of chief events in Franklin’s life' },
+      { name: 'John Bigelow', died: 1911, role: 'editor of the original manuscript (1868): the notes signed “B.”' },
+      { name: 'William Temple Franklin', died: 1823, role: 'Franklin’s grandson and editor of his works: the note signed “W. T. F.”' },
+    ],
+    // The work: begun at Twyford in 1771, taken up again at Passy in 1784 and at home in August 1788 (the text's own dates),
+    // its last pages in the last year of his life (the edition's note on them); the last date the memoir gives itself is
+    // taken. First printed at Paris in 1791, in a French translation of its first part (English Wikipedia, The Autobiography
+    // of Benjamin Franklin, revision 1384243967; Wikidata Q7714957), and whole from the manuscript in 1868. Its era is his
+    // life, to which the list of chief events runs.
+    work: { qid: 'Q7714957', written: 1788, published: 1791 },
+    era: [1706, 1790],
+    gutenberg: 148,
+    published: 1909,
+    edition: 'The Harvard Classics, volume 1, edited by Charles W. Eliot',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Benjamin Franklin died in 1790, Charles W. Eliot, who edited The Harvard Classics, in 1926, and John Bigelow, whose notes on the '
+        + 'manuscript the volume carries, in 1911, so the terms in Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, '
+        + 's.24; CDPA s.12) ended on 31 December 1996 at the latest. The volume was published in New York by P. F. Collier & Son in 1909 (its '
+        + 'title page), and every work published before 1931 is in the public domain in the United States. Franklin left the memoir unfinished: '
+        + 'it breaks off soon after his arrival in London in July 1757 as the Pennsylvania Assembly’s agent. The notes signed “Marg. note” are his own, written in the '
+        + 'margin of his manuscript; those signed “B.” are Bigelow’s; the one signed “W. T. F.” is William Temple Franklin’s, the grandson who published the memoir before him (died 1823); those signed “Ed.” are the edition’s; three notes have no signature in the file. One of Bigelow’s '
+        + 'reports, without quoting it, what “Mr. Sparks” says in a Life of Franklin (Jared Sparks, who died in 1866). The transcriber’s own '
+        + 'pages in the Gutenberg file (a list for navigation, later writers’ sayings about the book, the transcriber’s notes) are left out. The '
+        + 'Project Gutenberg licence allows the text to be used freely once its header, footer and licence are removed '
+        + '(gutenberg.org/policy/license.html).',
+      checked: '2026-12-26',
+    },
+    // No position: the site's course does not teach Franklin, the Master Index gives him no place on the line from left to
+    // right, and no source read for this entry places the memoir on it.
+    positionNone: 'applies-none',
+    // The volume has no chapters and no contents list: three breaks divide the memoir into the four parts its dates make
+    // (the numbers are given here, the titles are the text's own words: the place and date of the first, the headings and memorandum
+    // that open the second and third, the opening words of the fourth). The Introductory Note comes before them, the list
+    // of chief events after. The seventeen notes are numbered through the book: the file numbers sixteen and marks one, the third,
+    // with a raised 1. Two notes stand on the first word of a paragraph. The thirteen virtues and the chief events are a
+    // paragraph each; the page of the little book, the day's scheme and the officers' parcels keep their columns.
+    layout: {
+      start: /^INTRODUCTORY NOTE$/,
+      fix: [
+        ...Array.from({ length: 14 }, (_, i) => [`[${16 - i}]`, `[${17 - i}]`, 2]),
+        ['is a specimen. ¹ He had', 'is a specimen.[3] He had'], ['\n¹ Here follow in the margin', '\n[3] Here follow in the margin'],
+        ['[14] These public quarrels', '[14]These public quarrels'], ['[16] The Assembly finally finding', '[16]The Assembly finally finding'],
+        ...[1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17].map(n => [` [${n}]`, `[${n}]`]),
+        ['Look round the habitable world, how few\n\nKnow their own good', 'Look round the habitable world, how few\nKnow their own good'],
+        ['BENJAMIN FRANKLIN\n\nHIS AUTOBIOGRAPHY\n\n1706-1757\n', '@PART I\n'],
+        ['\nLetter from Mr. Abel James,\n', '\n@PART II\n\nLetter from Mr. Abel James,\n'],
+        ['\n["I am now about to write at home', '\n@PART III\n\n["I am now about to write at home'],
+        ['\nAs soon as I was settled in a lodging', '\n@PART IV\n\nAs soon as I was settled in a lodging'],
+        ['"Signed,     Benj. Vaughan."', '"Signed, Benj. Vaughan."'],
+        ...['Temperance', 'Silence', 'Order', 'Resolution', 'Frugality', 'Industry', 'Sincerity', 'Justice', 'Moderation', 'Cleanliness', 'Tranquillity', 'Chastity', 'Humility']
+          .map((v, i) => [`\n${String(i + 1).padStart(2)}. ${v}.\n    `, `\n\n${i + 1}. ${v}. `]),
+        ...[1706, 1714, 1716, 1718, 1721, 1723, 1724, 1726, 1727, 1728, 1729, 1730, 1731, 1732, 1733, 1736, 1737, 1742, 1743, 1744, 1746, 1748, 1749, 1751,
+          1752, 1753, 1754, 1756, 1757, 1760, 1762, 1763, 1764, 1765, 1766, 1767, 1769, 1772, 1774, 1775, 1776, 1778, 1779, 1780, 1782, 1783, 1785, 1787, 1788, 1790]
+          .map(y => [`\n${y}    `, `\n\n${y} `]),
+        ['\n[HERE THE AUTOBIOGRAPHY BREAKS OFF]', '\n\n[HERE THE AUTOBIOGRAPHY BREAKS OFF]'],
+      ],
+      sections: [
+        { heading: /^INTRODUCTORY NOTE$/, n: 0, title: 'Introductory Note' },
+        { heading: /^CHIEF EVENTS IN FRANKLIN'S LIFE\.$/, n: 5, title: 'Chief events in Franklin’s life', after: true },
+      ],
+      chapter: {
+        heading: /^@PART ([IV]+)$/, label: 'Part', count: 4,
+        titles: {
+          1: 'Twyford, at the Bishop of St. Asaph’s, 1771',
+          2: 'Continuation of the Account of my Life, begun at Passy, near Paris, 1784',
+          3: 'I am now about to write at home, August, 1788',
+          4: 'As soon as I was settled in a lodging',
+        },
+      },
+      end: /^On Franklin's Autobiography$/,
+      notes: 'bracket', tables: 'gaps', keep: [/^Josiah Franklin,$/, /^TEMPERANCE\.$/, /^Look round the habitable world/],
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      'Mr. Whitefield': 'Q314399', 'Governor Shirley': 'Q331323', 'Lord Loudoun': 'Q336819', 'Governor Hamilton': 'Q6135445', Cocker: 'Q5342343',
+      'Dr. Fothergill': 'Q1232397', 'Governor Burnet': 'Q8006177', 'Wm. Temple Franklin': 'Q15487954', 'Sir William Keith': 'Q7529642',
+      'Governor Morris': 'Q7345722', 'Mr. Thomas Penn': 'Q7793095', 'Dr. Pemberton': 'Q1607145', Keimer: 'Q15206662', 'Governor Thomas': 'Q18527611',
+      'Lord Granville': 'Q335274', 'General Conway': 'Q2348767', 'Governor Pownall': 'Q12066351', 'Sir Godfrey Copley': 'Q981207', 'Mr. Canton': 'Q550798',
+      'Judge Allen': 'Q8004347', 'Lord Macclesfield': 'Q335725', 'Mr. Benezet': 'Q572877', 'Lord Baltimore': 'Q5497489', 'Lord Hertford': 'Q3081687',
+      Tryon: 'Q3990728', 'Dr. Watson': 'Q462269', 'Mr. Secretary Peters': 'Q15072648', 'Dr. Thomas Bond': 'Q5581516', 'Mr. Syng': 'Q7184446',
+      'M. Dalibard': 'Q686541', 'Mr. Francis': 'Q7699549', 'Mr. Kinnersley': 'Q1278657', 'Dr. Mitchel': 'Q2614632', 'Mr. Norris': 'Q15457735',
+      Greenwood: 'Q6134937', 'Mr. David Hall': 'Q19818399', 'M. le Roy': 'Q999471', 'Joseph Breintnal': 'Q28124131', 'Paul Jones': 'Q314333',
+      'Prince Frederic': 'Q165349', 'Michael Welfare': 'Q6835419', 'Mr. James Alexander': 'Q6128503', 'Colonel Spotswood': 'Q27108', 'Mr. Sparks': 'Q589759',
+      'Bishop Shipley': 'Q6274409', Spangenberg: 'Q328144', 'Captain Kennedy': 'Q4786384', 'Friend Hopkinson': 'Q7790801', 'Mr. Palmer': 'Q7412345',
+      'Colonel Clapham': 'Q17066224', 'Mr. Quincy': 'Q19564401', 'Captain Orme': 'Q24340576', 'Mr. William Hunter': 'Q16845683', 'Dr. Foster': 'Q6134100',
+      Wollaston: 'Q322001', 'Mr. Denham': 'Q7788931', 'Colonel Lawrence': 'Q7791745', 'Captain Worthilake': 'Q5546530', Richardson: 'Q295941',
+      Amherst: 'Q335063', 'New England Courant': 'Q7753466', 'Boston News-Letter': 'Q7719459', 'Poor Richard’s Almanac': 'Q3142253',
+      'Way to Wealth': 'Q7773941', 'Dissertation on Liberty and Necessity': 'Q4656501', 'Addison’s Cato': 'Q5053587', 'Art of Thinking': 'Q1264592',
+      'Religion of Nature': 'Q23308014', 'Golden Verses': 'Q1046042', 'Colonial Congress': 'Q2301178', 'Paxton affair': 'Q3373236',
+      'Boyle’s Lectures': 'Q4952525', 'Hadley’s Quadrant': 'Q427293', 'Pennsylvania Fireplaces': 'Q606116', Amboy: 'Q985592', Frontenac: 'Q515965',
+      'Will’s Creek': 'Q8022469', 'Craven-street': 'Q21014290', 'Fleet-street': 'Q846686', 'Blackfriar’s': 'Q880829', 'Spring Garden': 'Q3494229',
+      Moravian: 'Q159318', 'liberty of the press': 'Q22688',
+      // The states and colonies by the items of the years the sentence is of, as Common Sense has them. England and Britain the kingdom of 1707 to 1800, the
+      // England before the union where Penn crosses, where a nun came home and where printing began; America the colonies, the United States in 1785.
+      England: 'Q161885', ...at('England', 'Q179876', 'c01-n108', 'c01-p110', 'c03-p69'), America: 'Q179997', ...at('America', 'Q30', 'c05-p49'),
+      France: 'Q70972', Holland: 'Q170072', Denmark: 'Q756617', Ireland: 'Q22890', Canada: 'Q170604', ...at('Canada', 'Q251668', 'c05-p42'),
+      // Pennsylvania the province, the state from 1776; Rhode Island and Virginia the states the French troops marched through in 1781; New York the town,
+      // but the province where its governor or its government is meant.
+      Pennsylvania: 'Q2475732', ...at('Pennsylvania', 'Q1400', 'c05-p43', 'c05-p49'), 'Rhode Island': 'Q2335224', ...at('Rhode Island', 'Q1387', 'c03-p153'),
+      Virginia: 'Q1070529', ...at('Virginia', 'Q1370', 'c03-p153'), 'New York': 'Q60', ...at('New York', 'Q769668', 'c01-p77', 'c03-p126'),
+      // Newcastle on the Delaware has no item in the index, nor have York and Lancaster in Pennsylvania; the Delaware the river where they row on it; Jersey Market a market.
+      Newcastle: null, York: null, Lancaster: null, ...at('Cumberland', 'Q494134', 'c03-p136'), ...at('Delaware', 'Q143762', 'c01-p79'), Jersey: null,
+      Bloomsbury: null, ...at('Halifax', null, 'c01-p09'), Edinborough: 'Q160302', Latin: 'Q397', 'Latin languages': 'Q397',
+      // Persons who share a name, by their paragraphs: Franklin himself, not his forebears nor the stove; old William Bradford and his son Andrew the printer of
+      // Philadelphia; Andrew Hamilton the lawyer and his son James the governor; Governor Burnet; Anthony Collins the deist, not the friend of his youth.
+      Franklin: 'Q34969', 'Ben. Franklin': 'Q34969', ...at('Franklin', null, 'c01-p08', 'c05-p19'), 'Samuel Franklin': null,
+      Bradford: 'Q4756409', ...at('Bradford', 'Q8005827', 'c01-p63#1', 'c01-p63#2', 'c01-p63#3', 'c01-p63#4'),
+      Hamilton: 'Q4757224', 'Mr. Hamilton': 'Q4757224', ...at('Mr. Hamilton', 'Q6135445', 'c03-p120', 'c03-p122'), ...at('Burnet', 'Q8006177', 'c01-p77#1'),
+      ...at('Collins', 'Q573040', 'c01-p32'), ...at('Morris', 'Q7345722', 'c03-n124'), ...at('Mr. Morris', 'Q7345722', 'c03-p120#1', 'c03-p120#2'),
+      ...at('Shirley', 'Q331323', 'c03-p199#1', 'c03-p199#2', 'c03-p200#1', 'c03-p200#2'), ...at('Mr. Shirley', 'Q331323', 'c03-p200'), ...at('Kennedy', 'Q4786384', 'c03-p204#1', 'c03-p204#2'),
+      ...at('Thomas', 'Q18527611', 'c03-p60'), ...at('Sir William', 'Q7529642', 'c01-p68', 'c01-p71', 'c01-p73', 'c01-p80'), ...at('Palmer', 'Q7412345', 'c01-p99', 'c01-p100#1', 'c01-p104'),
+      ...at('Teach', 'Q213518', 'c01-p26'), ...at('Hutchinson', 'Q1892842', 'c00-p02'), ...at('Josiah', 'Q2112630', 'c01-p08'), Josiah: null, James: null, Penn: null, Watson: null,
+      // The upheaval of the colonies; the New Testament in Latin; the Catholic faith of the widow's lodger.
+      ...at('Revolution', 'Q192769', 'c00-p02', 'c01-p172'), ...at('revolution', 'Q192769', 'c02-p09'), ...at('Testament', 'Q18813', 'c03-p34'), ...at('Catholic', 'Q1841', 'c01-p110#1', 'c01-p110#2'), ...at('popery', 'Q1841', 'c01-p12'),
+      // Common words, no link: paper is the material in seven places and a newspaper or a document in the rest; "at liberty" is an idiom; China is a bowl,
+      // glasses are the electrical ones, Indian corn a grain, interest the money paid for a loan in six places, offensive the smell of dust, Revelation the revealed religion, and Cave the printer has no item in the index.
+      paper: null, Paper: null, ...at('paper', 'Q11472', 'c01-p53', 'c01-p91', 'c01-p163', 'c02-p14', 'c02-p57'), liberty: null, Liberty: null, ...at('liberty', 'Q2979', 'c02-p09', 'c04-p01#2'),
+      interest: null, ...at('interest', 'Q170924', 'c01-p113', 'c01-p154', 'c03-p94', 'c03-p127#1', 'c03-p127#2', 'c03-p127#3'), offensive: null, 'St. Clair': null,
+      ...untag('China', 'Mosaic', 'Clair', 'glasses', 'Indian corn', 'Revelation', 'Cave', 'Madeira'),
+      // The verbs the edition's chronology opens its lines with, and what stands alone of a longer name the cast could not place.
+      ...untag('Founds', 'Appoints', 'Awarded', 'Establishes', 'Marries', 'Reverend', 'Captain Bonnell', 'Ferdinand John'),
+      // Longer and shorter forms of names the Master Index or the cast has.
+      'Dr. Franklin': 'Q34969', 'Mr. Franklin': 'Q34969', 'B. Franklin': 'Q34969', 'Richard Saunders': 'Q34969', 'Dr. Mather': 'Q380719', 'De Foe': 'Q40946',
+      Locke: 'Q9353', Bunyan: 'Q108206', 'John Bunyan': 'Q108206', Pope: 'Q164047', Boyle: 'Q43393', Dryden: 'Q213355', Addison: 'Q206384',
+      'General Braddock': 'Q113412', Braddock: 'Q113412', 'Bishop Burnet': 'Q2250014', 'Dr. Mandeville': 'Q379912', Shaftesbury: 'Q335112', 'Mr. Pitt': 'Q208663',
+      'Lord Mansfield': 'Q869340', Washington: 'Q23', 'Cæsar': 'Q1048', 'Queen Mary': 'Q82674', Solomon: 'Q37085', Virgil: 'Q1398', 'Charles the Second': 'Q122553',
+      'Sir Cloudesley Shovel': 'Q1102640', Thevenot: 'Q956547', Tacitus: 'Q2161', Xenophon: 'Q129772', Whitefield: 'Q314399', 'Sir Hans Sloane': 'Q310326',
+      'Mr. William Bradford': 'Q8005827', 'General Shirley': 'Q331323', Loudoun: 'Q336819', 'Mr. Andrew Hamilton': 'Q4757224', 'Mr. Logan': 'Q6138174',
+      Logan: 'Q6138174', 'Mr. Peter Collinson': 'Q1350818', 'Mr. P. Collinson': 'Q1350818', 'Mr. Collinson': 'Q1350818', Ralph: 'Q6141793', 'Jas. Ralph': 'Q6141793',
+      'Governor Keith': 'Q7529642', Keith: 'Q7529642', 'T. Penn': 'Q7793095', 'Mr. T. Penn': 'Q7793095', 'Gov’r. Thomas': 'Q18527611', Abiah: 'Q62571435',
+      'Peter Folgier': 'Q7174025', 'Mr. Pownall': 'Q12066351', 'William Allen': 'Q8004347', Godfrey: 'Q2424093', 'M. Nollet': 'Q994738',
+      'Reverend Mr. Peters': 'Q15072648', 'Dr. Bond': 'Q5581516', Dalibard: 'Q686541', 'Sir Everard': 'Q5416908', 'Benj. Vaughan': 'Q4889328', Meredith: 'Q18716277',
+      Breintnal: 'Q28124131', 'Bishop of St. Asaph’s': 'Q6274409', 'Miss Read': 'Q3020859', 'My Quincy': 'Q19564401', Quincy: 'Q19564401', Denham: 'Q7788931',
+      'Mr. Lawrence': 'Q7791745', Wolfe: 'Q379812', 'Pilgrim’s Progress': 'Q268211', Cruso: 'Q483034', 'Memorable Things': 'Q1373343', 'Stamp Act': 'Q1335777',
+      'Second Continental Congress': 'Q1983034', 'Continental Congress': 'Q26718', Parliament: 'Q2739604', 'Royal Academy of Sciences': 'Q188771',
+      'French Academy': 'Q188771', 'House of Commons': 'Q5914852', 'Declaration of Independence': 'Q127912', 'Federal Constitution': 'Q11698',
+      'University of Philadelphia': 'Q49117', 'College of Cambridge': 'Q13371', 'Harvard College': 'Q13371', Harvard: 'Q13371', 'Göttingen University': 'Q152838',
+      Edinburgh: 'Q160302', Oxford: 'Q34433', 'Philosophical Society': 'Q466089', 'Fort Duquesne': 'Q209679', Duquesne: 'Q209679', Louisburg: 'Q540062',
+      'Sandy Hook': 'Q1028611', Falmouth: 'Q478029', 'Scilly Isles': 'Q180209', Scilly: 'Q180209', Channel: 'Q34640', Charleston: 'Q47716', Charlestown: 'Q47716',
+      Strand: 'Q756819', Cheapside: 'Q1068693', 'Blackfryar’s': 'Q880829', Gloucester: 'Q170497', Gravesend: 'Q676689', Bristol: 'Q23154',
+      'Westminster Hall': 'Q114004148', Westminster: 'Q189960', Constantinople: 'Q16869', Oxfordshire: 'Q23169', 'Long Island': 'Q18438', Newport: 'Q54264',
+      Burlington: 'Q1550922', 'Six Nations': 'Q68518', Iroquois: 'Q68518', Indians: 'Q49297', Indian: 'Q49297', Quaker: 'Q170208', Presbyterian: 'Q178169',
+      Presbyterians: 'Q178169', Moravians: 'Q159318', 'Church of England': 'Q82708', 'Church-of-England': 'Q82708', 'Episcopal Church': 'Q82708', Deist: 'Q620629',
+      Deists: 'Q620629', Proverbs: 'Q4579', Psalm: 'Q41064', Britain: 'Q161885', 'Great Britain': 'Q161885', Pensilvania: 'Q2475732', Pennsilvania: 'Q2475732',
+      'Province of Pennsylvania': 'Q2475732', Maryland: 'Q2452027', 'New Jersey': 'Q2335128', 'Massachusetts Bay': 'Q2079909', Massachusetts: 'Q2079909',
+      Georgia: 'Q785035', Connecticut: 'Q951500', Carolina: 'Q1044394', 'New England': 'Q18389', 'Colonial America': 'Q179997', Colonies: 'Q179997',
+      'West India': 'Q669037', 'West Indies': 'Q669037', 'United States': 'Q30',
+    },
+  },
+
+  /* Mackinder's Democratic Ideals and Reality (1919), the book his paper of 1904 (the Geographical Pivot of History) grew
+     into: the preface names the paper. English Wikisource, typed from a scan of the first edition. */
+  {
+    slug: 'democratic-ideals-and-reality',
+    title: 'Democratic Ideals and Reality',
+    author: { name: 'H. J. Mackinder', qid: 'Q299938', born: 1861, died: 1947 },
+    translator: null,
+    // The work: Wikidata Q19079454 ("Democratic Ideals and Reality: A Study in the Politics of Reconstruction", 1919). Its
+    // era runs from the first date of its opening pages, the Congress table at Vienna in 1814, to the day its preface is
+    // signed, 1 February 1919: "the last four years have been momentous, because they have been the outcome of one century
+    // and the prelude to another". Its history goes back to the river-kingdom of Egypt.
+    work: { qid: 'Q19079454', written: 1919, published: 1919 },
+    era: [1814, 1919],
+    wikisource: {
+      work: 'Democratic Ideals and Reality: A Study in the Politics of Reconstruction',
+      index: 'Democratic Ideals and Reality (1919).djvu',
+      // The preface, the eight chapters and appendices A and B; not the half-title, the list of the author's books, the
+      // title page, the printer's line, the contents or Appendix C, the list of the figures (5-8, 11 and 284 of the scan;
+      // the runs are the chapters).
+      pages: '9,13-17,18-49,50-104,105-158,159-202,203-247,248-274,275-279,280-283',
+      read: '2026-12-26',
+      // (the maps and diagrams go and their captions stay: wikisource.mjs)
+      figures: true,
+      // What the typists' marks lack or part, put as they mean it: two marks not closed, two captions typed outside the
+      // picture's block, the sentences a map breaks on p. 135 and a section's mark on p. 269, the word "intercourse" typed on both its pages.
+      markup: [
+        ['to {hws|con|consider}}', 'to {{hws|con|consider}}'], ['[[Author: John Stuart Mill|Mill]', '[[Author: John Stuart Mill|Mill]]'],
+        ['19.—Northern Arabia.]] }}\n{{center|{{smaller|{{sc|Fig.}} 19.—Northern Arabia.}}}}', '19.—Northern Arabia.]] {{smaller|{{sc|Fig.}} 19.—Northern Arabia.}} }}'],
+        ['of the ploughed lands.]]}}\n{{center|{{smaller|{{sc|Fig.}} 20.—The mobile conquerors of the ploughed lands.}}}}',
+          'of the ploughed lands.]] {{smaller|{{sc|Fig.}} 20.—The mobile conquerors of the ploughed lands.}} }}'],
+        ['course between two States which', 'between two States which'], ['\n\nwhich is the high southern brink', '\nwhich is the high southern brink'],
+        ['<section begin=A />\nthe number of', 'the number of'], ['<ref name=p229>', '<ref name="p229">'], ['<ref follow=p229>', '<ref follow="p229">'],
+      ],
+      licence: 'English Wikisource, Democratic Ideals and Reality: A Study in the Politics of Reconstruction, typed from a scan of the first '
+        + 'edition (London: Constable and Company, 1919), each page marked there as proofread or validated. The book is in the public domain; '
+        + 'Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, page '
+        + 'numbers and links of their pages have been removed.',
+    },
+    published: 1919,
+    edition: 'the first edition (London: Constable and Company, 1919)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'H. J. (Sir Halford) Mackinder died on 6 March 1947 (English Wikipedia, Halford Mackinder, revision 1380114769; Wikisource, '
+        + 'Author:Halford John Mackinder, gives 1861–1947; both read 26 December 2026), so the term in Ireland and the UK (life plus 70 years: '
+        + 'Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 2017. The book was published in London in 1919 (its title '
+        + 'page), and every work published before 1931 is in the public domain in the United States. The words are Mackinder’s alone: the '
+        + 'edition has no one else’s introduction or notes. The book’s thirty-one maps and diagrams are not in this text; their captions '
+        + 'are kept where they stand, a paragraph each, and “see Fig. 20 on p. 113” and the like are the author’s references to them. '
+        + 'Appendix B is the author’s own analysis of his argument, and its numbers are the pages of the 1919 print, not of this edition.',
+      checked: '2026-12-26',
+    },
+    // No position: neither of VM's courses names the book, the Master Index gives Mackinder no place on the line from left
+    // to right, and no source read for this entry places the book on it.
+    positionNone: 'applies-none',
+    // The preface is chapter 0, the eight chapters ("I" over "PERSPECTIVE") 1 to 8, the two appendices 9 and 10. The verses
+    // the author sets under a chapter's title, and the lines he sets off, stay where they stand.
+    layout: {
+      // The whole text was read against the OCR of five scans of the 1919 London printing at the Internet Archive
+      // (democraticideals00mackiala, dli.bengal.10689.10913, in.ernet.dli.2015.14635, .172524 and .213310): where two or
+      // more read alike and Wikisource's typing does not, the typing's slip is put right here ("chpper" for "clipper",
+      // "toe sure" for "too sure", "Public Wars" for "Punic Wars", "imbalance" for "unbalance", "labor" for "labour");
+      // a space before a stop goes, a word left broken at a line's end is joined, and the kings' numerals, small
+      // capitals in the print, are capitals.
+      fix: [
+        ['chpper', 'clipper'], ['imder', 'under'], ['VaUey', 'Valley'], ['efEect', 'effect'], ['Eiurope', 'Europe'], ['people, hes wholly', 'people, lies wholly'],
+        ['Vologoda', 'Vologda'], ['not unatural that', 'not unnatural that'], ['division of labor and', 'division of labour and'], ['incompatibihty', 'incompatibility'],
+        ['imbalance your settlement', 'unbalance your settlement'], ['be toe sure', 'be too sure'], ['Shall we cot all', 'Shall we not all'],
+        ['oppress the Ruthenia of', 'oppress the Ruthenians of'], ['Domimions', 'Dominions'], ['Once thus remo the', 'Once thus remove the'],
+        ['administra-tion', 'administration'], ['irreistible', 'irresistible'], ['establishihg', 'establishing'], ['community Hes in', 'community lies in'],
+        ['Neighbourhness', 'Neighbourliness'], ['five— s precisely', 'five—is precisely'], ['after the Public Wars', 'after the Punic Wars'],
+        ['cavalry,, when', 'cavalry, when'], ['State- engineered', 'State-engineered'], ['land- fertility', 'land-fertility'], ['World- War', 'World-War'],
+        ['Baghdad —in', 'Baghdad—in'], ['means South — in', 'means South—in'], ['Hamilton— the', 'Hamilton—the'], ['supporters— young', 'supporters—young'],
+        ['Mediterranean ,', 'Mediterranean,'], ['Aeroplane ,', 'Aeroplane,'], ['Mediterranean .', 'Mediterranean.'], [/(?<=expression|control|relationship|castes) ;/, ';', 4],
+        ['sea-power, 91/', 'sea-power, 91.'], ['fraternal provinces. 253', 'fraternal provinces, 253'], ['Fig. 21—A', 'Fig. 21.—A'], ['Fig. 25—Showing', 'Fig. 25.—Showing'],
+        ['Fig. 30—Showing', 'Fig. 30.—Showing'], ['Joseph ii.', 'Joseph II.'], ['Louis xiv.', 'Louis XIV.'], ['Philip ii.', 'Philip II.'],
+        ['Heartland. =River falls.', 'Heartland. = River falls.'],
+        ['APPENDICES\n\nA\n\nNOTE ON', '@APPENDIX A\n\nNOTE ON'], ['\nB\n\nANALYSIS\n', '\n@APPENDIX B\n'],
+      ],
+      // (where the notes are set down and numbered again: Wikisource's pages note each chapter's footnotes)
+      opens: /^(?:PREFACE|[IVX]+|APPENDICES)$/,
+      sections: [
+        { heading: /^PREFACE$/, n: 0, title: 'Preface' },
+        { heading: /^@APPENDIX A$/, n: 9, after: true, title: 'Appendix A: note on an incident at the Quai d’Orsay, 25th January 1919' },
+        { heading: /^@APPENDIX B$/, n: 10, after: true, title: 'Appendix B: analysis' },
+      ],
+      drop: [/^NOTE ON AN INCIDENT AT THE QUAI D'ORSAY/],
+      chapter: { heading: /^([IVX]+)$/, title: 'next', count: 8,
+        titles: { 1: 'Perspective', 2: 'Social momentum', 3: 'The seaman’s point of view', 4: 'The landsman’s point of view', 5: 'The rivalry of empires', 6: 'The freedom of nations', 7: 'The freedom of men', 8: 'Postscript' } },
+      notes: 'end',
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      'Lloyd George': 'Q134982', Magellan: 'Q1496', Kinglake: 'Q334080', Kipling: 'Q34743', 'Lord Rosebery': 'Q244620', 'Czar Ferdinand': 'Q151667',
+      'Professor J. L. Myres': 'Q1700856', Berghaus: 'Q67485', Perthes: 'Q61592', 'Baron Nordenskiold': 'Q156749', 'Prince Henry': 'Q182897',
+      'Mr. H. G. Wells': 'Q42511', 'University of Dorpat': 'Q204181', Thermopylae: 'Q131969', 'conference at Olmütz': 'Q708601', 'Entente of 1904': 'Q464399',
+      'Balkan Alliance': 'Q239225', 'Iranian Upland': 'Q237660', 'Kingan Range': 'Q293713', 'Kaibar Pass': 'Q191333', Salwen: 'Q26422', Irrawady: 'Q26076',
+      Sikiang: 'Q216941', Peiho: 'Q501253', Liauho: 'Q559661', Zambesi: 'Q43106', Mejerdeh: 'Q340043', Kottbus: 'Q3214', Rostof: 'Q908', Saratof: 'Q5332',
+      Sinan: 'Q5826', Kosseir: 'Q310751', Keneh: 'Q336661', Ruthenians: 'Q44806', Anarchy: 'Q31895', Despotism: 'Q179352', Providence: 'Q866338',
+      Parliamentarism: 'Q230568', Protection: 'Q179073', 'working classes': 'Q191159', 'middle classes': 'Q241588',
+      // The states by the items of the years each sentence is of, as the Pivot paper has them. Russia the Empire, the Soviet republic where the peace of 1919 is
+      // spoken of; Germany the Empire of 1871, the republic of 1919 in the settlement, no item before 1866 but the Confederation the customs union took in.
+      Russia: 'Q34266', ...at('Russia', 'Q2305208', 'c02-p13', 'c05-p06#5', 'c06-p19#1', 'c06-p19#2', 'c06-p22', 'c06-p24#1', 'c06-p24#2', 'c06-p40#1', 'c06-p40#2', 'c06-p43', 'c09-p02'),
+      Germany: 'Q43287', ...at('Germany', 'Q41304', 'c06-p15#1', 'c06-p16#1', 'c06-p16#2', 'c06-p16#3', 'c06-p16#4', 'c06-p19', 'c06-p20', 'c06-p22', 'c06-p24#1', 'c06-p24#2', 'c06-p24#3', 'c06-p40', 'c09-p02'),
+      ...at('Germany', null, 'c03-p27', 'c03-p30', 'c04-p41', 'c05-p10', 'c05-p11', 'c05-p12'), ...at('Germany', 'Q151624', 'c05-p39#2'), 'West Germany': null,
+      // Austria the Empire of 1804, Austria-Hungary from 1867, the Habsburg lands before; Prussia the kingdom.
+      Austria: 'Q28513', ...at('Austria', 'Q131964', 'c02-p19#1', 'c02-p19#2', 'c05-p11', 'c05-p12#1', 'c05-p12#2', 'c05-p12#3', 'c05-p13', 'c05-p14#1', 'c05-p14#2', 'c05-p14#3', 'c05-p27#1', 'c05-p27#2', 'c05-p27#3', 'c06-p18#1'),
+      ...at('Austria', 'Q153136', 'c03-p34', 'c05-p22'), ...at('Austria', null, 'c05-p10', 'c05-p23'), Prussia: 'Q27306',
+      // France the Third Republic, and the republic, the kingdom and the empire of Napoleon III by the years; the country where no one state is meant.
+      France: 'Q70802', ...at('France', 'Q58296', 'c02-p18', 'c05-p11', 'c05-p30#1'), ...at('France', 'Q71092', 'c05-p14#1', 'c05-p14#2', 'c05-p32#1', 'c05-p32#2', 'c05-p32#3', 'c05-p34#1', 'c05-p35#1', 'c05-p35#2'),
+      ...at('France', 'Q70972', 'c05-p17#2', 'c07-p19'), ...at('France', 'Q58202', 'c05-p13', 'c05-p31'), ...at('France', null, 'c02-p23', 'c03-p27', 'c03-p44', 'c05-p30#2', 'c05-p30#3'),
+      // Italy the kingdom of 1861, the peninsula before it; Spain the country, Hispania in the Punic Wars and under Rome; Holland the republic, then the country.
+      Italy: 'Q172579', ...at('Italy', 'Q145694', 'c03-p17', 'c03-p18', 'c03-p21#1', 'c03-p21#2', 'c03-p23', 'c03-p27#1', 'c03-p27#2', 'c05-p11#1', 'c05-p11#2', 'c05-p12'),
+      Spain: 'Q29', Holland: 'Q55', ...at('Holland', 'Q170072', 'c03-p44'), Hungary: 'Q28', ...at('Hungary', 'Q171150', 'c03-p29', 'c04-p53', 'c05-p13', 'c05-p25', 'c05-p26', 'c06-p20', 'c06-p25', 'c06-p26', 'c06-p30'),
+      Poland: 'Q36', ...at('Poland', 'Q207272', 'c06-p24#1', 'c06-p24#2', 'c06-p31', 'c09-p02'), Greece: 'Q11772', ...at('Greece', 'Q209065', 'c06-p29', 'c09-p01'),
+      // England the country, the kingdom before 1707 where the sentence is of its history; Britain the United Kingdom, the island where Rome, the sagas and the
+      // peninsula are spoken of; India the British Raj where its rule is meant, else the land; Egypt the ancient kingdom, the Ottoman province from Napoleon to 1840.
+      England: 'Q21', ...at('England', 'Q174193', 'c02-p16', 'c07-p13'), ...at('England', 'Q179876', 'c03-p34', 'c03-p41', 'c03-p62#1', 'c03-p62#2', 'c03-p62#3', 'c05-p17', 'c07-p19#1', 'c08-p03'),
+      Britain: 'Q174193', 'Great Britain': 'Q174193', ...at('Great Britain', 'Q23666', 'c03-p41'), ...at('Britain', 'Q23666', 'c03-p22#1', 'c03-p22#2', 'c03-p23', 'c03-p27#1', 'c03-p27#2', 'c03-p27#3', 'c03-p35', 'c03-p40#1', 'c03-p40#2', 'c03-p62', 'c04-p39'),
+      India: 'Q60140', ...at('India', 'Q129286', 'c03-p46#1', 'c03-p46#3', 'c03-p49', 'c03-p63', 'c05-p50#1', 'c05-p50#2', 'c06-p44'),
+      Egypt: 'Q11768', ...at('Egypt', null, 'c03-p10', 'c03-p47#1', 'c03-p47#2', 'c04-p15'), ...at('Egypt', 'Q491507', 'c04-p09#1', 'c04-p09#2', 'c05-p30#1', 'c05-p30#2', 'c05-p31'), ...at('Egypt', null, 'c03-p26', 'c04-p32'),
+      // Rome the ancient state, the city where it is a town, a bishop's see and the seat of the Institute; America the United States, the continent with North or South.
+      Rome: 'Q1747689', ...at('Rome', 'Q220', 'c03-p15#1', 'c03-p15#2', 'c03-p15#3', 'c04-p39', 'c04-p41', 'c07-p23'), Romans: 'Q1747689', America: 'Q30',
+      ...at('Indies', 'Q213137', 'c03-p35', 'c03-p37#1', 'c03-p37#2', 'c03-p37#3'), 'Cape of Good Hope': 'Q4092', ...at('St. Vincent', 'Q4103', 'c05-p08#2', 'c05-p08#3'),
+      // Vienna in 1814 and Berlin in 1878; the battles by their towns; Washington the city; Cæsar the young Octavian who beat Antony at Actium; the Cape the cape.
+      ...at('Congress', 'Q46362', 'c01-p01'), Congress: null, Jena: 'Q154426', Waterloo: 'Q48314', Washington: 'Q61', ...at('Cæsar', 'Q1405', 'c03-p19#1', 'c03-p19#2', 'c03-p47#1', 'c03-p47#2'), ...at('Kaiser', 'Q2677', 'c02-p28#2', 'c06-p09'),
+      Jerusalem: 'Q1218', 'French Republic': 'Q70802', Persia: 'Q83311',
+      // The Heartland, his own idea, where he names it, sums it up and puts it in the watchword; everywhere else it is a region of his map and stays plain.
+      ...at('Heartland', 'Q428539', 'c00-p01', 'c04-p04', 'c04-p54#1', 'c04-p55', 'c04-p59#1', 'c06-v06#1'),
+      // Words that are something else here: the Persian mountains and highlanders, the Latin peninsula, the states of a federation or of a league, laying-down on
+      // paper, the nucleus of a people, the burnt-out fuel of a nation, the Eastern Ocean of his map, the southern provinces of England.
+      Persian: null, Latin: null, States: null, paper: null, nucleus: null, combustion: null, African: null, Arab: null, Arabic: null, Norman: null, Hebrews: null, Republic: null, Republicans: null, Hamilton: null, Brutus: null, Helena: null,
+      Isles: null, Britains: null, 'European Peninsula': null, 'Eastern Ocean': null, 'Southern Provinces': null, 'Promised Land': null, Zungaria: null, Somaliland: null, Mongolia: null, 'Ancient Society': null, Monarchy: null, Rumanian: null,
+      'Serbia and Montenegro': null,
+      // Read again after the first tagging: Frederick is Frederick the Great, the Canal the Suez Canal of the sentence before; the wars of 1864 and 1866 by their
+      // years; interest, constitution, offensive and revolution only where the word has the sense of the item.
+      Frederick: 'Q33550', Canal: null, ...at('Canal', 'Q899', 'c04-p09#2', 'c04-p58', 'c05-p30#1', 'c05-p30#2'), Celtic: null, Celts: null,
+      'War of 1866': 'Q153650', 'War of 1864': 'Q154981', 'American Civil War': 'Q8676',
+      interest: null, ...at('interest', 'Q170924', 'c06-p16', 'c08-p01'), constitution: null, ...at('constitution', 'Q7755', 'c04-p59', 'c05-p26'),
+      offensive: null, ...at('offensive', 'Q2001676', 'c06-p02', 'c06-p11', 'c06-p37', 'c10-p07'),
+      revolution: null, ...at('revolution', 'Q10931', 'c05-p44', 'c05-p52', 'c06-p08', 'c06-p15', 'c07-p05', 'c08-p01'), Revolution: null, ...at('Revolution', 'Q10931', 'c10-p03'),
+      Vincent: null, Mary: null, Europe: 'Q46', Crimea: 'Q7835', Don: 'Q1229', Calais: 'Q6454', Austerlitz: 'Q134114', Marne: 'Q190712', 'Far East': 'Q42225', Alexandria: 'Q87', Antioch: 'Q200441',
+      Brahmaputra: 'Q45403', Malabar: 'Q473181', Coromandel: 'Q182561', Maritza: 'Q204347', 'Balkan Mountains': 'Q170427', Christendom: 'Q641707',
+      // Names whose items the index holds, given here so that no other book gains the word.
+      Alexander: 'Q8409', Channel: 'Q34640', 'sea-power': 'Q1761621', 'Sea-power': 'Q1761621',
+      // Lands whose items the index dates by a state made after 1919 (Sicily by its region of 1946) stay plain; Malta is the British colony of his own day.
+      'Bosnia and Herzegovina': null, Bosnia: null, Herzegovina: null, Sicily: null, Singapore: null, Mozambique: null, Sudan: null, Yemen: null, Oman: null, Algeria: null, Ukraine: null,
+      Malta: 'Q6744657',
+      'Central Africa': 'Q27433',
+      // What stands alone of a longer name the cast could not place, once the rest is a link; and Hakodate, which the index would date by the city of 1922.
+      ...untag('Bavarian', 'Catholic Province', 'Conservative Brandenburg', 'Gotha', 'Hanseatic Merchants', 'Resolutions', 'Ural', 'Vega of the Swedish', 'Hakodate'),
+      // Longer and shorter forms of names the Master Index or the cast has.
+      'H. J. M': 'Q299938', 'Admiral Mahan': 'Q142988', 'Mr. Chamberlain': 'Q315999', Cobden: 'Q333072', Bright: 'Q176524', Columbus: 'Q7322', 'Da Gama': 'Q7328',
+      Dante: 'Q1067', Dupleix: 'Q560071', Elizabeth: 'Q7207', 'Queen Mary': 'Q82674', Emerson: 'Q48226', Fichte: 'Q102585', List: 'Q159917',
+      'Lord Salisbury': 'Q243705', Salisbury: 'Q243705', 'Viscount Grey': 'Q335187', Carnot: 'Q310767', 'Bülow': 'Q60113', 'Kaiser Wilhelm': 'Q2677',
+      'Kaiser of Berlin': 'Q2677', Metternich: 'Q45662', Yermak: 'Q297047', Perry: 'Q61855', 'J. L. Myres': 'Q1700856', Lincoln: 'Q91', Antony: 'Q51673',
+      'Julius Cæsar': 'Q1048', Nordenskiold: 'Q156749', 'General Smuts': 'Q214321', Mohammed: 'Q9458', 'Czar Nicholas': 'Q130734', 'Alexander Hamilton': 'Q178903',
+      Darwin: 'Q1035', Rousseau: 'Q6527', Shakespeare: 'Q692', Hobbes: 'Q37621', 'Philip II': 'Q34417', Ritter: 'Q29297', 'M. Venizelos': 'Q205545',
+      Venizelos: 'Q205545', 'H. G. Wells': 'Q42511', 'King Cyrus': 'Q8423', Cyrus: 'Q8423', 'Joseph II': 'Q76555', Mill: 'Q50020', 'Bishop Leo of Rome': 'Q43954',
+      'Bishop Leo': 'Q43954', Froissard: 'Q315000', 'Encyclopédie': 'Q447', 'Monroe doctrine': 'Q181026', 'National Review': 'Q6978102', Zollverein: 'Q155707',
+      'Royal Navy': 'Q172771', 'House of Commons': 'Q11005', 'Code Civil': 'Q151060', 'Grand Army': 'Q504721', Concordat: 'Q1428015', Terror: 'Q193547',
+      Marathon: 'Q31900', Actium: 'Q160387', Trafalgar: 'Q171416', Sedan: 'Q156681', 'Siege of Paris': 'Q690489', 'great defeat of Kossovo': 'Q179288',
+      'First Afghan War': 'Q989092', 'Treaty of Frankfurt': 'Q158021', 'Berlin Congress': 'Q151423', 'Congress of Berlin': 'Q151423',
+      'Three-Kaiser Alliance': 'Q567712', 'Holy League': 'Q154640', 'Japanese War': 'Q159950', 'siege of Vienna in 1683': 'Q200855',
+      'Napoleonic invasion of Egypt': 'Q253684', 'Eastern Question': 'Q735165', 'Austria-Hungary': 'Q28513', 'German Imperial System': 'Q12548', Turkey: 'Q12560',
+      'Ottoman Turks': 'Q12560', 'Ottoman dynasty': 'Q12560', Kaiserdom: 'Q43287', 'Russian Czardom': 'Q34266', Czardom: 'Q34266', 'German Federation': 'Q41304',
+      Bulgaria: 'Q147909', Rumania: 'Q203493', Serbia: 'Q241748', Belgium: 'Q31', Denmark: 'Q35', 'Jugo-Slavia': 'Q36704', Siam: 'Q869', 'New Zealand': 'Q664',
+      'South Africa': 'Q258', 'New South Wales': 'Q3224', Quebec: 'Q176', Ireland: 'Q22890', 'East Europe': 'Q27468', 'Central Europe': 'Q27509', Africa: 'Q15',
+      Australia: 'Q408', Arabia: 'Q31945', Syria: 'Q13415123', 'Asia Minor': 'Q51614', Siberia: 'Q5428', Tibet: 'Q17252', 'Tibetan Heights': 'Q179842', Moscow: 'Q649',
+      Petrograd: 'Q656', 'St. Petersburg': 'Q656', Crete: 'Q34374', Corfu: 'Q121378', 'St. Helena': 'Q34497', Bohemia: 'Q39193', Transylvania: 'Q39473',
+      Galicia: 'Q180086', Westphalia: 'Q8614', Courland: 'Q185072', Livonia: 'Q183464', Finland: 'Q33', Caucasus: 'Q18869', Normandy: 'Q15878', Brittany: 'Q327',
+      Norway: 'Q20', Netherlands: 'Q55', Barbary: 'Q501768', Morocco: 'Q1028', 'East Prussia': 'Q103801', Posen: 'Q635253', Punjab: 'Q169132', Turkestan: 'Q1315785',
+      Mesopotamia: 'Q11767', Judea: 'Q104028', Nejd: 'Q208154', Hedjaz: 'Q169977', Panama: 'Q804', Peloponnese: 'Q78967', Taurus: 'Q172556',
+      'Taurus Mountains': 'Q172556', 'Taurus Range': 'Q172556', Alps: 'Q1286', Himalaya: 'Q5451', 'Himalaya Range': 'Q5451', Pamirs: 'Q161750', 'Ægean Sea': 'Q34575',
+      'Ægean': 'Q34575', 'Atlantic Ocean': 'Q97', Atlantic: 'Q97', 'Pacific Ocean': 'Q98', Pacific: 'Q98', 'Indian Ocean': 'Q1239', 'North Sea': 'Q1693',
+      'Sea of Aral': 'Q35883', 'Straits of Gibraltar': 'Q36124', 'Strait of Messina': 'Q134705', 'Straits of Malacca': 'Q48359', Bosporus: 'Q35958',
+      Walcheren: 'Q738237', 'Suez Canal': 'Q899', 'Panama Canal': 'Q7350', 'Kiel Canal': 'Q144825', 'North Pole': 'Q934', 'South Pole': 'Q933', Tiber: 'Q13712',
+      Elbe: 'Q1644', Saale: 'Q1678', Oder: 'Q552', 'Oder River': 'Q552', Ganges: 'Q5089', Yangtse: 'Q5413', Congo: 'Q3503', Obi: 'Q973', Yenisei: 'Q78707',
+      'Lena River': 'Q46841', Lena: 'Q46841', Oxus: 'Q8493', Jaxartes: 'Q483159', Messina: 'Q13666', Florence: 'Q2044', Genoa: 'Q1449', Belgrade: 'Q3711',
+      Warsaw: 'Q270', Cracow: 'Q31487', Constanza: 'Q79808', Jaffa: 'Q180294', Acre: 'Q126084', Palmyra: 'Q5747', Memphis: 'Q5715', Thebes: 'Q101583', Tyre: 'Q82070',
+      Ur: 'Q5699', Mecca: 'Q5806', Herat: 'Q45313', Kandahar: 'Q45604', Pekin: 'Q956', Hankow: 'Q1208250', Kiauchau: 'Q675321', Versailles: 'Q2946',
+      Plymouth: 'Q43382', Portsmouth: 'Q72259', Manchester: 'Q18125', Lancashire: 'Q23077', Westminster: 'Q189960', Yesso: 'Q35581', Java: 'Q3757', Slavs: 'Q40477',
+      Croatians: 'Q167420', Serbs: 'Q127885', Serbians: 'Q127885', Bulgarians: 'Q133255', Rumanians: 'Q485150', Magyars: 'Q133032', Jews: 'Q7325', Greeks: 'Q539051',
+      'Phœnicians': 'Q41642', Assyrians: 'Q41137', Babylonians: 'Q47690', Goths: 'Q42193', Franks: 'Q43482', Huns: 'Q45813', Norsemen: 'Q12567', Bedouin: 'Q180688',
+      Parthians: 'Q1986139', 'Greek Church': 'Q35032',
+    },
+  },
+
+  /* The Moral and Intellectual Diversity of Races (Philadelphia, 1856): the American edition, by Henry Hotze, of the first part
+     of Gobineau's Essai sur l'inégalité des races humaines, with Hotze's introduction and notes and Josiah C. Nott's
+     appendix: Project Gutenberg eBook #37115. It is that edition, not the whole Essai, which has never been on this shelf. */
+  {
+    slug: 'moral-and-intellectual-diversity-of-races',
+    title: 'The Moral and Intellectual Diversity of Races',
+    author: { name: 'Arthur de Gobineau', qid: 'Q264918', born: 1816, died: 1882 },
+    // Henry Hotze, "H. Hotz" on the title page and "H. H." under his preface and his introduction.
+    translator: { name: 'Henry Hotze', died: 1887 },
+    // Whose words are whose, by the marks the edition itself gives: the fifteen chapters are Gobineau's in Hotze's English;
+    // the dedication ("by the American editor"), the preface, the Analytical Introduction and its notes, the note before Chapter
+    // VIII ("the annotator of this volume"), the note after Chapter XII, the bracketed passage at the head of that chapter
+    // and the notes to the chapters that end "H." are Hotze's, and two of them end "Transl." and "Trans."; the Appendix, its
+    // notes and three notes to the chapters that end "N." are Nott's; the other notes to the chapters bear no signature.
+    editors: [
+      { name: 'Henry Hotze', died: 1887, role: 'editor and annotator: the dedication, the preface, the Analytical Introduction, the two notes between chapters and the footnotes signed “H.”' },
+      { name: 'Josiah C. Nott', died: 1873, role: 'author of the Appendix and of the footnotes signed “N.”' },
+    ],
+    // The work here is the edition: its preface is dated 1 November 1855, its title page 1856. The French first volume came
+    // out in 1853 (Wikidata Q3058688, the Essai's item, through the cast's client; English Wikipedia, An Essay on the
+    // Inequality of the Human Races, gives 1853–1855 for the four volumes); that item is the French work's and is not given
+    // here as this edition's. Its era runs from the "some 3000 years before Christ" by which Nott's Appendix has the races
+    // "fully developed in nations" to the edition's own day.
+    work: { qid: null, written: 1855, published: 1856 },
+    era: [-3000, 1856],
+    gutenberg: 37115,
+    published: 1856,
+    edition: 'the American edition of the first part of Gobineau’s Essai, translated and annotated by Henry Hotze (Philadelphia: J. B. Lippincott & Co., 1856)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Arthur de Gobineau died on 13 October 1882 (English Wikipedia, Arthur de Gobineau, the lead and the infobox; Project Gutenberg’s page '
+        + 'for eBook #37115 gives 1816–1882), Henry Hotze, who translated, introduced and annotated the edition, on 19 April 1887 (English '
+        + 'Wikipedia, Henry Hotze, the lead and the infobox), and Josiah C. Nott, who wrote its Appendix, on 31 March 1873 (English Wikipedia, '
+        + 'Josiah C. Nott, the lead and the infobox; Project Gutenberg’s page gives 1804–1873), all read 26 December 2026, so the last term in '
+        + 'Ireland and the UK (life plus 70 years: Copyright and Related Rights Act 2000, s.24; CDPA s.12) ended on 31 December 1957. The '
+        + 'edition was published in Philadelphia by J. B. Lippincott & Co. in 1856 (its title page), and every work published before 1931 is in '
+        + 'the public domain in the United States. The Project Gutenberg licence allows the text to be used freely once its header, footer '
+        + 'and licence are removed (gutenberg.org/policy/license.html).',
+      checked: '2026-12-26',
+    },
+    // The context mark (BI-32): a race theory carried whole, as a source for study. The class is English Wikipedia's word for
+    // the French work; the facts say who made this edition, how it treated the French book and whose words each part is,
+    // each from the page it names (An Essay on the Inequality of the Human Races, the lead and Translations, and Arthur de
+    // Gobineau, the lead: both read 26 December 2026, by the builder and again at the landing) or from the edition's own
+    // title page, preface, signatures and last chapter. The builder had set these points inside the source's name, where
+    // no fact can stand; they are facts of their own since the landing (26 December 2026). "Champions of slavery", which
+    // no page read at the landing bore out word for word, is now the lead's own "white supremacist, pro-slavery"; and "the
+    // first volume" is "the first part", the author's own word, since no page read shows what the French first volume held.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'an influential early example of scientific racism', source: {
+        name: 'English Wikipedia, An Essay on the Inequality of the Human Races',
+        url: 'https://en.wikipedia.org/wiki/An_Essay_on_the_Inequality_of_the_Human_Races', read: '2026-12-26',
+        locator: 'the lead, of the French work as a whole' } },
+      facts: [
+        { text: 'That page is on the French work; this book is the English version that Josiah Clark Nott hired Henry Hotze to make, published in 1856 with an added essay by Hotze and an appendix by Nott.',
+          source: { name: 'English Wikipedia, An Essay on the Inequality of the Human Races', url: 'https://en.wikipedia.org/wiki/An_Essay_on_the_Inequality_of_the_Human_Races', read: '2026-12-26' } },
+        { text: 'Hotze’s version left out the laws of repulsion and attraction at the heart of Gobineau’s account of the mixing of races; Gobineau was not pleased with the version, and was particularly concerned that Hotze had ignored what he had written on American decay and on slaveholding.',
+          source: { name: 'English Wikipedia, An Essay on the Inequality of the Human Races', url: 'https://en.wikipedia.org/wiki/An_Essay_on_the_Inequality_of_the_Human_Races', read: '2026-12-26' } },
+        { text: 'Nott and Hotze were white supremacist, pro-slavery Americans.',
+          source: { name: 'English Wikipedia, Arthur de Gobineau', url: 'https://en.wikipedia.org/wiki/Arthur_de_Gobineau', read: '2026-12-26' } },
+        { text: 'By its own words the book is not a literal rendering and gives only the first part of the work: the translator says in his preface that he in some instances condensed or omitted what seemed to him irrelevant or useless to the discussion in his own country, and the author’s last words in it are that the first part of his work is at an end.',
+          source: { name: 'the edition’s own preface and last chapter', url: 'https://www.gutenberg.org/ebooks/37115', read: '2026-12-26' } },
+        { text: 'The fifteen chapters are given as from the French of Gobineau; the dedication, the preface, the Analytical Introduction, the two notes between chapters and the footnotes signed H. are Hotze’s; the Appendix and the footnotes signed N. are Nott’s.',
+          source: { name: 'the edition’s own title page and signatures', url: 'https://www.gutenberg.org/ebooks/37115', read: '2026-12-26' } },
+      ],
+    },
+    // No position: the site's course does not name Gobineau or the book, and no source read for this entry places the work on
+    // the line from left to right (English Wikipedia's Arthur de Gobineau calls the man a Legitimist and a reactionary, which are
+    // names of his party and his temper in his own day, not a place on that line).
+    positionNone: 'applies-none',
+    // The layout. The title page and the contents go (`start`, `skip`), and so do the two half-titles. Chapter 0 holds the
+    // dedication and the Editor's Preface; the Analytical Introduction is 1. The chapters are numbered in tens (`star`: Chapter I
+    // is 10), so that the two notes of Hotze's between them stand as pieces of their own, under their own headings: the
+    // Introductory Note to Chapters VIII and IX (75) and the Note after Chapter XII (125). Nott's Appendix is 160, its parts A, B and
+    // C, with their titles from the contents list, 161 to 163. The titles say whose a piece is where it is not Gobineau's.
+    // The synopsis under each chapter's title stays, its first paragraph. The 216 notes are numbered through the book and
+    // stand in lists at the chapters' ends. The page numbers in them and in the text ("See p. 183") are the print's. The
+    // tables keep their lines (their ruled lines go, and the blank lines inside them), as do the three verse quotations.
+    layout: {
+      start: /^ +TO THE$/,
+      skip: [{ from: /^CONTENTS\.$/, to: /^ANALYTICAL INTRODUCTION\.$/ }],
+      fix: [
+        // the contents list's own line for the introduction, so that the list is skipped to its end
+        ['CONTENTS.\n\n\nANALYTICAL INTRODUCTION.', 'CONTENTS.\n\n\nIntroduction.'],
+        ['STATESMEN OF AMERICA,\n\n                               THIS WORK,\n\n', 'STATESMEN OF AMERICA,\n                               THIS WORK,\n'],
+        ['TO THE\n\n                          STATESMEN', 'TO THE\n                          STATESMEN'],
+        ['NATURALIST,\n\n                                  IS\n\n                        RESPECTFULLY DEDICATED\n\n                                BY THE\n\n                           AMERICAN EDITOR.',
+          'NATURALIST,\n                                  IS\n                        RESPECTFULLY DEDICATED\n                                BY THE\n                           AMERICAN EDITOR.'],
+        ['JAPETIDÆ.[29]\n\n', 'JAPETIDÆ.[29]\n'], ['Vigorous.\n\n  ANIMAL', 'Vigorous.\n  ANIMAL'], ['Strong.\n\n  MORAL', 'Strong.\n  MORAL'],
+        ['lbs.       lbs.       lbs.\n\n', 'lbs.       lbs.       lbs.\n'],
+        ['prop. in 12.\n\n', 'prop. in 12.\n'],
+        ['EGYPTIANS (ancient)             80 }\n\n', 'EGYPTIANS (ancient)             80 }\n'], ['Barbarous tribes              84 }\n\n', 'Barbarous tribes              84 }\n'],
+        [`  ${'-'.repeat(71)}\n`, '', 3],
+        // the half-title before the Appendix; the ruled lines of a table and of a sum
+        ['\n                               APPENDIX.\n', '\n'],
+        ['  -------------------------+-----------+----------+----------+----------\n', '', 2], ['  -------------------------|-----------|----------|----------|----------\n', ''], ['  -----\n  1,833', '  1,833'],
+        // the verse of note 63 on lines of its own after its mark
+        ['[63]\n                          The man\n', '[63] The man\n\n'],
+        // the file's fractions, "6-7/8", set as the numbers they are
+        ...[['6-7/8        21-5/8     22-3/8 ', '6⅞          21⅝         22⅜    '], ['7            22         22-3/4 ', '7           22          22¾    '],
+          ['7-1/8        22-3/8     23-1/8 ', '7⅛          22⅜         23⅛    '], ['7-1/4        22-3/4     23-1/2 ', '7¼          22¾         23½    '],
+          ['7-3/8        23-1/8     23-7/8 ', '7⅜          23⅛         23⅞    '], ['7-1/2        23-1/2     24-1/4 ', '7½          23½         24¼    ']],
+        ['22-1/2 inches', '22½ inches'], ['1-1/2 inches', '1½ inches'], ['19-1/2 inches', '19½ inches'], ['83-1/2', '83½'],
+        ['(~cherchis~)', '(cherchis)'], ['or ~Arioi~,', 'or Arioi,'],
+      ],
+      front: {
+        title: 'Dedication and editor’s preface, by the translator, Henry Hotze',
+        pieces: [
+          { heading: /^EDITOR'S PREFACE\.$/, title: 'Editor’s Preface' },
+        ],
+      },
+      sections: [
+        { heading: /^ANALYTICAL INTRODUCTION\.$/, n: 1, title: 'Analytical Introduction, by the translator, Henry Hotze' },
+        { heading: /^INTRODUCTORY NOTE TO CHAPTERS VIII\. AND IX\.$/, n: 75, title: 'Introductory Note to Chapters VIII and IX, by the translator, Henry Hotze', after: true },
+        { heading: /^NOTE TO THE PRECEDING CHAPTER\.$/, n: 125, title: 'Note to the preceding chapter, by the translator, Henry Hotze', after: true },
+        { heading: /^APPENDIX\.$/, n: 160, title: 'Appendix, by J. C. Nott, M. D.', after: true },
+        { heading: /^A\.$/, n: 161, title: 'Appendix, A: Dr. Morton’s later tables', after: true },
+        { heading: /^B\.$/, n: 162, title: 'Appendix, B: Species; varieties. Latest experiments upon the laws of hybridity', after: true },
+        { heading: /^C\.$/, n: 163, title: 'Appendix, C: Biblical connections of the question of unity or plurality of species', after: true },
+      ],
+      drop: [/^\*(\s+\*)+$/, /^DIVERSITY OF RACES\.$/, /^BY J\. C\. NOTT, M\. D\.,$/, /^MOBILE, ALABAMA\.$/, /^\+-+\+$/],
+      chapter: { heading: /^CHAPTER ([IVX]+)\.$/, title: 'next', star: true, count: 15 },
+      end: /^ +\+-+\+$/,
+      notes: 'end', verse: false, tables: true,
+      keep: [/^ +TO THE$/, /^ +Of virtuous soul commands/, /^ +"My child is yet a stranger/, /^ +"Younger than she are happy/, /^ +1,084 highest nobility/],
+    },
+    // Tagging decisions (see the Prince's for the form).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      'Count Gobineau': 'Q264918', 'Mr. Hotz': 'Q122446', 'Dr. Morton': 'Q920542', 'Mr. Carus': 'Q61987', 'Dr. Vrolik': 'Q363406', 'Dr. Bachman': 'Q130345',
+      'Prof. Leidy': 'Q461250', 'Prof. Tiedemann': 'Q64049', Combe: 'Q550136', 'Mr. Prichard': 'Q1226854', 'Mr. Latham': 'Q1376862',
+      'Hamilton Smith': 'Q966125', 'Mr. Lawrence': 'Q9374851', 'Dr. Pickering': 'Q5081652', GLIDDON: 'Q1507425', 'Dr. Nott': 'Q1708623', Ranke: 'Q77184',
+      Mitford: 'Q8015695', Ritter: 'Q29297', Lassen: 'Q84861', Rossellini: 'Q512183', Wilkinson: 'Q923032', Biot: 'Q58328', Laborde: 'Q3269422',
+      'Mr. Gallatin': 'Q500046', Adair: 'Q1679919', Prescott: 'Q505844', 'Dr. Tschudi': 'Q123016', 'Dr. Martius': 'Q77131', 'Michael Angelo': 'Q5592',
+      Southey: 'Q216838', Moore: 'Q315346', Spenser: 'Q4352055', Congreve: 'Q366805', Otway: 'Q955217', Morgan: 'Q215502', 'Du Guesclin': 'Q314905',
+      Chandos: 'Q948191', Oxenstierna: 'Q155127', Grimm: 'Q61852', 'Count Aranda': 'Q594286', 'Earl of Strafford': 'Q336091', 'Mohammed IV': 'Q170514',
+      Ortoghrul: 'Q243245', 'Dervish Hadji-Becktash': 'Q469865', Achæmenes: 'Q312032', Phocian: 'Q175942', Dejoces: 'Q332578', Roberts: 'Q360164',
+      Rubens: 'Q5599', Syncellus: 'Q366382', Tischendorf: 'Q76743', 'CHS. GUTZLAFF': 'Q67221', 'John F. Davis': 'Q2607699', 'J. Mohl': 'Q71602',
+      'Mr. Lesson': 'Q318217', Pruner: 'Q108545', 'St. Palay': 'Q923168', Penn: 'Q209152', 'battle of Arginuses': 'Q389257', Druids: 'Q131081',
+      Pentateuch: 'Q34990', 'Garden of Plants': 'Q730948', 'Spanish Constitution': 'Q1421412', Oceanica: 'Q55643', Luknau: 'Q47916', Cawnpour: 'Q66568',
+      Caprea: 'Q173292', Philæ: 'Q1503673', Tihuanaco: 'Q61750', Tlascala: 'Q614072', slaves: 'Q8463', 'middle classes': 'Q241588',
+      // The names of races and peoples stay plain, as they do in Grant and Stoddard: no word of the theory leads to a people, a nation or a present-day state.
+      Chinese: null, CHINESE: null, African: null, AFRICAN: null, Arab: null, Arabic: null, Persian: null, Spanish: null, Turkish: null, Swiss: null, Romans: null, Normans: null, Spartans: null, Etruscans: null, Vandals: null,
+      Mongolian: null, Finnic: null, Celtic: null, Semitic: null, Altaic: null, Nilotic: null, 'Indo-European': null, 'Indo-Germanic languages': null, Aztec: null, Aztecs: null, Chaldeans: null, Hebrews: null, Cossacks: null, Seljuk: null,
+      // The states by the items of the years each sentence is of. Germany the Confederation of 1815, the old Empire in the Reformation and for its free cities;
+      // France the Second Empire of the years the book was written and annotated in, the kingdom and the First Republic before; Russia the Empire.
+      Germany: 'Q151624', ...at('Germany', 'Q12548', 'c30-p01', 'c30-p09', 'c80-p09', 'c110-p47'), ...at('Germany', null, 'c60-p19', 'c70-n10', 'c80-n13'),
+      France: 'Q71092', ...at('France', 'Q70972', 'c30-p06', 'c30-p09', 'c40-n05', 'c50-n03', 'c50-p19#1', 'c50-p19#2', 'c50-p19#3', 'c75-p13', 'c75-p17#2', 'c75-p17#3', 'c75-p17#4', 'c75-p17#5', 'c110-p57'),
+      ...at('France', 'Q58296', 'c50-p11'), ...at('France', null, 'c20-p01', 'c40-n15', 'c40-n18', 'c50-p01', 'c75-p07', 'c75-p18', 'c80-n13', 'c80-p14'),
+      Russia: 'Q34266', ...at('Russia', null, 'c40-n25#1', 'c40-n25#2', 'c40-n25#3', 'c40-n25#4', 'c40-n25#5', 'c40-n25#6', 'c75-p07'),
+      // Italy the peninsula, not yet a state; Greece the ancient land, the kingdom of 1832 once; Spain Hispania under Rome; Holland the republic once.
+      Italy: 'Q145694', Greece: 'Q11772', ...at('Greece', 'Q209065', 'c75-p26'), Spain: 'Q29', ...at('Spain', 'Q186513', 'c75-p05', 'c90-p22'), ...at('Spain', null, 'c75-p07'),
+      Holland: 'Q55', ...at('Holland', 'Q170072', 'c40-n05'), Prussia: 'Q27306', Austria: 'Q131964', Hungary: 'Q171150', Poland: 'Q172107', ...at('Poland', null, 'c110-p47'), Turkey: 'Q12560', 'Ottoman Empire': 'Q12560',
+      // England the country, the kingdom before 1707 where the sentence is of its history; Great Britain the United Kingdom, Britain the island.
+      England: 'Q21', ...at('England', 'Q174193', 'c30-n08#1'), ...at('England', 'Q179876', 'c20-n08#2', 'c30-p06', 'c30-p09', 'c30-p10', 'c40-n16#1', 'c40-n16#2', 'c75-p17#3', 'c110-p57'),
+      'Great Britain': 'Q174193', Britain: 'Q23666',
+      // Egypt the ancient kingdom, the Ottoman province where the writer's own time is meant; Persia the ancient empire, the Sasanian one and the Qajar one.
+      Egypt: 'Q11768', ...at('Egypt', 'Q491507', 'c162-p86#1', 'c162-p86#2', 'c162-p130'), ...at('Egypt', null, 'c20-p02#1', 'c90-p22', 'c120-p21', 'c140-p19', 'c162-p62', 'c162-p108', 'c162-p120#2'),
+      Persia: 'Q83311', ...at('Persia', 'Q63158027', 'c01-p108', 'c162-p86', 'c162-p130#1', 'c162-p130#2'), ...at('Persia', 'Q83891', 'c140-n30', 'c140-n35'), ...at('Persia', null, 'c110-p46'),
+      China: 'Q29520', ...at('China', null, 'c162-n53'), 'Chinese Empire': 'Q8733', India: 'Q60140', Hindostan: 'Q60140', Japan: 'Q205662', Algeria: 'Q218272', Canada: null, Syria: 'Q13415123', Peru: 'Q419', ...at('Peru', 'Q28573', 'c130-p36'),
+      // Rome the ancient state, the city where the modern town is meant; America the two continents, the United States once.
+      Rome: 'Q1747689', ...at('Rome', 'Q220', 'c01-p110', 'c80-p11', 'c162-p120'), ...at('Rome', null, 'c40-n25#1', 'c80-p09', 'c90-n15#2'),
+      America: 'Q828', ...at('America', 'Q30', 'c162-p36'), ...at('America', null, 'c161-p07'), States: null, Mexico: 'Q96', ...at('Mexico', null, 'c20-p04'),
+      // The Italian and Iberian constitutions of 1820 by their kingdoms, the sea republics by their states; Hayti the empire of Faustin, St. Domingo the same land.
+      Naples: null, ...at('Naples', 'Q180393', 'c30-n08#1', 'c30-n08#2', 'c30-n08#3', 'c90-p47'), Sardinia: 'Q165154', Milan: null, ...at('Milan', 'Q490', 'c60-p18'),
+      Venice: 'Q641', ...at('Venice', 'Q4948', 'c20-n10', 'c80-p09#1', 'c80-p09#2'), Genoa: 'Q174306', Pisa: 'Q1365493',
+      Hayti: 'Q790', ...at('Hayti', 'Q2979717', 'c50-p31'), Dominica: 'Q786', 'St. Domingo': 'Q790', Cuba: null, Madagascar: null, 'Sierra Leone': null, Australia: null, Yemen: null, Norway: null, Ireland: 'Q22890',
+      // Places that stand for a battle or an old land; Jerusalem the city; the Canaan of the woman in the Gospel.
+      Jena: 'Q154426', Eylau: 'Q331347', Leipsic: 'Q151005', Jerusalem: 'Q1218', ...at('Canaan', null, 'c01-p12'), Constantine: 'Q8413', ...at('Constantine', null, 'c110-p41'), 'Constantine Porphyrogenetus': 'Q41608',
+      // Persons told apart by their sentences.
+      Alexander: 'Q8409', Hamilton: null, ...at('Hamilton', 'Q178903', 'c01-p44'), Brutus: 'Q172248', ...at('Brutus', 'Q223440', 'c30-n12'), Martin: null, MARTIN: null,
+      Darius: 'Q44387', ...at('Darius', 'Q102865', 'c20-p14', 'c50-p21', 'c140-p19'), Cæsar: 'Q1048', ...at('Cæsar', null, 'c130-p16#2', 'c140-n30', 'c140-n31'), Cato: 'Q193506', ...at('Cato', 'Q180081', 'c40-p19'),
+      'Von Humboldt': null, ...at('Von Humboldt', 'Q77888', 'c80-n16', 'c80-n20#1', 'c80-n20#2', 'c80-p21'), Humboldt: null, ...at('Humboldt', 'Q77888', 'c80-p21#1'),
+      William: null, Mary: null, ...at('Mary', 'Q345', 'c140-n35'), Philip: null, ...at('Philip', 'Q1817', 'c140-n29'), Elizabeth: 'Q7207', Smith: null, ...at('Smith', 'Q9381', 'c01-n08'), Owen: 'Q151556',
+      'William the Norman': 'Q37594', Julius: null, 'Julius Cæsar': 'Q1048', Lander: null, Scott: null, ...at('Scott', 'Q79025', 'c20-n08#2', 'c20-n08#3'), Roland: null, Ariadne: null, Washington: 'Q23',
+      'Louis XIV': 'Q7742', Pliny: 'Q82778', 'Pliny the younger': 'Q168707', Mohammed: 'Q9458', Weber: null, Jupiter: null, Hercules: null, Pharaoh: null,
+      // Institutions, books and words that are something else here.
+      Providence: 'Q866338', Islamism: 'Q432', Congress: 'Q11268', ...at('Congress', null, 'c130-p22'), Constitution: null, ...at('Constitution', 'Q11698', 'c130-n21'),
+      Revolution: 'Q6534', Republic: null, Democracy: null, Church: null, ...at('Church', 'Q9592', 'c01-p56', 'c20-p16', 'c140-p34', 'c140-p37', 'c140-n36#1'), 'Natural History': null, Columbia: null, York: null, Salvador: null, Tory: null, Isles: null,
+      nucleus: null, paper: null, sovereignty: null, ...at('sovereignty', 'Q42008', 'c20-p02', 'c30-n03', 'c90-n29', 'c90-p31'), 'natural law': null, democracy: 'Q7174',
+      Acts: 'Q40309', Gen: 'Q9184', Gospels: 'Q34274', Magdeburg: null, Palmyra: 'Q5747', Seneca: 'Q2054',
+      revolution: null, ...at('revolution', 'Q10931', 'c01-p59', 'c30-n08', 'c40-n22'), constitution: null, ...at('constitution', 'Q11698', 'c01-p32'), ...at('constitution', 'Q7755', 'c30-n08#1', 'c30-n08#2', 'c30-n08#3', 'c30-n08#4', 'c50-n14', 'c50-p18'),
+      equality: null, ...at('equality', 'Q773009', 'c20-n10', 'c50-p01', 'c50-p02', 'c50-p07#1', 'c50-p07#2'), republic: null, ...at('republic', 'Q7270', 'c20-n10#1', 'c20-n10#2'), republics: null, ...at('republics', 'Q7270', 'c20-n10', 'c80-p08', 'c80-p09#1', 'c130-p20'),
+      Civilization: null, ...at('Civilization', 'Q8432', 'c01-p39', 'c80-p15'),
+      Martius: 'Q77131', ...at('Martius', null, 'c20-n27'), MARTIUS: 'Q77131', Ceres: null, Pitt: null, 'Fulgence Fresnel': null, Fresnel: null, Tonga: null, 'Etruscan civilization': null, civilization: null, CIVILIZATION: null, Tocqueville: 'Q140694', Fenelon: 'Q310002', Indians: null, French: null, Norman: null,
+      // What stands alone of a longer name the cast could not place, once the rest is a link: a title's first word, a first name, an adjective.
+      ...untag('Eloge', 'Amadée', 'FRÉDÉRIC', 'Buddhists', 'Ethnological Journal', 'Insel', 'Ligurian', 'Vide'),
+      // Longer and shorter forms of names the Master Index or the cast has.
+      'Mr. Gobineau': 'Q264918', Gobineau: 'Q264918', 'H. H': 'Q122446', 'Mr. Morton': 'Q920542', Morton: 'Q920542', Carus: 'Q61987', Vrolik: 'Q363406',
+      'Professor Owen': 'Q151556', 'Prof. Owen': 'Q151556', 'Prof. Richard Owen': 'Q151556', 'Rev. Dr. Bachman': 'Q130345', 'Professor Leidy': 'Q461250',
+      'Mr. Agassiz': 'Q122972', Agassiz: 'Q122972', 'Professor Tiedemann': 'Q64049', Tiedemann: 'Q64049', Prichard: 'Q1226854', PRICHARD: 'Q1226854',
+      Latham: 'Q1376862', 'Mr. Hamilton Smith': 'Q966125', 'M. WILLIAM LAWRENCE': 'Q9374851', 'CHARLES PICKERING': 'Q5081652', 'Dr. J. C. Nott': 'Q1708623',
+      'Mr. Guizot': 'Q157324', Guizot: 'Q157324', 'M. Flourens': 'Q964160', 'Mr. Flourens': 'Q964160', 'P. Flourens': 'Q964160', Flourens: 'Q964160',
+      'Mr. Huc': 'Q291281', 'M. HUC': 'Q291281', Huc: 'Q291281', 'Mr. Brace': 'Q5080337', Brace: 'Q5080337', 'William Von Humboldt': 'Q77888',
+      'W. Von Humboldt': 'Q77888', 'Baron W. Von Humboldt': 'Q77888', 'W. von Humboldt': 'Q77888', 'Baron Von Humboldt': 'Q77888', 'Alexander Von Humboldt': 'Q6694',
+      'Alex. Von Humboldt': 'Q6694', 'Alex. von Humboldt': 'Q6694', 'A. von Humboldt': 'Q6694', 'A. de Humboldt': 'Q6694', Macaulay: 'Q315989', MACAULAY: 'Q315989',
+      'Mr. Macaulay': 'Q315989', Niebuhr: 'Q60586', Heeren: 'Q24139', Gibbon: 'Q161841', Grote: 'Q1364848', Schlegel: 'Q157271', Lepsius: 'Q77231',
+      'Chevalier Bunsen': 'Q67409', 'W. Scott': 'Q79025', 'd’Orbigny': 'Q344661', 'A. D’ORBIGNY': 'Q344661', 'Mr. Tschudi': 'Q123016', Tschudi: 'Q123016',
+      SPIX: 'Q15572', 'Mr. Darwin': 'Q1035', Darwin: 'Q1035', Arago: 'Q154353', Jefferson: 'Q11812', 'Mr. Locke': 'Q9353', Locke: 'Q9353', Mozart: 'Q254',
+      Milton: 'Q79759', Newton: 'Q935', Shakspeare: 'Q692', Byron: 'Q5679', Goethe: 'Q5879', Dante: 'Q1067', Tasso: 'Q168962', Boccacio: 'Q1402', Guttenberg: 'Q8958',
+      Watt: 'Q9041', Cortez: 'Q7326', Columbus: 'Q7322', Kossuth: 'Q157040', Bossuet: 'Q294100', 'Baron Holbach': 'Q7104', 'Emperor Faustin I': 'Q560853',
+      'Faustin I': 'Q560853', 'L’Abbé du Bos': 'Q432585', 'Mr. Geoffroy St. Hilaire': 'Q192428', 'M. Geoffroy St. Hilaire': 'Q192428',
+      'M. Isadore Geoffroy St. Hilaire': 'Q521190', Busbequius: 'Q647633', Cantemir: 'Q159933', Buffon: 'Q229264', 'Queen Anne': 'Q119702', 'James I': 'Q79972',
+      'Charles I': 'Q81506', 'Henry IV': 'Q936976', 'Charles VII': 'Q133372', 'Francis I': 'Q129857', 'Queen Elizabeth': 'Q7207', Catharine: 'Q36450',
+      'St. Louis': 'Q346', Osman: 'Q83100', Othman: 'Q83100', Orkhan: 'Q133168', 'Soliman the Magnificent': 'Q8474', 'Harun al Rashid': 'Q131002', Harun: 'Q131002',
+      'Hadji-Becktash': 'Q469865', Sapor: 'Q191455', Odenathus: 'Q348583', 'Philip of Macedon': 'Q130650', Cyrus: 'Q8423', Solon: 'Q133337', Fabius: 'Q274545',
+      Scipio: 'Q2253', Sylla: 'Q483783', Marius: 'Q177975', Tiberius: 'Q1407', 'Ancus Martius': 'Q206741', Romulus: 'Q2186', Lucretia: 'Q229432',
+      'De Maistres': 'Q309854', Raphael: 'Q5597', Rubruquis: 'Q316083', Usher: 'Q333481', 'JOHN F. DAVIS': 'Q2607699', 'DE LOLME': 'Q116870', Audubon: 'Q182882',
+      Thierry: 'Q381092', Girardin: 'Q1317629', 'Cæsar': 'Q1048', Agincourt: 'Q188495', Cressy: 'Q27759', Poitiers: 'Q201692', Balaklava: 'Q464512',
+      'Buena Vista': 'Q1808450', 'battle-field of Chæronæa': 'Q200716', 'battle of Arbela': 'Q179670', 'battle of Hastings': 'Q83224', 'battle of Cannæ': 'Q179591',
+      'battle of Marathon': 'Q31900', 'battle of Salamis': 'Q178850', 'Peloponnesian war': 'Q33745', 'Punic wars': 'Q124988', 'sack of Magdeburg': 'Q698045',
+      decemvirs: 'Q305016', Hussites: 'Q131372', Janissaries: 'Q130263', Mamelukes: 'Q947784', 'Hanse towns': 'Q42908', 'Hanse-Towns': 'Q42908',
+      'Hanse-towns': 'Q42908', 'German Confederacy': 'Q151624', 'Isthmus of Darien': 'Q182139', 'Gulf of Mexico': 'Q12630', 'Mexican Gulf': 'Q12630',
+      'partition of Poland': 'Q152006', Schahnameh: 'Q8279', 'Thousand and One Nights': 'Q8258', 'Cæsar’s Commentaries': 'Q106199', 'Esprit des Lois': 'Q514727',
+      'Democracy in America': 'Q784882', 'Wealth of Nations': 'Q233562', Gospel: 'Q34274', Fatimites: 'Q160307', Incas: 'Q28573', Bourbons: 'Q58389',
+      Bourbon: 'Q58389', 'Asia Minor': 'Q51614', Anatolia: 'Q51614', Mesopotamia: 'Q11767', Arabia: 'Q31945', Hedjaz: 'Q169977', 'Red Sea': 'Q23406',
+      Mediterranean: 'Q4918', Atlantic: 'Q97', Pacific: 'Q98', Euxine: 'Q166', Andes: 'Q5456', 'Himalaya Mountains': 'Q5451', Himaleh: 'Q5451', Caucasus: 'Q5477',
+      Alleghany: 'Q1141373', Mississippi: 'Q1497', Ganges: 'Q5089', Brahmapootra: 'Q45403', Seine: 'Q1471', Loire: 'Q1469', Thames: 'Q19686', Sahara: 'Q6583',
+      Siberia: 'Q5428', Turkestan: 'Q1315785', Moldavia: 'Q10957559', Brittany: 'Q327', Auvergne: 'Q1152', Lombardy: 'Q25617977', 'New England': 'Q18389',
+      Panama: 'Q3306', 'Porto Bello': 'Q797147', 'Buenos Ayres': 'Q1486', Chili: 'Q298', Tonquin: 'Q622778', Coromandel: 'Q182561', Malabar: 'Q473181',
+      'Marian Islands': 'Q153732', Carolines: 'Q118350', Pekin: 'Q956', Canton: 'Q16572', 'St. Petersburg': 'Q656', Novogorod: 'Q2235', Lisbon: 'Q597',
+      Cadiz: 'Q15682', Toulouse: 'Q7880', Narbonne: 'Q6555', Marseilles: 'Q23482', Amalfi: 'Q80563', Mobile: 'Q79875', Charleston: 'Q47716', Heidelberg: 'Q2966',
+      Mecca: 'Q5806', Memphis: 'Q5715', Tyre: 'Q82070', Sidon: 'Q163490', Antioch: 'Q200441', Corinth: 'Q1363688', Arcadia: 'Q12898802', Attica: 'Q122443',
+      Latium: 'Q1048669', Mycene: 'Q132564', Cuzco: 'Q5582862', Sardis: 'Q232615', Judea: 'Q104028', Matamoras: 'Q738353', 'South America': 'Q18',
+      'North America': 'Q49',
+      // Pindar is in the index only through Thoreau (Wikidata: influenced by), whom Hind Swaraj’s cast feeds since Batch 8, so
+      // the book names him itself, as Gibbon’s volumes do, and keeps the two links the builder’s copy had (26 December 2026).
+      Pindar: 'Q134929',
     },
   },
 
@@ -12266,6 +12997,8 @@ export const SHELF = [
     },
     // Tagging decisions (see the Prince's for the form).
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      Slovaks: null, Slovenes: null, 'German General Staff': null, 'International Agricultural Institute': null, 'Lübeck': null,
       // Names this book keeps to itself, since other books on the shelf hold them as their own too (the casts’ local names,
       // 18 December 2026): each is given back to its entity here.
       'New York': 'Q60', Klotz: 'Q179586', Schleswig: 'Q26167', 'Lloyd George': 'Q134982', Luxemburg: 'Q32',
@@ -13214,6 +13947,8 @@ export const SHELF = [
     // Russia stays the country, as in the Economic Consequences of the Peace. Read in
     // Wikidata 18 December 2026.
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      Vologda: null, Archangel: null, Yekaterinburg: null, 'Rostov-on-Don': null, Saratov: null,
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
       Germany: 'Q43287', Austria: 'Q28513', France: 'Q70802', England: 'Q174193', Rumania: 'Q203493', Serbia: 'Q241748',
       Persia: 'Q63158027', Finland: 'Q62633', Ukraine: 'Q243610',
@@ -13257,6 +13992,10 @@ export const SHELF = [
       ...at('Western Front', null, 'c12-p43'),
       // "Tolstoy's “Death of Ivan the Terrible”" is A. K. Tolstoy's play; the cast's Tolstoy is Leo, whom the book names twice.
       ...at('Tolstoy', null, 'c01-p52'),
+      // "Soviet Russia" (c11-p142): the lake has the name for the republic of 1917 to 1991 (Q2184), which the book ships, and for
+      // the state of 1917 to 1922 (Q2305208). With Batch 12’s books in the index a re-tag would move the link to the second;
+      // the book keeps the link it has (26 December 2026).
+      'Soviet Russia': 'Q2184',
     },
   },
 
@@ -13437,6 +14176,8 @@ export const SHELF = [
     // is the kingdom of the Valois and of Louis XVI, the Republic of the Convention, Napoleon's Empire and the Republic of
     // its own day, often in one paragraph, and no one state is the term.
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      Bismarck: null,
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
       // The book's own names for the cast's entities, which the lake does not get (the cast report's book-only names):
       // surnames Wikidata gives other men or none ("Robespierre", "Taine", "Calvin", "Thiers", "Sorel", "Roland" is Mme.
@@ -13608,6 +14349,8 @@ export const SHELF = [
     // Teutonic, Iberian, Baltic, Celtic, Slavic and their synonyms in its classification table) are left plain: the cast
     // skips them (its overrides), and "Latin" ("the Latin race", the Latin tongue) and "Neo-Latin" stay plain with them.
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      'Iranian plateau': null, Czechs: null, Slovaks: null, 'South Slavs': null, Baluchistan: null, 'Near East': null,
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
       ...untag('Latin', 'Neo-Latin'),
       // Words that stand alone once the cast's own names are terms ("the Cantabrian Alps", "the Dalmatian Alps"), which the
@@ -13721,6 +14464,10 @@ export const SHELF = [
     // So are "white supremacy", the book's own cause, and "eugenics", its programme (BI-32: the ideas the book promotes
     // are linked to no entry).
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Gobineau’s Diversity of Races (26 December 2026).
+      Gobineau: null, 'Arthur de Gobineau': null,
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      'Behring Strait': null, Czechs: null, 'Lake Baikal': null, 'Rudyard Kipling': null, 'Moravian Gate': null,
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
       ...untag('white supremacy', 'eugenics', 'Eugenics'),
       // "Mediterranean" is the lake's name of the sea, and the book's name of a racial category ("the Mediterranean race",
@@ -13767,6 +14514,10 @@ export const SHELF = [
       // The cast's book-only names, given back here: "Balkan" the Balkans ("the Balkan States"), Mohammed the Prophet
       // (not in the note naming the writer Shah Mohammed Naimatullah).
       Balkan: 'Q23522', Mohammed: 'Q9458', ...at('Mohammed', null, 'c03-n44'),
+      // "Soviet Russia" (c09-p63): the lake has the name for the republic of 1917 to 1991 (Q2184), which the book ships, and for
+      // the state of 1917 to 1922 (Q2305208). With Batch 12’s books in the index a re-tag would move the link to the second;
+      // the book keeps the link it has (26 December 2026).
+      'Soviet Russia': 'Q2184',
     },
   },
 
@@ -17446,6 +18197,8 @@ export const SHELF = [
     // Roosevelt's printed without the point) and the men named by surname go to the men. The Moscow and Allied
     // Reparation Commissions, which have no item, are left untagged, so that their "Reparation" is not the idea.
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      'German General Staff': null, Sakhalin: null,
       ...untag(...LIBERTY_IDIOMS),
       Germany: 'Q7318', Japan: 'Q188712', China: 'Q13426199', 'National Government of China': 'Q13426199', ...at('Russia', 'Q34266', 'c04-p05'),
       Ukraine: 'Q133356', 'White Russia': 'Q2895', Iran: 'Q107258515', Allies: 'Q329888', 'Outer-Mongolia': 'Q212056',
@@ -18005,6 +18758,8 @@ export const SHELF = [
     // Tagging decisions (see the Prince's for the form), from the cast of 19 December 2026
     // (bibliotheca/data/cast/illiberal-turn-or-swerve.json, whose overrides give each reason).
     decisions: {
+      // Left plain, as the book was: the name’s item came into the Master Index with Mackinder’s Democratic Ideals (26 December 2026).
+      Czechs: null, Slovaks: null,
       // The book-only names the cast feeds: the leaders and parties by the paper's short names, the scholars of the
       // references by surname, and the courts, bodies and events as the paper names them.
       V4: 'Q244323', EU: 'Q458', Orbán: 'Q57641', Babiš: 'Q10819807', Fico: 'Q57606', Kaczyński: 'Q55917',
@@ -18904,6 +19659,20 @@ const DEATH_SOURCES = {
   'T. E. Hulme': wdLater('Q2624836', 1917, '16 December 2026'),
   // The books of 17 December 2026.
   'Alfred Thayer Mahan': `${wdLater('Q142988', 1914, '17 December 2026')}; Wikisource, Author:Alfred Thayer Mahan, gives the same year, read the same day`,
+  // Step 8, the ready list's batch 12 (26 December 2026).
+  'Julian S. Corbett': 'Wikisource, Author:Julian Stafford Corbett, gives 1854–1922; Project Gutenberg, eBook #15076, gives 1854–1922; English Wikipedia, '
+    + 'Julian Corbett (revision 1383241490), gives 21 September 1922, where Wikidata Q5611975 has 21 November 1922, through the cast’s client; all read 26 December 2026',
+  'Benjamin Franklin': 'Wikisource, Author:Benjamin Franklin, gives 1706–1790; Project Gutenberg, eBook #148, gives 1706–1790; English Wikipedia, Benjamin '
+    + 'Franklin (revision 1393071644), and Wikidata Q34969, through the cast’s client, give 17 April 1790; all read 26 December 2026',
+  'Charles W. Eliot': 'Wikisource, Author:Charles William Eliot, gives 1834–1926; Project Gutenberg, eBook #148, gives 1834–1926; English Wikipedia, Charles '
+    + 'William Eliot (revision 1389265986), and Wikidata Q1066447, through the cast’s client, give 22 August 1926; all read 26 December 2026',
+  'John Bigelow': 'English Wikipedia, John Bigelow (revision 1362282400), and Wikidata Q960376, through the cast’s client, give 19 December 1911; both read 26 December 2026',
+  'William Temple Franklin': 'English Wikipedia, William Temple Franklin (revision 1383712297), and Wikidata Q15487954, through the cast’s client, give 25 May 1823; both read 26 December 2026',
+  'Arthur de Gobineau': 'Wikidata Q264918, through the cast’s client, and English Wikipedia, Arthur de Gobineau (revision 1380096082), give 13 October 1882; Project '
+    + 'Gutenberg, eBook #37115, gives 1816–1882; all read 26 December 2026',
+  'Henry Hotze': 'Wikidata Q122446, through the cast’s client, and English Wikipedia, Henry Hotze (revision 1339018266), give 19 April 1887; both read 26 December 2026',
+  'Josiah C. Nott': 'Wikidata Q1708623, through the cast’s client, and English Wikipedia, Josiah C. Nott (revision 1384873504), give 31 March 1873; Project Gutenberg, '
+    + 'eBook #37115, gives 1804–1873; all read 26 December 2026',
   'Woodrow Wilson': `${wdLater('Q34296', 1924, '17 December 2026')}; Wikisource, Author:Thomas Woodrow Wilson, gives the same year, read the same day`,
   // Step 8, the D3 order's item 1, second batch (23 December 2026).
   'John, King of England': `${wdLater('Q129308', 1216, '23 December 2026')} (19 October 1216, through the cast's Wikidata client); English Wikipedia, John, King of England (revision 1386781706), the lead and the infobox: Christmastide 1166/7 – 19 October 1216, read the same day`,

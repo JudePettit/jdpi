@@ -138,7 +138,10 @@ export const TRANSLATED = [
     // 1917, the Third Republic (Q70802), not the present-day state (the main session, 24 December 2026).
     decisions: { 'c02-p27: Reich': null, 'c02-p04: liberty': null, 'c03-p10: rule of law': null, Italy: 'Q145694', France: 'Q70802', India: 'Q60140',
       Goethe: 'Q5879', Tolstoy: 'Q7243', Galileo: 'Q307', Bacon: 'Q37388', Leonardo: 'Q762', Nietzsche: 'Q9358', Kant: 'Q9312', Mill: 'Q50020', Berlin: 'Q64',
-      Manichaeism: 'Q131165', Gnosticism: 'Q48420', Parsism: 'Q9601', Apollo: 'Q37340', Edom: 'Q208475' } },
+      Manichaeism: 'Q131165', Gnosticism: 'Q48420', Parsism: 'Q9601', Apollo: 'Q37340', Edom: 'Q208475',
+      // Left plain, as the book was: Pietism came into the Master Index with Franklin's Autobiography, as Spangenberg's
+      // movement (26 December 2026).
+      Pietist: null } },
   // The Zhenla fengtu ji (BI-36, 23 December 2026), from Chinese Wikisource's typing of the Siku quanshu copy. The
   // Siku quanshu office copied the work and signed the editors' notice, which is not served; the record's own role for
   // them says no words of theirs are in the text, so the builder decided (BI-36, under the owner's delegation of open

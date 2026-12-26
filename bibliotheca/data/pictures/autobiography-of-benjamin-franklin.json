@@ -1,0 +1,222 @@
+{
+ "slug": "autobiography-of-benjamin-franklin",
+ "built": "2026-12-26",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "franklin-duplessis",
+   "place": "front",
+   "file": "File:Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg/500px-Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 616,
+   "title": "Benjamin Franklin",
+   "author": "Joseph-Siffred Duplessis",
+   "date": "circa 1785",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Joseph-Siffred Duplessis",
+     "year": 1802,
+     "source": "https://www.wikidata.org/wiki/Q2286906"
+    }
+   ],
+   "bytes": 47999,
+   "read": "2026-12-26",
+   "alt": "Benjamin Franklin, painted by Joseph Siffred Duplessis about 1785",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "passy-valentinois-perignon",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Hotel de valentinois (cote cour).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hotel_de_valentinois_(cote_cour).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Hotel_de_valentinois_%28cote_cour%29.jpg/500px-Hotel_de_valentinois_%28cote_cour%29.jpg",
+   "width": 500,
+   "height": 352,
+   "title": "Hotel de valentinois (cote cour)",
+   "author": "Nicolas Perignon",
+   "date": "between 1775 and 1780",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Nicolas Pérignon",
+     "year": 1782,
+     "source": "https://www.wikidata.org/wiki/Q20926466"
+    }
+   ],
+   "bytes": 59275,
+   "read": "2026-12-26",
+   "alt": "The Hôtel de Valentinois at Passy seen from the court, painted by Nicolas Pérignon between 1775 and 1780",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "franklin-electricity-west",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Benjamin West, English (born America) - Benjamin Franklin Drawing Electricity from the Sky - Google Art Project.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_West,_English_(born_America)_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg/500px-Benjamin_West%2C_English_%28born_America%29_-_Benjamin_Franklin_Drawing_Electricity_from_the_Sky_-_Google_Art_Project.jpg",
+   "width": 500,
+   "height": 670,
+   "title": "Benjamin Franklin Drawing Electricity from the Sky",
+   "author": "Benjamin West",
+   "date": "circa 1816",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Benjamin West",
+     "year": 1820,
+     "source": "https://www.wikidata.org/wiki/Q313498"
+    }
+   ],
+   "bytes": 98889,
+   "read": "2026-12-26",
+   "alt": "Benjamin Franklin Drawing Electricity from the Sky, painted by Benjamin West about 1816",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "franklin-1767-martin",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Benjamin Franklin 1767.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_1767.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Benjamin_Franklin_1767.jpg/500px-Benjamin_Franklin_1767.jpg",
+   "width": 500,
+   "height": 629,
+   "title": "Portrait of Benjamin Franklin",
+   "author": "David Martin",
+   "date": "1767",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "David Martin",
+     "year": 1797,
+     "source": "https://www.wikidata.org/wiki/Q2915164"
+    }
+   ],
+   "bytes": 69587,
+   "read": "2026-12-26",
+   "alt": "Benjamin Franklin reading at a table beside a bust of Isaac Newton, painted by David Martin in 1767",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "treaty-of-paris-1783-west",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:Treaty of Paris by Benjamin West 1783.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg/500px-Treaty_of_Paris_by_Benjamin_West_1783.jpg",
+   "width": 500,
+   "height": 388,
+   "title": "American Commissioners of the Preliminary Peace Agreement with Great Britain (unfinished oil sketch)",
+   "author": "Benjamin West",
+   "date": "between 1783 and 1784",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Benjamin West",
+     "year": 1820,
+     "source": "https://www.wikidata.org/wiki/Q313498"
+    }
+   ],
+   "bytes": 63012,
+   "read": "2026-12-20",
+   "alt": "The American commissioners of the peace preliminaries with Great Britain, Franklin at the middle, an unfinished painting by Benjamin West of 1783 and 1784",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     70,
+     50,
+     1.04
+    ],
+    "to": [
+     30,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "slug": "some-principles-of-maritime-strategy",
+ "built": "2026-12-26",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "armada-loutherbourg",
+   "place": "front",
+   "file": "File:Loutherbourg-Spanish Armada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loutherbourg-Spanish_Armada.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Loutherbourg-Spanish_Armada.jpg/500px-Loutherbourg-Spanish_Armada.jpg",
+   "width": 500,
+   "height": 385,
+   "title": "Defeat of the Spanish Armada, 8 August 1588",
+   "author": "Philip James de Loutherbourg",
+   "date": "1796",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Philip James de Loutherbourg",
+     "year": 1812,
+     "source": "https://www.wikidata.org/wiki/Q1970087"
+    }
+   ],
+   "bytes": 66099,
+   "read": "2026-12-26",
+   "alt": "The defeat of the Spanish Armada, 8 August 1588, painted by Philip James de Loutherbourg in 1796",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     70,
+     50,
+     1.04
+    ],
+    "to": [
+     30,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "clausewitz-wach-corbett",
+   "place": {
+    "chapters": [
+     101,
+     101
+    ]
+   },
+   "file": "File:Clausewitz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Clausewitz.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Clausewitz.jpg/500px-Clausewitz.jpg",
+   "width": 500,
+   "height": 622,
+   "title": "Carl von Clausewitz (1780–1831)",
+   "author": "Wilhelm Wach",
+   "date": "19 th century",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Wilhelm Wach",
+     "year": 1845,
+     "source": "https://www.wikidata.org/wiki/Q541467"
+    }
+   ],
+   "bytes": 71669,
+   "read": "2026-12-06",
+   "alt": "Carl von Clausewitz, painted by Wilhelm Wach",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "havana-1762-serres",
+   "place": {
+    "chapters": [
+     104,
+     104
+    ]
+   },
+   "file": "File:Dominic Serres the Elder - The Capture of Havana, 1762- the Landing, 7th June.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Serres_the_Elder_-_The_Capture_of_Havana,_1762-_the_Landing,_7th_June.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Dominic_Serres_the_Elder_-_The_Capture_of_Havana%2C_1762-_the_Landing%2C_7th_June.jpg/500px-Dominic_Serres_the_Elder_-_The_Capture_of_Havana%2C_1762-_the_Landing%2C_7th_June.jpg",
+   "width": 500,
+   "height": 343,
+   "title": "The Capture of Havana, 1762: the Landing, 7th June",
+   "author": "Dominic Serres",
+   "date": "between 1770 and 1775",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Dominic Serres",
+     "year": 1793,
+     "source": "https://www.wikidata.org/wiki/Q3035468"
+    }
+   ],
+   "bytes": 32320,
+   "read": "2026-12-26",
+   "alt": "The British landing near Havana, 7 June 1762, painted by Dominic Serres",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "copenhagen-1807-eckersberg",
+   "place": {
+    "chapters": [
+     105,
+     105
+    ]
+   },
+   "file": "File:Copenhagen on fire 1807 by CW Eckersberg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_on_fire_1807_by_CW_Eckersberg.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Copenhagen_on_fire_1807_by_CW_Eckersberg.jpg/500px-Copenhagen_on_fire_1807_by_CW_Eckersberg.jpg",
+   "width": 500,
+   "height": 643,
+   "title": "Det frygtelige bombardement af København",
+   "author": "Christoffer Wilhelm Eckersberg",
+   "date": "1807",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Christoffer Wilhelm Eckersberg",
+     "year": 1853,
+     "source": "https://www.wikidata.org/wiki/Q363823"
+    }
+   ],
+   "bytes": 105940,
+   "read": "2026-12-26",
+   "alt": "The Church of Our Lady in Copenhagen burning during the British bombardment of 1807, by Christoffer Wilhelm Eckersberg",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "calder-1805-anderson",
+   "place": {
+    "chapters": [
+     203,
+     203
+    ]
+   },
+   "file": "File:Battle of Cape Finisterre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Cape_Finisterre.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Battle_of_Cape_Finisterre.jpg/500px-Battle_of_Cape_Finisterre.jpg",
+   "width": 500,
+   "height": 310,
+   "title": "Admiral Sir Robert Calder's action off Cape Finisterre, 23 July 1805",
+   "author": "William Anderson",
+   "date": "after 1805",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Anderson",
+     "year": 1837,
+     "source": "https://www.wikidata.org/wiki/Q8004404"
+    }
+   ],
+   "bytes": 34281,
+   "read": "2026-12-26",
+   "alt": "Admiral Sir Robert Calder’s action off Cape Finisterre, 23 July 1805, painted by William Anderson",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "first-of-june-loutherbourg",
+   "place": {
+    "chapters": [
+     302,
+     302
+    ]
+   },
+   "file": "File:Loutherbourg-La Victoire de Lord Howe (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loutherbourg-La_Victoire_de_Lord_Howe_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Loutherbourg-La_Victoire_de_Lord_Howe_%28cropped%29.jpg/500px-Loutherbourg-La_Victoire_de_Lord_Howe_%28cropped%29.jpg",
+   "width": 500,
+   "height": 355,
+   "title": "The Battle of the First of June, 1794",
+   "author": "Philip James de Loutherbourg",
+   "date": "1795",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Philip James de Loutherbourg",
+     "year": 1812,
+     "source": "https://www.wikidata.org/wiki/Q1970087"
+    }
+   ],
+   "bytes": 54903,
+   "read": "2026-12-26",
+   "alt": "Lord Howe’s victory of the First of June 1794, painted by Philip James de Loutherbourg in 1795",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     70,
+     50,
+     1.04
+    ],
+    "to": [
+     30,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "lissa-1866-sorensen",
+   "place": {
+    "chapters": [
+     304,
+     304
+    ]
+   },
+   "file": "File:Soerensen Seeschlacht bei Lissa 1866 Rammstoss.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Soerensen_Seeschlacht_bei_Lissa_1866_Rammstoss.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Soerensen_Seeschlacht_bei_Lissa_1866_Rammstoss.jpg/500px-Soerensen_Seeschlacht_bei_Lissa_1866_Rammstoss.jpg",
+   "width": 500,
+   "height": 357,
+   "title": "Sea battle at Lissa",
+   "author": "Carl Frederik Sørensen",
+   "date": "1868",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Carl Frederik Sørensen",
+     "year": 1879,
+     "source": "https://www.wikidata.org/wiki/Q983353"
+    }
+   ],
+   "bytes": 46672,
+   "read": "2026-12-26",
+   "alt": "The Re d’Italia sinking at the battle of Lissa, 20 July 1866, painted by Carl Frederik Sørensen in 1868",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

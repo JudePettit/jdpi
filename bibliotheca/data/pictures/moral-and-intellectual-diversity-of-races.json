@@ -1,0 +1,132 @@
+{
+ "slug": "moral-and-intellectual-diversity-of-races",
+ "built": "2026-12-26",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "gobineau-mathey-1887",
+   "place": "front",
+   "file": "File:Gobineau (Mathey, d'après Mahaut).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gobineau_(Mathey,_d%27apr%C3%A8s_Mahaut).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Gobineau_%28Mathey%2C_d%27apr%C3%A8s_Mahaut%29.jpg/500px-Gobineau_%28Mathey%2C_d%27apr%C3%A8s_Mahaut%29.jpg",
+   "width": 500,
+   "height": 699,
+   "title": "Gobineau (Mathey, d'après Mahaut)",
+   "author": "Armand Mathey, d'après Paul Mahaut (pseudonyme de la comtesse Sallier de La Tour, née Ruinart de Brimont)",
+   "date": "1887",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Armand Mathey",
+     "year": 1931,
+     "source": "https://www.wikidata.org/wiki/Q2861727"
+    },
+    {
+     "name": "Paul Mahaut",
+     "year": 1911,
+     "source": "https://www.wikidata.org/wiki/Q63107307"
+    }
+   ],
+   "bytes": 118623,
+   "read": "2026-12-26",
+   "alt": "Arthur de Gobineau, seated beside his books: an etching of 1887 by Armand Mathey-Doret after the portrait Mathilde de La Tour showed at the Salon of 1876 as Paul Mahaut",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  },
+  {
+   "id": "gobineau-essai-1853",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": "File:Arthur de Gobineau, Essai sur l'inégalité des races humaines (original).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arthur_de_Gobineau,_Essai_sur_l%27in%C3%A9galit%C3%A9_des_races_humaines_(original).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Arthur_de_Gobineau%2C_Essai_sur_l%27in%C3%A9galit%C3%A9_des_races_humaines_%28original%29.jpg/500px-Arthur_de_Gobineau%2C_Essai_sur_l%27in%C3%A9galit%C3%A9_des_races_humaines_%28original%29.jpg",
+   "width": 500,
+   "height": 725,
+   "title": "Arthur de Gobineau, Essai sur l'inégalité des races humaines (original)",
+   "author": "Daehan",
+   "date": "2017-04-15 15:10:58",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "basis": "cc",
+   "bytes": 76920,
+   "read": "2026-12-26",
+   "alt": "The first volume of the French original, Paris, Firmin Didot frères, 1853, the volume this American edition was made from, photographed by Daehan in 2017",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     25,
+     1.04
+    ],
+    "to": [
+     50,
+     60,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "nott-kurtz",
+   "place": {
+    "chapters": [
+     160,
+     160
+    ]
+   },
+   "file": "File:Josiah Clarke Nott.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josiah_Clarke_Nott.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Josiah_Clarke_Nott.jpg/500px-Josiah_Clarke_Nott.jpg",
+   "width": 500,
+   "height": 664,
+   "title": "Josiah Clarke Nott",
+   "author": "William Kurtz",
+   "date": "between 1860 and 1869",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "William Kurtz",
+     "year": 1904,
+     "source": "https://www.wikidata.org/wiki/Q8014126"
+    }
+   ],
+   "bytes": 65200,
+   "read": "2026-12-26",
+   "alt": "Josiah C. Nott, the writer of the Appendix, photographed by William Kurtz in the 1860s",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

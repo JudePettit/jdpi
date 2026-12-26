@@ -1,0 +1,222 @@
+{
+ "slug": "democratic-ideals-and-reality",
+ "built": "2026-12-26",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "mackinder-1919-fig-16",
+   "place": "front",
+   "file": "File:Democratic Ideals and Reality, 1919 Fig 16 p 100-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Democratic_Ideals_and_Reality,_1919_Fig_16_p_100-1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Democratic_Ideals_and_Reality%2C_1919_Fig_16_p_100-1.jpg/500px-Democratic_Ideals_and_Reality%2C_1919_Fig_16_p_100-1.jpg",
+   "width": 500,
+   "height": 408,
+   "title": "Democratic Ideals and Reality, 1919 Fig 16 p 100-1",
+   "author": "Halford Mackinder",
+   "date": "1919",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Halford Mackinder",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q299938"
+    }
+   ],
+   "bytes": 41228,
+   "read": "2026-12-26",
+   "alt": "The World-Island divided into six natural regions, among them the Heartland and the Southern Heartland: Fig. 16 of the book, drawn for the book, 1919",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "mackinder-1919-fig-09",
+   "place": {
+    "chapters": [
+     3,
+     3
+    ]
+   },
+   "file": "File:Democratic Ideals and Reality, 1919 Fig 9 p64.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Democratic_Ideals_and_Reality,_1919_Fig_9_p64.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Democratic_Ideals_and_Reality%2C_1919_Fig_9_p64.jpg/500px-Democratic_Ideals_and_Reality%2C_1919_Fig_9_p64.jpg",
+   "width": 500,
+   "height": 419,
+   "title": "Democratic Ideals and Reality, 1919 Fig 9 p64",
+   "author": "Halford Mackinder",
+   "date": "1919",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Halford Mackinder",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q299938"
+    }
+   ],
+   "bytes": 48575,
+   "read": "2026-12-26",
+   "alt": "The river and coast ways of the seaman’s Europe, shut in by ice, desert and inland drainage: Fig. 9 of the book, drawn for the book, 1919",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "mackinder-1919-fig-24",
+   "place": {
+    "chapters": [
+     4,
+     4
+    ]
+   },
+   "file": "File:Democratic Ideals and Reality, 1919 Fig 24 p 135.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Democratic_Ideals_and_Reality,_1919_Fig_24_p_135.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Democratic_Ideals_and_Reality%2C_1919_Fig_24_p_135.jpg/500px-Democratic_Ideals_and_Reality%2C_1919_Fig_24_p_135.jpg",
+   "width": 500,
+   "height": 455,
+   "title": "Democratic Ideals and Reality, 1919 Fig 24 p 135",
+   "author": "Halford Mackinder",
+   "date": "1919",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Halford Mackinder",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q299938"
+    }
+   ],
+   "bytes": 48785,
+   "read": "2026-12-26",
+   "alt": "The Heartland with the basins of the Black and Baltic Seas, shaded, added to it: Fig. 24 of the book, drawn for the book, 1919",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "mackinder-1919-fig-30",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:Democratic Ideals and Reality, 1919 Fig 30 p 165.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Democratic_Ideals_and_Reality,_1919_Fig_30_p_165.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Democratic_Ideals_and_Reality%2C_1919_Fig_30_p_165.jpg/500px-Democratic_Ideals_and_Reality%2C_1919_Fig_30_p_165.jpg",
+   "width": 500,
+   "height": 334,
+   "title": "Democratic Ideals and Reality, 1919 Fig 30 p 165",
+   "author": "Halford Mackinder",
+   "date": "1919",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Halford Mackinder",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q299938"
+    }
+   ],
+   "bytes": 42195,
+   "read": "2026-12-26",
+   "alt": "The three eastward tongues of German speech and the scattered German settlements as far as the Volga: Fig. 30 of the book, drawn for the book, 1919",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     50,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.1
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "mackinder-1919-fig-31",
+   "place": {
+    "chapters": [
+     6,
+     6
+    ]
+   },
+   "file": "File:Democratic Ideals and Reality, 1919 Fig 31 p 207.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Democratic_Ideals_and_Reality,_1919_Fig_31_p_207.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Democratic_Ideals_and_Reality%2C_1919_Fig_31_p_207.jpg/500px-Democratic_Ideals_and_Reality%2C_1919_Fig_31_p_207.jpg",
+   "width": 500,
+   "height": 628,
+   "title": "Democratic Ideals and Reality, 1919 Fig 31 p 207",
+   "author": "Halford Mackinder",
+   "date": "1919",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Halford Mackinder",
+     "year": 1947,
+     "source": "https://www.wikidata.org/wiki/Q299938"
+    }
+   ],
+   "bytes": 69397,
+   "read": "2026-12-26",
+   "alt": "The Middle Tier of States proposed between Germany and Russia, from Esthonia to Greece: Fig. 31 of the book, drawn for the book, 1919",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 22
+   }
+  }
+ ]
+}

@@ -5610,6 +5610,479 @@
    "entry": true
   },
   {
+   "work": "some-principles-of-maritime-strategy",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q5611975",
+    "label": "Julian Corbett",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Corbett’s own theory of maritime war, in his own voice: the introduction says what he takes such a theory to be for, and Part II begins with his definition of naval strategy’s object.",
+   "source": [
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 0
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 201
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, the statement of his theory.",
+   "note": "The appendix of the Project Gutenberg file, his Green Pamphlet and notes for the Royal Naval War College, was first printed in 1988 and is not on the shelf.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "some-principles-of-maritime-strategy",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q11559269",
+    "label": "naval strategy",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Part I, chapter I tells naval from maritime strategy, and Part II sets out the object, the means and the method of naval war in the author’s own voice.",
+   "source": [
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 101
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 201
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 203
+    }
+   ],
+   "confidence": "high",
+   "why": "The whole book is a theory of naval strategy.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "some-principles-of-maritime-strategy",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q1761621",
+    "label": "command of the sea",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Part II, chapter I defines the command of the sea as the control of maritime communications, and Part III is ordered by the ways of securing, disputing and exercising it.",
+   "source": [
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 201
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 302
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 303
+    }
+   ],
+   "confidence": "high",
+   "why": "The book’s central idea, given his own definition.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "some-principles-of-maritime-strategy",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q76430",
+    "label": "Carl von Clausewitz",
+    "kind": "person"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "Wikidata gives the author’s birth as 1854, after Clausewitz died in 1831; Part I sets out Clausewitz’s theory of war and carries his limited war over to the sea.",
+   "source": [
+    {
+     "wd": "Q5611975",
+     "p": "P569"
+    },
+    {
+     "wd": "Q76430",
+     "p": "P570"
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 101
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 103
+    },
+    {
+     "book": "some-principles-of-maritime-strategy",
+     "ch": 104
+    }
+   ],
+   "dates": {
+    "born": [
+     1854,
+     "Q5611975",
+     "P569"
+    ],
+    "end": [
+     1831,
+     "Q76430",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "Four chapters of Part I are a reading of On War.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "autobiography-of-benjamin-franklin",
+   "wq": "Q7714957",
+   "part": null,
+   "subject": {
+    "q": "Q34969",
+    "label": "Benjamin Franklin",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The memoir is Franklin’s own account of his life, begun as a letter to his son at Twyford in 1771; the introductory note and the list of chief events are the edition’s, not his.",
+   "source": [
+    {
+     "book": "autobiography-of-benjamin-franklin",
+     "ch": 1
+    },
+    {
+     "book": "autobiography-of-benjamin-franklin",
+     "ch": 2
+    },
+    {
+     "book": "autobiography-of-benjamin-franklin",
+     "ch": 3
+    },
+    {
+     "book": "autobiography-of-benjamin-franklin",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book, his life from his birth in 1706 to 1757.",
+   "note": "Four parts written in 1771, 1784, 1788 and near the end of his life; the memoir stops in 1757.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "autobiography-of-benjamin-franklin",
+   "wq": "Q7714957",
+   "part": null,
+   "subject": {
+    "q": "Q2301178",
+    "label": "Albany Congress",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 34
+    }
+   ],
+   "evidence": "The author tells of the congress as one of Pennsylvania’s commissioners and the author of the plan of union laid before it; Wikidata dates it from 19 June to 11 July 1754, within his life. He wrote this part from August 1788, thirty-four years after it.",
+   "source": [
+    {
+     "book": "autobiography-of-benjamin-franklin",
+     "ch": 3
+    },
+    {
+     "wd": "Q34969",
+     "p": "P569"
+    },
+    {
+     "wd": "Q34969",
+     "p": "P570"
+    },
+    {
+     "wd": "Q2301178",
+     "p": "P580"
+    },
+    {
+     "wd": "Q2301178",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1706,
+     "Q34969",
+     "P569"
+    ],
+    "died": [
+     1790,
+     "Q34969",
+     "P570"
+    ],
+    "start": [
+     1754,
+     "Q2301178",
+     "P580"
+    ],
+    "end": [
+     1754,
+     "Q2301178",
+     "P582"
+    ],
+    "written": [
+     1788,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The plan of union told by the man who drew it.",
+   "note": "Four parts written in 1771, 1784, 1788 and near the end of his life; the memoir stops in 1757.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "autobiography-of-benjamin-franklin",
+   "wq": "Q7714957",
+   "part": null,
+   "subject": {
+    "q": "Q314399",
+    "label": "George Whitefield",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author tells of Whitefield’s preaching at Philadelphia as he heard it, of printing his sermons and journals, of lodging him, and of their last meeting in London (Part III).",
+   "source": [
+    {
+     "book": "autobiography-of-benjamin-franklin",
+     "ch": 3
+    },
+    {
+     "wd": "Q34969",
+     "p": "P569"
+    },
+    {
+     "wd": "Q34969",
+     "p": "P570"
+    },
+    {
+     "wd": "Q314399",
+     "p": "P569"
+    },
+    {
+     "wd": "Q314399",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1706,
+     "Q34969",
+     "P569"
+    ],
+    "died": [
+     1790,
+     "Q34969",
+     "P570"
+    ],
+    "start": [
+     1714,
+     "Q314399",
+     "P569"
+    ],
+    "end": [
+     1770,
+     "Q314399",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "A first-hand account of the preacher by his printer and host.",
+   "note": "Four parts written in 1771, 1784, 1788 and near the end of his life; the memoir stops in 1757.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "autobiography-of-benjamin-franklin",
+   "wq": "Q7714957",
+   "part": null,
+   "subject": {
+    "q": "Q113412",
+    "label": "Edward Braddock",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author tells of his days with the general at Frederictown, of the waggons he procured for the army, and of what Braddock said to him of his intended march (Part III).",
+   "source": [
+    {
+     "book": "autobiography-of-benjamin-franklin",
+     "ch": 3
+    },
+    {
+     "wd": "Q34969",
+     "p": "P569"
+    },
+    {
+     "wd": "Q34969",
+     "p": "P570"
+    },
+    {
+     "wd": "Q113412",
+     "p": "P569"
+    },
+    {
+     "wd": "Q113412",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1706,
+     "Q34969",
+     "P569"
+    ],
+    "died": [
+     1790,
+     "Q34969",
+     "P570"
+    ],
+    "start": [
+     1695,
+     "Q113412",
+     "P569"
+    ],
+    "end": [
+     1755,
+     "Q113412",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "A first-hand account of the general shortly before his defeat and death.",
+   "note": "Four parts written in 1771, 1784, 1788 and near the end of his life; the memoir stops in 1757.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "democratic-ideals-and-reality",
+   "wq": "Q19079454",
+   "part": null,
+   "subject": {
+    "q": "Q299938",
+    "label": "Halford Mackinder",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The book is Mackinder’s own: he signs the preface on 1 February 1919 and gives there his earlier statements of the same thought, of 1904 and 1905.",
+   "source": [
+    {
+     "book": "democratic-ideals-and-reality",
+     "ch": 0
+    },
+    {
+     "book": "democratic-ideals-and-reality",
+     "ch": 6
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book on the geography of world politics.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "democratic-ideals-and-reality",
+   "wq": "Q19079454",
+   "part": null,
+   "subject": {
+    "q": "Q428539",
+    "label": "heartland theory",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The preface traces the World-Island and the Heartland to his paper of 1904, chapter 4 sets out the Heartland as a region of the World-Island, and chapter 6 puts the theory in its three lines on who rules East Europe, the Heartland and the World-Island.",
+   "source": [
+    {
+     "book": "democratic-ideals-and-reality",
+     "ch": 0
+    },
+    {
+     "book": "democratic-ideals-and-reality",
+     "ch": 4
+    },
+    {
+     "book": "democratic-ideals-and-reality",
+     "ch": 6
+    }
+   ],
+   "confidence": "high",
+   "why": "The theory in its author’s own words of 1919.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "moral-and-intellectual-diversity-of-races",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q264918",
+    "label": "Arthur de Gobineau",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapters I to XV are the first part of Gobineau’s Essay in Hotze’s English of 1856, in the author’s own voice: the first chapter sets out his question and the last his conclusion.",
+   "source": [
+    {
+     "book": "moral-and-intellectual-diversity-of-races",
+     "ch": 10
+    },
+    {
+     "book": "moral-and-intellectual-diversity-of-races",
+     "ch": 120
+    },
+    {
+     "book": "moral-and-intellectual-diversity-of-races",
+     "ch": 150
+    }
+   ],
+   "confidence": "high",
+   "why": "His own book in translation, the statement of his own racial theory.",
+   "note": "Only the first volume, as the American edition gave it, with matter left out and notes added; Hotze’s introduction and Nott’s appendix are not Gobineau’s words.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
    "work": "treaty-of-versailles",
    "wq": "Q8736",
    "part": null,

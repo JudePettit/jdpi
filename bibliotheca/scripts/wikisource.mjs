@@ -63,6 +63,9 @@
 // George's Protection or Free Trade (24 December 2026), typed from the first edition of 1886: with wikisource.fractions
 // true, a fraction {{sfrac|…}} that has no character of its own ("9/10") is its figures with a slash, after a space
 // when a whole number stands before it ("87 1/2"); without it, as before, such a fraction stops the reader.
+// Mackinder's Democratic Ideals and Reality (26 December 2026), typed from the first edition of 1919: with wikisource.figures
+// true, a map or diagram goes and its caption stays (setFigures, below); {{center/s}}, {{center/e}}, {{larger block/s}} and
+// {{larger block/e}}, a heading's dress opened and closed, break paragraphs; {{=}} is an equals sign.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -112,7 +115,7 @@ function sectionOf(text, name) {
  * {{quote/e}} since 23 December 2026, for the Supreme Court's opinions of Brown v. Board of Education; {{asc}}, all small
  * capitals, since 24 December 2026, for the dedication of George's Protection or Free Trade.) */
 const LAST = new Set(['c', 'center', 'larger', 'x-larger', 'smaller', 'sc', 'sm', 'uc', 'fine block', 'smaller block', 'dent', 'hi', 'left margin', 'hanging indent', 'ditto bar', 'cursive', 'x-larger block', 'larger block', 'xx-larger', 'bl', 'sup', 'xxx-larger', 'small-caps', 'nowrap', 'left', 'largeinitial', 'inserted', 'fs85', 'xl', 'smallcaps', 'asc']);
-const BREAK = new Set(['fine block/s', 'fine block/e', 'nop', 'pbr', 'quote/s', 'quote/e', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear']);
+const BREAK = new Set(['fine block/s', 'fine block/e', 'nop', 'pbr', 'quote/s', 'quote/e', 'dhr', 'separator', 'rule', 'plainlist/s', 'plainlist/e', 'div col', 'div col end', 'center block/e', 'block center/s', 'block center/e', 'smaller block/s', 'smaller block/e', 'multicol', 'multicol-break', 'multicol-end', 'clear', 'center/s', 'center/e', 'larger block/s', 'larger block/e']);
 const GONE = new Set(['ts', 'nopt', 'brace table parameters', 'brace2']); // the dress of a table (brace2: a brace drawn round a cell's lines)
 const HALVES = { '1/2': '½' };
 const HEAD = '\u0005', HEAD_END = '\u0006'; // round a centred block
@@ -177,6 +180,7 @@ function template(inner, opts = {}) {
   if (key === 'sigr') return `\n\n${args[0]}\n\n`; // a signature: the name signed, a line of its own (its image is the page's dress)
   if (key === 'sp') return args.join(''); // letters spaced out, and the unspaced rest (Marx's Free Trade: {{sp|Prefac|e.}})
   if (key === "'") return "'"; // an apostrophe set apart from the italics that follow it (the Junius Pamphlet: {{'}}''Die Sedanfeier …'')
+  if (key === '=') return '='; // an equals sign inside a template's argument (Mackinder's Fig. 17)
   if (key === '...') return '. . .'; // the spaced ellipsis the template shows (the same, a quotation cut short)
   // ({{quote|…}}, a passage the Supreme Court's opinions quote set apart: Brown v. Board of Education, 23 December 2026)
   // ({{ph|class=chapter-title|Chapter I.}}, a heading of the page set on a line of its own: Protection or Free Trade,
@@ -289,11 +293,39 @@ const stanza = p => (p.includes(VERSE_LINE) || p.includes(VERSE_GAP)
   ? p.split(VERSE_LINE).map(l => l.trim()).filter(Boolean).map(l => l.replace(/^\u000f\s*/, '    ').replaceAll(VERSE_GAP, ' ')).join('\n')
   : p);
 
+/** wikisource.figures (Mackinder's Democratic Ideals and Reality, 26 December 2026): the maps and diagrams of a book typed
+    from its scan. {{#ifeq:{{NAMESPACE}}|Page|A|B}}, a map over two pages, is B, what the work's own page shows; a centred
+    picture ({{center|[[File:…]]<br>{{smaller|caption}} }}, or {{Img float|file=…|cap=…}}) goes and its caption, the
+    author's words, is a paragraph of its own after the paragraph the picture stands in or parts; a row of ornaments,
+    pictures with no caption, breaks the paragraph. */
+function setFigures(text) {
+  const endOf = (s, i) => { for (let d = 0, k = i; k < s.length; k++) { if (s.startsWith('{{', k)) { d++; k++; } else if (s.startsWith('}}', k)) { d--; k++; if (!d) return k + 1 - i; } } throw new Error('Wikisource: a template is not closed'); };
+  const end = i => i + endOf(text, i);
+  const split = s => { const out = ['']; for (let d = 0, k = 0; k < s.length; k++) { const two = s.slice(k, k + 2); if (two === '{{' || two === '[[') { d++; out[out.length - 1] += two; k++; } else if (two === '}}' || two === ']]') { d--; out[out.length - 1] += two; k++; } else if (s[k] === '|' && !d) out.push(''); else out[out.length - 1] += s[k]; } return out; };
+  for (let i; (i = text.indexOf('{{#ifeq:')) >= 0;) { const e = end(i); const b = split(text.slice(i + 2, e - 2))[3]; text = (b.trim() ? text.slice(0, i) + b : text.slice(0, i).trimEnd()) + text.slice(e); } // (the map's second page shows nothing, and the text goes on over it)
+  text = text.replace(/\{\{block center\|([^{}]*)\}\}/g, (m, lines) => `\n\n{{ppoem|${lines.replace(/\s*<br\s*\/?>\s*/g, '\n')}}}\n\n`); // lines set apart, kept as lines
+  const captions = [];
+  for (let i = 0; (i = text.slice(i).search(/\{\{(?:center|c)\|(?=[^\]]{0,12}\[\[File:)|\{\{Img float\|/) + i) >= 0;) {
+    if (!/^\{\{(?:center|c|Img)/.test(text.slice(i))) break;
+    const e = end(i), args = split(text.slice(i + 2, e - 2));
+    let said = args[0] === 'Img float' ? args.find(a => /^\s*cap\s*=/.test(a)).replace(/^\s*cap\s*=/, '') : args.slice(1).join('|');
+    for (let a; (a = said.indexOf('[[File:')) >= 0;) { let d = 0, k = a; for (; k < said.length; k++) { if (said.startsWith('[[', k)) { d++; k++; } else if (said.startsWith(']]', k)) { d--; k++; if (!d) break; } } said = said.slice(0, a) + said.slice(k + 1); }
+    said = said.replace(/<br\s*\/?>/g, ' ').replace(/\s+/g, ' ').trim();
+    const bare = !said || /^(?:\{\{(?:center|c)\|\s*\}\})$/.test(said);
+    text = text.slice(0, i) + (bare ? '\n\n' : `\u0010${captions.push(said) - 1}\u0011`) + text.slice(e);
+    i += 1;
+  }
+  return text.split(/\n[ \t]*\n/).map(p => { const own = []; const rest = p.replace(/\s*\u0010(\d+)\u0011\s*/g, (m, k) => { own.push(captions[+k]); return '\n'; }); return [rest, ...own].filter(x => x.trim()).join('\n\n'); }).join('\n\n');
+}
+
 /** The plain text of the pages: `chapter` is a regexp for a paragraph that opens a chapter, where the notes are set down
     and their numbers begin again. */
 export function fromPages(pages, chapter, starts = new Set(), opts = {}) {
   // The pages of a run go on into one text; a page's head and foot are in <noinclude>.
   let text = pages.map(p => (starts.has(p.n) ? '\n\n' : '\n') + p.text.replace(/<noinclude>[\s\S]*?<\/noinclude>/g, '').trimEnd()).join('');
+  // (wikisource.markup: slips of the typists' markup, each [as typed, as meant], which must stand once: Mackinder's "{hws|con|consider}}")
+  for (const [a, b] of opts.markup || []) { if (text.split(a).length !== 2) throw new Error(`Wikisource: the markup "${a}" stands ${text.split(a).length - 1} times`); text = text.replace(a, () => b); }
+  if (opts.figures) text = setFigures(text);
   const notes = [], named = new Map();
   text = text.replace(/<ref([^>/]*)>([\s\S]*?)<\/ref>/g, (m, attrs, body) => {
     const follow = attrs.match(/follow="([^"]+)"/)?.[1], name = attrs.match(/name="([^"]+)"/)?.[1];
@@ -349,7 +381,7 @@ export async function sourceOf(entry, file, { refresh = false } = {}) {
       return { ...p, n: ++at, text: section ? sectionOf(p.text, section) : p.text };
     });
   } else starts = new Set(w.pages.split(',').map(s => parseInt(s, 10)));
-  const text = fromPages(pages, entry.layout.opens, starts, { headings: w.headings, verse: w.verse, drawn: w.drawn, html: w.html, cells: w.cells, fractions: w.fractions });
+  const text = fromPages(pages, entry.layout.opens, starts, { headings: w.headings, verse: w.verse, drawn: w.drawn, html: w.html, cells: w.cells, fractions: w.fractions, figures: w.figures, markup: w.markup });
   writeFileSync(file, text);
   return text;
 }

@@ -762,6 +762,14 @@ const STATED = {
   // the file (notes 'end'), the captions of his plans in the text; the treaty's Powers and plenipotentiaries (0) and its
   // fifteen parts, its tables and lists in columns, no notes; Wilson's address of 8 January 1918, one chapter.
   'influence-of-sea-power-upon-history': { n: range(0, 14), notes: 245, verse: 1, words: [198200, 199200] },
+  // Corbett's Some Principles of Maritime Strategy: the introduction (0) and the thirteen chapters of the three parts.
+  'some-principles-of-maritime-strategy': { n: [0, ...range(101, 106), ...range(201, 203), ...range(301, 304)], notes: 27, verse: 0, words: [87900, 88800] },
+  // Franklin's Autobiography: the introductory note (0), the four parts, the list of chief events (5).
+  'autobiography-of-benjamin-franklin': { n: range(0, 5), notes: 17, verse: 13, words: [65700, 66700] },
+  // Mackinder's Democratic Ideals and Reality: the preface (0), the eight chapters, appendices A (9) and B, the analysis (10).
+  'democratic-ideals-and-reality': { n: range(0, 10), notes: 23, verse: 2, words: [50200, 51200] },
+  // Gobineau: the dedication and the preface (0), the introduction (1), chapters I to XV (10 to 150) with the notes after VII (75) and XII (125), and the Appendix (160 to 163).
+  'moral-and-intellectual-diversity-of-races': { n: [0, 1, 10, 20, 30, 40, 50, 60, 70, 75, 80, 90, 100, 110, 120, 125, 130, 140, 150, 160, 161, 162, 163], notes: 217, verse: 7, words: [113600, 114600] },
   'treaty-of-versailles': { n: range(0, 15), notes: 0, verse: 48, words: [77700, 78300] },
   // Step 8 (the D3 order's third batch, 23 December 2026). The Constitution of Japan: the Imperial Oath (1), the Imperial
   // Speech (2), the preamble with its ten countersignatures as verse (3), and the seven chapters of articles (101 to 107).
@@ -1143,7 +1151,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and step 8's card 10.1 (25 December 2026): Grant's Personal Memoirs in two volumes.
   // And step 8's Batch 8 (25 December 2026): the Zimmermann telegram, the NSDAP's programme, the Decree of Peace, the Communist
   // International's Theses and Statutes, Hind Swaraj, The Jewish State and Sun Yat-sen's Memoirs.
-  assert.equal(files.length, 125);
+  // and step 8's Batch 12 (26 December 2026): Corbett's Some Principles of Maritime Strategy, Franklin's Autobiography,
+  // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
+  assert.equal(files.length, 129);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1197,6 +1207,18 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('democracy-in-america-2', 408, /^Before I close forever the theme that has detained me so long/, /to prosperity or to wretchedness\.$/);
   ends('old-regime-and-the-revolution', 101, /^Nothing is better fitted to give a lesson in modesty/, /render them unintelligible to later generations\.$/);
   ends('old-regime-and-the-revolution', 307, /^Two questions had thus far divided all classes/, /to heights which no other people will ever reach\.$/);
+  ends('some-principles-of-maritime-strategy', 0, /^At first sight nothing can appear more unpractical/, /most profoundly affect its conclusions\.$/);
+  ends('some-principles-of-maritime-strategy', 304, /^I\. DEFENCE AGAINST INVASION$/, /beyond all legitimate risk of war\.$/);
+  ends('autobiography-of-benjamin-franklin', 0, /^Benjamin Franklin was born in Milk Street, Boston/, /one of the great autobiographies of the world\.$/);
+  ends('autobiography-of-benjamin-franklin', 4, /^As soon as I was settled in a lodging/, /never put in execution\.\.\.\. \[Unfinished\]\.$/);
+  ends('autobiography-of-benjamin-franklin', 5, /^\[Ending, as it does, with the year 1757/, /Fifth and Arch streets, Philadelphia\. Editor\.\]$/);
+  ends('democratic-ideals-and-reality', 0, /^This book, whatever its value, is the outcome of more/, /1st February 1919\.$/);
+  ends('democratic-ideals-and-reality', 8, /^Since the writing of this book I have fought/, /various local interests into a community\.$/);
+  ends('democratic-ideals-and-reality', 10, /^BEING THE HEADS OF ARGUMENT IN THIS BOOK/, /Of the saving virtue of Neighbourliness, 266\.$/);
+  ends('moral-and-intellectual-diversity-of-races', 0, /^TO THE\nSTATESMEN OF AMERICA,/, /^PHILADELPHIA, Nov\. 1, 1855\.$/);
+  ends('moral-and-intellectual-diversity-of-races', 10, /^Perishable condition of all human societies/, /irremediable catastrophe\.$/);
+  ends('moral-and-intellectual-diversity-of-races', 150, /^Impropriety of drawing general conclusions/, /the vestibule of the structure I wish to erect is completed\.$/);
+  ends('moral-and-intellectual-diversity-of-races', 163, /^Mr\. Gobineau remarks/, /soberly, discreetly, and advisedly\.$/);
   ends('eighteenth-brumaire', 1, /^Hegel says somewhere that all great historic facts/, /into the Tuileries as the “Savior of Society\.”$/);
   ends('eighteenth-brumaire', 7, /^The Social Republic appeared as a mere phrase/, /replaced by one of first Napoleon in imperial robes\.$/);
   ends('british-expedition-to-the-crimea', 101, /^The causes of the last war with Russia, overwhelmed by verbiage/, /as joyously responded to from those on board\.$/);

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:11:07.767Z",
+ "generated": "2026-12-26T07:15:04.551Z",
  "books": [
   {
    "slug": "the-prince",
@@ -1013,6 +1013,134 @@
    "paragraphs": 1114,
    "terms": 7988,
    "generated": "2026-12-18T02:54:02.811Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "some-principles-of-maritime-strategy",
+   "title": "Some Principles of Maritime Strategy",
+   "shelf": "books",
+   "author": "Julian S. Corbett",
+   "translator": null,
+   "year": 1911,
+   "era": [
+    1588,
+    1905
+   ],
+   "words": 88337,
+   "chapters": 14,
+   "paragraphs": 537,
+   "terms": 2018,
+   "generated": "2026-12-26T07:14:49.472Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "autobiography-of-benjamin-franklin",
+   "title": "The Autobiography of Benjamin Franklin",
+   "shelf": "books",
+   "author": "Benjamin Franklin",
+   "translator": null,
+   "year": 1791,
+   "era": [
+    1706,
+    1790
+   ],
+   "words": 66181,
+   "chapters": 6,
+   "paragraphs": 513,
+   "terms": 1143,
+   "generated": "2026-12-26T07:14:53.654Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "democratic-ideals-and-reality",
+   "title": "Democratic Ideals and Reality",
+   "shelf": "books",
+   "author": "H. J. Mackinder",
+   "translator": null,
+   "year": 1919,
+   "era": [
+    1814,
+    1919
+   ],
+   "words": 50726,
+   "chapters": 11,
+   "paragraphs": 351,
+   "terms": 2797,
+   "generated": "2026-12-26T07:14:58.791Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "moral-and-intellectual-diversity-of-races",
+   "title": "The Moral and Intellectual Diversity of Races",
+   "shelf": "books",
+   "author": "Arthur de Gobineau",
+   "translator": "Henry Hotze",
+   "year": 1856,
+   "era": [
+    -3000,
+    1856
+   ],
+   "words": 114102,
+   "chapters": 23,
+   "paragraphs": 886,
+   "terms": 1987,
+   "generated": "2026-12-26T07:15:03.486Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "an influential early example of scientific racism",
+     "source": {
+      "name": "English Wikipedia, An Essay on the Inequality of the Human Races",
+      "url": "https://en.wikipedia.org/wiki/An_Essay_on_the_Inequality_of_the_Human_Races",
+      "read": "2026-12-26",
+      "locator": "the lead, of the French work as a whole"
+     }
+    },
+    "facts": [
+     {
+      "text": "That page is on the French work; this book is the English version that Josiah Clark Nott hired Henry Hotze to make, published in 1856 with an added essay by Hotze and an appendix by Nott.",
+      "source": {
+       "name": "English Wikipedia, An Essay on the Inequality of the Human Races",
+       "url": "https://en.wikipedia.org/wiki/An_Essay_on_the_Inequality_of_the_Human_Races",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "Hotze’s version left out the laws of repulsion and attraction at the heart of Gobineau’s account of the mixing of races; Gobineau was not pleased with the version, and was particularly concerned that Hotze had ignored what he had written on American decay and on slaveholding.",
+      "source": {
+       "name": "English Wikipedia, An Essay on the Inequality of the Human Races",
+       "url": "https://en.wikipedia.org/wiki/An_Essay_on_the_Inequality_of_the_Human_Races",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "Nott and Hotze were white supremacist, pro-slavery Americans.",
+      "source": {
+       "name": "English Wikipedia, Arthur de Gobineau",
+       "url": "https://en.wikipedia.org/wiki/Arthur_de_Gobineau",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "By its own words the book is not a literal rendering and gives only the first part of the work: the translator says in his preface that he in some instances condensed or omitted what seemed to him irrelevant or useless to the discussion in his own country, and the author’s last words in it are that the first part of his work is at an end.",
+      "source": {
+       "name": "the edition’s own preface and last chapter",
+       "url": "https://www.gutenberg.org/ebooks/37115",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "The fifteen chapters are given as from the French of Gobineau; the dedication, the preface, the Analytical Introduction, the two notes between chapters and the footnotes signed H. are Hotze’s; the Appendix and the footnotes signed N. are Nott’s.",
+      "source": {
+       "name": "the edition’s own title page and signatures",
+       "url": "https://www.gutenberg.org/ebooks/37115",
+       "read": "2026-12-26"
+      }
+     }
+    ]
+   },
    "positionNone": "applies-none"
   },
   {

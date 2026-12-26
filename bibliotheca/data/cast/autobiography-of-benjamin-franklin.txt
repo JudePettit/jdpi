@@ -1,0 +1,1047 @@
+The Autobiography of Benjamin Franklin: the cast — 586 names the lake does not know, seen at least once (Wikidata: 0 requests, 4758 answers from the cache)
+  resolved 351 into 335 records: 177 auto (fed to the lake), 158 review (fed once a human flips them); 221 unresolved; 14 skipped by the overrides
+  threshold 0.75; 182 overrides; era 1706–1790, names bound to 1791 (1791 for a name only a note uses)
+
+Auto: fed to the lake: 177
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.80  Q1368      null                     money (66)                                      money — object or record accepted as payment
+  0.91  Q1345      polity       1682–       Philadelphia (55)                               Philadelphia — largest city in the U.S. state of Pennsylvania and seat of Philadelphia County
+  0.71  Q15206662  person       1689–1742   Keimer (41)                                     Samuel Keimer — British poet and printer
+  1.00  Q84        place        47–         London (36)                                     London — capital and largest city of England and the United Kingdom
+  0.96  Q100       polity       1630–       Boston (31)                                     Boston — capital city of the U.S. state of Massachusetts and seat of Suffolk County
+  0.75  Q1985622   null                     defense (24)                                    defense — protection from attack in military operations
+  0.78  Q170924    null                     interest (24)                                   interest — fee paid by a debtor to a creditor for borrowed capital
+  0.54  Q1713707   null                     Junto (15)                                      Junto — Philadelphia club started by Benjamin Franklin
+  0.90  Q90        place        300 BC–     Paris (11)                                      Paris — capital and most populous city in France
+  0.62  Q8161      null                     tax (9)                                         tax — mandatory financial charge or other type of levy imposed on a taxpayer (an individual or leg
+  0.88  Q46        place                    Europe (8)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.73  Q153936    null                     militia (8)                                     militia — generally refers to an army or other fighting force that is composed of non-professional
+  0.68  Q314399    person       1714–1770   Mr. Whitefield (7)                              George Whitefield — English minister and preacher
+  0.68  Q6821213   null                     wages (7)                                       wage — distribution of a security paid by an employer to an employee
+  0.64  Q1232397   person       1712–1780   Dr. Fothergill (5)                              John Fothergill — English physician and plant collector (1712–1780)
+  0.78  Q5287363   place                    Ecton (5)                                       Ecton — village and civil parish in Northamptonshire, United Kingdom
+  0.49  Q336819    person       1705–1782   Lord Loudoun (5)                                John Campbell, 4th Earl of Loudoun — British Army general
+  0.51  Q7788931   person                   Mr. Denham (5)                                  Thomas Denham — Philadelphia merchant
+  0.68  Q47433     null                     paper money (5)                                 banknote — form of physical currency made of paper or polymer
+  0.68  Q26911     null                     profit (5)                                      economic profit — concept in economics
+  0.45  Q7529642   person       1669–1749   Sir William Keith (5)                           Sir William Keith, 4th Baronet — Colonial Governor of Pennsylvania
+  0.91  Q24861     polity       1686–       Albany (4)                                      Albany — capital city of the U.S. state of New York and seat of Albany County
+  0.43  Q7412345   person       1692–1732   Mr. Palmer (4)                                  Samuel Palmer — English printer and author
+  0.59  Q7753466   null         1721–       New England Courant (4)                         The New-England Courant — early American newspaper
+  0.82  Q123885    organisation 1660–       Royal Society (4)                               Royal Society of London — English learned society for science
+  0.49  Q20773771  null                     apprenticeship (3)                              apprenticeship — learning through work that leads to a credential that is recognized by a relevant
+  0.76  Q55721489  person       1695–1723   Aquila Rose (3)                                 Aquila Rose — 1695-1723 , poet
+  0.85  Q302       person       7 BC–30     Christ (3)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.84  Q209679    place        1754–1758   Fort Duquesne (3)                               Fort Duquesne — colonial fort at the confluence of the Allegheny and Monongahela rivers in Pennsyl
+  0.58  Q6135445   person       1710–1783   Governor Hamilton (3)                           James Hamilton — lawyer in colonial Pennsylvania
+  0.81  Q2141      place        1749–       Halifax (3)                                     Halifax — municipality in the province of Nova Scotia, Canada
+  0.81  Q2112630   person       1657–1745   Josiah Franklin (3)                             Josiah Franklin — British businessman (1657-1745)
+  0.60  Q279883    null                     Little Britain (3)                              Little Britain — street in the City of London, England
+  0.36  Q159318    null                     Moravian (3)                                    Moravian Church — Protestant Christian denomination dating back to the 15th century
+  0.55  Q19564401  person       1710–1784   Mr. Quincy (3)                                  Josiah Quincy I — American merchant, planter, soldier, and politician (1710-1784)
+  0.41  Q3142253   null         1732–1758   Poor Richard’s Almanac (3)                      Poor Richard's Almanack — 18th-century American almanac
+  0.48  Q3990728   person       1634–1703   Tryon (3)                                       Thomas Tryon — English merchant and writer (1634–1703)
+  0.81  Q669037    place                    West Indies (3)                                 West Indies — island region in the Caribbean
+  0.36  Q8022469   null                     Will’s Creek (3)                                Wills Creek — stream in Pennsylvania and Maryland, United States
+  0.81  Q209152    person       1644–1718   William Penn (3)                                William Penn — English real estate entrepreneur, philosopher, early Quaker and founder of the Prov
+  0.55  Q985592    place        1683–       Amboy (2)                                       Perth Amboy — city in Middlesex County, New Jersey, United States
+  0.55  Q4786384   person       1736–1794   Captain Kennedy (2)                             Archibald Kennedy, 11th Earl of Cassilis — Scottish noble (1736-1794)
+  0.74  Q1013523   place                    Crown Point (2)                                 Crown Point — town in New York
+  0.70  Q494134    polity       1750–       Cumberland county (2)                           Cumberland County — county in Pennsylvania, United States
+  0.45  Q4656501   work                     Dissertation on Liberty and Necessity (2)       A Dissertation on Liberty and Necessity, Pleasure and Pain — book by Benjamin Franklin
+  0.41  Q7345722   person       1700–1764   Governor Morris (2)                             Robert Hunter Morris — American judge
+  0.76  Q18716277  person       1697–       Hugh Meredith (2)                               Hugh Meredith — farmer and printer in British America
+  0.56  Q1278657   person       1711–1778   Mr. Kinnersley (2)                              Ebenezer Kinnersley — American scientist
+  0.55  Q15457735  person       1701–1766   Mr. Norris (2)                                  Isaac Norris — American politician
+  0.66  Q269323    null                     Natural Philosophy (2)                          natural philosophy — ancient philosophical study of nature and physical universe that was dominant
+  0.78  Q23115     polity                   Northamptonshire (2)                            Northamptonshire — ceremonial county in England, UK
+  0.68  Q1241308   place        –1860       Passy (2)                                       Passy — neighborhood in Paris, France; originally a village on the outskirts of Paris, then a comm
+  0.61  Q3106560   null         1728–1800   Pennsylvania Gazette (2)                        Pennsylvania Gazette — newspaper printed from 1728 until 1800 in the United States
+  0.51  Q851824    null                     persecution (2)                                 persecution — systematic mistreatment of an individual or group by another individual or group
+  0.78  Q41523     person       40–120      Plutarch (2)                                    Plutarch — Greek philosopher and historian (c. AD 46 – after AD 119)
+  0.81  Q23540     organisation 1517–       Protestant (2) + Protestants                    Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.46  Q866338    null                     providence (2)                                  divine providence — God's intervention in the Universe
+  0.70  Q3569043   person       1688–1740   Sir William Wyndham (2)                         Sir William Wyndham, 3rd Baronet — politician, died 1740
+  0.86  Q37085     person       990 BC–931 BC Solomon (2)                                     Solomon — king of Israel and son of David
+  0.72  Q2424093   person       1704–1749   Thomas Godfrey (2)                              Thomas Godfrey — American optician and inventor (1704-1749)
+  0.82  Q25330     polity       1719–       Trenton (2)                                     Trenton — capital city of the U.S. state of New Jersey and seat of Mercer County
+  0.76  Q994738    person       1700–1770   Abbé Nollet (1)                                 Jean-Antoine Nollet — French clergyman and physicist (1700-1770)
+  0.69  Q62571435  person       1667–1752   Abiah Folger (1)                                Abiah Folger — mother of Benjamin Franklin
+  0.32  Q5053587   null         1713–       Addison’s Cato (1)                              Cato, a Tragedy — play by Joseph Addison
+  0.80  Q466089    organisation 1743–       American Philosophical Society (1)              American Philosophical Society — American scholarly organization and learned society
+  0.49  Q335063    person       1717–1797   Amherst (1)                                     Jeffery Amherst, 1st Baron Amherst — British Army officer (1717–1797)
+  0.75  Q4756409   person       1686–1742   Andrew Bradford (1)                             Andrew Bradford — American journalist
+  0.70  Q4757224   person       1676–1741   Andrew Hamilton (1)                             Andrew Hamilton — American lawyer (1676–1741)
+  0.53  Q1264592   work         1662–       Art of Thinking (1)                             Port-Royal Logic — literary work
+  0.73  Q806160    place                    Banbury (1)                                     Banbury — market town and civil parish on the River Cherwell in Oxfordshire, England
+  0.69  Q4889328   person       1751–1835   Benjamin Vaughan (1)                            Benjamin Vaughan — British diplomat and politician
+  0.65  Q23220     polity                   Berkshire (1)                                   Berkshire — ceremonial and non-metropolitan but non-administrative county of England
+  0.36  Q6274409   person       1714–1788   Bishop Shipley (1)                              Jonathan Shipley — Bishop of St Asaph
+  0.82  Q213518    person       1680–1718   Blackbeard (1)                                  Blackbeard — English pirate
+  0.55  Q880829    place        1276–       Blackfriar’s (1)                                Blackfriars — area of central London, England
+  0.79  Q884674    place        1663–       Block Island (1)                                Block Island — island in Rhode Island, United States of America
+  0.56  Q885408    null                     Bloomsbury Square (1)                           Bloomsbury Square — garden square in Holborn, Camden, London
+  0.56  Q7719459   null         1704–1776   Boston News-Letter (1)                          The Boston News-Letter — first newspaper in British North America
+  0.30  Q4952525   null                     Boyle’s Lectures (1)                            Boyle Lectures — term
+  0.50  Q24340576  person       1725–1781   Captain Orme (1)                                Robert Orme — British soldier
+  0.50  Q5546530   person       1673–1718   Captain Worthilake (1)                          George Worthylake — American lighthouse keeper
+  0.43  Q5342343   person       1631–1675   Cocker (1)                                      Edward Cocker — British engraver, calligrapher and arithmetician
+  0.49  Q17066224  person       1722–1763   Colonel Clapham (1)                             William Clapham — Captain in the British Army, stationed in Nova Scotia
+  0.52  Q7791745   person       1689–1754   Colonel Lawrence (1)                            Thomas Lawrence — American mayor
+  0.54  Q27108     person       1676–1740   Colonel Spotswood (1)                           Alexander Spotswood — British soldier, explorer, and colonial administrator (1676–1740)
+  0.35  Q2301178   null         1754–1754   Colonial Congress (1)                           Albany Congress — meeting of representatives from seven of the thirteen British colonies
+  0.81  Q26718     organisation 1774–1789   Continental Congress (1)                        Continental Congress — convention of delegates that became the governing body of the United States
+  0.61  Q28003     null         1731–       Copley medal (1)                                Copley Medal — award given by the Royal Society of London
+  0.37  Q21014290  null                     Craven-street (1)                               Craven Street — street in City of Westminster, United Kingdom
+  0.69  Q3020859   person       1708–1774   Deborah Read (1)                                Deborah Read Franklin — spouse of Benjamin Franklin
+  0.50  Q6134100   person       1697–1753   Dr. Foster (1)                                  James Foster — English Baptist minister (1697-1753)
+  0.54  Q2614632   person       1711–1768   Dr. Mitchel (1)                                 John Mitchell — colonial American doctor and botanist (1711-1768)
+  0.53  Q1607145   person       1694–1771   Dr. Pemberton (1)                               Henry Pemberton — British doctor
+  0.53  Q5581516   person       1712–1784   Dr. Thomas Bond (1)                             Thomas Bond — American physician
+  0.42  Q462269    person       1715–1787   Dr. Watson (1)                                  William Watson — English physician and scientist (1715–1787)
+  0.68  Q3208398   work                     Dunciad (1)                                     The Dunciad — poem by Alexander Pope
+  0.40  Q833158    null         1708–       Dunkers (1)                                     Schwarzenau Brethren — German Anabaptist group founded 1708
+  0.62  Q159579    null                     excise (1)                                      excise — goods tax levied at the moment of manufacture rather than sale
+  0.45  Q846686    null                     Fleet-street (1)                                Fleet Street — street in the City of London, England
+  0.50  Q7790801   person       1709–1751   Friend Hopkinson (1)                            Thomas Hopkinson — American lawyer (1709-1751)
+  0.47  Q515965    place        1673–       Frontenac (1)                                   Fort Frontenac — fort in Kingston, Ontario, Canada
+  0.55  Q2348767   person       1721–1795   General Conway (1)                              Henry Seymour Conway — Irish politician; (1721-1795)
+  0.65  Q5538228   person       1718–1782   George Croghan (1)                              George Croghan — Colonial American merchant
+  0.66  Q16212033  person       1639–1716   George Keith (1)                                George Keith — Scottish missionary 1638-1716
+  0.43  Q279890    null         1683–       Germantown (1)                                  Germantown — neighborhood in Philadelphia, Pennsylvania, United States
+  0.75  Q3105876   person       1703–1764   Gilbert Tennent (1)                             Gilbert Tennent — American minister (1703–1764)
+  0.61  Q1046042   work                     Golden Verses (1)                               The golden verses of Pythagoras — literary work
+  0.53  Q8006177   person       1688–1729   Governor Burnet (1)                             William Burnet — British governor of New York and New Jersey
+  0.53  Q12066351  person       1722–1805   Governor Pownall (1)                            Thomas Pownall — British colonial official, Governor of Massachusetts Bay Province (1722-1805)
+  0.55  Q331323    person       1694–1771   Governor Shirley (1)                            William Shirley — British governor of Massachusetts and then of the Bahamas (1694-1771)
+  0.36  Q18527611  person       1695–1774   Governor Thomas (1)                             George Thomas — colonial governor (18th century)
+  0.42  Q6134937   person       1683–1737   Greenwood (1)                                   James Greenwood — English grammarian
+  0.37  Q427293    null         1731–       Hadley’s Quadrant (1)                           octant — measuring instrument used primarily in navigation; type of reflecting instrument
+  0.78  Q310326    person       1660–1753   Hans Sloane (1)                                 Hans Sloane — Irish botanist, doctor, and collector (1660-1753)
+  0.60  Q6134188   person       1697–1735   James Franklin (1)                              James Franklin — American colonial author, printer, newspaper publisher, and almanac publisher
+  0.58  Q6138174   person       1674–1751   James Logan (1)                                 James Logan — Scots-Irish emigrant to the colony of Pennsylvania (20 October 1674 – 31 October 175
+  0.76  Q6141793   person       1705–1762   James Ralph (1)                                 James Ralph — English political writer and historian
+  0.81  Q108206    person       1628–1688   John Bunyan (1)                                 John Bunyan — English writer and preacher (1628–1688)
+  0.51  Q28124131  person       –1746       Joseph Breintnal (1)                            Joseph Breintnall — American journalist
+  0.53  Q8004347   person       1704–1780   Judge Allen (1)                                 William Allen — American merchant and judge (1704-1780)
+  0.58  Q277569    null                     liberty of conscience (1)                       freedom of thought — freedom of an individual to hold or consider a fact, viewpoint, or thought, i
+  0.40  Q22688     null                     liberty of the press (1)                        freedom of the press — freedom of communication and expression through mediums including various e
+  0.57  Q2736153   null                     Lincoln’s Inn Fields (1)                        Lincoln's Inn Fields — public square in London, England, UK
+  0.38  Q5497489   person       1731–1771   Lord Baltimore (1)                              Frederick Calvert, 6th Baron Baltimore — proprietor of Maryland (1731–1771)
+  0.41  Q335274    person       1690–1763   Lord Granville (1)                              John Carteret, 2nd Earl Granville — British statesman (1690-1763)
+  0.39  Q3081687   person       1718–1794   Lord Hertford (1)                               Francis Seymour-Conway, 1st Marquess of Hertford — British diplomat
+  0.39  Q335725    person       1697–1764   Lord Macclesfield (1)                           George Parker, 2nd Earl of Macclesfield — English astronomer (1697–1764)
+  0.60  Q10953913  null                     luxury (1)                                      luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.54  Q686541    person       1709–1778   M. Dalibard (1)                                 Thomas-François Dalibard — French physicist
+  0.54  Q999471    person       1720–1800   M. le Roy (1)                                   Jean Baptiste Le Roy — French physicist and chemist (1720-1800)
+  0.67  Q3376357   work                     Magnalia Christi Americana (1)                  Magnalia Christi Americana — book by Cotton Mather
+  0.54  Q1411294   place                    Marly (1)                                       Marly-la-Ville — commune in Val-d'Oise, France
+  0.50  Q6835419   person       1687–1741   Michael Welfare (1)                             Michael Wohlfahrt — leader of the Ephrata Community
+  0.52  Q6865702   null                     Minisink (1)                                    Minisink — loosely defined region of the Upper Delaware Valley in northwestern New Jersey, northea
+  0.80  Q612523    work         1722–       Moll Flanders (1)                               Moll Flanders — novel by Daniel Defoe
+  0.54  Q572877    person       1713–1784   Mr. Benezet (1)                                 Anthony Benezet — American quaker teacher and abolitionist
+  0.56  Q550798    person       1718–1772   Mr. Canton (1)                                  John Canton — British physicist
+  0.50  Q19818399  person       1714–1772   Mr. David Hall (1)                              David Hall — Scottish printer and publisher, business partner of Benjamin Franklin
+  0.50  Q7699549   person       –1758       Mr. Francis (1)                                 Tench Francis, Sr. — American colonist
+  0.51  Q6128503   person       1691–1756   Mr. James Alexander (1)                         James Alexander — American lawyer in colonial New York
+  0.51  Q15072648  person       1704–1776   Mr. Secretary Peters (1)                        Richard Peters — British cleric (1704–1776)
+  0.54  Q589759    person       1789–1866   Mr. Sparks (1)                                  Jared Sparks — American historian, educator, and Unitarian minister (1789-1866)
+  0.50  Q7184446   person       1703–1789   Mr. Syng (1)                                    Philip Syng — American silversmith (1703-1789)
+  0.53  Q7793095   person       1702–1775   Mr. Thomas Penn (1)                             Thomas Penn — son of William Penn, founder of the Province of Pennsylvania
+  0.50  Q16845683  person       1700–1761   Mr. William Hunter (1)                          William Hunter — Publisher in Colonial America
+  0.70  Q16859552  person       1687–1761   Nicholas Scull (1)                              Nicholas Scull II — American cartographer
+  0.75  Q2048624   work         1740–       Pamela (1)                                      Pamela; or, Virtue Rewarded — 1740 novel by Samuel Richardson
+  0.71  Q314333    person       1747–1792   Paul Jones (1)                                  John Paul Jones — American naval officer (1747–1792)
+  0.32  Q3373236   null                     Paxton affair (1)                               Paxton Boys — drunken vigilantes who slaughtered Susquehannock people in 1763
+  0.34  Q606116    null                     Pennsylvania Fireplaces (1)                     Franklin stove — type of fireplace
+  0.76  Q1350818   person       1694–1768   Peter Collinson (1)                             Peter Collinson — English botanist (1694-1768)
+  0.61  Q7174025   person       1617–1690   Peter Folger (1)                                Peter Folger — American interpreter
+  0.78  Q51613     work         54–         Philippians (1)                                 Epistle to the Philippians — eleventh book in the New Testament
+  0.43  Q165349    person       1707–1751   Prince Frederic (1)                             Frederick, Prince of Wales — heir apparent to the British throne from 1727 until his death
+  0.62  Q17946     null                     public opinion (1)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.55  Q23308014  work                     Religion of Nature (1)                          The Religion of Nature Delineated — 1722 book by William Wollaston
+  0.51  Q295941    person       1689–1761   Richardson (1)                                  Samuel Richardson — English writer and printer (1689–1761)
+  0.70  Q196653    person                   Saint Veronica (1)                              Saint Veronica — Christian saint
+  0.58  Q1472049   null                     Salisbury Plain (1)                             Salisbury Plain — chalk plateau in England
+  0.68  Q605122    place                    Schuylkill (1)                                  Schuylkill River — river in eastern Pennsylvania, United States
+  0.70  Q5416908   person       1694–1758   Sir Everard Fawkener (1)                        Everard Fawkener — British diplomat (1694-1758)
+  0.53  Q981207    person       1653–1709   Sir Godfrey Copley (1)                          Sir Godfrey Copley, 2nd Baronet — British landowner and MP. (1653-1709)
+  0.46  Q328144    person       1704–1792   Spangenberg (1)                                 August Gottlieb Spangenberg — German theologian and minister; bishop of the Moravian Brethren (170
+  0.32  Q3494229   null                     Spring Garden (1)                               Spring Gardens — street in London, England
+  0.70  Q209688    place                    St. George’s Channel (1)                        St George's Channel — sea channel between Ireland and Wales, connecting the Irish Sea to the north
+  0.55  Q2685778   place                    Twyford (1)                                     Twyford — village and civil parish in Hampshire, England
+  0.54  Q7885687   null                     Union Fire Company (1)                          Union Fire Company — First volunteer fire company in North America
+  0.71  Q146747    place                    Vauxhall (1)                                    Vauxhall — area in the London Borough of Lambeth, England
+  0.83  Q1398      person       70 BC–19 BC Virgil (1)                                      Virgil — Roman poet (1st century BC)
+  0.75  Q7773941   work         1758–       Way to Wealth (1)                               The Way to Wealth — essay by B. Franklin
+  0.72  Q913499    place                    Wellingborough (1)                              Wellingborough — market town in Northamptonshire, England
+  0.59  Q8005827   person       1663–1752   William Bradford (1)                            William Bradford — Early English-born printer in North America
+  0.65  Q4020008   person       1730–1813   William Franklin (1)                            William Franklin — American soldier, attorney, and colonial administrator
+  0.57  Q141302302 person       1701–1757   William Parsons (1)                             William Parsons — English Surveyor
+  0.53  Q15487954  person       1760–1823   Wm. Temple Franklin (1)                         William Temple Franklin — American diplomat
+  0.46  Q322001    person       1659–1724   Wollaston (1)                                   William Wollaston — English philosopher (1659-1724)
+  0.80  Q129772    person       430 BC–354 BC Xenophon (1)                                    Xenophon — Greek philosopher, historian, and soldier (c.430–355/354 BC)
+
+Review: not fed until a human flips them (overrides): 158
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.71  Q1520966   organisation             Assembly (67) + General Assembly                New Zealand Parliament — unicameral legislature of New Zealand
+        the name is one word of its name; undated; 35 sitelinks; 65 mentions; no other candidate; held: a one-word name for an item known to 35 sites; also as General Assembly (2)
+  0.68  Q302       person       7 BC–30     God (20) + Yes                                  Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+        the name is one word of its name; 7 BC–30, before the era; 349 sitelinks; 18 mentions; next: Q345 Mary; held: Q345 Mary is close behind; also as Yes (2)
+  0.75  Q6141793   person       1705–1762   Ralph (19)                                      James Ralph — English political writer and historian
+        the name is one word of its name; 1705–1762, in the era 1706–1790; 7 sitelinks; 19 mentions; no other candidate; held: a one-word name for an item known to 7 sites
+  0.80  Q22905     polity                   Bradford (15)                                   Bradford — city and largest settlement in the City of Bradford district, Yorkshire, England
+        the name is its label; undated; 91 sitelinks; 15 mentions; next: Q896940 Bradford-on-Avon; held: the book's longer names give "Bradford" to Q4756409 Andrew Bradford (Andrew Bradford) and Q8005827 William Bradford (William Bradford)
+  0.71  Q34969     person       1706–1790   Benjamin (14) + American, Benj                  Benjamin Franklin — American polymath and statesman (1706–1790)
+        the name is one word of its name; 1706–1790, in the era 1706–1790; 217 sitelinks; 8 mentions; next: Q817379 Benjamin; also as American (5), Benj (1)
+  0.73  Q2076243   polity                   Collins (10)                                    Collins — city in Covington County, Mississippi, United States
+        the name is its label; undated; 39 sitelinks; 10 mentions; next: Q2623883 William Collins; held: a one-word name for an item known to 39 sites; "Collins" tags Q573040 in the book now
+  0.68  Q5081386   person       1759–1817   Osborne (10) + Charles Osborne                  Charles Osborne — Member of Parliament in Ireland
+        the name is one word of its name; 1759–1817, in the era 1706–1790; 1 sitelinks; 9 mentions; no other candidate; held: a one-word name for an item known to 1 sites; also as Charles Osborne (1)
+  0.57  Q34640     place                    English (9)                                     English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+        the name is one word of its name; undated; 130 sitelinks; 9 mentions; next: Q2017605 English; held: Q2017605 English is close behind; "Channel" is a common word of the book
+  0.74  Q200028    place                    Hamilton (9)                                    Hamilton — largest city in New Zealand's Waikato region
+        the name is its label; undated; 81 sitelinks; 9 mentions; next: Q4131 Hamilton; held: Q4131 Hamilton is close behind; the book's longer names give "Hamilton" to Q4757224 Andrew Hamilton (Andrew Hamilton) and Q6135445 James Hamilton (Governor Hamilton)
+  0.76  Q44015     person       11–99       John (8)                                        John the Apostle — apostle of Jesus; son of Zebedee and Salome, brother of James; traditionally id
+        the name is one of its aliases; 11–99, before the era; 104 sitelinks; 8 mentions; next: Q328804 John the Evangelist; held: Q328804 John the Evangelist is close behind; the book's longer names give "John" to Q131413497 John Bigelow (John Bigelow) and Q108206 John Bunyan (John Bunyan) and Q6224338 John Charles Clifton (John Clifton) and Q3181688 John Hanbury (John Hanbury) and Q294651 John Stuart, 3rd Earl of Bute (John St)
+  0.91  Q2276259   place        1768–       Meredith (8)                                    Meredith — town in Belknap County, New Hampshire, United States of America
+        the name is its label; 1768–, in the era 1706–1790; 30 sitelinks; 8 mentions; next: Q18716277 Hugh Meredith; held: a one-word name for an item known to 30 sites
+  0.73  Q236736    place                    Vernon (8)                                      Vernon — French commune in Eure, Normandy
+        the name is its label; undated; 66 sitelinks; 8 mentions; next: Q475808 Vernon; held: Q475808 Vernon is close behind
+  0.69  Q2231010   place                    Denham (7)                                      Denham — city in Minnesota, United States
+        the name is its label; undated; 33 sitelinks; 7 mentions; next: Q1231777 Dixon Denham; held: Q1231777 Dixon Denham is close behind; a one-word name for an item known to 33 sites
+  0.57  Q16212033  person       1639–1716   Keith (7)                                       George Keith — Scottish missionary 1638-1716
+        the name is one word of its name; 1639–1716, in the era 1706–1790; 5 sitelinks; 7 mentions; next: Q7529642 Sir William Keith, 4th Baronet; held: Q7529642 Sir William Keith, 4th Baronet is close behind; a one-word name for an item known to 5 sites; the book's longer names give "Keith" to Q16212033 George Keith (George Keith) and Q7529642 Sir William Keith, 4th Baronet (William Keith, Sir William Keith)
+  0.72  Q331323    person       1694–1771   Shirley (7)                                     William Shirley — British governor of Massachusetts and then of the Bahamas (1694-1771)
+        the name is one word of its name; 1694–1771, in the era 1706–1790; 14 sitelinks; 7 mentions; no other candidate; held: a one-word name for an item known to 14 sites
+  0.66  Q656       place        1703–       St (7) + Peters                                 Saint Petersburg — federal city and former capital of Russia
+        the name is one word of its name; 1703–, in the era 1706–1790; 273 sitelinks; 5 mentions; next: Q1754 Stockholm; held: Q1754 Stockholm is close behind; also as Peters (2)
+  0.66  Q214062    person       1734–1797   Thomas (7) + Wright                             Joseph Wright of Derby — 18th-century British painter (1734–1797)
+        the name is one of its aliases; 1734–1797, in the era 1706–1790; 44 sitelinks; 1 mention; next: Q381698 John Michael Wright; also as Wright (1)
+  0.68  Q2380417   place                    Whitefield (7)                                  Whitefield — town in Haskell County, Oklahoma, United States
+        the name is its label; undated; 31 sitelinks; 7 mentions; next: Q3448486 Whitefield; held: Q3448486 Whitefield is close behind; a one-word name for an item known to 31 sites
+  0.59  Q12784354  person       1700–       Almanac (5)                                     Almanach — painter
+        only the start of its name matches; 1700–1790, in the era 1706–1790; 2 sitelinks; 5 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 2 sites
+  0.63  Q6373      organisation 1753–       British (5)                                     British Museum — national museum in London, United Kingdom
+        the name is one word of its name; 1753–, in the era 1706–1790; 110 sitelinks; 5 mentions; next: Q25305 British Virgin Islands; held: Q25305 British Virgin Islands is close behind
+  0.71  Q1232397   person       1712–1780   Fothergill (5)                                  John Fothergill — English physician and plant collector (1712–1780)
+        the name is one word of its name; 1712–1780, in the era 1706–1790; 14 sitelinks; 5 mentions; no other candidate; held: a one-word name for an item known to 14 sites
+  0.59  Q962499    polity       1715–       Morris (5)                                      Morristown — town in Morris County, New Jersey, United States
+        only the start of its name matches; 1715–, in the era 1706–1790; 52 sitelinks; 5 mentions; next: Q7345722 Robert Hunter Morris; held: only the start of its name matches; the book's longer names give "Morris" to Q7345722 Robert Hunter Morris (Governor Morris) and Q109809827 James Morris (James Morris)
+  0.72  Q129987    person       1650–1702   William (5)                                     William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+        the name is one of its aliases; 1650–1702, before the era; 90 sitelinks; 5 mentions; next: Q692 William Shakespeare; held: Q692 William Shakespeare is close behind; the book's longer names give "William" to Q209152 William Penn (William Penn) and Q8006978 William Coleman (William Coleman) and Q3569043 Sir William Wyndham, 3rd Baronet (William Wyndham, Sir William Wyndham) and Q8004347 William Allen (William Allen) and Q8005827 William Bradford (William Bradford) and Q944360 William Hunter (William Hunter) and Q7529642 Sir William Keith, 4th Baronet (William Keith, Sir William Keith) and Q141302302 William Parsons (William Parsons) and Q4020008 William Franklin (William Franklin) and Q16845683 William Hunter (Mr. William Hunter)
+  0.67  Q19128351  work         1788–       Americans (4)                                   Americans — opera by Ivan Krylov
+        the name is its label; 1788, in the era; 3 sitelinks; 4 mentions; next: Q141817 German Americans; held: Q141817 German Americans is close behind; a one-word name for an item known to 3 sites
+  0.76  Q1091892   place                    Courant (4)                                     Courant — commune in Charente-Maritime, France
+        the name is its label; undated; 35 sitelinks; 4 mentions; next: Q508582 Courantyne River; held: a one-word name for an item known to 35 sites
+  0.66  Q1002133   place                    Dunbar (4)                                      Dunbar — town in East Lothian, Scotland, UK
+        the name is its label; undated; 39 sitelinks; 4 mentions; next: Q2164294 Dunbar; held: Q2164294 Dunbar is close behind; a one-word name for an item known to 39 sites
+  0.56  Q1428061   place                    Gnadenhut (4)                                   Gnadenhutten — village in Tuscarawas County, Ohio, United States
+        only the start of its name matches; undated; 28 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 28 sites
+  0.63  Q76721     person       1060–1100   Godfrey (4)                                     Godfrey of Bouillon — Medieval Frankish knight
+        the name is one word of its name; 1060–1100, before the era; 72 sitelinks; 4 mentions; next: Q981207 Sir Godfrey Copley, 2nd Baronet; held: the book's longer names give "Godfrey" to Q2424093 Thomas Godfrey (Thomas Godfrey) and Q981207 Sir Godfrey Copley, 2nd Baronet (Godfrey Copley, Sir Godfrey Copley)
+  0.67  Q18160600  person       1777–1860   Holmes (4)                                      James Holmes — English miniature watercolour portrait artist and painting instructor (1777–1860)
+        the name is one of its aliases; 1777–1860, in the era 1706–1790; 4 sitelinks; 4 mentions; next: Q1677713 Robert Holmes; held: a one-word name for an item known to 4 sites
+  0.53  Q911673    organisation 1724–1968   Messrs (4) + Orme                               Longman — British publishing company (est. 1724, London)
+        the name is one word of its name; 1724–1968, in the era 1706–1790; 23 sitelinks; 1 mention; next: Q1362376 Ormes; held: a one-word name for an item known to 23 sites; also as Orme (1)
+  0.60  Q2336911   person       1790–1831   October (4) + Thursday                          Thursday October Christian I — Pitcairn Island leader (1790-1831)
+        the name is one word of its name; 1790–1831, in the era 1706–1790; 16 sitelinks; 3 mentions; next: Q116476883 October; held: a one-word name for an item known to 16 sites; also as Thursday (1)
+  0.80  Q2076150   place        1727–       Palmer (4)                                      Palmer — city in Hampden County, Massachusetts, United States
+        the name is its label; 1727–, in the era 1706–1790; 38 sitelinks; 4 mentions; next: Q304679 Palmer Archipelago; held: a one-word name for an item known to 38 sites
+  0.62  Q29021418  person       1709–1766   Robert Grace (4) + Grace                        Robert Grace — American cast iron manufacturer
+        the name is its label; 1709–1766, in the era 1706–1790; 0 sitelinks; 3 mentions; next: Q76237775 Robert Grace; held: Q76237775 Robert Grace is close behind; also as Grace (1)
+  0.71  Q468280    person       1771–1810   Brockden (3) + Charles Brockden                 Charles Brockden Brown — American novelist, historian and editor (1771-1810)
+        the name’s words are in its name; 1771–1810, in the era 1706–1790; 33 sitelinks; 1 mention; no other candidate; also as Charles Brockden (1)
+  0.80  Q1350818   person       1694–1768   Collinson (3)                                   Peter Collinson — English botanist (1694-1768)
+        the name is one of its aliases; 1694–1768, in the era 1706–1790; 15 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 15 sites
+  0.54  Q690795    place                    Innis (3)                                       Innisfail — town in Queensland
+        only the start of its name matches; undated; 20 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 20 sites
+  0.48  Q43266     place                    Moravians (3)                                   Moravia — historical land in the Czech Republic
+        only the start of its name matches; undated; 102 sitelinks; 3 mentions; next: Q938497 Venus of Moravany; held: only the start of its name matches
+  0.76  Q759831    person       1594–1644   Almanack (2)                                    Wouter Crabeth II — Dutch painter (1594-1644)
+        the name is one of its aliases; 1594–1644, before the era; 14 sitelinks; 2 mentions; next: Q12784354 Almanach; held: a one-word name for an item known to 14 sites
+  0.76  Q813330    place                    Beatty (2)                                      Beatty — census-designated place in Nye County, Nevada, United States
+        the name is its label; undated; 31 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 31 sites
+  0.60  Q47716     polity       1670–       Charles (2)                                     Charleston — largest city in the U.S. state of South Carolina
+        the name is one word of its name; 1670–, in the era 1706–1790; 91 sitelinks; 2 mentions; next: Q468280 Charles Brockden Brown; held: the book's longer names give "Charles" to Q468280 Charles Brockden Brown (Charles Brockden) and Q5081386 Charles Osborne (Charles Osborne)
+  0.64  Q200464    polity       1415–1999   Colonial (2)                                    Portuguese Empire — global empire centered in Portugal (1415–1999)
+        the name is one word of its name; 1415–1999, in the era 1706–1790; 92 sitelinks; 2 mentions; next: Q501789 Colonial Heights
+  0.61  Q46        place                    Continent (2) + European                        Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 1 mention; no other candidate; also as European (1)
+  0.68  Q21464420  person       1682–1743   Cooper (2) + Joseph Cooper                      Joseph Cooper — British painter
+        the name is one of its aliases; 1682–1743, in the era 1706–1790; 1 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 1 sites; also as Joseph Cooper (1)
+  0.62  Q23360     polity                   Cumberland (2)                                  Cumberland — historic county of England
+        the name is its label; undated; 41 sitelinks; 2 mentions; next: Q497788 Cumberland County; held: Q497788 Cumberland County is close behind
+  0.65  Q686541    person       1709–1778   Dalibard (2)                                    Thomas-François Dalibard — French physicist
+        the name is one word of its name; 1709–1778, in the era 1706–1790; 11 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 11 sites
+  0.66  Q209679    place        1754–1758   Duquesne (2)                                    Fort Duquesne — colonial fort at the confluence of the Allegheny and Monongahela rivers in Pennsyl
+        the name is one word of its name; 1754–1758, in the era 1706–1790; 17 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 17 sites
+  0.62  Q115148    polity       1683–       Dutch (2)                                       Dutchess County — county in New York, United States
+        only the start of its name matches; 1683–, in the era 1706–1790; 55 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.54  Q23436     polity       601–        Ed (2)                                          Edinburgh — capital city of Scotland, United Kingdom
+        only the start of its name matches; 601–, in the era 1706–1790; 193 sitelinks; 2 mentions; next: Q1026286 Ed; held: only the start of its name matches; "Edinburgh" tags Q160302 in the book now
+  0.74  Q5416908   person       1694–1758   Everard (2) + Everard Fawkener                  Everard Fawkener — British diplomat (1694-1758)
+        the name is its label; 1694–1758, in the era 1706–1790; 3 sitelinks; 1 mention; no other candidate; also as Everard Fawkener (1)
+  0.69  Q1426707   place        1748–       Fort George (2)                                 Fort George — 18th-century fortress built in the Scottish Highlands in the aftermath of the Jacobi
+        the name is its label; 1748–, in the era 1706–1790; 15 sitelinks; 2 mentions; next: Q633264 Fort Amsterdam; held: Q633264 Fort Amsterdam is close behind
+  0.67  Q48438     person       275–303     George (2)                                      Saint George — Christian saint and martyr (died 303)
+        the name is one of its aliases; 275–303, before the era; 97 sitelinks; 2 mentions; next: Q5679 Lord Byron; held: Q5679 Lord Byron is close behind; the book's longer names give "George" to Q1426707 Fort George (Fort George) and Q18730365 George Webb (George Webb) and Q5538228 George Croghan (George Croghan) and Q16212033 George Keith (George Keith)
+  0.61  Q18730365  person       1581–1642   George Webb (2)                                 George Webb — Church of Ireland bishop of Limerick (1581-1642)
+        the name is its label; 1581–1642, before the era; 1 sitelinks; 2 mentions; next: Q40346406 George Webb; held: Q40346406 George Webb is close behind
+  0.58  Q3181688   person       1664–1734   Hanbury (2) + John Hanbury                      John Hanbury — Welsh ironmaster and MP; (1664-1734)
+        the name is its label; 1664–1734, in the era 1706–1790; 2 sitelinks; 1 mention; next: Q733545 John Hanbury; held: Q733545 John Hanbury is close behind; also as John Hanbury (1)
+  0.62  Q24169384  work         1400 BC–    Immodest (2)                                    Immodest Venus — paleolithic Venus figurine
+        the name is one word of its name; 1400 BC, before the era; 8 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 8 sites
+  0.63  Q1278657   person       1711–1778   Kinnersley (2)                                  Ebenezer Kinnersley — American scientist
+        the name is one word of its name; 1711–1778, in the era 1706–1790; 5 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 5 sites
+  0.52  Q5679      person       1788–1824   Lor (2)                                         Lord Byron — English Romantic poet and lyricist (1788–1824)
+        only the start of its name matches; 1788–1824, in the era 1706–1790; 221 sitelinks; 2 mentions; next: Q302 Jesus Christ; held: only the start of its name matches; Q302 Jesus Christ is close behind
+  0.69  Q495310    polity       1757–       Loudoun (2)                                     Loudoun County — county in Virginia, United States
+        the name is one word of its name; 1757–, in the era 1706–1790; 49 sitelinks; 2 mentions; no other candidate
+  0.58  Q115476    place                    Lyons (2)                                       Lyons-la-Forêt — commune in Eure, France
+        the name is one of its aliases; undated; 47 sitelinks; 2 mentions; next: Q2310168 Lyons; held: Q2310168 Lyons is close behind
+  0.74  Q182343    place                    Niagara (2)                                     Niagara River — watercourse on the boundary of Canada and the United States
+        the name is one of its aliases; undated; 67 sitelinks; 2 mentions; no other candidate
+  0.63  Q2637381   place                    Norris (2)                                      Norris — human settlement in Pickens County, South Carolina, United States of America
+        the name is its label; undated; 29 sitelinks; 2 mentions; next: Q2312693 Lake Delton; held: Q2312693 Lake Delton is close behind; a one-word name for an item known to 29 sites
+  0.43  Q4915      place                    Oh (2)                                          Ohio River — river in the midwestern United States
+        only the start of its name matches; undated; 89 sitelinks; 2 mentions; next: Q1428061 Gnadenhutten; held: only the start of its name matches; Q1428061 Gnadenhutten is close behind
+  0.62  Q233992    person       1762–1812   Spence (2)                                      Spencer Perceval — 19th-century prime minister of the United Kingdom (1762–1812)
+        only the start of its name matches; 1762–1812, in the era 1706–1790; 55 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.64  Q15487954  person       1760–1823   Temple (2)                                      William Temple Franklin — American diplomat
+        the name is one word of its name; 1760–1823, in the era 1706–1790; 7 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 7 sites
+  0.74  Q597246    place                    Webb (2)                                        Webb — town in New York, United States
+        the name is its label; undated; 20 sitelinks; 2 mentions; next: Q18730365 George Webb; held: a one-word name for an item known to 20 sites
+  0.69  Q8006978   person       1766–1829   William Coleman (2)                             William Coleman — Editor of The New York Evening Post
+        the name is its label; 1766–1829, in the era 1706–1790; 5 sitelinks; 2 mentions; next: Q130571851 William Coleman
+  0.70  Q3569043   person       1688–1740   William Wyndham (2)                             Sir William Wyndham, 3rd Baronet — politician, died 1740
+        the name is one of its aliases; 1688–1740, in the era 1706–1790; 12 sitelinks; 2 mentions; next: Q16849886 Sir William Wyndham, 1st Baronet
+  0.47  Q137739460 person       1724–1790   Abel James (1)                                  Q137739460 — Year Elected: Residency: Resident Living? : Deceased Birth Date: 1724 Death Date: 10/
+        only the start of its name matches; 1724–1790, in the era 1706–1790; 0 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.57  Q3603527   person                   Abiah (1)                                       Abijah — male human biblical figure in 1 Samuel 8:2, judge of Israel, son of Samuel
+        the name is one of its aliases; of legend; 3 sitelinks; 1 mention; next: Q2821601 Abiah Darby; held: a one-word name for an item known to 3 sites
+  0.62  Q813031    work         712–        An Account (1)                                  Kojiki — 8th-century Japanese chronicle
+        the name’s words are in its name; 712, before the era; 67 sitelinks; 1 mention; next: Q636364 Hōjōki
+  0.65  Q43399     person       6 BC–60     Andrew (1)                                      Andrew the Apostle — religious figure of the Christian faith
+        the name is one of its aliases; 6 BC–60, before the era; 103 sitelinks; 1 mention; next: Q11817 Andrew Jackson; held: Q11817 Andrew Jackson is close behind; the book's longer names give "Andrew" to Q4756409 Andrew Bradford (Andrew Bradford) and Q4757224 Andrew Hamilton (Andrew Hamilton)
+  0.66  Q313415    person       932 BC–870 BC Asaph (1)                                       Asa — Third King of Judah
+        the name is one of its aliases; 932 BC–870 BC, before the era; 55 sitelinks; 1 mention; next: Q721005 Asaph
+  0.53  Q84        place        47–         August (1)                                      London — capital and largest city of England and the United Kingdom
+        only the start of its name matches; 47–, in the era 1706–1790; 357 sitelinks; 1 mention; next: Q123057 Augustin-Pyramus de Candolle; held: only the start of its name matches
+  0.45  Q5779      place        1205–       Band (1)                                        Banda Aceh — city in Aceh Province, Indonesia
+        only the start of its name matches; 1205–, in the era 1706–1790; 82 sitelinks; 1 mention; next: Q12080772 Band; held: only the start of its name matches; Q12080772 Band is close behind
+  0.45  Q93191     organisation             Baptist (1)                                     Baptists — evangelical Christian movement
+        the name is one word of its name; undated; 94 sitelinks; 1 mention; next: Q3087909 Jean-Baptiste Monnoyer; held: Q3087909 Jean-Baptiste Monnoyer is close behind
+  0.55  Q16265     place                    Bard (1)                                        Bard-le-Régulier — commune in Côte-d'Or, France
+        the name is one of its aliases; undated; 46 sitelinks; 1 mention; next: Q543097 Bard-lès-Époisses; held: Q543097 Bard-lès-Époisses is close behind
+  0.48  Q972075    person       1165–1184   Benezet (1)                                     Bénézet of Avignon — French saint
+        the name is one word of its name; 1165–1184, before the era; 17 sitelinks; 1 mention; next: Q572877 Anthony Benezet; held: Q572877 Anthony Benezet is close behind; a one-word name for an item known to 17 sites
+  0.58  Q2083933   place                    Bigelow (1)                                     Bigelow — human settlement in Nobles County, Minnesota, United States of America
+        the name is its label; undated; 37 sitelinks; 1 mention; next: Q1236142 Jacob Bigelow; held: Q1236142 Jacob Bigelow is close behind; a one-word name for an item known to 37 sites
+  0.55  Q880829    place        1276–       Blackfriar (1)                                  Blackfriars — area of central London, England
+        only the start of its name matches; 1276–, in the era 1706–1790; 16 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 16 sites
+  0.40  Q399447    place                    Bonnell (1)                                     Bonnelles — commune in Yvelines, France
+        only the start of its name matches; undated; 37 sitelinks; 1 mention; next: Q4942177 Bonnell Thornton; held: only the start of its name matches; a one-word name for an item known to 37 sites
+  0.73  Q49114     organisation 1765–       Brown (1)                                       Brown University — private university in Providence, Rhode Island, United States
+        the name is one of its aliases; 1765–, in the era 1706–1790; 76 sitelinks; 1 mention; next: Q468280 Charles Brockden Brown
+  0.51  Q108206    person       1628–1688   Bunyan (1)                                      John Bunyan — English writer and preacher (1628–1688)
+        the name is one word of its name; 1628–1688, before the era; 83 sitelinks; 1 mention; next: Q1921307 Bünyan; held: Q1921307 Bünyan is close behind
+  0.60  Q1699461   person       1784–1868   Burnet (1)                                      John Burnet — Scottish engraver and painter (1784-1868)
+        the name is one of its aliases; 1784–1868, in the era 1706–1790; 4 sitelinks; 1 mention; next: Q8006177 William Burnet; held: a one-word name for an item known to 4 sites
+  0.72  Q2222379   place                    Burton (1)                                      Burton — town in Washington County, Texas, US
+        the name is its label; undated; 29 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 29 sites
+  0.59  Q16572     place                    Canton (1)                                      Guangzhou — capital city of Guangdong Province, China
+        the name is one of its aliases; undated; 173 sitelinks; 1 mention; next: Q15175 Guangdong; held: Q15175 Guangdong is close behind
+  0.49  Q305387    person                   Capt (1)                                        Kathryn Janeway — fictional character from Star Trek: Voyager
+        only the start of its name matches; undated; 27 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 27 sites
+  0.65  Q283676    person       1746–1813   Cato (1)                                        Robert R. Livingston — (1746-1813) American lawyer, politician, diplomat and founding father
+        the name is one of its aliases; 1746–1813, in the era 1706–1790; 26 sitelinks; 1 mention; next: Q3028750 Dionysius Cato; held: a one-word name for an item known to 26 sites
+  0.70  Q27760437  work         1770–       Chastity (1)                                    Chastity — painting by José del Castillo
+        the name is its label; 1770, in the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.43  Q65040875  work         1350–       Cloisters (1)                                   Hebrew Bible — illuminated 14th century codex in the Cloisters collection of the Metropolitan Muse
+        the name is one word of its name; 1350, before the era; 5 sitelinks; 1 mention; next: Q20201150 The Cloisters Apocalypse; held: Q20201150 The Cloisters Apocalypse is close behind; a one-word name for an item known to 5 sites
+  0.62  Q18125     polity       1301–       Cotton (1)                                      Manchester — city in Greater Manchester, England
+        only the start of its name matches; 1301–, in the era 1706–1790; 186 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.48  Q183544    polity       1297–       Count (1)                                       County Meath — county in Ireland, formerly known as East Meath
+        only the start of its name matches; 1297–, in the era 1706–1790; 71 sitelinks; 1 mention; next: Q169923 County Galway; held: only the start of its name matches
+  0.64  Q19818399  person       1714–1772   David Hall (1)                                  David Hall — Scottish printer and publisher, business partner of Benjamin Franklin
+        the name is its label; 1714–1772, in the era 1706–1790; 2 sitelinks; 1 mention; next: Q113990930 David Hall
+  0.84  Q1393      polity       1787–       Delaware (1)                                    Delaware — state of the United States of America
+        the name is its label; 1787–, in the era 1706–1790; 223 sitelinks; 1 mention; next: Q1068072 University of Delaware; held: "Delaware" tags Q143762 in the book now; "DE" is a common word of the book
+  0.67  Q5546569   person       1751–1837   Earl of Egremont (1)                            George Wyndham, 3rd Earl of Egremont — British earl and art collector (1751-1837)
+        the name’s words are in its name; 1751–1837, in the era 1706–1790; 6 sitelinks; 1 mention; no other candidate
+  0.72  Q2230918   place                    Emmons (1)                                      Emmons — human settlement in Freeborn County, Minnesota, United States of America
+        the name is its label; undated; 36 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 36 sites
+  0.57  Q6134100   person       1697–1753   Foster (1)                                      James Foster — English Baptist minister (1697-1753)
+        the name is one word of its name; 1697–1753, in the era 1706–1790; 2 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 2 sites
+  0.52  Q5432      person       1746–1828   Francis (1)                                     Francisco Goya — Spanish painter and printmaker (1746–1828)
+        only the start of its name matches; 1746–1828, in the era 1706–1790; 189 sitelinks; 1 mention; next: Q209615 Francisco de Zurbarán; held: only the start of its name matches
+  0.60  Q2138      place        1785–       Frederic (1)                                    Fredericton — capital city of the province of New Brunswick, Canada
+        only the start of its name matches; 1785–, in the era 1706–1790; 87 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.35  Q986091    place                    Gnaden (1)                                      Piława Górna — city and urban gmina of Poland
+        only the start of its name matches; undated; 33 sitelinks; 1 mention; next: Q164988 Gnadendorf; held: only the start of its name matches; Q164988 Gnadendorf is close behind; a one-word name for an item known to 33 sites
+  0.45  Q981207    person       1653–1709   Godfrey Copley (1)                              Sir Godfrey Copley, 2nd Baronet — British landowner and MP. (1653-1709)
+        only the start of its name matches; 1653–1709, in the era 1706–1790; 14 sitelinks; 1 mention; next: Q75468116 Sir Godfrey Copley, 1st Baronet; held: only the start of its name matches
+  0.66  Q9129      organisation             Greek (1)                                       Greek — Indo-European language
+        the name is its label; undated; 267 sitelinks; 1 mention; next: Q12544 Byzantine Empire
+  0.67  Q2302147   place        1659–       Hadley (1)                                      Hadley — town in Hampshire County, Massachusetts, United States
+        the name is its label; 1659–, in the era 1706–1790; 29 sitelinks; 1 mention; next: Q445128 John Hadley; held: Q445128 John Hadley is close behind; a one-word name for an item known to 29 sites
+  0.73  Q976085    polity                   Hemphill (1)                                    Hemphill — city in and county seat of Sabine County, Texas, United States
+        the name is its label; undated; 41 sitelinks; 1 mention; no other candidate
+  0.60  Q62378     place        1066–       His Majesty (1)                                 Tower of London — castle in central London, United Kingdom
+        only the start of its name matches; 1066–, in the era 1706–1790; 88 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.49  Q1263457   place                    Horns (1)                                       Hornsea — town and civil parish in the East Riding of Yorkshire, England, UK
+        only the start of its name matches; undated; 25 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 25 sites
+  0.49  Q551408    place                    Isted (1)                                       Idstedt — municipality of Germany
+        only the start of its name matches; undated; 35 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 35 sites
+  0.66  Q6128503   person       1691–1756   James Alexander (1)                             James Alexander — American lawyer in colonial New York
+        the name is its label; 1691–1756, in the era 1706–1790; 3 sitelinks; 1 mention; next: Q75812027 James Alexander
+  0.60  Q109809827 person       1764–1827   James Morris (1)                                James Morris — 25 Aug 1764 - 7 Sep 1827
+        the name is its label; 1764–1827, in the era 1706–1790; 1 sitelinks; 1 mention; next: Q142642959 James Morris
+  0.72  Q1151425   place                    Jas (1)                                         Jas — commune in Loire, France
+        the name is its label; undated; 38 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 38 sites
+  0.56  Q131413497 person       1681–1770   John Bigelow (1)                                John Bigelow — (1681–1770)
+        the name is its label; 1681–1770, in the era 1706–1790; 0 sitelinks; 1 mention; next: Q96198970 John Bigelow; held: Q96198970 John Bigelow is close behind
+  0.55  Q6224338   person       1781–1841   John Clifton (1)                                John Charles Clifton — English composer
+        the name is one of its aliases; 1781–1841, in the era 1706–1790; 1 sitelinks; 1 mention; next: Q75596074 John Clifton; held: Q75596074 John Clifton is close behind
+  0.59  Q294651    person       1713–1792   John St (1)                                     John Stuart, 3rd Earl of Bute — British nobleman, art collector, and Prime Minister of Great Brita
+        only the start of its name matches; 1713–1792, in the era 1706–1790; 52 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.73  Q18917607  person       1765–1829   Joseph Watson (1)                               Joseph Watson — English teacher of deaf people
+        the name is its label; 1765–1829, in the era 1706–1790; 2 sitelinks; 1 mention; no other candidate
+  0.51  Q180231    polity                   Kill (1)                                        County Kilkenny — county in Ireland
+        only the start of its name matches; undated; 64 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.50  Q176646    place                    Lane (1)                                        Lanet — commune in Aude, France
+        only the start of its name matches; undated; 45 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.69  Q49163     place        1655–       Lawrence (1)                                    Lawrence — city in Essex County, Massachusetts, United States
+        the name is its label; 1655–, in the era 1706–1790; 56 sitelinks; 1 mention; next: Q312096 Thomas Lawrence; held: Q312096 Thomas Lawrence is close behind
+  0.50  Q325727    place                    Lents (1)                                       Łęczyca — city and urban gmina of Poland
+        only the start of its name matches; undated; 43 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.57  Q6138174   person       1674–1751   Logan (1)                                       James Logan — Scots-Irish emigrant to the colony of Pennsylvania (20 October 1674 – 31 October 175
+        the name is one word of its name; 1674–1751, in the era 1706–1790; 2 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 2 sites
+  0.52  Q2141      place        1749–       Lord Halifax (1)                                Halifax — municipality in the province of Nova Scotia, Canada
+        only the start of its name matches; 1749–, in the era 1706–1790; 125 sitelinks; 1 mention; next: Q2026751 Halifax; held: only the start of its name matches
+  0.47  Q1422235   place        1093–       Lord Pembroke (1)                               Pembroke Castle — medieval castle in Wales
+        only the start of its name matches; 1093–, in the era 1706–1790; 34 sitelinks; 1 mention; next: Q1762242 Pembroke; held: only the start of its name matches
+  0.41  Q385845    person       1600–1638   Monsieur B (1)                                  Jacques Blanchard — French painter (1600-1638)
+        only the start of its name matches; 1600–1638, before the era; 23 sitelinks; 1 mention; next: Q259393 Bernhard Keil; held: only the start of its name matches; Q259393 Bernhard Keil is close behind
+  0.72  Q13353     place        1632–       MS (1)                                          Montserrat — British overseas territory and island in the Caribbean
+        the name is one of its aliases; 1632–, in the era 1706–1790; 158 sitelinks; 1 mention; next: Q87167 manuscript
+  0.59  Q994738    person       1700–1770   Nollet (1)                                      Jean-Antoine Nollet — French clergyman and physicist (1700-1770)
+        the name is one word of its name; 1700–1770, in the era 1706–1790; 26 sitelinks; 1 mention; next: Q139671308 Nollet; held: a one-word name for an item known to 26 sites
+  0.58  Q1454      polity       1789–       North (1)                                       North Carolina — state of the United States of America
+        the name is one word of its name; 1789–, in the era 1706–1790; 218 sitelinks; 1 mention; next: Q49 North America
+  0.59  Q49        place                    North American (1)                              North America — continent in the Americas
+        the name’s words are in its name; undated; 305 sitelinks; 1 mention; next: Q192075 North American P-51 Mustang
+  0.50  Q846320    place                    North-western (1)                               Northwestern Province — province of Zambia
+        only the start of its name matches; undated; 43 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.68  Q2539237   place        1749–       Paxton (1)                                      Paxton — town in Worcester County, Massachusetts, United States
+        the name is its label; 1749–, in the era 1706–1790; 28 sitelinks; 1 mention; next: Q2036866 Paxton; held: Q2036866 Paxton is close behind; a one-word name for an item known to 28 sites
+  0.67  Q2229328   place                    Pemberton (1)                                   Pemberton — human settlement in Blue Earth County, Minnesota, United States of America
+        the name is its label; undated; 36 sitelinks; 1 mention; next: Q1607145 Henry Pemberton; held: a one-word name for an item known to 36 sites
+  0.51  Q1400      polity       1787–       Penns (1)                                       Pennsylvania — state of the United States of America
+        only the start of its name matches; 1787–, in the era 1706–1790; 236 sitelinks; 1 mention; next: Q49117 University of Pennsylvania; held: only the start of its name matches
+  0.71  Q466089    organisation 1743–       Philosophical Society (1)                       American Philosophical Society — American scholarly organization and learned society
+        the name’s words are in its name; 1743–, in the era 1706–1790; 33 sitelinks; 1 mention; no other candidate
+  0.72  Q106223706 work         1776–       Poems (1)                                       Poems — collection of poems by Vittorio Alfieri
+        the name is its label; 1776, in the era; 1 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 1 sites
+  0.66  Q1373887   place        1652–       Port Royal (1)                                  Port Royal — town in Virginia
+        the name is its label; 1652–, in the era 1706–1790; 24 sitelinks; 1 mention; next: Q685357 Port Royal; held: Q685357 Port Royal is close behind
+  0.60  Q12066351  person       1722–1805   Pownall (1)                                     Thomas Pownall — British colonial official, Governor of Massachusetts Bay Province (1722-1805)
+        the name is one word of its name; 1722–1805, in the era 1706–1790; 6 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 6 sites
+  0.45  Q104526171 work         1600–       Procures (1)                                    Procuress, young woman and a man in an interior — painting by Hans von Aachen
+        only the start of its name matches; 1600, before the era; 0 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.54  Q1770      place                    Rev (1)                                         Tallinn — capital and most populous city of Estonia
+        only the start of its name matches; undated; 231 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.74  Q1677713   person       1622–1692   Robert Holmes (1)                               Robert Holmes — British Royal Navy Admiral (1622-1692)
+        the name is its label; 1622–1692, before the era; 8 sitelinks; 1 mention; no other candidate
+  0.66  Q978155    place                    Rogers (1)                                      Rogers — town in Texas, United States
+        the name is its label; undated; 29 sitelinks; 1 mention; next: Q3020859 Deborah Read Franklin; held: a one-word name for an item known to 29 sites
+  0.67  Q202458    place        1234–       Roman (1)                                       Roman — city in Neamț County, Romania
+        the name is its label; 1234–, in the era 1706–1790; 51 sitelinks; 1 mention; next: Q9592 Catholic Church; held: Q9592 Catholic Church is close behind
+  0.44  Q167920    organisation 1735–       Roy (1)                                         Royal Swedish Academy of Fine Arts — national academy
+        only the start of its name matches; 1735–, in the era 1706–1790; 27 sitelinks; 1 mention; next: Q999471 Jean Baptiste Le Roy; held: only the start of its name matches; Q999471 Jean Baptiste Le Roy is close behind; a one-word name for an item known to 27 sites
+  0.51  Q4031      place                    Russel (1)                                      Rüsselsheim am Main — city in Kreis Groß-Gerau in Hesse, Germany
+        only the start of its name matches; undated; 65 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.65  Q295941    person       1689–1761   Samuel (1)                                      Samuel Richardson — English writer and printer (1689–1761)
+        the name is one word of its name; 1689–1761, in the era 1706–1790; 57 sitelinks; 1 mention; next: Q7412345 Samuel Palmer
+  0.61  Q135012492 person       1763–1808   Samuel Mickle (1)                               Samuel Mickle Fox — president of the Bank of Pennsylvania (1763–1808)
+        the name’s words are in its name; 1763–1808, in the era 1706–1790; 0 sitelinks; 1 mention; no other candidate
+  0.74  Q1226154   work         30 BC–      Satires (1)                                     Satires — work by Horace
+        the name is its label; 30 BC, before the era; 14 sitelinks; 1 mention; next: Q127325098 Satires; held: a one-word name for an item known to 14 sites
+  0.35  Q660826    place                    Seest (1)                                       Seestermühe — municipality of Germany
+        only the start of its name matches; undated; 34 sitelinks; 1 mention; next: Q571447 Seester; held: only the start of its name matches; Q571447 Seester is close behind; a one-word name for an item known to 34 sites
+  0.68  Q21554634  person       1529–1606   Seller (1)                                      Seller — Person Entry from Cambridge ACAD - B.A. 1529/30 Approx. lifespan: 1508–1606
+        the name is its label; 1529–1606, before the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.57  Q7494770   place                    Sherburne (1)                                   Sherburne — town in New York, USA
+        the name is its label; undated; 21 sitelinks; 1 mention; next: Q3475658 Killington; held: Q3475658 Killington is close behind; a one-word name for an item known to 21 sites
+  0.62  Q9381      person       1723–1790   Smiths (1)                                      Adam Smith — Scottish moral philosopher and political economist (1723–1790)
+        only the start of its name matches; 1723–1790, in the era 1706–1790; 227 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.58  Q1456      polity       1788–       South (1)                                       South Carolina — state of the United States of America
+        the name is one word of its name; 1788–, in the era 1706–1790; 219 sitelinks; 1 mention; next: Q47716 Charleston
+  0.57  Q7184446   person       1703–1789   Syng (1)                                        Philip Syng — American silversmith (1703-1789)
+        the name is one word of its name; 1703–1789, in the era 1706–1790; 2 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 2 sites
+  0.69  Q5581516   person       1712–1784   Thomas Bond (1)                                 Thomas Bond — American physician
+        the name is its label; 1712–1784, in the era 1706–1790; 8 sitelinks; 1 mention; next: Q7787738 Thomas Bond
+  0.63  Q7793095   person       1702–1775   Thomas Penn (1)                                 Thomas Penn — son of William Penn, founder of the Province of Pennsylvania
+        the name is its label; 1702–1775, in the era 1706–1790; 6 sitelinks; 1 mention; next: Q545123 Thomas Pennant; held: Q545123 Thomas Pennant is close behind
+  0.40  Q134350    place                    Tis (1)                                         Tisza — river in Europe
+        only the start of its name matches; undated; 89 sitelinks; 1 mention; next: Q504459 Tisens; held: only the start of its name matches; Q504459 Tisens is close behind
+  0.59  Q4889328   person       1751–1835   Vaughan (1)                                     Benjamin Vaughan — British diplomat and politician
+        the name is one word of its name; 1751–1835, in the era 1706–1790; 5 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 5 sites
+  0.62  Q1741      polity       100 BC–     Vine (1)                                        Vienna — capital of and state in Austria
+        only the start of its name matches; 100 BC–, in the era 1706–1790; 297 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.72  Q3287861   place                    Wilcox (1)                                      Wilcox — village in Kearney County, Nebraska, United States
+        the name is its label; undated; 29 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 29 sites
+  0.64  Q333127    person       1725–1797   Wilkes (1)                                      John Wilkes — English radical, journalist, and politician (1725–1797)
+        the name is one of its aliases; 1725–1797, in the era 1706–1790; 33 sitelinks; 1 mention; next: Q745594 Wilkes-Barre; held: Q745594 Wilkes-Barre is close behind; a one-word name for an item known to 33 sites
+  0.70  Q8004347   person       1704–1780   William Allen (1)                               William Allen — American merchant and judge (1704-1780)
+        the name is its label; 1704–1780, in the era 1706–1790; 6 sitelinks; 1 mention; next: Q107084012 William Allen
+  0.68  Q944360    person       1718–1783   William Hunter (1)                              William Hunter — British anatomist and physician (1718-1783)
+        the name is its label; 1718–1783, in the era 1706–1790; 22 sitelinks; 1 mention; next: Q2579380 William Hunter
+  0.61  Q7529642   person       1669–1749   William Keith (1)                               Sir William Keith, 4th Baronet — Colonial Governor of Pennsylvania
+        the name is one of its aliases; 1669–1749, in the era 1706–1790; 3 sitelinks; 1 mention; next: Q18672868 William Keith
+
+Book-only names: 83, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Keimer": 'Q15206662', // Samuel Keimer (in the shelf)
+  "Mr. Whitefield": 'Q314399', // George Whitefield (in the shelf)
+  "Dr. Fothergill": 'Q1232397', // John Fothergill (in the shelf)
+  "Lord Loudoun": 'Q336819', // John Campbell, 4th Earl of Loudoun (in the shelf)
+  "Mr. Denham": 'Q7788931', // Thomas Denham (in the shelf)
+  "Sir William Keith": 'Q7529642', // Sir William Keith, 4th Baronet (in the shelf)
+  "Mr. Palmer": 'Q7412345', // Samuel Palmer (in the shelf)
+  "New England Courant": 'Q7753466', // The New-England Courant (in the shelf)
+  "Governor Hamilton": 'Q6135445', // James Hamilton (in the shelf)
+  "Moravian": 'Q159318', // Moravian Church (in the shelf)
+  "Mr. Quincy": 'Q19564401', // Josiah Quincy I (in the shelf)
+  "Poor Richard’s Almanac": 'Q3142253', // Poor Richard's Almanack (in the shelf)
+  "Tryon": 'Q3990728', // Thomas Tryon (in the shelf)
+  "Will’s Creek": 'Q8022469', // Wills Creek (in the shelf)
+  "Amboy": 'Q985592', // Perth Amboy (in the shelf)
+  "Captain Kennedy": 'Q4786384', // Archibald Kennedy, 11th Earl of Cassilis (in the shelf)
+  "Dissertation on Liberty and Necessity": 'Q4656501', // A Dissertation on Liberty and Necessity, Pleasure and Pain (in the shelf)
+  "Governor Morris": 'Q7345722', // Robert Hunter Morris (in the shelf)
+  "Mr. Kinnersley": 'Q1278657', // Ebenezer Kinnersley (in the shelf)
+  "Mr. Norris": 'Q15457735', // Isaac Norris (in the shelf)
+  "Addison’s Cato": 'Q5053587', // Cato, a Tragedy (in the shelf)
+  "Amherst": 'Q335063', // Jeffery Amherst, 1st Baron Amherst (in the shelf)
+  "Art of Thinking": 'Q1264592', // Port-Royal Logic (in the shelf)
+  "Bishop Shipley": 'Q6274409', // Jonathan Shipley (in the shelf)
+  "Blackfriar’s": 'Q880829', // Blackfriars (in the shelf)
+  "Boston News-Letter": 'Q7719459', // The Boston News-Letter (in the shelf)
+  "Boyle’s Lectures": 'Q4952525', // Boyle Lectures (in the shelf)
+  "Captain Orme": 'Q24340576', // Robert Orme (in the shelf)
+  "Captain Worthilake": 'Q5546530', // George Worthylake (in the shelf)
+  "Cocker": 'Q5342343', // Edward Cocker (in the shelf)
+  "Colonel Clapham": 'Q17066224', // William Clapham (in the shelf)
+  "Colonel Lawrence": 'Q7791745', // Thomas Lawrence (in the shelf)
+  "Colonel Spotswood": 'Q27108', // Alexander Spotswood (in the shelf)
+  "Colonial Congress": 'Q2301178', // Albany Congress (in the shelf)
+  "Craven-street": 'Q21014290', // Craven Street (in the shelf)
+  "Dr. Foster": 'Q6134100', // James Foster (in the shelf)
+  "Dr. Mitchel": 'Q2614632', // John Mitchell (in the shelf)
+  "Dr. Pemberton": 'Q1607145', // Henry Pemberton (in the shelf)
+  "Dr. Thomas Bond": 'Q5581516', // Thomas Bond (in the shelf)
+  "Dr. Watson": 'Q462269', // William Watson (in the shelf)
+  "Fleet-street": 'Q846686', // Fleet Street (in the shelf)
+  "Friend Hopkinson": 'Q7790801', // Thomas Hopkinson (in the shelf)
+  "Frontenac": 'Q515965', // Fort Frontenac (in the shelf)
+  "General Conway": 'Q2348767', // Henry Seymour Conway (in the shelf)
+  "Golden Verses": 'Q1046042', // The golden verses of Pythagoras (in the shelf)
+  "Governor Burnet": 'Q8006177', // William Burnet (in the shelf)
+  "Governor Pownall": 'Q12066351', // Thomas Pownall (in the shelf)
+  "Governor Shirley": 'Q331323', // William Shirley (in the shelf)
+  "Governor Thomas": 'Q18527611', // George Thomas (in the shelf)
+  "Greenwood": 'Q6134937', // James Greenwood (in the shelf)
+  "Hadley’s Quadrant": 'Q427293', // octant (in the shelf)
+  "Joseph Breintnal": 'Q28124131', // Joseph Breintnall (in the shelf)
+  "Judge Allen": 'Q8004347', // William Allen (in the shelf)
+  "liberty of the press": 'Q22688', // freedom of the press (in the shelf)
+  "Lord Baltimore": 'Q5497489', // Frederick Calvert, 6th Baron Baltimore (in the shelf)
+  "Lord Granville": 'Q335274', // John Carteret, 2nd Earl Granville (in the shelf)
+  "Lord Hertford": 'Q3081687', // Francis Seymour-Conway, 1st Marquess of Hertford (in the shelf)
+  "Lord Macclesfield": 'Q335725', // George Parker, 2nd Earl of Macclesfield (in the shelf)
+  "M. Dalibard": 'Q686541', // Thomas-François Dalibard (in the shelf)
+  "M. le Roy": 'Q999471', // Jean Baptiste Le Roy (in the shelf)
+  "Michael Welfare": 'Q6835419', // Michael Wohlfahrt (in the shelf)
+  "Mr. Benezet": 'Q572877', // Anthony Benezet (in the shelf)
+  "Mr. Canton": 'Q550798', // John Canton (in the shelf)
+  "Mr. David Hall": 'Q19818399', // David Hall (in the shelf)
+  "Mr. Francis": 'Q7699549', // Tench Francis, Sr. (in the shelf)
+  "Mr. James Alexander": 'Q6128503', // James Alexander (in the shelf)
+  "Mr. Secretary Peters": 'Q15072648', // Richard Peters (in the shelf)
+  "Mr. Sparks": 'Q589759', // Jared Sparks (in the shelf)
+  "Mr. Syng": 'Q7184446', // Philip Syng (in the shelf)
+  "Mr. Thomas Penn": 'Q7793095', // Thomas Penn (in the shelf)
+  "Mr. William Hunter": 'Q16845683', // William Hunter (in the shelf)
+  "Paul Jones": 'Q314333', // John Paul Jones (in the shelf)
+  "Paxton affair": 'Q3373236', // Paxton Boys (in the shelf)
+  "Pennsylvania Fireplaces": 'Q606116', // Franklin stove (in the shelf)
+  "Prince Frederic": 'Q165349', // Frederick, Prince of Wales (in the shelf)
+  "Religion of Nature": 'Q23308014', // The Religion of Nature Delineated (in the shelf)
+  "Richardson": 'Q295941', // Samuel Richardson (in the shelf)
+  "Sir Godfrey Copley": 'Q981207', // Sir Godfrey Copley, 2nd Baronet (in the shelf)
+  "Spangenberg": 'Q328144', // August Gottlieb Spangenberg (in the shelf)
+  "Spring Garden": 'Q3494229', // Spring Gardens (in the shelf)
+  "Way to Wealth": 'Q7773941', // The Way to Wealth (in the shelf)
+  "Wm. Temple Franklin": 'Q15487954', // William Temple Franklin (in the shelf)
+  "Wollaston": 'Q322001', // William Wollaston (in the shelf)
+
+Skipped by the overrides: 14
+  "Bethlehem" (4) → Q5776 Bethlehem: its item would change the links of books already on the shelf (26 December 2026)
+  "Quincy" (4) → Q49143 Quincy: the item found is the city: Josiah Quincy is linked (26 December 2026)
+  "Chelsea" (3) → Q54156 Chelsea: its item would change the links of books already on the shelf (26 December 2026)
+  "Board of Trade" (2) → Q887543 Board of Trade: its item would change the links of books already on the shelf (26 December 2026)
+  "Carlisle" (2) → Q1010228 Carlisle: its item would change the links of books already on the shelf (26 December 2026)
+  "West India" (2) → Q1151567 West India: the item found is a region of India (26 December 2026)
+  "Alexandria" (1) → Q87 Alexandria: its item would change the links of books already on the shelf (26 December 2026)
+  "Fable of the Bees" (1) → Q1171104 The Fable of the Bees: its item would change the links of books already on the shelf (26 December 2026)
+  "Lords of Trade" (1) → Q887543 Board of Trade: its item would change the links of books already on the shelf (26 December 2026)
+  "Northampton" (1) → Q192240 Northampton: its item would change the links of books already on the shelf (26 December 2026)
+  "Privy Council" (1) → Q683120 Privy Council of the United Kingdom: its item would change the links of books already on the shelf (26 December 2026)
+  "Sancho Panza" (1) → Q630823 Sancho Panza: its item would change the links of books already on the shelf (26 December 2026)
+  "Stonehenge" (1) → Q39671 Stonehenge: its item would change the links of books already on the shelf (26 December 2026)
+  "Wilton" (1) → Q2278164 Wilton: its item would change the links of books already on the shelf (26 December 2026)
+
+Unresolved: 221
+  "French" (14): no candidate fits: Q142 France (first dated 1958, after 1791); Q30971 French Polynesia (first dated 1842, after 1791); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c00-p02: … Here he remained till 1785, the favorite of [French] society; and with such success did he conduc…
+  "Miss Read" (8): no candidate fits: Q273448 Miss Read (first dated 1913, after 1791)
+        c01-p65: …a more respectable appearance in the eyes of [Miss Read] than I had done when she first happen’d to s…
+  "Marg" (7): no candidate fits: Q237522 Margot Wallström (first dated 1954, after 1791); Q3430022 Margareta Winberg (first dated 1947, after 1791)
+        c01-n153: [7] I got his son once £500.—[[Marg]. note.]
+  "Colonel French" (6): Wikidata has no item of that name
+        c01-p67: …or and another gentleman (which proved to be [Colonel French], of Newcastle), finely dress’d, come directl…
+  "Italian" (6): no candidate fits: Q38 Italy (first dated 1946, after 1791); Q214195 Italian National Institute of Statistics (first dated 1926, after 1791)
+        c01-p109: …. It was two pair of stairs backwards, at an [Italian] warehouse. A widow lady kept the house; she …
+  "April" (5): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1791); Q2858967 April (first dated 1996, after 1791)
+        c00-p02: …hampion of American independence. He died on [April] 17, 1790.
+  "Market-street" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p57: …ock on the Sunday morning, and landed at the [Market-street] wharf.
+  "Saturday" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p57: …er expected to go before Tuesday, this being [Saturday]; wherefore I returned to an old woman in the…
+  "Elegy" (4): no candidate fits: Q688426 Duino Elegies (dated 1923, after 1791); Q27968334 Elegy (first dated 1967, after 1791)
+        c01-p64: …hich he was then using himself, composing an [Elegy] on Aquila Rose, before mentioned, an ingenio…
+  "January" (4): no candidate fits: Q223786 January Jones (first dated 1978, after 1791); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p01: …Franklin was born in Milk Street, Boston, on [January] 6, 1706. His father, Josiah Franklin, was a …
+  "Riddlesden" (4): no candidate fits: Q3935176 Riddlesden (undated and little known (5 sitelinks): a namesake)
+        c01-p95: …e; but, opening the letter, “O! this is from [Riddlesden]. I have lately found him to be a compleat ra…
+  "Spectator" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p29: …ut this time I met with an odd volume of the [Spectator]. It was the third. I had never before seen a…
+  "Wygate" (4): no candidate fits: Q131314704 Wygate (undated and little known (1 sitelinks): a namesake)
+        c01-p111: …cquaintance with an ingenious young man, one [Wygate], who, having wealthy relations, had been bet…
+  "Breintnal" (3): Wikidata has no item of that name
+        c01-p146: …g themselves in recommending business to us. [Breintnal] particularly procur’d us from the Quakers th…
+  "Captain Denny" (3): Wikidata has no item of that name
+        c03-p123: … tho’ constrained to bend at last. At length [Captain Denny], who was Governor Morris’s successor, ventur…
+  "German" (3): no candidate fits: Q16957 East Germany (first dated 1949, after 1791); Q183 Germany (first dated 1949, after 1791); Q189266 Eastern Front (first dated 1941, after 1791)
+        c03-p64: …the accustomed stile, it was translated into [German], printed in both languages, and divulg’d thr…
+  "Governor Keith" (3): Wikidata has no item of that name
+        c00-p01: …er, but after a few months he was induced by [Governor Keith] to go to London, where, finding Keith’s prom…
+  "Harry" (3): no candidate fits: Q11613 Harry S. Truman (first dated 1884, after 1791); Q8337 Harry Potter (first dated 1997, after 1791); Q43361 Harry Potter and the Philosopher's Stone (first dated 1990, after 1791)
+        c01-p165: …at first apprehensive of a powerful rival in [Harry], as his friends were very able, and had a go…
+  "Kennedy" (3): no candidate fits: Q9696 John F. Kennedy (first dated 1917, after 1791); Q6389602 Kennedy (undated and little known (1 sitelinks): a namesake); Q21387485 Clarence Hamilton Kennedy (first dated 1879, after 1791)
+        c03-p113: …wn my project to Mr. James Alexander and Mr. [Kennedy], two gentlemen of great knowledge in public …
+  "Monday" (3): no candidate fits: Q93969529 Monday (first dated 2002, after 1791)
+        c01-p107: …My constant attendance (I never making a St. [Monday]) recommended me to the master; and my uncomm…
+  "Sabbath" (3): no candidate fits: Q111148364 Sabbath Sandy Obot (undated and little known (4 sitelinks): a namesake); Q106857265 Sabbath (first dated 1944, after 1791)
+        c01-p84: …hy beard.” He likewise kept the Seventh day, [Sabbath]; and these two points were essentials with h…
+  "Socratic" (3): no candidate fits: Q1387628 Socrates Letters (undated and little known (4 sitelinks): a namesake)
+        c01-p32: …inishing with a specimen of a dispute in the [Socratic] method; and soon after I procur’d Xenophon’s…
+  "Spanish" (3): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1791); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1791)
+        c03-p33: … little painstaking, acquir’d as much of the [Spanish] as to read their books also.
+  "Sunday" (3): no candidate fits: Q2366171 Sunday (first dated 1987, after 1791); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake)
+        c01-p57: …v’d there about eight or nine o’clock on the [Sunday] morning, and landed at the Market-street wha…
+  "Sundays" (3): no candidate fits: Q3357257 Sundays River (undated and little known (15 sitelinks): a namesake); Q124329480 Sundays (dated 2023, after 1791)
+        c01-p29: …ork or before it began in the morning, or on [Sundays], when I contrived to be in the printing-hous…
+  "Watts" (3): no candidate fits: Q183245 George Frederic Watts (first dated 1817, after 1791); Q21340431 Corinne Watts (undated and little known (2 sitelinks): a namesake); Q22113711 Chris H.S. Watts (undated and little known (2 sitelinks): a namesake)
+        c01-p104: …ting better work, I left Palmer’s to work at [Watts]’s, near Lincoln’s Inn Fields, a still greate…
+  "Annis" (2): no candidate fits: Q79474 Anniston (first dated 1872, after 1791); Q213847 Annise Parker (first dated 1956, after 1791); Q12301908 Annisette Koppel (first dated 1948, after 1791)
+        c01-p81: …en,” says he, “get yourself ready to go with [Annis];” which was the annual ship, and the only on…
+  "Chestnut-street" (2): no candidate fits: Q5093994 Chestnut Street (undated and little known (5 sitelinks): a namesake); Q84458911 Chestnut Street (dated 2014, after 1791)
+        c01-p59: …lous appearance. Then I turned and went down [Chestnut-street] and part of Walnut-street, eating my roll al…
+  "Colonel Dunbar" (2): Wikidata has no item of that name
+        c03-p146: …mp, supping one evening with the officers of [Colonel Dunbar]’s regiment, he represented to me his concern…
+  "David Harry" (2): no candidate fits: Q16979874 David Coote (first dated 1982, after 1791); Q987247 David Lowe (first dated 1959, after 1791); Q102146226 David Harry Johnson (undated and little known (0 sitelinks): a namesake)
+        c01-p121: …or a compositor, of whom more presently; and [David Harry], a country boy, whom he had taken apprentice…
+  "Deity" (2): no candidate fits: Q100355428 Deity (undated and little known (0 sitelinks): a namesake); Q100355527 Deity (undated and little known (0 sitelinks): a namesake); Q100366769 Deity (undated and little known (0 sitelinks): a namesake)
+        c01-p88: …enth Psalm, which describes the descent of a [Deity]. When the time of our meeting drew nigh, Ral…
+  "Denman" (2): no candidate fits: Q2261983 Denman (undated and little known (9 sitelinks): a namesake); Q36674521 Sandra Denman (undated and little known (0 sitelinks): a namesake); Q5257912 Denman Ross (first dated 1853, after 1791)
+        c00-p01: …ght back to Philadelphia by a merchant named [Denman], who gave him a position in his business. On…
+  "Dutchman" (2): no candidate fits: Q946566 Dutchman (undated and little known (3 sitelinks): a namesake); Q140123059 Dutchman (undated and little known (0 sitelinks): a namesake); Q131471796 Dutchman (dated 1987, after 1791)
+        c01-p53: …e us upon Long Island. In our way, a drunken [Dutchman], who was a passenger too, fell overboard; wh…
+  "Englishmen" (2): no candidate fits: Q5378708 Englishmen for My Money (undated and little known (2 sitelinks): a namesake); Q22411917 Englishmen Lake (undated and little known (1 sitelinks): a namesake); Q110020710 Englishmen Promenading (undated and little known (0 sitelinks): a namesake)
+        c02-p09: …n the last seventeen years of your life. Let [Englishmen] be made not only to respect, but even to lov…
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p120: …ogether very happy; but, in the beginning of [February], 1726–7, when I had just pass’d my twenty-fi…
+  "Frederictown" (2): Wikidata has no item of that name
+        c03-p128: …exandria, in Virginia, and thence march’d to [Frederictown], in Maryland, where he halted for carriages.…
+  "Friday" (2): no candidate fits: Q1641639 Friday (first dated 1982, after 1791); Q437603 Linda Friday (first dated 1971, after 1791)
+        c01-p137: …vement, which we called the Junto; we met on [Friday] evenings. The rules that I drew up required …
+  "Gazette" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: …wn from which he published “The Pennsylvania [Gazette],” to which he contributed many essays, and w…
+  "Governor Denny" (2): Wikidata has no item of that name
+        c03-p195: … come from thence express with a paquet from [Governor Denny] for the General. He delivered to me some let…
+  "Irishman" (2): no candidate fits: Q16389271 Frederick William Pennefather (first dated 1852, after 1791); Q119153869 Irishman (first dated 1903, after 1791)
+        c01-p121: …ew neither one nor t’other. John ———, a wild [Irishman], brought up to no business, whose service, f…
+  "July" (2): no candidate fits: Q16183076 July (first dated 1980, after 1791)
+        c01-p117: We sail’d from Gravesend on the 23d of [July], 1726. For the incidents of the voyage, I re…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c03-p112: … commissioners at Albany about the middle of [June].
+  "Magazine" (2): no candidate fits: Q173496 Marvel Comics (first dated 1939, after 1791)
+        c03-n161: … and the militia act are in the “Gentleman’s [Magazine]” for February and March, 1756.—[Marg. note.]
+  "Orphan House" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p49: … Mr. Whitefield with the idea of building an [Orphan House] there, in which they might be supported and …
+  "Paper Currency" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p160: … it, entitled “The Nature and Necessity of a [Paper Currency].” It was well receiv’d by the common people …
+  "Plain Truth" (2): no candidate fits: Q109941335 Plain Truth (undated and little known (1 sitelinks): a namesake); Q492770 Plain Truth (dated 2001, after 1791)
+        c03-p60: …rst wrote and published a pamphlet, entitled [Plain Truth], in which I stated our defenceless situation…
+  "Reverend Mr" (2): no candidate fits: Q119851901 Reverend Mr Menzies, Minister of Lerwick (1799–1827) (detail) (undated and little known (0 sitelinks): a namesake)
+        c03-p47: In 1739 arrived among us from Ireland the [Reverend Mr]. Whitefield, who had made himself remarkable…
+  "Roberts" (2): no candidate fits: Q7416 Margaret Thatcher (first dated 1925, after 1791); Q328802 Austin Roberts (first dated 1883, after 1791); Q26506 Robertson County (first dated 1838, after 1791)
+        c01-p98: …he should succeed in it. Then he propos’d to [Roberts], a publisher in Paternoster Row, to write fo…
+  "Second-street" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p59: …diately to the baker’s he directed me to, in [Second-street], and ask’d for bisket, intending such as we …
+  "Solicitor-General" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p02: …the paper into the hands of the Attorney and [Solicitor-General] for their opinion and counsel upon it, where…
+  "Stephen Potts" (2): no candidate fits: Q7610272 Stephen Potts (first dated 1957, after 1791)
+        c01-p121: …s something of a reader, but given to drink. [Stephen Potts], a young countryman of full age, bred to the…
+  "Tuesday" (2): no candidate fits: Q239818 Tuesday Weld (first dated 1943, after 1791); Q2469007 Tuesday Knight (first dated 1969, after 1791); Q7851422 Tuesday (dated 1991, after 1791)
+        c01-p57: …y coming, and no other expected to go before [Tuesday], this being Saturday; wherefore I returned t…
+  "Walnut-street" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p59: …ed and went down Chestnut-street and part of [Walnut-street], eating my roll all the way, and, coming rou…
+  "Water-street" (2): no candidate fits: Q7973385 Water Street (first dated 1994, after 1791)
+        c01-p61: …ter.” He brought me to the Crooked Billet in [Water-street]. Here I got a dinner; and, while I was eatin…
+  "A Dissertation" (1): no candidate fits: Q4656501 A Dissertation on Liberty and Necessity, Pleasure and Pain (undated and little known (1 sitelinks): a namesake); Q76516814 A dissertation on the Welsh language, pointing out it's antiquity, copiousness, grammatical perfection (undated and little known (0 sitelinks): a namesake)
+        c01-p100: …ich I made remarks on them. It was entitled “[A Dissertation] on Liberty and Necessity, Pleasure and Pain.…
+  "Abram Taylor" (1): Wikidata has no item of that name
+        c03-p63: Meanwhile, Colonel Lawrence, William Allen, [Abram Taylor], Esqr., and myself were sent to New York by …
+  "Absolute Proprietaries" (1): Wikidata has no item of that name
+        c04-p03: …o them with their assum’d titles of True and [Absolute Proprietaries] of the Province of Pennsylvania, which I omi…
+  "Acts of Religion" (1): Wikidata has no item of that name
+        c02-p22: …, in 1728), entitled, Articles of Belief and [Acts of Religion]. I return’d to the use of this, and went no …
+  "Ætat" (1): no candidate fits: Q108916818 Q108916818 (first dated 2009, after 1791); Q76556727 Aetatis Suae 75 (Self Portrait at Age 75) (first dated 1964, after 1791)
+        c01-v21: …laces this stone. J.F. born 1655, died 1744, [Ætat] 89. A.F. born 1667, died 1752, ———85.
+  "Agent of the Province" (1): Wikidata has no item of that name
+        c04-p05: …h I sign’d with Mr. Charles, who was also an [Agent of the Province] for their ordinary affairs, when Lord Mansfi…
+  "Appointed Minister Plenipotentiary" (1): Wikidata has no item of that name
+        c05-p45: 1779 [Appointed Minister Plenipotentiary] to France.
+  "Appoints Paul Jones" (1): Wikidata has no item of that name
+        c05-p46: 1780 [Appoints Paul Jones] commander of the “Alliance.”
+  "Apprenticed" (1): Wikidata has no item of that name
+        c05-p05: 1718 [Apprenticed] to his brother James, printer.
+  "Arch" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p52: … His grave is in the churchyard at Fifth and [Arch] streets, Philadelphia. Editor.]
+  "Arch-street" (1): no candidate fits: Q4785328 Arch Street Presbyterian Church (first dated 1855, after 1791); Q20859929 Arch Street Ferry (first dated 1801, after 1791)
+        c03-p96: …nd very elegant meeting-house that stands in [Arch-street].
+  "Arithmetick" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: …ning when at school, I took Cocker’s book of [Arithmetick], and went through the whole by myself with g…
+  "Articles of Belief" (1): Wikidata has no item of that name
+        c02-p22: …y own private use (viz., in 1728), entitled, [Articles of Belief] and Acts of Religion. I return’d to the use …
+  "Associates" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p45: …oving and securing the goods when in danger. [Associates] in this scheme were presently found, amounti…
+  "AUTOBIOGRAPHY BREAKS OFF" (1): Wikidata has no item of that name
+        c05-p31: [HERE THE [AUTOBIOGRAPHY BREAKS OFF]]
+  "Awarded the Copley" (1): Wikidata has no item of that name
+        c05-p27: 1753 [Awarded the Copley] medal for this discovery, and elected a memb…
+  "Baird" (1): no candidate fits: Q803948 Baird (first dated 1881, after 1791); Q14049 Spencer Fullerton Baird (first dated 1823, after 1791); Q8004960 William Baird (first dated 1803, after 1791)
+        c01-p146: …s in the place, Keimer and Bradford; but Dr. [Baird] (whom you and I saw many years after at his …
+  "Bartholomew Close" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p99: …at Palmer’s, then a famous printing-house in [Bartholomew Close], and here I continu’d near a year. I was pre…
+  "Basket" (1): no candidate fits: Q155223 National Basketball Association (first dated 1946, after 1791); Q22531384 Basket River (undated and little known (1 sitelinks): a namesake)
+        c01-p95: …s, especially as one of them was directed to [Basket], the king’s printer, and another to some sta…
+  "Batson" (1): no candidate fits: Q4869645 Batson (undated and little known (3 sitelinks): a namesake); Q32832699 Batson Branch (undated and little known (2 sitelinks): a namesake); Q4869641 Batson River (undated and little known (2 sitelinks): a namesake)
+        c01-p101: …ons, too, introduced me to Dr. Pemberton, at [Batson]’s Coffee-house, who promis’d to give me an o…
+  "Blackfryar" (1): Wikidata has no item of that name
+        c01-p111: …nto the river, and swam from near Chelsea to [Blackfryar]’s, performing on the way many feats of activ…
+  "British Reviews" (1): Wikidata has no item of that name
+        c03-p32: …nd that part quoted at length, in one of the [British Reviews], from a discourse of Dr. Foster’s. This dete…
+  "Busy Body" (1): no candidate fits: Q130666556 Busy Body (dated 2016, after 1791)
+        c01-p148: …for Bradford’s paper, under the title of the [Busy Body], which Breintnal continu’d some months. By t…
+  "Captain Holmes" (1): no candidate fits: Q76168540 Holmes Chippendall Higgin (undated and little known (0 sitelinks): a namesake)
+        c01-p67: … of the province, was then at Newcastle, and [Captain Holmes], happening to be in company with him when my…
+  "Captain Morris" (1): no candidate fits: Q12983974 Captain Morris (first dated 1969, after 1791); Q19969713 Georg Puchert (first dated 1915, after 1791)
+        c03-p192: I had agreed with [Captain Morris], of the paquet at New York, for my passage, …
+  "Charles Brogden" (1): no candidate fits: Q75976582 Charles Brogden Sperling (first dated 1825, after 1791)
+        c01-p86: …minent scrivener or conveyancer in the town, [Charles Brogden]; the other was clerk to a merchant. Watson w…
+  "Circulating" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p100: … an immense collection of second-hand books. [Circulating] libraries were not then in use; but we agree…
+  "Clerk of the Council" (1): no candidate fits: Q100162077 Clerk of the Council Act 1859 (undated and little known (0 sitelinks): a namesake)
+        c04-p05: …; a paper to the purpose was drawn up by the [Clerk of the Council], which I sign’d with Mr. Charles, who was al…
+  "Coffee-house" (1): no candidate fits: Q5140912 Coffee House Press (first dated 1984, after 1791)
+        c01-p101: … introduced me to Dr. Pemberton, at Batson’s [Coffee-house], who promis’d to give me an opportunity, som…
+  "Commission of the Peace" (1): Wikidata has no item of that name
+        c05-p23: …t his printing business; is appointed on the [Commission of the Peace], chosen to the Common Council, and to the As…
+  "Common Council" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p23: …n the Commission of the Peace, chosen to the [Common Council], and to the Assembly.
+  "Commons" (1): no candidate fits: Q38366566 Commons (first dated 2017, after 1791)
+        c04-p01: …lonies, but the clause was thrown out by the [Commons], for which we adored them as our friends and…
+  "Concludes" (1): Wikidata has no item of that name
+        c05-p44: 1778 [Concludes] treaties of defensive alliance, and of amity…
+  "Constitutional Committee" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p43: …ion of Independence; chosen president of the [Constitutional Committee] of Pennsylvania; sent to France as agent of …
+  "Continuation of the Account" (1): Wikidata has no item of that name
+        c02-p11: [Continuation of the Account] of my Life, begun at Passy, near Paris, 1784…
+  "Contrive" (1): no candidate fits: Q54642188 Contrived Competition: Regulation and Deregulation in America (undated and little known (0 sitelinks): a namesake)
+        c02-v56: …werful Question.            { 6}   Goodness! [Contrive] day’s What good shall      {  }   business, …
+  "Council Chamber" (1): no candidate fits: Q56755041 York Fire Station (undated and little known (1 sitelinks): a namesake); Q79320715 Council Chamber, Taos (undated and little known (0 sitelinks): a namesake); Q111213763 Council Chambers/Wellesley Township Hall (first dated 1855, after 1791)
+        c04-p05: …affairs, when Lord Mansfield returned to the [Council Chamber], where finally the law was allowed to pass. …
+  "Counties of Lancaster" (1): Wikidata has no item of that name
+        c03-p136: “To the inhabitants of the [Counties of Lancaster], York and Cumberland.
+  "Critics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p56: … have been deny’d; but litera scripta manet. [Critics] attack’d his writings violently, and with so…
+  "Crooked Billet" (1): no candidate fits: Q17986734 Crooked Billet (undated and little known (2 sitelinks): a namesake)
+        c01-p61: …ll show thee a better.” He brought me to the [Crooked Billet] in Water-street. Here I got a dinner; and, w…
+  "Dearest Sir" (1): Wikidata has no item of that name
+        c02-p07: “My [Dearest Sir]: When I had read over your sheets of minutes…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p95: … stationer. We arriv’d in London the 24th of [December], 1724. I waited upon the stationer, who came…
+  "Defeated" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p35: 1764 [Defeated] by the Penn faction for reelection to the As…
+  "Deputy Postmaster-General" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p18: 1737 Elected to the Assembly; appointed [Deputy Postmaster-General]; plans a city police.
+  "Dissenting" (1): no candidate fits: Q131378654 Dissenting POWs: From Vietnam's Hoa Lo Prison to America Today (undated and little known (1 sitelinks): a namesake); Q142123750 Dissenting opinion on the protocol of the commission on irrigation of free state lands (1907) (dated 1907, after 1791)
+        c01-p131: …ought me through my childhood piously in the [Dissenting] way. But I was scarce fifteen, when, after d…
+  "Dissertation" (1): no candidate fits: Q4656501 A Dissertation on Liberty and Necessity, Pleasure and Pain (undated and little known (1 sitelinks): a namesake)
+        c05-p08: …pe; works at his trade there, and publishes “[Dissertation] on Liberty and Necessity, Pleasure and Pain.…
+  "Doctors Bond" (1): Wikidata has no item of that name
+        c03-p158: …fore we had the news of this defeat, the two [Doctors Bond] came to me with a subscription paper for rai…
+  "Duke-street" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p109: …Britain being too remote, I found another in [Duke-street], opposite to the Romish Chapel. It was two p…
+  "Education of Youth" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p78: …pamphlet, entitled Proposals Relating to the [Education of Youth] in Pennsylvania. This I distributed among th…
+  "Elected Associé Etranger" (1): Wikidata has no item of that name
+        c05-p40: 1772 [Elected Associé Etranger] of the French Academy.
+  "Englishman" (1): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c01-p13: …alia Christi Americana, as “a godly, learned [Englishman],” if I remember the words rightly. I have he…
+  "Esqr" (1): Wikidata has no item of that name
+        c03-p63: …lonel Lawrence, William Allen, Abram Taylor, [Esqr]., and myself were sent to New York by the as…
+  "Esquire Palmer" (1): Wikidata has no item of that name
+        c01-p09: … in learning (as all my brothers were) by an [Esquire Palmer], then the principal gentleman in that parish…
+  "Establishes the American Philosophical Society" (1): Wikidata has no item of that name
+        c05-p21: 1744 [Establishes the American Philosophical Society].
+  "Every-night" (1): no candidate fits: Q102428980 Every night (undated and little known (0 sitelinks): a namesake)
+        c01-p146: …of the new printing-office at the merchants’ [Every-night] club, the general opinion was that it must f…
+  "Extend" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: … will go nearer to thinking well of England. [Extend] your views even further; do not stop at thos…
+  "Family Instructor" (1): Wikidata has no item of that name
+        c01-p53: …uso, his Moll Flanders, Religious Courtship, [Family Instructor], and other pieces, has imitated it with succ…
+  "Father Abraham" (1): no candidate fits: Q945793 Pierre Kartner (first dated 1935, after 1791)
+        c00-p01: …d writing for the Almanac, he printed in it “[Father Abraham]’s Sermon,” now regarded as the most famous p…
+  "Ferdinand John Paris" (1): Wikidata has no item of that name
+        c04-p02: …the paper into the hands of their solicitor, [Ferdinand John Paris], who managed for them all their law business…
+  "Fifth" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p52: … 17, dies. His grave is in the churchyard at [Fifth] and Arch streets, Philadelphia. Editor.]
+  "Fisher" (1): no candidate fits: Q4963747 Brian Fisher (first dated 1964, after 1791); Q21259007 Elizabeth M. C. Fisher (undated and little known (1 sitelinks): a namesake); Q131547856 Fisher (first dated 2004, after 1791)
+        c01-p08: …hild, a daughter, who, with her husband, one [Fisher], of Wellingborough, sold it to Mr. Isted, no…
+  "Founds the Junto" (1): Wikidata has no item of that name
+        c05-p10: 1727 [Founds the Junto], or “Leathern Apron” Club.
+  "Founds the Philadelphia Library" (1): Wikidata has no item of that name
+        c05-p14: 1731 [Founds the Philadelphia Library].
+  "Fourth-street" (1): no candidate fits: Q49417802 Fourth Street (first dated 1987, after 1791)
+        c01-p59: …ther. Thus I went up Market-street as far as [Fourth-street], passing by the door of Mr. Read, my future …
+  "Front-street" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p54: … I found his voice distinct till I came near [Front-street], when some noise in that street obscur’d it.…
+  "Gazette of April" (1): Wikidata has no item of that name
+        c03-p31: …two or three pamphlets, and one piece in the [Gazette of April], 1735. Those pamphlets, as is generally the …
+  "General Shirley" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p157: …rs for paying it must first be obtained from [General Shirley], and my assuring them that I had apply’d to …
+  "Generals Amherst" (1): Wikidata has no item of that name
+        c03-p195: …eason for removing this general, and sending [Generals Amherst] and Wolfe, that the minister never heard fro…
+  "George Brownell" (1): no candidate fits: Q76221607 George Brownell (undated and little known (0 sitelinks): a namesake); Q123472686 George C. Brownell (first dated 1858, after 1791); Q59850640 George Brownell (first dated 1802, after 1791)
+        c01-p15: …d arithmetic, kept by a then famous man, Mr. [George Brownell], very successful in his profession generally…
+  "George House" (1): no candidate fits: Q5540765 George House (first dated 1892, after 1791); Q5540766 George House (first dated 1929, after 1791); Q111835686 George Householder (dated 1836, after 1791)
+        c01-p135: …r letters and put our press in order, before [George House], an acquaintance of mine, brought a countrym…
+  "George Webb I" (1): Wikidata has no item of that name
+        c01-p143: Hugh Meredith, Stephen Potts, and [George Webb I] have characteriz’d before.
+  "Godfreys" (1): no candidate fits: Q21911872 Godfreys Creek (undated and little known (1 sitelinks): a namesake); Q22356237 Godfreys Mountain (undated and little known (1 sitelinks): a namesake); Q31825378 Godfreys Island (undated and little known (1 sitelinks): a namesake)
+        c01-p168: …o with that family. This was resented by the [Godfreys]; we differ’d, and they removed, leaving me t…
+  "Good Supreme" (1): Wikidata has no item of that name
+        c02-v54: “Father of light and life, thou [Good Supreme]! O teach me what is good; teach me Thyself! …
+  "Gov’r Denny" (1): Wikidata has no item of that name
+        c04-p04: …is delay, the Assembly having prevailed with [Gov’r Denny] to pass an act taxing the proprietary estate…
+  "Governor Clinton" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p63: …ators, commission’d to borrow some cannon of [Governor Clinton]. He at first refus’d us peremptorily; but at…
+  "Grammar School" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p03: 1714 At the age of eight, enters the [Grammar School].
+  "Great Spirit" (1): no candidate fits: Q75032871 Großer Geist (first dated 2004, after 1791)
+        c03-p90: …endeavored to excuse the rum by saying, “The [Great Spirit], who made all things, made every thing for s…
+  "Grub-street-ballad" (1): Wikidata has no item of that name
+        c01-p26: …the pirate. They were wretched stuff, in the [Grub-street-ballad] style; and when they were printed he sent me…
+  "Historical Collections" (1): no candidate fits: Q5773863 Historical Collections of Ohio (undated and little known (2 sitelinks): a namesake); Q42190998 Historical Collections of Private Passages of State (undated and little known (0 sitelinks): a namesake)
+        c01-p24: …rd sold them to enable me to buy R. Burton’s [Historical Collections]; they were small chapmen’s books, and cheap,…
+  "Historical Review I" (1): Wikidata has no item of that name
+        c03-p189: …e found in the votes of the time, and in the [Historical Review I] afterward publish’d. But between us personal…
+  "Honored Friend" (1): Wikidata has no item of that name
+        c02-p02: “My Dear and [Honored Friend]: I have often been desirous of writing to th…
+  "House I" (1): no candidate fits: Q63862061 House I (undated and little known (0 sitelinks): a namesake); Q5913672 House I (first dated 1996, after 1791)
+        c01-p152: Among my friends in the [House I] must not forget Mr. Hamilton, before mention…
+  "I the Assembly" (1): Wikidata has no item of that name
+        c04-p02: …y’d their conduct as well as they could, and [I the Assembly]’s. We now appeared very wide, and so far fro…
+  "I’ll" (1): no candidate fits: Q66362758 I'll (first dated 1994, after 1791)
+        c01-p61: … reputable house; if thee wilt walk with me, [I’ll] show thee a better.” He brought me to the Cr…
+  "Infallibility of Human Judgment" (1): Wikidata has no item of that name
+        c01-p101: …s, a surgeon, author of a book entitled “The [Infallibility of Human Judgment],” it occasioned an acquaintance between us. …
+  "Introduces" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p30: 1757 [Introduces] a bill in the Assembly for paving the street…
+  "Invents" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p19: 1742 [Invents] the open, or “Franklin,” stove.
+  "Isaac Decow" (1): no candidate fits: Q111227945 Isaac DeCow (undated and little known (1 sitelinks): a namesake)
+        c01-p130: …eral of the Smiths, members of Assembly, and [Isaac Decow], the surveyor-general. The latter was a shre…
+  "Isaac Pearson" (1): no candidate fits: Q18158265 Isaac N. Pearson (first dated 1842, after 1791); Q94358184 Isaac Pearson (first dated 1810, after 1791)
+        c01-p130: …muel Bustill, the secretary of the Province, [Isaac Pearson], Joseph Cooper, and several of the Smiths, m…
+  "Jersey Market" (1): Wikidata has no item of that name
+        c03-p97: …ensive. I had liv’d near what was call’d the [Jersey Market], and saw with pain the inhabitants wading in…
+  "John Collins" (1): no candidate fits: Q720921 John Collins (first dated 1968, after 1791); Q26254380 John Collins (first dated 1989, after 1791); Q1699643 John Collins (first dated 1913, after 1791)
+        c01-p27: There was another bookish lad in the town, [John Collins] by name, with whom I was intimately acquaint…
+  "Latinist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p111: …educated than most printers; was a tolerable [Latinist], spoke French, and lov’d reading. I taught h…
+  "Leathern Apron" (1): Wikidata has no item of that name
+        c05-p10: 1727 Founds the Junto, or “[Leathern Apron]” Club.
+  "Lighthouse Tragedy" (1): Wikidata has no item of that name
+        c01-p26: …osing occasional ballads. One was called The [Lighthouse Tragedy], and contained an account of the drowning of…
+  "Liturgy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p22: …e. I had some years before compos’d a little [Liturgy], or form of prayer, for my own private use (…
+  "Loan Office" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p127: …e governor, by orders on the trustees of the [Loan Office], which, by law, the Assembly had the right o…
+  "London Captain Bonnell" (1): Wikidata has no item of that name
+        c03-p197: I saw afterwards in [London Captain Bonnell], who commanded one of those paquets. He told…
+  "Londoners" (1): no candidate fits: Q20713673 Londoners (dated 2011, after 1791); Q119033842 Londoners Gypsying (The Family Holiday Party, in Epping Forest, near London) (first dated 1820, after 1791)
+        c03-p101: I have sometimes wonder’d that the [Londoners] did not, from the effect holes in the bottom…
+  "Lower Ferry" (1): Wikidata has no item of that name
+        c03-p175: …them to escort me out of town, as far as the [Lower Ferry]. Just as I was getting on horseback they cam…
+  "Lutwidge" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p204: …ir and fresh, and the captain of the paquet, [Lutwidge], said he believ’d she then went at the rate …
+  "Major Gordon" (1): no candidate fits: Q75264274 Gordon Alexander Smith (undated and little known (0 sitelinks): a namesake); Q75265126 Gordon William Ham (undated and little known (0 sitelinks): a namesake); Q75313940 Gordon Maclean (undated and little known (0 sitelinks): a namesake)
+        c01-p119: … was no longer governor, being superseded by [Major Gordon]. I met him walking the streets as a common c…
+  "Manner of Operation" (1): Wikidata has no item of that name
+        c03-p76: …a Fireplaces; wherein their Construction and [Manner of Operation] is particularly explained; their Advantages …
+  "Marries Deborah Read" (1): Wikidata has no item of that name
+        c05-p13: 1730 [Marries Deborah Read].
+  "Master of Arts" (1): no candidate fits: Q112638803 Master of Arts (first dated 1878, after 1791)
+        c03-p111: … own motion, presented me with the degree of [Master of Arts]. Yale College, in Connecticut, had before ma…
+  "Matthew Adams" (1): no candidate fits: Q109908819 Matthew Adams (undated and little known (0 sitelinks): a namesake); Q114664537 Matthew Adams (undated and little known (0 sitelinks): a namesake); Q73879031 Matthew Adams (undated and little known (0 sitelinks): a namesake)
+        c01-p26: … after some time an ingenious tradesman, Mr. [Matthew Adams], who had a pretty collection of books, and w…
+  "Meanwhile" (1): no candidate fits: Q103844506 Meanwhile (undated and little known (0 sitelinks): a namesake); Q16386946 Meanwhile (dated 1927, after 1791)
+        c03-p63: [Meanwhile], Colonel Lawrence, William Allen, Abram Tayl…
+  "Memo" (1): no candidate fits: Q1808012 Memorial Sloan Kettering Cancer Center (first dated 1884, after 1791)
+        c01-p172: [Memo]. Thus far was written with the intention exp…
+  "Merediths" (1): no candidate fits: Q122549468 Merediths (undated and little known (0 sitelinks): a namesake)
+        c01-p156: …eparation while any prospect remain’d of the [Merediths]’ fulfilling their part of our agreement, bec…
+  "Milk Street" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: Benjamin Franklin was born in [Milk Street], Boston, on January 6, 1706. His father, Jos…
+  "Mitchel" (1): no candidate fits: Q355522 Mitch McConnell (first dated 1942, after 1791); Q279169 Mitch Pileggi (first dated 1952, after 1791); Q276130 Mitchell Leisen (first dated 1898, after 1791)
+        c03-p182: …of lightning with electricity, I sent to Dr. [Mitchel], an acquaintance of mine, and one of the mem…
+  "Moderation" (1): no candidate fits: Q21614969 Moderation (undated and little known (0 sitelinks): a namesake); Q6888510 Moderation and Development Party (first dated 1999, after 1791); Q19882659 Moderation (first dated 1940, after 1791)
+        c02-p34: 9. [Moderation]. Avoid extreams; forbear resenting injuries …
+  "Mufti" (1): no candidate fits: Q318711 F.M. Einheit (first dated 1958, after 1791); Q13668717 Mufti Muneeb-ur-Rahman (first dated 1945, after 1791); Q123867604 Mufti (first dated 1974, after 1791)
+        c03-p48: … inhabitants in general; so that even if the [Mufti] of Constantinople were to send a missionary …
+  "Muscovado" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-v147: …            1 Gloucester cheese. 6 lbs. good [Muscovado] do.     1 kegg containing 20 lbs. good butte…
+  "Muses" (1): no candidate fits: Q63535242 Muses (undated and little known (0 sitelinks): a namesake); Q118247559 Muses (first dated 2020, after 1791)
+        c01-p104: … in a strong light the folly of pursuing the [Muses] with any hope of advancement by them. All wa…
+  "Navigation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p31: …. I also read Seller’s and Shermy’s books of [Navigation], and became acquainted with the little geome…
+  "Navy" (1): no candidate fits: Q559549 United States Naval Academy (first dated 1845, after 1791)
+        c03-p204: …ard, as a passenger, Captain Kennedy, of the [Navy], who contended that it was impossible, and t…
+  "Nicknackeries" (1): Wikidata has no item of that name
+        c01-p138: …was tolerable; very ingenious in many little [Nicknackeries], and of sensible conversation.
+  "Old South Church" (1): no candidate fits: Q1059013 Old South Church (first dated 1873, after 1791); Q7085002 Old South Church (undated and little known (1 sitelinks): a namesake); Q130330756 Old South Church (first dated 1798, after 1791)
+        c05-p02: …6 He is born, in Boston, and baptized in the [Old South Church].
+  "Oliver" (1): no candidate fits: Q72911 Oliver Hardy (first dated 1892, after 1791); Q4481339 Oliver Atkins Farwell (first dated 1867, after 1791); Q113016173 Oliver Kortner (undated and little known (0 sitelinks): a namesake)
+        c00-p02: …chusetts the famous letter of Hutchinson and [Oliver]. On his arrival in Philadelphia he was chose…
+  "On Human Understanding" (1): Wikidata has no item of that name
+        c01-p31: …at science. And I read about this time Locke [On Human Understanding], and the Art of Thinking, by Messrs. du Port…
+  "Onion" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p93: …h Mr. Denham, a Quaker merchant, and Messrs. [Onion] and Russel, masters of an iron work in Maryl…
+  "Partaking of the Sacrament" (1): Wikidata has no item of that name
+        c02-p22: …s. 3. Attending duly the publick worship. 4. [Partaking of the Sacrament]. 5. Paying a due respect to God’s ministers.…
+  "Paternoster Row" (1): no candidate fits: Q119682612 Paternoster Row (first dated 1944, after 1791)
+        c01-p98: … Then he propos’d to Roberts, a publisher in [Paternoster Row], to write for him a weekly paper like the Sp…
+  "Perceiving" (1): no candidate fits: Q7166988 Perceiving God (dated 1991, after 1791); Q116726999 Perceiving motion in the dark (first dated 2004, after 1791); Q60026134 Perceiving War and the Military in Early Christian Gaul (ca. 400-700 A.D.). By Laury Sarti. Leiden and Boston: Brill. 2013. xxviii + 415 pp. €105. ISBN 9789004256187 (dated 2016, after 1791)
+        c03-p200: …y low, which fell to the lot of Mr. Shirley. [Perceiving] it as I sat by him, I said, “They have given…
+  "Peter Folgier" (1): Wikidata has no item of that name
+        c01-v14: …ere; Without offense your real friend, It is [Peter Folgier].”
+  "Philad’a" (1): Wikidata has no item of that name
+        c02-p14: … to the southward of Boston. In New York and [Philad’a] the printers were indeed stationers; they so…
+  "Philadelphia Experiments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p185: …ence, undertook to repeat what he called the [Philadelphia Experiments]; and, after they were performed before the k…
+  "Philosophia" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p48: “O vitæ [Philosophia] dux! O virtutum indagatrix expultrixque viti…
+  "Pledges" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p29: 1756 [Pledges] his personal property in order that supplies…
+  "Potts" (1): no candidate fits: Q13426814 Potts (undated and little known (4 sitelinks): a namesake); Q1027800 Pottsville (first dated 1806, after 1791); Q978054 Thomas Potts (first dated 1824, after 1791)
+        c01-p121: …them in with. Meredith was to work at press, [Potts] at book-binding, which he, by agreement, was…
+  "President of the Council" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p01: …t carry me to Lord Granville’s, who was then [President of the Council] and wished to see me as soon as possible. I …
+  "Proposals Relating" (1): no candidate fits: Q42194676 Proposals Relating to the Education of Youth in Pennsilvania (undated and little known (0 sitelinks): a namesake); Q19760849 Proposals Relating to the Education of Youth in Pensilvania (dated 1931, after 1791)
+        c03-p78: …as to write and publish a pamphlet, entitled [Proposals Relating] to the Education of Youth in Pennsylvania. T…
+  "Quadrant" (1): no candidate fits: Q56025220 Quadrant Engineering Plastic (undated and little known (0 sitelinks): a namesake)
+        c01-p139: …ward inventor of what is now called Hadley’s [Quadrant]. But he knew little out of his way, and was …
+  "Rarely" (1): no candidate fits: Q7273406 R.S.A.G. (undated and little known (1 sitelinks): a namesake)
+        c02-p37: 12. Chastity. [Rarely] use venery but for health or offspring, neve…
+  "Reelected President" (1): Wikidata has no item of that name
+        c05-p50: 1787 [Reelected President]; sent as delegate to the convention for fram…
+  "Religious Courtship" (1): Wikidata has no item of that name
+        c01-p53: …rse. De Foe in his Cruso, his Moll Flanders, [Religious Courtship], Family Instructor, and other pieces, has im…
+  "Retires" (1): Wikidata has no item of that name
+        c05-p51: 1788 [Retires] from public life.
+  "Revolving" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p15: [Revolving] this project in my mind, as to be undertaken…
+  "Romish Chapel" (1): Wikidata has no item of that name
+        c01-p109: …ound another in Duke-street, opposite to the [Romish Chapel]. It was two pair of stairs backwards, at an …
+  "Saltero" (1): no candidate fits: Q133545277 Q133545277 (undated and little known (1 sitelinks): a namesake)
+        c01-p111: … Chelsea by water to see the College and Don [Saltero]’s curiosities. In our return, at the request…
+  "Samuel Bustill" (1): Wikidata has no item of that name
+        c01-p130: …ckon among my acquired friends, Judge Allen, [Samuel Bustill], the secretary of the Province, Isaac Pearso…
+  "Scriptures" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p22: …h day. 2. Being diligent in reading the holy [Scriptures]. 3. Attending duly the publick worship. 4. P…
+  "Secures" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p32: 1760 [Secures] from the Privy Council, by a compromise, a d…
+  "Sells" (1): no candidate fits: Q929510 Sellstedt (undated and little known (4 sitelinks): a namesake)
+        c05-p23: 1748 [Sells] out his printing business; is appointed on t…
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1791); Q150812 1939 Invasion of Poland (first dated 1939, after 1791)
+        c01-p169: … these difficulties, and I took her to wife, [September] 1st, 1730. None of the inconveniences happen…
+  "Seventh" (1): no candidate fits: Q104319 Seventh-day Adventist Church (first dated 1863, after 1791); Q48739799 Seventh Lake (undated and little known (4 sitelinks): a namesake)
+        c01-p84: … corners of thy beard.” He likewise kept the [Seventh] day, Sabbath; and these two points were esse…
+  "Shermy" (1): no candidate fits: Q135855929 Q135855929 (undated and little known (0 sitelinks): a namesake); Q88682759 Shermyn Neo (undated and little known (0 sitelinks): a namesake)
+        c01-p31: …lf with great ease. I also read Seller’s and [Shermy]’s books of Navigation, and became acquainted…
+  "Society of the Free" (1): Wikidata has no item of that name
+        c03-p23: …at, for distinction, we should be call’d The [Society of the Free] and Easy: free, as being, by the general pra…
+  "Strengthen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p52: …t wisdom which discovers my truest interest. [Strengthen] my resolutions to perform what that wisdom d…
+  "Third-street" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p68: …Colonel French to a tavern, at the corner of [Third-street], and over the Madeira he propos’d my setting…
+  "Thomson" (1): no candidate fits: Q2784008 Thomson (first dated 1837, after 1791); Q5604828 Greenwich (first dated 1803, after 1791); Q2427703 Thomas Thomson (first dated 1817, after 1791)
+        c02-p53: … sometimes a little prayer which I took from [Thomson]’s Poems, viz.:
+  "Three Mariners" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p61: …t lodging. We were then near the sign of the [Three Mariners]. “Here,” says he, “is one place that enterta…
+  "Tolerate" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p35: 10. Cleanliness. [Tolerate] no uncleanliness in body, cloaths, or habita…
+  "Tranquillity" (1): no candidate fits: Q1181836 tranquillity (undated and little known (16 sitelinks): a namesake); Q119721071 Tranquillity (undated and little known (0 sitelinks): a namesake); Q119764205 Tranquillity (undated and little known (0 sitelinks): a namesake)
+        c02-p36: 11. [Tranquillity]. Be not disturbed at trifles, or at accident…
+  "Unfinished" (1): no candidate fits: Q20734200 not completed (undated and little known (0 sitelinks): a namesake); Q101204697 Unfinished Utopia: Nowa Huta, Stalinism, and Polish Society, 1949–1956 (undated and little known (0 sitelinks): a namesake)
+        c04-p06: …ts and they were never put in execution.... [[Unfinished]].
+  "Union Fire Company of Philadelphia" (1): Wikidata has no item of that name
+        c05-p17: …sen clerk of the General Assembly; forms the [Union Fire Company of Philadelphia].
+  "United Party" (1): no candidate fits: Q1812146 United Party (first dated 1934, after 1791); Q1781632 United Party for National Development (first dated 1998, after 1791); Q19730781 United Party (undated and little known (1 sitelinks): a namesake)
+        c03-p12: …t present to be great occasion for raising a [United Party] for Virtue, by forming the virtuous and good…
+  "Unus" (1): no candidate fits: Q4814977 Unus (undated and little known (11 sitelinks): a namesake)
+        c02-p48: …O virtutum indagatrix expultrixque vitiorum! [Unus] dies, bene et ex præceptis tuis actus, pecca…
+  "Water-American" (1): Wikidata has no item of that name
+        c01-p105: …e, from this and several instances, that the [Water-American], as they called me, was stronger than themse…
+  "Wednesday" (1): no candidate fits: Q538634 Wednesday 13 (first dated 1976, after 1791); Q28762714 Wednesday (undated and little known (0 sitelinks): a namesake); Q124352929 Wednesday (dated 2020, after 1791)
+        c03-p133: …t purpose at Lancaster from this day to next [Wednesday] evening, and at York from next Thursday morn…
+  "Welsh" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p157: …apprentice to learn a new trade. Many of our [Welsh] people are going to settle in North Carolina…
+  "Welsh Pensilvanian" (1): Wikidata has no item of that name
+        c01-p121: …d in his house these hands: Hugh Meredith, a [Welsh Pensilvanian], thirty years of age, bred to country work; …
+  "Whitemash" (1): Wikidata has no item of that name
+        c01-p163: … paper, parchment, chapmen’s books, etc. One [Whitemash], a compositor I had known in London, an exce…
+  "William Maugridge" (1): Wikidata has no item of that name
+        c01-p142: [William Maugridge], a joiner, a most exquisite mechanic, and a …
+  "With Hugh Meredith" (1): Wikidata has no item of that name
+        c05-p11: 1728 [With Hugh Meredith], opens a printing-office.
+  "Witty Club" (1): Wikidata has no item of that name
+        c01-p123: …, when they exhibited plays; belong’d to the [Witty Club] there, and had written some pieces in prose …
+  "Wm" (1): no candidate fits: Q180 Wikimedia Foundation (first dated 2003, after 1791); Q21077 Warner Music Group (first dated 1958, after 1791)
+        c03-n211: …erminates the Autobiography, as published by [Wm]. Temple Franklin and his successors. What fo…

@@ -1,0 +1,841 @@
+Some Principles of Maritime Strategy: the cast — 510 names the lake does not know, seen at least once (Wikidata: 0 requests, 4338 answers from the cache)
+  resolved 362 into 350 records: 265 auto (fed to the lake), 85 review (fed once a human flips them); 137 unresolved; 11 skipped by the overrides
+  threshold 0.75; 279 overrides; era 1588–1905, names bound to 1911 (1911 for a name only a note uses)
+
+Auto: fed to the lake: 265
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.71  Q1985622   null                     defence (207)                                   defense — protection from attack in military operations
+  0.77  Q273976    null                     blockade (147)                                  blockade — effort to cut off supplies from a particular area by force
+  0.76  Q2001676   null                     offensive (117)                                 offensive — type of military operation
+  0.76  Q12193     place                    Brest (46)                                      Brest — port city in the Finistère department, Brittany, France
+  0.83  Q76430     person       1780–1831   Clausewitz (46)                                 Carl von Clausewitz — German-Prussian general and military theorist (1780–1831)
+  0.80  Q83235     person       1758–1805   Nelson (44) + Lord Nelson                       Horatio Nelson, 1st Viscount Nelson — British admiral (1758–1805)
+  0.78  Q34640     place                    Channel (41)                                    English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+  0.74  Q1761621   null                     command of the sea (31)                         command of the sea — complete control of naval warfare
+  0.69  Q623329    place                    Port Arthur (27)                                Lüshunkou District — district of Liaoning Province, China
+  0.78  Q4918      place                    Mediterranean (26)                              Mediterranean Sea — sea between Europe, Africa and Asia
+  0.50  Q15680550  null                     theory of war (26)                              military theory — analysis of normative behavior and trends in military affairs and military histo
+  0.90  Q669037    place                    West Indies (25)                                West Indies — island region in the Caribbean
+  0.64  Q332616    person       1726–1799   Howe (24)                                       Richard Howe, 1st Earl Howe — Royal Navy Admiral of the Fleet
+  0.75  Q4219274   person       1718–1782   Kempenfelt (24)                                 Richard Kempenfelt — Royal Navy rear admiral (1718-1782)
+  0.54  Q336660    person       1647–1716   Torrington (22)                                 Arthur Herbert, 1st Earl of Torrington — Royal Navy admiral (c. 1648-1716)
+  0.80  Q202378    place                    Ushant (21)                                     Ouessant — French commune in Finistère, Brittany
+  0.57  Q1238161   null                     Downs (19)                                      The Downs — roadstead near the English Channel
+  0.81  Q1693      place                    North Sea (18)                                  North Sea — marginal sea of the Atlantic Ocean
+  0.79  Q115652    person       1779–1869   Jomini (17)                                     Antoine-Henri Jomini — French-Swiss officer who served as a general with the French and Russian ar
+  0.64  Q315255    person       1763–1806   Villeneuve (17)                                 Pierre-Charles Villeneuve — French naval officer during the Napoleonic Wars
+  0.74  Q179684    null         1588–1588   Armada (16)                                     Spanish Armada — fleet of Spanish ships, intended to attack England in 1588
+  0.56  Q565409    person       1642–1701   Tourville (16)                                  Anne Hilarion de Tourville — French naval commander who served under King Louis XIV
+  0.64  Q510281    person       1697–1762   Anson (15)                                      George Anson, 1st Baron Anson — British admiral (1697-1762)
+  0.88  Q15682     place        1100 BC–    Cadiz (15)                                      Cádiz — municipality and capital city of the province of Cádiz, Spain
+  0.77  Q44160     place                    Toulon (15)                                     Toulon — commune of France
+  0.59  Q1617371   person       1726–1813   Barham (14) + Charles Middleton                 Charles Middleton, 1st Baron Barham — British admiral, politician and abolitionist (1726-1813)
+  0.81  Q36517     person       1540–1596   Drake (14) + Francis Drake                      Francis Drake — English sailor and privateer (c. 1540 – 1596)
+  0.64  Q335106    person       1608–1670   Monk (14)                                       George Monck, 1st Duke of Albemarle — English soldier and politician (1608-1670)
+  0.72  Q207645    null                     tactics (13)                                    military tactics — science and art of organizing a military force and techniques
+  0.59  Q571807    person       1671–1749   Norris (12)                                     John Norris — British naval officer (1671-1749)
+  0.87  Q48808800  organisation –1854       Western Squadron (12)                           Western Squadron — military unit
+  0.73  Q545       place                    Baltic (11)                                     Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.73  Q72259     place                    Portsmouth (11)                                 Portsmouth — city in Hampshire, England, United Kingdom
+  0.59  Q1935376   person       1744–1819   Cornwallis (10)                                 William Cornwallis — Royal Navy admiral (1744-1819)
+  0.62  Q333560    person       1705–1781   Hawke (10)                                      Edward Hawke, 1st Baron Hawke — Royal Navy admiral (1705-1781)
+  0.53  Q2088231   null                     reserve (10)                                    military reserve — units, personnel, and resources not initially committed to battle and available
+  0.55  Q312903    person       1545–1592   Parma (9)                                       Alexander Farnese, Duke of Parma — duke of Parma and Piacenza, lived (1545-1592); duke of Castro, 
+  0.84  Q19686     place                    Thames (9)                                      River Thames — river in southern England
+  0.70  Q296785    person       1848–1934   Admiral Togo (8)                                Tōgō Heihachirō — Japanese admiral of the fleet (1848–1934)
+  0.59  Q97        null                     Atlantic (8)                                    Atlantic Ocean — ocean between Europe, Africa and the Americas
+  0.63  Q755170    null         1652–1784   Dutch wars (8)                                  Anglo-Dutch Wars — series of wars during the 17th and 18 century
+  0.64  Q33550     person       1712–1786   Frederick (8)                                   Frederick II of Prussia — King of Prussia from 1740 to 1786 (1712-1786)
+  0.73  Q43382     place                    Plymouth (8)                                    Plymouth — city in Devon, England
+  0.63  Q11639276  null                     pursuit (8)                                     pursuit — following a retreating adversary
+  0.77  Q1783560   place                    Spithead (8)                                    Spithead — strait in England, UK, to the northeast of the Isle of Wight
+  0.76  Q131691    person       1769–1852   Wellington (8)                                  Arthur Wellesley, 1st Duke of Wellington — British Field Marshal, Prime Minister of the United Kin
+  0.65  Q396266    polity       1709–1964   Admiralty (7)                                   British Admiralty Office — British Government ministry responsible for the Royal Navy until 1964
+  0.74  Q7835      place                    Crimea (7)                                      Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
+  0.60  Q831550    war                      exhaustion (7)                                  attrition warfare — military strategy of wearing down the enemy by continual losses in personnel a
+  0.66  Q1136198   place                    Finisterre (7)                                  Cape Finisterre — Cabo Fisterra in Coruña, northwest of the Iberian Peninsula
+  0.63  Q2782361   person       1755–1818   Ganteaume (7)                                   Honoré Joseph Antoine Ganteaume — French admiral (1755-1818)
+  0.55  Q2959316   person       1714–1780   Hardy (7)                                       Charles Hardy — Admiral of the Royal Navy and governor of New York
+  0.44  Q6151747   null                     lines of communication (7)                      line of communication — route that connects an operating military unit with its supply base
+  0.63  Q76930     person       1619–1682   Rupert (7)                                      Prince Rupert of the Rhine — English-German aristocrat, army officer, admiral, scientist, and colo
+  0.61  Q188055    null                     siege (7)                                       siege — military blockade of a city or fortress
+  0.65  Q379812    person       1727–1759   Wolfe (7)                                       James Wolfe — British Army officer (1727–1759)
+  0.82  Q4103      place                    Cape St. Vincent (6)                            Cape St. Vincent — headland
+  0.52  Q3132880   person       1652–1712   Killigrew (6)                                   Henry Killigrew — Royal Navy officer
+  0.63  Q44205     person       1800–1891   Moltke (6)                                      Helmuth von Moltke the Elder — German Field Marshal (1800–1891)
+  0.73  Q12642     null         1790–       Morbihan (6)                                    Morbihan — French department
+  0.72  Q207587    place                    Rochefort (6)                                   Rochefort — French commune in Charente-Maritime, New Aquitaine
+  0.84  Q9966      place                    Texel (6)                                       Texel — municipality in the Netherlands
+  0.73  Q16901849  place                    Torbay (6)                                      Tor Bay — bay on the south-east coast of the county of Devon, England
+  0.64  Q4348173   null                     Absolute War (5)                                absolute war — concept described by Carl von Clausewitz
+  0.86  Q46        place                    Europe (5)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.70  Q485329    place                    Ferrol (5)                                      Ferrol — municipality of Galicia, Spain, in the La Coruña province
+  0.72  Q9679      polity                   Isle of Wight (5)                               Isle of Wight — island, county and unitary authority area of England, United Kingdom
+  0.75  Q81126     place                    Manchuria (5)                                   Manchuria — geographic region in Northeast Asia
+  0.64  Q695861    person       1806–1883   Persano (5)                                     Carlo Pellion di Persano — Italian admiral (1806-1883)
+  0.60  Q208663    person       1708–1778   Pitt (5)                                        William Pitt, 1st Earl of Chatham — Prime Minister of Great Britain from 1766 to 1768 (1708–1778)
+  0.82  Q555911    organisation             private property (5)                            private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.57  Q332426    person       1719–1792   Rodney (5)                                      George Brydges Rodney, 1st Baron Rodney — Royal Navy admiral; (1719–1792)
+  0.59  Q76723     person       1696–1750   Saxe (5)                                        Maurice de Saxe — Marshal General of France (1696-1750)
+  0.70  Q1102640   person       1650–1707   Shovel (5)                                      Cloudesley Shovell — English naval officer; (1650-1707)
+  0.47  Q1345415   person       1637–1716   Chateaurenault (4)                              François Louis Rousselet de Châteaurenault — admiral
+  0.89  Q1563      place        1515–       Havana (4)                                      Havana — capital and largest city of Cuba
+  0.60  Q42810     place        1517–       Havre (4)                                       Le Havre — commune in Seine-Maritime, France
+  0.52  Q170072    polity       1581–1795   Holland (4)                                     Dutch Republic — predecessor state of the Netherlands (1581–1795)
+  0.49  Q954089    person       1536–1624   Howard (4)                                      Charles Howard, 1st Earl of Nottingham — English politician and naval commander (1536–1624)
+  0.58  Q326917    place                    Liaotung Peninsula (4)                          Liaodong Peninsula — peninsula in Liaoning, China
+  0.50  Q158054    battle       1866–       Lissa (4)                                       Battle of Lissa — 1866 naval battle where an Austrian fleet defeated an Italian fleet, also the fi
+  0.85  Q1981770   work         1832–       On War (4)                                      On War — treatise on military strategy by Carl von Clausewitz
+  0.57  Q10931     null                     revolution (4)                                  revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.78  Q7525      place        1783–       Sebastopol (4)                                  Sevastopol — port city in Crimea, disputed between Ukraine and Russia
+  0.44  Q1365383   null                     standing armies (4)                             standing army — permanent, often professional, army
+  0.71  Q124490    null                     violence (4)                                    violence — destructive action characterized by lack of empathy and involving communication, manipu
+  0.76  Q142988    person       1840–1914   Admiral Mahan (3) + Mahan                       Alfred Thayer Maan — United States Navy admiral and historian (1840–1914)
+  0.84  Q155144    place        1871–1918   Alsace-Lorraine (3)                             Alsace–Lorraine — 1871–1918 territory of the German Empire
+  0.74  Q84201     person       1771–1847   Archduke Charles (3)                            Archduke Charles, Duke of Teschen — Archduke of Austria (1771-1847)
+  0.50  Q941326    person       1729–1800   Barrington (3)                                  Samuel Barrington — British rear-admiral (1729-1800)
+  0.81  Q41573     place                    Bay of Biscay (3)                               Bay of Biscay — gulf of the northeast Atlantic Ocean located south of the Celtic Sea
+  0.55  Q320959    person       1599–1657   Blake (3)                                       Robert Blake — military commander of the Commonwealth of England (1599-1657)
+  0.74  Q42314     place                    Channel Islands (3)                             Channel Islands — archipelago in the English Channel
+  0.45  Q222743    person       1690–1777   Conflans (3)                                    Hubert de Brienne — Marshal of France
+  0.69  Q36647     polity                   Cork (3)                                        Cork — city in County Cork, Munster Province, Ireland
+  0.59  Q44279     person       1599–1658   Cromwell (3)                                    Oliver Cromwell — English military and political leader (1599–1658)
+  0.65  Q911577    null                     Dungeness (3)                                   Dungeness — headland in Kent
+  0.60  Q2790369   person       1736–1806   Langara (3)                                     Juan de Lángara — Admiral of the Spanish Navy (1736–1806)
+  0.76  Q75203     place                    Liao-yang (3)                                   Liaoyang — prefecture-level city in Liaoning, China
+  0.71  Q597       place                    Lisbon (3)                                      Lisbon — municipality and capital city of Portugal
+  0.63  Q1808092   place                    Lizard (3)                                      Lizard Point — headland in Cornwall, southernmost point on mainland Great Britain
+  0.60  Q1434222   place                    Medway (3)                                      River Medway — river in South East England, UK
+  0.47  Q453589    person       1712–1759   Montcalm (3)                                    Louis-Joseph de Montcalm — French soldier
+  0.85  Q1432954   organisation 1645–1660   New Model Army (3)                              New Model Army — army in the English Civil War (1645-1660)
+  0.49  Q1320240   null                     Nore (3)                                        Nore — sandbank at the mouth of the Thames Estuary
+  0.45  Q2619683   person       1647–1730   Nottingham (3)                                  Daniel Finch, 2nd Earl of Nottingham — British noble and politician (1647-1730)
+  0.46  Q1065565   person       1658–1735   Peterborough (3)                                Charles Mordaunt, 3rd Earl of Peterborough — British diplomat (1658-1735)
+  0.53  Q333596    person       1653–1727   Russell (3)                                     Edward Russell — 1st Earl of Orford, First Lord of the Admiralty (1653–1727)
+  0.45  Q192386    null                     science of war (3)                              military science — theory, method, and practice of producing military capability
+  0.38  Q1860807   place                    St. Helen (3)                                   St Helens — village and civil parish on the Isle of Wight, England
+  0.64  Q57760     person       1843–1916   Von der Goltz (3)                               Colmar Freiherr von der Goltz — Field marshal and military writer (1843-1916)
+  0.77  Q13924     place                    Adriatic (2)                                    Adriatic Sea — body of water between the Italian Peninsula and the Balkan Peninsula
+  0.68  Q12892     place                    Antwerp (2)                                     Antwerp — city and municipality in the Flemish Region of Belgium
+  0.68  Q37388     person       1561–1626   Bacon (2)                                       Francis Bacon — English philosopher and statesman (1561–1626)
+  0.51  Q695276    person       1711–1761   Boscawen (2)                                    Edward Boscawen — Royal Navy admiral (1711-1761)
+  0.76  Q38272     place                    British Islands (2)                             British Isles — group of islands in northwest Europe
+  0.49  Q714425    person       1745–1818   Calder (2)                                      Robert Calder — Royal Navy admiral (1745-1818)
+  0.61  Q744224    null         1858–1909   Channel Fleet (2)                               Channel Fleet — fleet of the Royal Navy, 1854-1909, 1914-1915
+  0.78  Q190005    place        1819–       Cienfuegos (2)                                  Cienfuegos — city and capital of Cienfuegos Province, Cuba
+  0.79  Q6514      place                    Dardanelles (2)                                 Dardanelles — strait in northwestern Turkey
+  0.59  Q684311    null         1856–       Declaration of Paris (2)                        Paris Declaration Respecting Maritime Law — 1856 treaty
+  0.63  Q179224    place                    Dover (2)                                       Dover — town and major ferry port in Kent, South East England
+  0.65  Q42225     place                    Far East (2)                                    Far East — geographical region located at the easternmost point of the Asian continent
+  0.66  Q234       place                    Flanders (2)                                    Flanders — ethnic territory of the Flemish people
+  0.48  Q4706673   person       1742–1809   Gardner (2)                                     Alan Gardner, 1st Baron Gardner — Royal Navy admiral (1742–1809)
+  0.60  Q278399    person       1734–1801   General Abercromby (2)                          Ralph Abercromby — Scottish soldier and politician; (1734-1801)
+  0.42  Q3264929   person       1712–1790   Guichen (2)                                     Luc Urbain de Bouexic, comte de Guichen — French admiral
+  0.55  Q181969    place                    Gulf of Pe-chi-li (2)                           Bohai Sea — sea in China
+  0.80  Q38370     person       1491–1547   Henry the Eighth (2)                            Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+  0.70  Q335254    person       1735–1823   John Jervis (2)                                 John Jervis, 1st Earl of St Vincent — Royal Navy admiral of the fleet (1735-1823)
+  0.78  Q84        place        47–         London (2)                                      London — capital and largest city of England and the United Kingdom
+  0.78  Q337525    person       1746–1823   Lord Keith (2)                                  George Elphinstone — 1st Viscount Keith, Royal Navy admiral (1746–1823)
+  0.45  Q540062    place        1713–       Louisburg (2)                                   Fortress of Louisbourg — fort on Cape Breton Island in Nova Scotia
+  0.78  Q476033    place                    Low Countries (2)                               Low Countries — historical coastal landscape in north western Europe
+  0.67  Q131706    person       1717–1780   Maria Theresa (2)                               Maria Theresa of Austria — ruler of the Habsburg Dominions (1717-1780)
+  0.48  Q153803    person       1650–1722   Marlborough (2)                                 John Churchill, 1st Duke of Marlborough — English soldier and statesman (1650-1722)
+  0.44  Q278954    person       1550–1619   Medina-Sidonia (2)                              Alonso Pérez de Guzmán, 7th Duke of Medina Sidonia — Spanish admiral
+  0.70  Q52636     place                    Minorca (2)                                     Menorca — island in Spain
+  0.73  Q4656      place        177 BC–     Pola (2)                                        Pula — city and settlement in Istria County, Croatia
+  0.51  Q172771    null         1546–       Royal Navy (2)                                  Royal Navy — maritime service branch of the British Armed Forces
+  0.82  Q34820     place        1496–       San Domingo (2)                                 Santo Domingo — capital of the Dominican Republic
+  0.50  Q534372    person       1715–1775   Saunders (2)                                    Charles Saunders — British politician and naval officer (1715–1775)
+  0.77  Q702518    organisation 1894–1945   Second Army (2)                                 2nd Army — 1894-1945 Imperial Japanese Army formation
+  0.79  Q81720     place                    Silesia (2)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.49  Q3431247   person       1760–1828   Strachan (2)                                    Sir Richard Strachan, 6th Baronet — Royal Navy admiral
+  0.76  Q917319    place                    Torres Vedras (2)                               Torres Vedras — municipality in Lisboa District, Portugal
+  0.55  Q470200    person       1598–1653   Tromp (2)                                       Maarten Tromp — Dutch admiral (1598-1653)
+  0.58  Q237253    place                    Yarmouth (2)                                    Great Yarmouth — town in Norfolk, England, UK
+  0.55  Q725369    person       1849–1916   Admiral Kamimura (1)                            Kamimura Hikonojō — Japanese admiral
+  0.44  Q2004801   person       1840–1902   Admiral Sampson (1)                             William Thomas Sampson — US naval officer (1840–1902)
+  0.57  Q310509    person       1827–1871   Admiral Tegetthoff (1)                          Wilhelm von Tegetthoff — Austro-Hungarian admiral (1827-1871)
+  0.77  Q15        place                    Africa (1)                                      Africa — continent
+  0.73  Q87        polity       331 BC–     Alexandria (1)                                  Alexandria — port city on the Mediterranean coast of Egypt
+  0.73  Q457707    place                    Ambleteuse (1)                                  Ambleteuse — commune in Pas-de-Calais, France
+  0.46  Q828       place                    America (1)                                     Americas — North America and South America taken together as a single continent or landmass
+  0.49  Q335063    person       1717–1797   Amherst (1)                                     Jeffery Amherst, 1st Baron Amherst — British Army officer (1717–1797)
+  0.82  Q3415      place        387 BC–     Ancona (1)                                      Ancona — Italian city in the Marches region
+  0.57  Q541195    organisation 1902–1923   Anglo-Japanese Treaty (1)                       Anglo-Japanese Alliance — 20 year alliance between imperial Japan and Great Britain in the early 2
+  0.57  Q1248722   war          1866–1866   Austro-Italian War (1)                          Third Italian War of Independence — 1866 conflict, part of the Italian unification (Risorgimento)
+  0.72  Q1492      place                    Barcelona (1)                                   Barcelona — city in Catalonia, Spain
+  0.72  Q812895    place                    Beachy Head (1)                                 Beachy Head — chalk headland in East Sussex, England
+  0.49  Q815838    place                    Belleisle (1)                                   Belle Île — island in Morbihan, France
+  0.79  Q64        polity       1244–       Berlin (1)                                      Berlin — federated state, capital and largest city of Germany
+  0.44  Q3048460   person       1768–1831   Berry (1)                                       Edward Berry — British Royal Navy officer (1768-1831)
+  0.77  Q166       place                    Black Sea (1)                                   Black Sea — sea between Europe and Asia
+  0.59  Q153522    person       1742–1819   Bluecher (1)                                    Gebhard Leberecht von Blücher — Prussian field marshal (1742–1819)
+  0.57  Q81997     place                    Boulogne (1)                                    Boulogne-sur-Mer — French commune in Pas-de-Calais, Hauts-de-France
+  0.58  Q289628    person       1759–1805   Bruix (1)                                       Étienne Eustache Bruix — French admiral (1759-1805)
+  0.52  Q4282534   person       1773–1854   Byam Martin (1)                                 Thomas Byam Martin — British Royal Navy officer (1773-1854)
+  0.48  Q130261    person       1704–1757   Byng (1)                                        John Byng — Royal Navy officer, shot for failure in combat (1704-1757)
+  0.62  Q1034392   place                    Cape Clear (1)                                  Cléire — island
+  0.49  Q18527124  person       –1780       Captain Carkett (1)                             Robert Carkett — British naval officer (died 1780)
+  0.77  Q1247      place                    Caribbean Sea (1)                               Caribbean Sea — marginal tropical sea of the Atlantic Ocean, located east of Central America, sout
+  0.59  Q122553    person       1630–1685   Charles the Second (1)                          Charles II of England — King of England, Scotland, and Ireland (1630–1685)
+  0.78  Q3667188   place        –2000       Cherbourg (1)                                   Cherbourg — former commune of Manche, France
+  0.41  Q5930375   person       1747–1798   Christian (1)                                   Hugh Cloberry Christian — Royal Navy officer during the American War of Independence and the Frenc
+  0.76  Q42138     organisation             citizenship (1)                                 citizenship — enjoyment by a citizen of civil and political rights of a polity, as well as incurri
+  0.60  Q80330     war          1642–1651   Civil Wars (1)                                  English Civil War — series of armed conflicts and political machinations between Parliamentarians 
+  0.62  Q8432      null                     civilisation (1)                                civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.63  Q29584485  person       1808–1883   Colonel Graham (1)                              James John Graham — British military officer
+  0.59  Q3181258   person       1742–1821   Colpoys (1)                                     John Colpoys — British Royal Navy admiral (1742-1821)
+  0.54  Q1750346   person       1753–1822   Commodore Warren (1)                            Sir John Borlase Warren, 1st Baronet — British Royal Navy officer, politician and diplomat (1753-1
+  0.82  Q1748      place        1167–       Copenhagen (1)                                  Copenhagen — capital and largest city of Denmark
+  0.72  Q8757      place                    Coruna (1)                                      A Coruña — city and municipality in the province of A Coruña, Galicia, Spain
+  0.44  Q2958797   person       1753–1812   Cotton (1)                                      Sir Charles Cotton, 5th Baronet — British Royal Navy admiral (1758-1812)
+  0.53  Q933791    person       1710–1792   Count d’Orvilliers (1)                          Louis Guillouet, comte d'Orvilliers — French admiral (1710-1792)
+  0.47  Q1372092   person       1748–1812   Craig (1)                                       James Henry Craig — British military officer and colonial administrator
+  0.60  Q74881     polity       1904–       Dalny (1)                                       Dalian — city in Liaoning, China
+  0.53  Q3426065   person       1863–1939   Daveluy (1)                                     René Daveluy — French rear admiral and writer (1863–1939)
+  0.58  Q158778    person       1770–1823   Davoust (1)                                     Louis-Nicolas Davout — Marshal of France (1770–1823)
+  0.43  Q7325150   person       1610–1653   Deane (1)                                       Richard Deane — English General at Sea, major-general and regicide
+  0.46  Q549100    person       1761–1820   Decres (1)                                      Denis Decrès — French Navy officer and admiral, later Minister of the Navy (1761-1820)
+  0.65  Q183557    place                    Dieppe (1)                                      Dieppe — commune in Seine-Maritime, Normandy, France
+  0.73  Q465816    organisation             Dogger Bank (1)                                 Dogger Bank — shallow area of the North Sea
+  0.48  Q329966    person       1610–1688   Duquesne (1)                                    Abraham Duquesne — French naval officer (1610–1688)
+  0.69  Q335522    person       1790–1858   Edmund Lyons (1)                                Edmund Lyons, 1st Baron Lyons — British Royal Navy admiral (1790-1858)
+  0.62  Q3061326   person       1751–1822   Evan Nepean (1)                                 Evan Nepean — British Naval officer and administrator
+  0.60  Q52143     place                    Gallipoli (1)                                   Gallipoli — Italian comune
+  0.36  Q144242    null         1810–1914   General Academy of War (1)                      Prussian Military Academy — school
+  0.54  Q444008    person       1851–1913   General Stakelberg (1)                          Georg von Stackelberg — Russian general of Baltic German origin (1851–1913)
+  0.78  Q1083872   battle       1794–       Glorious First of June (1)                      Glorious First of June — 1794 naval battle of the French Revolutionary Wars
+  0.64  Q165519    person       1760–1831   Gneisenau (1)                                   August Neidhardt von Gneisenau — Prussian field marshal (1760-1831)
+  0.49  Q1336538   organisation             Guises (1)                                      House of Guise — noble family
+  0.50  Q210118    place                    Gulf of Lyons (1)                               Gulf of Lion — embayment of the Mediterranean coastline of Catalonia, Languedoc-Roussillon and Pro
+  0.75  Q41735     place                    Irish Sea (1)                                   Irish Sea — sea that separates the islands of Ireland and Great Britain
+  0.50  Q421927    place                    Isle de Batz (1)                                Île-de-Batz — commune in Finistère, France
+  0.67  Q509060    person       1785–1862   James Dundas (1)                                James Dundas — British Royal Navy admiral (1785-1862)
+  0.62  Q3182219   person       1751–1824   John Orde (1)                                   Sir John Orde, 1st Baronet — Royal Navy admiral (1752–1824)
+  0.36  Q678658    null         1905–1945   Kuantung Peninsula (1)                          Kwantung Leased Territory — Japanese possession in Northeastern China until the end of World War I
+  0.59  Q732548    place                    Lagos (1)                                       Lagos — municipality in Faro District, Portugal
+  0.80  Q6761      place        1577–       Leghorn (1)                                     Livorno — city in Tuscany, Central Italy
+  0.57  Q1018540   place                    Leith (1)                                       Leith — suburb of Edinburgh and former municipal burgh in Scotland
+  0.63  Q81483     place                    Levant (1)                                      Levant — geographic and cultural region consisting of the eastern Mediterranean between Anatolia a
+  0.39  Q2070667   person       1680–1770   Lord Ligonier (1)                               John Ligonier, 1st Earl Ligonier — British field marshal; (1680-1770)
+  0.41  Q335351    person       1742–1811   Lord Melville (1)                               Henry Dundas, 1st Viscount Melville — Scottish advocate and politician (1742-1811)
+  0.60  Q335138    person       1788–1855   Lord Raglan (1)                                 FitzRoy Somerset, 1st Baron Raglan — British politician (1788-1855)
+  0.40  Q335182    person       1625–1672   Lord Sandwich (1)                               Edward Montagu, 1st Earl of Sandwich — Royal Navy admiral (1625-1672)
+  0.49  Q93489     person       1752–1828   Mack (1)                                        Karl Mack von Leiberich — Austrian general
+  0.47  Q3104280   person       1760–1824   Maitland (1)                                    Thomas Maitland — British Army officer and colonial governor (1760-1824)
+  0.56  Q697511    person       1684–1761   Marshal Belleisle (1)                           Charles Louis Auguste Fouquet, duc de Belle-Isle — Marshal of France (1684-1761)
+  0.78  Q40756     person       1769–1815   Marshal Ney (1)                                 Michel Ney — French general (1769–1815)
+  0.62  Q89370218  place                    Martinique (1)                                  Martinique — island in the Lesser Antilles
+  0.65  Q454789    person       1609–1680   Montecuccoli (1)                                Raimondo, Prince Montecuccoli — politician and military commander of the Holy Roman Empire (1609-1
+  0.68  Q11720     place                    Mukden (1)                                      Shenyang — prefecture-level and sub-provincial city in Liaoning, China
+  0.66  Q1059047   organisation 1789–       National Guard (1)                              National Guard of France (1789-1872) — 1789–1872 military reserve and police branch of France's mi
+  0.74  Q6982680   work         1893–       Navy Records Society (1)                        Navy Records Society — British historical society
+  0.51  Q75150     place                    Newchuang (1)                                   Yingkou — prefecture-level city in Liaoning, China
+  0.45  Q7025516   person       1799–1848   Nicolas (1)                                     Nicholas Harris Nicolas — British antiquarian (1799-1848)
+  0.66  Q49        place                    North America (1)                               North America — continent in the Americas
+  0.68  Q1414323   place                    North-Western Europe (1)                        Northwestern Europe — geographical region
+  0.82  Q12996     place        1265–       Ostend (1)                                      Ostend — coastal city in West Flanders, Belgium
+  0.67  Q2656      place                    Palermo (1)                                     Palermo — capital of Sicily, Italy
+  0.76  Q90        place        300 BC–     Paris (1)                                       Paris — capital and most populous city in France
+  0.56  Q18734035  person       1739–1815   Patton (1)                                      Philip Patton — Scottish naval officer (1739-1815)
+  0.58  Q112183    null         1802–       Peace of Amiens (1)                             Treaty of Amiens — 1802 Treaty during the War of the Second Coalition
+  0.82  Q152499    war          1808–1814   Peninsular War (1)                              Peninsular War — 1807–1814 conflict during the Napoleonic Wars
+  0.67  Q34417     person       1527–1598   Philip the Second (1)                           Philip II of Spain — King of Spain, Portugal, Naples and Sicily; King consort of England, lived 15
+  0.41  Q45393     null                     pirates (1)                                     sea piracy — act of robbery or criminality at sea
+  0.65  Q312581    person       1720–1788   Pretender (1)                                   Charles Edward Stuart — Jacobite pretender to the thrones of England, Scotland, Ireland, and Franc
+  0.51  Q215480    person       1721–1792   Prince Ferdinand of Brunswick (1)               Duke Ferdinand of Brunswick-Wolfenbüttel — German general (1721–1792)
+  0.61  Q214156    person       1827–1892   Prince Kraft (1)                                Prince Kraft zu Hohenlohe-Ingelfingen — Prussian artillery general and military writer (1827-1892)
+  0.79  Q23540     organisation 1517–       Protestant (1)                                  Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.62  Q17946     null                     public opinion (1)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.41  Q251441    person       1526–1588   Santa-Cruz (1)                                  Álvaro de Bazán, 1st Marquis of Santa Cruz — Spanish admiral
+  0.67  Q1462      place                    Sardinia (1)                                    Sardinia — island and autonomous region of Italy
+  0.60  Q544394    null                     sedition (1)                                    sedition — conduct that incites rebellion
+  0.57  Q170340    person       1755–1813   Sharnhorst (1)                                  Gerhard von Scharnhorst — Prussian general, reformer and freedom fighter (1755-1813)
+  0.72  Q1003196   place                    Sheerness (1)                                   Sheerness — town on the Isle of Sheppey in Kent, England
+  0.64  Q4951156   place                    Sicily (1)                                      Sicily — Italian island in the Mediterranean Sea
+  0.21  Q794125    null                     Skelligs (1)                                    Skellig Islands — islet group in Ireland
+  0.25  Q184840    null                     smuggler (1)                                    smuggling — illegal transportation of goods or people
+  0.71  Q35997     place        3000 BC–    Smyrna (1)                                      İzmir — city in İzmir Province, Turkey
+  0.74  Q207989    place                    Southern Italy (1)                              Southern Italy — macroregion of Italy
+  0.54  Q944506    battle       1666–1666   St. James’s Fight (1)                           St. James's Day Battle — 1666 battle
+  0.83  Q134514    place        1859–       Suez (1)                                        Suez — seaport city in Suez Governorate, Egypt
+  0.75  Q1490      place        1868–       Tokio (1)                                       Tokyo — capital and largest city of Japan
+  0.39  Q154674    null         1713–       Treaty of Utrecht (1)                           Peace of Utrecht — series of peace treaties ending the War of the Spanish Succession
+  0.76  Q546       place                    Trieste (1)                                     Trieste — city and seaport in northeastern Italy
+  0.79  Q180393    polity       1738–1861   Two Sicilies (1)                                Kingdom of the Two Sicilies — state formed from the kingdoms of Sicily and Naples (1815–1861)
+  0.78  Q1741      polity       100 BC–     Vienna (1)                                      Vienna — capital of and state in Austria
+  0.59  Q959       place        1860–       Vladivostock (1)                                Vladivostok — Russian city and the administrative center of Primorsky Krai
+  0.46  Q79135     person       1769–1862   Wallmoden (1)                                   Ludwig von Wallmoden-Gimborn — Austrian general
+  0.60  Q150701    war          1701–1714   War of Spanish Succession (1)                   War of the Spanish Succession — major European conflict (1700–1714) after the death of Charles II
+  0.52  Q1344070   null                     West Country (1)                                West Country — area of south-western England
+  0.44  Q55498     place                    Yalu (1)                                        Yalu River — river on the border between North Korea and China
+
+Review: not fed until a human flips them (overrides): 85
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.74  Q30971     place        1842–       French (90)                                     French Polynesia — French overseas country in the southern Pacific Ocean
+        the name is one word of its name; 1842–, in the era 1588–1905; 175 sitelinks; 90 mentions; next: Q207318 French Revolutionary Wars; held: the book's longer names give "French" to Q3078933 French Marine (French Navy) and Q207318 French Revolutionary Wars (French Revolutionary)
+  0.68  Q6373      organisation 1753–       British (57)                                    British Museum — national museum in London, United Kingdom
+        the name is one word of its name; 1753–, in the era 1588–1905; 110 sitelinks; 57 mentions; next: Q129286 British Raj; held: Q129286 British Raj is close behind; the book's longer names give "British" to Q38272 British Isles (British Islands) and Q396266 British Admiralty Office (British Admiralty)
+  0.71  Q170072    polity       1581–1795   Dutch (39)                                      Dutch Republic — predecessor state of the Netherlands (1581–1795)
+        the name is one word of its name; 1581–1795, in the era 1588–1905; 82 sitelinks; 39 mentions; next: Q115148 Dutchess County
+  0.68  Q541195    organisation 1902–1923   Japanese (35)                                   Anglo-Japanese Alliance — 20 year alliance between imperial Japan and Great Britain in the early 2
+        the name is one word of its name; 1902–1923, in the era 1588–1905; 28 sitelinks; 35 mentions; next: Q702518 2nd Army; held: a one-word name for an item known to 28 sites; the book's longer names give "Japanese" to Q541195 Anglo-Japanese Alliance (Anglo-Japanese Treaty) and Q702518 2nd Army (Second Japanese)
+  0.70  Q152499    war          1808–1814   Spanish (26)                                    Peninsular War — 1807–1814 conflict during the Napoleonic Wars
+        the name is one word of its name; 1808–1814, in the era 1588–1905; 67 sitelinks; 26 mentions; next: Q617333 Franco-Spanish War
+  0.68  Q78994     war          1803–1815   Napoleonic (20)                                 Napoleonic Wars — 1803–1815 wars involving the French Empire
+        the name is one word of its name; 1803–1815, in the era 1588–1905; 102 sitelinks; 20 mentions; next: Q71084 First French Empire; held: Q71084 First French Empire is close behind
+  0.70  Q80330     war          1642–1651   English (16)                                    English Civil War — series of armed conflicts and political machinations between Parliamentarians 
+        the name is one word of its name; 1642–1651, in the era 1588–1905; 100 sitelinks; 16 mentions; next: Q34640 English Channel; held: Q34640 English Channel is close behind
+  0.73  Q46        place                    European (15) + Continent                       Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 8 mentions; no other candidate; also as Continent (7)
+  0.72  Q656       place        1703–       St (15) + Petersburg                            Saint Petersburg — federal city and former capital of Russia
+        the name is one word of its name; 1703–, in the era 1588–1905; 273 sitelinks; 14 mentions; next: Q1754 Stockholm; held: Q1754 Stockholm is close behind; also as Petersburg (1)
+  0.72  Q19170352  work         1830–       Spaniards (11)                                  Ispantsy — play by Mikhail Lermontov
+        the name is one of its aliases; 1857, in the era; 2 sitelinks; 11 mentions; next: Q66107741 Spaniards; held: a one-word name for an item known to 2 sites
+  0.69  Q8676      war          1861–1865   American (8) + American War, Civil War          American Civil War — 1861–1865 civil war in the United States between the North and the South over
+        the name is one of its aliases; 1865–1865, in the era 1588–1905; 171 sitelinks; 1 mention; next: Q8465 civil war; held: Q8465 civil war is close behind; also as American War (1), Civil War (1)
+  0.71  Q19128351  work         1788–       Americans (8)                                   Americans — opera by Ivan Krylov
+        the name is its label; 1788, in the era; 3 sitelinks; 8 mentions; next: Q141817 German Americans; held: Q141817 German Americans is close behind; a one-word name for an item known to 3 sites
+  0.61  Q5717782   person       1670–1726   Lord Barham (7)                                 Henry Barham — English writer on natural history (1670-1726)
+        only the start of its name matches; 1670–1726, in the era 1588–1905; 2 sitelinks; 7 mentions; no other candidate; held: only the start of its name matches; its name "Barham" is the book's for Q1617371 Charles Middleton, 1st Baron Barham
+  0.70  Q1693      place                    German (5)                                      North Sea — marginal sea of the Atlantic Ocean
+        the name is one word of its name; undated; 195 sitelinks; 5 mentions; no other candidate
+  0.56  Q34266     polity       1721–1917   Ross (5)                                        Russian Empire — former empire in Eurasia and North America (1721–1917)
+        only the start of its name matches; 1721–1917, in the era 1588–1905; 157 sitelinks; 5 mentions; next: Q1002974 Ross; held: only the start of its name matches; Q1002974 Ross is close behind
+  0.60  Q84        place        47–         August (4)                                      London — capital and largest city of England and the United Kingdom
+        only the start of its name matches; 47–, in the era 1588–1905; 357 sitelinks; 4 mentions; next: Q76351 August Grisebach; held: only the start of its name matches
+  0.63  Q131964    polity       1804–1867   Austrian (4)                                    Austrian Empire — Central European multinational empire from 1804 to 1867
+        the name is one word of its name; 1804–1867, in the era 1588–1905; 105 sitelinks; 4 mentions; next: Q41358 Styria
+  0.65  Q1950513   organisation 1852–       Flemish (3)                                     Royal Flemish Theatre — Brussels theatre company and building
+        the name is one word of its name; 1852–, in the era 1588–1905; 5 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 5 sites
+  0.57  Q302       person       7 BC–30     God (3) + King                                  Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+        the name is one word of its name; 7 BC–30, before the era; 349 sitelinks; 2 mentions; next: Q345 Mary; held: Q345 Mary is close behind; also as King (1)
+  0.58  Q57760     person       1843–1916   Goltz (3)                                       Colmar Freiherr von der Goltz — Field marshal and military writer (1843-1916)
+        the name is one word of its name; 1843–1916, in the era 1588–1905; 37 sitelinks; 3 mentions; next: Q27017 Kinsky Palace; held: Q27017 Kinsky Palace is close behind; a one-word name for an item known to 37 sites
+  0.58  Q170164    person       250–330     Helen (3)                                       Helena Augusta — saint, first wife of Roman emperor Constantius Chlorus, and mother of Emperor Con
+        the name is one word of its name; 250–330, before the era; 72 sitelinks; 3 mentions; next: Q3112191 Helena; held: its name "St. Helen" is the book's for Q1860807 St Helens
+  0.64  Q62378     place        1066–       Her Majesty (3) + His Majesty                   Tower of London — castle in central London, United Kingdom
+        only the start of its name matches; 1066–, in the era 1588–1905; 88 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; also as His Majesty (1)
+  0.61  Q2602778   organisation 1830–       Minister (3)                                    Ministry of the Ecological Transition — French ministry
+        only the start of its name matches; 1830–, in the era 1588–1905; 16 sitelinks; 3 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 16 sites
+  0.67  Q131706    person       1717–1780   Queen (3) + Empress-Queen                       Maria Theresa of Austria — ruler of the Habsburg Dominions (1717-1780)
+        the name is one word of its name; 1717–1780, in the era 1588–1905; 107 sitelinks; 1 mention; no other candidate; also as Empress-Queen (1)
+  0.63  Q5930375   person       1747–1798   Admiral Christian (2) + Hugh Cloberry Christia  Hugh Cloberry Christian — Royal Navy officer during the American War of Independence and the Frenc
+        the name’s words are in its name; 1747–1798, in the era 1588–1905; 1 sitelinks; 1 mention; no other candidate; also as Hugh Cloberry Christian (1)
+  0.51  Q1637538   place        1812–       Cape St (2)                                     Cabo de Santo Agostinho — municipality of Pernambuco State, Brazil
+        only the start of its name matches; 1812–, in the era 1588–1905; 38 sitelinks; 2 mentions; next: Q4103 Cape St. Vincent; held: only the start of its name matches
+  0.60  Q9592      organisation 1–          Catholic (2)                                    Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+        the name is one word of its name; 1–, in the era 1588–1905; 209 sitelinks; 2 mentions; next: Q1841 Catholicism; held: Q1841 Catholicism is close behind
+  0.51  Q113845797 person       1900–       Elizabethan (2)                                 Elizabethanne Boran — Irish librarian
+        only the start of its name matches; 1900–1990, in the era 1588–1905; 0 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.69  Q4154231   organisation 1880–       Far Eastern (2)                                 Far Eastern Shipping Company — shipping company in Russia
+        the name’s words are in its name; 1880–, in the era 1588–1905; 3 sitelinks; 2 mentions; no other candidate
+  0.62  Q617333    war          1635–1659   Franco-Spanish (2)                              Franco-Spanish War — 1635–1659 war
+        the name is one word of its name; 1635–1659, in the era 1588–1905; 32 sitelinks; 2 mentions; next: Q97165187 Franco-Spanish War; held: a one-word name for an item known to 32 sites
+  0.56  Q60158     polity       1858–       Guerre (2)                                      Guerrero — state in Mexico
+        only the start of its name matches; 1858–, in the era 1588–1905; 106 sitelinks; 2 mentions; next: Q2478194 Guerrero Municipality; held: only the start of its name matches
+  0.63  Q41735     place                    Irish (2)                                       Irish Sea — sea that separates the islands of Ireland and Great Britain
+        the name is one word of its name; undated; 112 sitelinks; 2 mentions; no other candidate
+  0.53  Q1049945   war          1745–1746   Jacobite (2)                                    Jacobite rising of 1745 — attempt by Charles Edward Stuart to regain the British throne for the ex
+        the name is one word of its name; 1746–1746, in the era 1588–1905; 26 sitelinks; 2 mentions; next: Q7470324 Jacobite risings; held: Q7470324 Jacobite risings is close behind; a one-word name for an item known to 26 sites
+  0.65  Q728482    person       1675–1739   Jervis (2)                                      Charles Jervas — Irish artist (c.1675-1739)
+        the name is one of its aliases; 1675–1739, in the era 1588–1905; 14 sitelinks; 2 mentions; next: Q605355 Rábida Island; held: Q605355 Rábida Island is close behind; a one-word name for an item known to 14 sites
+  0.74  Q571807    person       1671–1749   John Norris (2)                                 John Norris — British naval officer (1671-1749)
+        the name is its label; 1671–1749, in the era 1588–1905; 10 sitelinks; 2 mentions; next: Q124134667 John Norris
+  0.66  Q332616    person       1726–1799   Lord Howe (2)                                   Richard Howe, 1st Earl Howe — Royal Navy Admiral of the Fleet
+        the name is one of its aliases; 1726–1799, in the era 1588–1905; 25 sitelinks; 2 mentions; next: Q104784 Lord Howe Island; held: Q104784 Lord Howe Island is close behind
+  0.60  Q213973    person       1751–1829   Neapolitan (2)                                  Johann Heinrich Wilhelm Tischbein — German painter (1751–1829)
+        only the start of its name matches; 1751–1829, in the era 1588–1905; 26 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 26 sites
+  0.57  Q706042    organisation 1701–1919   Prussian (2)                                    Prussian Army — army of the Kingdom of Prussia that lasted from 1701 to 1919
+        the name is one word of its name; 1701–1919, in the era 1588–1905; 30 sitelinks; 2 mentions; next: Q683873 Prussian state railways; held: a one-word name for an item known to 30 sites
+  0.70  Q129987    person       1650–1702   William (2)                                     William III of England — King of England, Scotland, and Ireland from 1689 to 1702 (1650–1702)
+        the name is one of its aliases; 1650–1702, in the era 1588–1905; 90 sitelinks; 2 mentions; next: Q692 William Shakespeare; held: Q692 William Shakespeare is close behind
+  0.49  Q2441248   war          1807–1812   Anglo-Russian (1)                               Anglo-Russian War — 1807-1812 part of the Napoleonic Wars
+        the name is one word of its name; 1807–1812, in the era 1588–1905; 19 sitelinks; 1 mention; next: Q4141642 Anglo-Russian invasion of Holland; held: Q4141642 Anglo-Russian invasion of Holland is close behind; a one-word name for an item known to 19 sites
+  0.54  Q43063     person       1863–1914   Archduke (1)                                    Archduke Franz Ferdinand of Austria — heir presumptive to the throne of Austria-Hungary (1863–1914
+        the name is one word of its name; 1863–1914, in the era 1588–1905; 107 sitelinks; 1 mention; next: Q150665 Charles VI, Holy Roman Emperor; held: Q150665 Charles VI, Holy Roman Emperor is close behind
+  0.60  Q51614     place                    Asiatic (1)                                     Anatolia — peninsula in Western Asia
+        the name is one word of its name; undated; 146 sitelinks; 1 mention; no other candidate
+  0.79  Q791457    place        1332–       Botany (1)                                      Boťany — municipality of Slovakia
+        the name is its label; 1332–, in the era 1588–1905; 24 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 24 sites
+  0.71  Q396266    polity       1709–1964   British Admiralty (1)                           British Admiralty Office — British Government ministry responsible for the Royal Navy until 1964
+        the name’s words are in its name; 1709–1964, in the era 1588–1905; 35 sitelinks; 1 mention; no other candidate
+  0.63  Q1136198   place                    Cape Finisterre (1)                             Cape Finisterre — Cabo Fisterra in Coruña, northwest of the Iberian Peninsula
+        the name is its label; undated; 26 sitelinks; 1 mention; next: Q1001479 Battle of Cape Finisterre
+  0.67  Q2959316   person       1714–1780   Charles Hardy (1)                               Charles Hardy — Admiral of the Royal Navy and governor of New York
+        the name is its label; 1714–1780, in the era 1588–1905; 6 sitelinks; 1 mention; next: Q18563003 Charles Hardy
+  0.69  Q8733      war          1636–1912   Chinese (1)                                     Qing dynasty — Manchu-led dynasty of China (1644–1912)
+        the name is one word of its name; 1636–1636, in the era 1588–1905; 156 sitelinks; 1 mention; no other candidate
+  0.72  Q1102640   person       1650–1707   Cloudesley Shovel (1)                           Cloudesley Shovell — English naval officer; (1650-1707)
+        the name is one of its aliases; 1650–1707, in the era 1588–1905; 11 sitelinks; 1 mention; next: Q29186572 Cloudesley Brereton
+  0.70  Q565409    person       1642–1701   Comte de Tourville (1)                          Anne Hilarion de Tourville — French naval commander who served under King Louis XIV
+        the name’s words are in its name; 1642–1701, in the era 1588–1905; 17 sitelinks; 1 mention; no other candidate
+  0.73  Q2997898   work         1882–       Correspondance (1)                              Correspondance — 1882 short story by Guy de Maupassant
+        the name is its label; 1882, in the era; 2 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 2 sites
+  0.72  Q1530997   person       1724–1807   Delarbre (1)                                    Antoine Delarbre — French botanist (1724-1807)
+        the name is one of its aliases; 1724–1807, in the era 1588–1905; 6 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 6 sites
+  0.58  Q954089    person       1536–1624   Earl of Nottingham (1)                          Charles Howard, 1st Earl of Nottingham — English politician and naval commander (1536–1624)
+        the name’s words are in its name; 1536–1624, in the era 1588–1905; 22 sitelinks; 1 mention; next: Q2619683 Daniel Finch, 2nd Earl of Nottingham; held: Q2619683 Daniel Finch, 2nd Earl of Nottingham is close behind
+  0.46  Q17331706  work         1635–       East Indiamen (1)                               East Indiamen off a coast — painting by Hendrik Cornelisz. Vroom
+        the name’s words are in its name; 1635, in the era; 0 sitelinks; 1 mention; next: Q20854652 East Indiamen in a Gale; held: Q20854652 East Indiamen in a Gale is close behind
+  0.54  Q173959    organisation 970–        Egyptian (1)                                    Al-Azhar University — public university in Cairo, Egypt
+        the name is one word of its name; 970–, in the era 1588–1905; 88 sitelinks; 1 mention; next: Q180568 Egyptian Empire; held: Q180568 Egyptian Empire is close behind
+  0.68  Q3078933   organisation 1622–       French Navy (1)                                 French Marine — French military corps
+        the name’s words are in its name; 1622–, in the era 1588–1905; 11 sitelinks; 1 mention; no other candidate
+  0.63  Q207318    war          1792–1802   French Revolutionary (1)                        French Revolutionary Wars — 1792–1802 series of conflicts between the French Republic and several 
+        the name’s words are in its name; 1792–1802, in the era 1588–1905; 58 sitelinks; 1 mention; next: Q1192988 French Revolutionary Army
+  0.68  Q21614721  work         1400–       God Almighty (1)                                God Almighty — painting after a work by Jan van Eyck
+        the name is its label; 1400, before the era; 0 sitelinks; 1 mention; no other candidate
+  0.42  Q876274    war                      Guerre Navale (1)                               naval warfare — combat in and on seas, oceans, or any other major bodies of water
+        only the start of its name matches; undated; 44 sitelinks; 1 mention; next: Q15867770 Naval War on Lake Constance; held: only the start of its name matches
+  0.62  Q12630     place                    Gulf (1)                                        Gulf of Mexico — marginal sea of the Atlantic Ocean
+        the name is one of its aliases; undated; 136 sitelinks; 1 mention; next: Q13924 Adriatic Sea; held: the book's longer names give "Gulf" to Q181969 Bohai Sea (Gulf of Pe-chi-li) and Q210118 Gulf of Lion (Gulf of Lyons)
+  0.51  Q38370     person       1491–1547   Henry (1)                                       Henry VIII of England — King of England from 1509 to 1547 (1491–1547)
+        the name is one word of its name; 1491–1547, before the era; 120 sitelinks; 1 mention; next: Q129987 William III of England; held: Q129987 William III of England is close behind
+  0.39  Q50904216  work         1864–       Indiaman (1)                                    Indiaman in the Thames — painting by William Adolphus Knell
+        the name is one word of its name; 1864, in the era; 0 sitelinks; 1 mention; next: Q83497684 Indiaman off Bombay Castle; held: Q83497684 Indiaman off Bombay Castle is close behind; a one-word name for an item known to 0 sites
+  0.64  Q1248722   war          1866–1866   Italian (1)                                     Third Italian War of Independence — 1866 conflict, part of the Italian unification (Risorgimento)
+        the name is one word of its name; 1866–1866, in the era 1588–1905; 32 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 32 sites
+  0.65  Q43999     person       1–44        James (1)                                       Saint James the Elder — one of the Twelve Apostles of Jesus
+        the name is one of its aliases; 1–44, before the era; 99 sitelinks; 1 mention; next: Q34597 James A. Garfield; held: Q34597 James A. Garfield is close behind; "James" tags Q126188 in the book now
+  0.68  Q493840    place        1854–       Lawrence (1)                                    Lawrence — city in and county seat of Douglas County, Kansas, United States
+        the name is its label; 1854–, in the era 1588–1905; 67 sitelinks; 1 mention; next: Q49163 Lawrence; held: Q49163 Lawrence is close behind
+  0.37  Q81483     place                    Levantine (1)                                   Levant — geographic and cultural region consisting of the eastern Mediterranean between Anatolia a
+        only the start of its name matches; undated; 107 sitelinks; 1 mention; next: Q748696 Levantine Sea; held: only the start of its name matches; Q748696 Levantine Sea is close behind
+  0.44  Q755151    place        1740–       Lord Torrington (1)                             Torrington — city in Litchfield County, Connecticut, USA
+        only the start of its name matches; 1740–, in the era 1588–1905; 50 sitelinks; 1 mention; next: Q988195 Torrington; held: only the start of its name matches; Q988195 Torrington is close behind; its name "Torrington" is the book's for Q336660 Arthur Herbert, 1st Earl of Torrington
+  0.69  Q2549934   place        1890–       Lyons (1)                                       Lyons — city in Toombs County, Georgia, USA
+        the name is its label; 1890–, in the era 1588–1905; 35 sitelinks; 1 mention; next: Q115476 Lyons-la-Forêt; held: a one-word name for an item known to 35 sites
+  0.67  Q605427    place        1908–       Melville (1)                                    Melville — city in Saskatchewan, Canada
+        the name is its label; 1908–, before the era; 23 sitelinks; 1 mention; next: Q549764 City of Melville; held: a one-word name for an item known to 23 sites
+  0.72  Q1570640   place                    Middleton (1)                                   Middleton — city in Dane County, Wisconsin, United States
+        the name is its label; undated; 32 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 32 sites
+  0.59  Q49        place                    North American (1)                              North America — continent in the Americas
+        the name’s words are in its name; undated; 305 sitelinks; 1 mention; next: Q192075 North American P-51 Mustang
+  0.72  Q18734035  person       1739–1815   Philip Patton (1)                               Philip Patton — Scottish naval officer (1739-1815)
+        the name is its label; 1739–1815, in the era 1588–1905; 1 sitelinks; 1 mention; no other candidate
+  0.64  Q3431247   person       1760–1828   Richard Strachan (1)                            Sir Richard Strachan, 6th Baronet — Royal Navy admiral
+        the name is one of its aliases; 1760–1828, in the era 1588–1905; 6 sitelinks; 1 mention; next: Q80466759 Richard Strachan De Renzy Harman
+  0.62  Q2284765   organisation             Royalist (1)                                    Cavalier — royalist supporter during and following the English Civil War
+        the name is one of its aliases; undated; 30 sitelinks; 1 mention; next: Q5887690 Royalist War; held: a one-word name for an item known to 30 sites
+  0.54  Q1462      place                    Sardinian (1)                                   Sardinia — island and autonomous region of Italy
+        the name is one word of its name; undated; 189 sitelinks; 1 mention; next: Q3591895 Savoyard state
+  0.58  Q702518    organisation 1894–1945   Second Japanese (1)                             2nd Army — 1894-1945 Imperial Japanese Army formation
+        the name’s words are in its name; 1894–1945, in the era 1588–1905; 11 sitelinks; 1 mention; next: Q20443986 Second Japanese Invasion of Korea
+  0.73  Q37660     place                    South Sea (1)                                   South China Sea — marginal sea in the Pacific Ocean
+        the name is one of its aliases; undated; 148 sitelinks; 1 mention; no other candidate
+  0.71  Q23105     polity                   Staffs (1)                                      Staffordshire — ceremonial county in England
+        the name is one of its aliases; undated; 86 sitelinks; 1 mention; no other candidate
+  0.71  Q669911    work                     Statesman (1)                                   Statesman — Socratic dialogue written by Plato
+        the name is its label; undated; 24 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 24 sites
+  0.46  Q35958     place                    Strait (1)                                      Bosporus Strait — narrow strait in northwestern Turkey
+        the name is one word of its name; undated; 133 sitelinks; 1 mention; next: Q6514 Dardanelles; held: Q6514 Dardanelles is close behind
+  0.47  Q52152419  work         1605–       Suppose (1)                                     Supposed to be Elinor Pope, Mrs Walter Jones (d.1638) — painting
+        only the start of its name matches; 1605, in the era; 0 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.49  Q1156831   organisation             Supra (1)                                       umbrella organization — organization that consists of several thematically, professionally, or reg
+        only the start of its name matches; undated; 27 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 27 sites
+  0.47  Q18583822  work         1907–       Tiding (1)                                      Tidings from the Front (The Letter) — painting by William Gilbert Gaul
+        only the start of its name matches; 1907, in the era; 0 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.40  Q134350    place                    Tis (1)                                         Tisza — river in Europe
+        only the start of its name matches; undated; 89 sitelinks; 1 mention; next: Q504459 Tisens; held: only the start of its name matches; Q504459 Tisens is close behind
+  0.63  Q561786    work         1819–       Trusty (1)                                      Trusty John — fairy tale collected by the Brothers Grimm
+        the name is one word of its name; 1819, in the era; 21 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 21 sites
+  0.69  Q12560     polity       1302–1922   Turkish (1)                                     Ottoman Empire — empire with the monarchs from the Ottoman dynasty (1299–1922)
+        the name is one word of its name; 1302–1922, in the era 1588–1905; 213 sitelinks; 1 mention; no other candidate
+
+Book-only names: 106, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Channel": 'Q34640', // English Channel (in the shelf)
+  "Howe": 'Q332616', // Richard Howe, 1st Earl Howe (in the shelf)
+  "Kempenfelt": 'Q4219274', // Richard Kempenfelt (in the shelf)
+  "Torrington": 'Q336660', // Arthur Herbert, 1st Earl of Torrington (in the shelf)
+  "Barham": 'Q1617371', // Charles Middleton, 1st Baron Barham (in the shelf)
+  "Charles Middleton": 'Q1617371', // Charles Middleton, 1st Baron Barham (in the shelf)
+  "Drake": 'Q36517', // Francis Drake (in the shelf)
+  "Monk": 'Q335106', // George Monck, 1st Duke of Albemarle (in the shelf)
+  "Norris": 'Q571807', // John Norris (in the shelf)
+  "Cornwallis": 'Q1935376', // William Cornwallis (in the shelf)
+  "Parma": 'Q312903', // Alexander Farnese, Duke of Parma (in the shelf)
+  "Admiral Togo": 'Q296785', // Tōgō Heihachirō (in the shelf)
+  "Dutch wars": 'Q755170', // Anglo-Dutch Wars (in the shelf)
+  "Frederick": 'Q33550', // Frederick II of Prussia (in the shelf)
+  "Admiralty": 'Q396266', // British Admiralty Office (in the shelf)
+  "Finisterre": 'Q1136198', // Cape Finisterre (in the shelf)
+  "Hardy": 'Q2959316', // Charles Hardy (in the shelf)
+  "Rupert": 'Q76930', // Prince Rupert of the Rhine (in the shelf)
+  "Wolfe": 'Q379812', // James Wolfe (in the shelf)
+  "Killigrew": 'Q3132880', // Henry Killigrew (in the shelf)
+  "Moltke": 'Q44205', // Helmuth von Moltke the Elder (in the shelf)
+  "Persano": 'Q695861', // Carlo Pellion di Persano (in the shelf)
+  "Pitt": 'Q208663', // William Pitt, 1st Earl of Chatham (in the shelf)
+  "Rodney": 'Q332426', // George Brydges Rodney, 1st Baron Rodney (in the shelf)
+  "Saxe": 'Q76723', // Maurice de Saxe (in the shelf)
+  "Chateaurenault": 'Q1345415', // François Louis Rousselet de Châteaurenault (in the shelf)
+  "Holland": 'Q170072', // Dutch Republic (in the shelf)
+  "Howard": 'Q954089', // Charles Howard, 1st Earl of Nottingham (in the shelf)
+  "Liaotung Peninsula": 'Q326917', // Liaodong Peninsula (in the shelf)
+  "Lissa": 'Q158054', // Battle of Lissa (in the shelf)
+  "Mahan": 'Q142988', // Alfred Thayer Maan (in the shelf)
+  "Barrington": 'Q941326', // Samuel Barrington (in the shelf)
+  "Blake": 'Q320959', // Robert Blake (in the shelf)
+  "Cromwell": 'Q44279', // Oliver Cromwell (in the shelf)
+  "Langara": 'Q2790369', // Juan de Lángara (in the shelf)
+  "Montcalm": 'Q453589', // Louis-Joseph de Montcalm (in the shelf)
+  "Nottingham": 'Q2619683', // Daniel Finch, 2nd Earl of Nottingham (in the shelf)
+  "Peterborough": 'Q1065565', // Charles Mordaunt, 3rd Earl of Peterborough (in the shelf)
+  "Russell": 'Q333596', // Edward Russell (in the shelf)
+  "St. Helen": 'Q1860807', // St Helens (in the shelf)
+  "Von der Goltz": 'Q57760', // Colmar Freiherr von der Goltz (in the shelf)
+  "Bacon": 'Q37388', // Francis Bacon (in the shelf)
+  "Boscawen": 'Q695276', // Edward Boscawen (in the shelf)
+  "Calder": 'Q714425', // Robert Calder (in the shelf)
+  "Gardner": 'Q4706673', // Alan Gardner, 1st Baron Gardner (in the shelf)
+  "General Abercromby": 'Q278399', // Ralph Abercromby (in the shelf)
+  "Gulf of Pe-chi-li": 'Q181969', // Bohai Sea (in the shelf)
+  "Marlborough": 'Q153803', // John Churchill, 1st Duke of Marlborough (in the shelf)
+  "Medina-Sidonia": 'Q278954', // Alonso Pérez de Guzmán, 7th Duke of Medina Sidonia (in the shelf)
+  "Saunders": 'Q534372', // Charles Saunders (in the shelf)
+  "Strachan": 'Q3431247', // Sir Richard Strachan, 6th Baronet (in the shelf)
+  "Tromp": 'Q470200', // Maarten Tromp (in the shelf)
+  "Admiral Kamimura": 'Q725369', // Kamimura Hikonojō (in the shelf)
+  "Admiral Sampson": 'Q2004801', // William Thomas Sampson (in the shelf)
+  "Admiral Tegetthoff": 'Q310509', // Wilhelm von Tegetthoff (in the shelf)
+  "America": 'Q828', // Americas (in the shelf)
+  "Amherst": 'Q335063', // Jeffery Amherst, 1st Baron Amherst (in the shelf)
+  "Anglo-Japanese Treaty": 'Q541195', // Anglo-Japanese Alliance (in the shelf)
+  "Austro-Italian War": 'Q1248722', // Third Italian War of Independence (in the shelf)
+  "Belleisle": 'Q815838', // Belle Île (in the shelf)
+  "Berry": 'Q3048460', // Edward Berry (in the shelf)
+  "Bluecher": 'Q153522', // Gebhard Leberecht von Blücher (in the shelf)
+  "Byam Martin": 'Q4282534', // Thomas Byam Martin (in the shelf)
+  "Byng": 'Q130261', // John Byng (in the shelf)
+  "Cape Clear": 'Q1034392', // Cléire (in the shelf)
+  "Captain Carkett": 'Q18527124', // Robert Carkett (in the shelf)
+  "Charles the Second": 'Q122553', // Charles II of England (in the shelf)
+  "Christian": 'Q5930375', // Hugh Cloberry Christian (in the shelf)
+  "Civil Wars": 'Q80330', // English Civil War (in the shelf)
+  "Colonel Graham": 'Q29584485', // James John Graham (in the shelf)
+  "Colpoys": 'Q3181258', // John Colpoys (in the shelf)
+  "Commodore Warren": 'Q1750346', // Sir John Borlase Warren, 1st Baronet (in the shelf)
+  "Cotton": 'Q2958797', // Sir Charles Cotton, 5th Baronet (in the shelf)
+  "Craig": 'Q1372092', // James Henry Craig (in the shelf)
+  "Dalny": 'Q74881', // Dalian (in the shelf)
+  "Daveluy": 'Q3426065', // René Daveluy (in the shelf)
+  "Deane": 'Q7325150', // Richard Deane (in the shelf)
+  "Decres": 'Q549100', // Denis Decrès (in the shelf)
+  "General Academy of War": 'Q144242', // Prussian Military Academy (in the shelf)
+  "General Stakelberg": 'Q444008', // Georg von Stackelberg (in the shelf)
+  "Gulf of Lyons": 'Q210118', // Gulf of Lion (in the shelf)
+  "Isle de Batz": 'Q421927', // Île-de-Batz (in the shelf)
+  "Kuantung Peninsula": 'Q678658', // Kwantung Leased Territory (in the shelf)
+  "Lord Ligonier": 'Q2070667', // John Ligonier, 1st Earl Ligonier (in the shelf)
+  "Lord Melville": 'Q335351', // Henry Dundas, 1st Viscount Melville (in the shelf)
+  "Lord Sandwich": 'Q335182', // Edward Montagu, 1st Earl of Sandwich (in the shelf)
+  "Mack": 'Q93489', // Karl Mack von Leiberich (in the shelf)
+  "Maitland": 'Q3104280', // Thomas Maitland (in the shelf)
+  "Marshal Belleisle": 'Q697511', // Charles Louis Auguste Fouquet, duc de Belle-Isle (in the shelf)
+  "Montecuccoli": 'Q454789', // Raimondo, Prince Montecuccoli (in the shelf)
+  "Newchuang": 'Q75150', // Yingkou (in the shelf)
+  "Nicolas": 'Q7025516', // Nicholas Harris Nicolas (in the shelf)
+  "Patton": 'Q18734035', // Philip Patton (in the shelf)
+  "Philip the Second": 'Q34417', // Philip II of Spain (in the shelf)
+  "pirates": 'Q45393', // sea piracy (in the shelf)
+  "Pretender": 'Q312581', // Charles Edward Stuart (in the shelf)
+  "Prince Ferdinand of Brunswick": 'Q215480', // Duke Ferdinand of Brunswick-Wolfenbüttel (in the shelf)
+  "Prince Kraft": 'Q214156', // Prince Kraft zu Hohenlohe-Ingelfingen (in the shelf)
+  "Santa-Cruz": 'Q251441', // Álvaro de Bazán, 1st Marquis of Santa Cruz (in the shelf)
+  "Sharnhorst": 'Q170340', // Gerhard von Scharnhorst (in the shelf)
+  "Skelligs": 'Q794125', // Skellig Islands (in the shelf)
+  "St. James’s Fight": 'Q944506', // St. James's Day Battle (in the shelf)
+  "Vladivostock": 'Q959', // Vladivostok (in the shelf)
+  "Wallmoden": 'Q79135', // Ludwig von Wallmoden-Gimborn (in the shelf)
+  "War of Spanish Succession": 'Q150701', // War of the Spanish Succession (in the shelf)
+  "Yalu": 'Q55498', // Yalu River (in the shelf)
+
+Skipped by the overrides: 11
+  "Russian" (16) → Q34266 Russian Empire: the adjective: Russia is linked by its name (26 December 2026)
+  "Vincent" (10) → Q5582 Vincent van Gogh: Admiral John Jervis as St. Vincent, or the cape: linked by their whole names in the entry (26 December 2026)
+  "Seoul" (5) → Q8684 Seoul: its item is not in the Master Index, and the name would change the links of books already on the shelf (26 December 2026)
+  "Chatham" (3) → Q1774812 Chatham: its item is not in the Master Index, and the name would change the links of books already on the shelf (26 December 2026)
+  "Dumouriez" (2) → Q378572 Charles François Dumouriez: its item is not in the Master Index, and the name would change the links of books already on the shelf (26 December 2026)
+  "Limited War" (2) → Q2247326 limited war: an idea with no row in ideas.mjs (26 December 2026)
+  "Cartagena" (1) → Q657461 Cartagena: its item is not in the Master Index, and the name would change the links of books already on the shelf (26 December 2026)
+  "First of June" (1) → Q1083872 Glorious First of June: the battle is linked by its longer names (26 December 2026)
+  "Flushing" (1) → Q967748 Flushing: its item is not in the Master Index, and the name would change the links of books already on the shelf (26 December 2026)
+  "North Atlantic" (1) → Q1075948 Atlantic: its item is not in the Master Index, and the name would change the links of books already on the shelf (26 December 2026)
+  "Tilbury" (1) → Q648432 Tilbury: its item is not in the Master Index, and the name would change the links of books already on the shelf (26 December 2026)
+
+Unresolved: 137
+  "Hence" (9): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c101-p21: [Hence], says Clausewitz, the first, the greatest an…
+  "Russians" (8): no candidate fits: Q19216930 Russians (first dated 1923, after 1911)
+        c106-p22: …all the advantages of defence and forced the [Russians] to exhaust themselves in offensive operation…
+  "Chief of the Staff" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p14: …n the Staff of Bluecher in 1813, he had been [Chief of the Staff] to Wallmoden in his campaign against Davoust…
+  "Gunfleet" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-p13: … was to retire before Tourville “even to the [Gunfleet],” where amidst the shoals of the Thames estu…
+  "West Indian" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p27: …war with a great combined effort against our [West Indian] islands, and particularly Jamaica. It was re…
+  "Barham Papers" (4): Wikidata has no item of that name
+        c302-n40: …tton to Sir Charles Middleton, 27 June 1794. [Barham Papers], ii, 393. Patton had probably wider war expe…
+  "British Government" (4): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c105-p17: …Charles. The risks were still great, but the [British Government] faced them boldly with open eyes. It was now…
+  "June" (4): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c106-p26: … but when the sortie of the Russian fleet in [June] brought home to them their error, the offens…
+  "Meanwhile" (4): no candidate fits: Q103844506 Meanwhile (undated and little known (0 sitelinks): a namesake); Q16386946 Meanwhile (dated 1927, after 1911)
+        c201-p19: …orld is scarcely ripe for such a revolution. [Meanwhile] to abolish the right of interference with th…
+  "September" (4): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1911); Q150812 1939 Invasion of Poland (first dated 1939, after 1911)
+        c105-n15: …Spain by the Admiralty to confer with him in [September] 1813. “If anyone,” he said, “wishes to know …
+  "July" (3): no candidate fits: Q16183076 July (first dated 1980, after 1911)
+        c203-p35: …out of the question. Early in the morning of [July] 12th, “being fifteen leagues S.S.E. from Sci…
+  "Korean" (3): no candidate fits: Q8663 Korean War (first dated 1950, after 1911); Q498825 Korean Broadcasting System (first dated 1973, after 1911)
+        c106-p19: …nd future development. Her power to maintain [Korean] integrity would be the outward and visible s…
+  "Naval Staff" (3): no candidate fits: Q6542298 Naval Staff Department (undated and little known (3 sitelinks): a namesake)
+        c304-p123: …y would prefer them. It will then be for the [Naval Staff] to say how nearly in accordance with the vie…
+  "Tegethoff" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p114: …th disastrous results. The Austrian admiral, [Tegethoff], with an inferior fleet had by higher order …
+  "Admiral Killigrew" (2): Wikidata has no item of that name
+        c303-p12: … and Dutch, had been sent to Gibraltar under [Admiral Killigrew] to take down the trade and to keep an eye on…
+  "Conversely" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p35: … in order to terminate the state of dispute. [Conversely], the weaker side will as a rule seek to avoi…
+  "Cuban" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p06: …ad made. Had the Spanish squadron put into a [Cuban] port in railway communication with the main …
+  "East Indian" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p86: … the only radical change in the problem. The [East Indian] seas were always of course to some extent tr…
+  "Fighting Instructions" (2): Wikidata has no item of that name
+        c202-n29: …ps or bore holes between wind and water. See [Fighting Instructions] (Navy Record Society), p. 13.
+  "First Lord" (2): no candidate fits: Q77698789 First Lord (undated and little known (0 sitelinks): a namesake); Q139505835 First Iha Aji (undated and little known (0 sitelinks): a namesake); Q5453215 First Lord's Fury (dated 2009, after 1911)
+        c202-p10: The reforms of the great [First Lord] amounted in fact to a clearly apprehended th…
+  "Furthermore" (2): no candidate fits: Q136769590 Furthermore (undated and little known (0 sitelinks): a namesake); Q124845790 FURTHERMORE grants in publishing (first dated 1945, after 1911)
+        c102-p03: …ggressive action against the enemy’s fleets. [Furthermore], we have always found that however strictly …
+  "Governments" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p17: …ail. This method has sometimes been urged by [Governments], but so loud have been the protests both fro…
+  "Ibid" (2): no candidate fits: Q5984045 Ibid (first dated 1928, after 1911)
+        c103-n15: [3] [Ibid], Preparatory Notice, p. vii.
+  "In-Letters" (2): Wikidata has no item of that name
+        c304-n07: [22] Admiralty Secretary’s [In-Letters], 537, 8 August 1803.
+  "January" (2): no candidate fits: Q223786 January Jones (first dated 1978, after 1911); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c302-p50: …owed to sail, and their disastrous cruise of [January] 1795 fully justified Kempenfelt’s anticipati…
+  "Ministers" (2): no candidate fits: Q3564646 Ministry of Defence (first dated 1992, after 1911); Q11781499 Ministry of the Interior of the Czech Republic (first dated 1969, after 1911); Q11781505 Ministry of Education, Youth and Sports (first dated 1969, after 1911)
+        c101-p05: … these are questions which lie in the lap of [Ministers] charged with the foreign policy of the count…
+  "Narrow Seas" (2): Wikidata has no item of that name
+        c202-p38: … British claim to the actual dominion of the [Narrow Seas]. It was, in fact, a war which resembled rath…
+  "November" (2): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c302-p18: …artial defeat of Blake off Dungeness on 30th [November] 1652. Though charged in spite of his protest…
+  "A FLEET IN BEING" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-p01: I. DEFENSIVE FLEET OPERATIONS—“[A FLEET IN BEING]”
+  "Admiral Barraille" (1): Wikidata has no item of that name
+        c304-p28: …e special division of four of the line under [Admiral Barraille] to Dunkirk to escort the transports. It was …
+  "Admiral Cotton" (1): Wikidata has no item of that name
+        c302-p26: …o mark their attitude. It was one he gave to [Admiral Cotton], his second in command, in July 1804 on hand…
+  "Admiral Dundas" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p111: In the handling of the covering squadron [Admiral Dundas], the Commander-in-Chief, gave it its dual fu…
+  "Admiralty Secretary" (1): Wikidata has no item of that name
+        c304-n07: [22] [Admiralty Secretary]’s In-Letters, 537, 8 August 1803.
+  "AGAINST INVASION" (1): Wikidata has no item of that name
+        c304-p01: I. DEFENCE [AGAINST INVASION]
+  "AND DEFENCE OF TRADE" (1): Wikidata has no item of that name
+        c304-p53: II. ATTACK [AND DEFENCE OF TRADE]
+  "AND SUPPORT OF MILITARY EXPEDITIONS" (1): Wikidata has no item of that name
+        c304-p91: III. ATTACK, DEFENCE, [AND SUPPORT OF MILITARY EXPEDITIONS]
+  "April" (1): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1911); Q2858967 April (first dated 1996, after 1911)
+        c203-p30: …he was relieved by Barrington, who sailed on [April] 5th to resume the Ushant position. His instr…
+  "Army Disembarkation Staff" (1): Wikidata has no item of that name
+        c304-n116: … do this work by means of a highly organized [Army Disembarkation Staff], but except in perfect conditions of weather…
+  "Army Staff" (1): no candidate fits: Q3968637 Army Staff (undated and little known (3 sitelinks): a namesake); Q113127657 Army Staff (undated and little known (1 sitelinks): a namesake); Q12513038 Indonesian Army Command and General Staff College (undated and little known (2 sitelinks): a namesake)
+        c304-p123: …cent precedents the process has been for the [Army Staff] to present the limits of coast-line within w…
+  "Articles of War" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p19: …del Army. To that winter we owe not only the [Articles of War], which made discipline possible, and the fir…
+  "Author" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-n23: …ourville et la marine de son temps, p. 339. ([Author]’s note.)
+  "Baltic Powers" (1): Wikidata has no item of that name
+        c106-n21: … of the allies without the assistance of the [Baltic Powers], and even so their assistance would not have…
+  "Beside" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p56: [Beside] this fundamental principle we must place ano…
+  "Brest Squadron" (1): Wikidata has no item of that name
+        c203-p31: …ook the Ushant position. Only about half the [Brest Squadron] had gone down to join the Spaniards at Cadiz…
+  "British Generals" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p127: …ifferences of opinion between the French and [British Generals], and so imperfectly was the terrain known, t…
+  "Canadian" (1): no candidate fits: Q461761 Canadian Broadcasting Corporation (first dated 1936, after 1911); Q624798 Canadian National Railway (first dated 1919, after 1911)
+        c302-p42: … prevent a French concentration in the vital [Canadian] theatre. In the spring of 1759 Hawke was in …
+  "Capes Finisterre" (1): Wikidata has no item of that name
+        c304-p73: …. Focal points of lesser importance, such as [Capes Finisterre] and St. Vincent, were similarly held by one …
+  "Chief of Staff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p20: … stating in its purely concrete form. When a [Chief of Staff] is asked for a war plan he must not say we w…
+  "Citing" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p10: …h what Clausewitz would call “Limited Wars.” [Citing] as an example Frederick the Great’s war for …
+  "Continental School of Strategy" (1): Wikidata has no item of that name
+        c103-p01: … essential differences between the German or [Continental School of Strategy] and the British or Maritime School—that is, …
+  "Council General" (1): Wikidata has no item of that name
+        c304-p127: …r. All these objections they laid before the [Council General]. Lord Raglan then said the army now perfectl…
+  "Court" (1): no candidate fits: Q58912 Courteney Cox (first dated 1964, after 1911); Q22401412 Court (undated and little known (1 sitelinks): a namesake)
+        c303-p17: … what intrigues were going on against him at [Court], he chose to regard it as a peremptory comma…
+  "Cromwellian Government" (1): Wikidata has no item of that name
+        c302-p19: … had upon the strong military insight of the [Cromwellian Government] that led to those famous reforms which made …
+  "Curieux" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p27: …blockades, as he had intended to do till the [Curieux]’s news of Villeneuve’s precipitate return fo…
+  "DIFFERENCES IN THE CONDITIONS OF WAR ON LAND AND ON SEA" (1): Wikidata has no item of that name
+        c301-p01: I. INHERENT [DIFFERENCES IN THE CONDITIONS OF WAR ON LAND AND ON SEA]
+  "Director of Conscription" (1): Wikidata has no item of that name
+        c105-p17: …ixed defences of Antwerp and Toulon, but his [Director of Conscription] was called upon to work out a scheme for pro…
+  "Director of the General Academy of War" (1): Wikidata has no item of that name
+        c101-p14: …5. Thereafter for more than ten years he was [Director of the General Academy of War] at Berlin, and died in 1831 as Chief of the …
+  "Distances" (1): no candidate fits: Q64816270 Distances (first dated 1970, after 1911); Q20789824 Distances (first dated 1990, after 1911); Q21621776 Distances (first dated 1935, after 1911)
+        c302-p65: …ositions on the principle of close blockade. [Distances] will be greater, but that is all.
+  "Distant Expeditions" (1): Wikidata has no item of that name
+        c104-p08: …g it. In his chapter “On Great Invasions and [Distant Expeditions],” he points out how unsafe it is to take the…
+  "Drunken Administration" (1): Wikidata has no item of that name
+        c304-p23: …overnment was in the hands of the notorious “[Drunken Administration].” For three years we had been making unsucce…
+  "Eastern Squadron" (1): Wikidata has no item of that name
+        c304-p57: …e mouth of the Channel, and the North Sea or [Eastern Squadron] with its headquarters usually in the Downs. …
+  "Elector" (1): no candidate fits: Q130745561 Elector (dated 2004, after 1911)
+        c304-p23: …King, who was assisting the Empress-Queen as [Elector] of Hanover. Between France and England, howe…
+  "Elizabethans" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p16: …isk of missing contact which had cramped the [Elizabethans] in their oceanic theatre was a negligible fa…
+  "Elliot Islands" (1): Wikidata has no item of that name
+        c102-p14: …val warfare we have seen the Japanese at the [Elliot Islands] preparing a real defensive position to cover…
+  "Englishman" (1): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c104-p13: …cret should have been first penetrated by an [Englishman]. For so it was, though it must be said that …
+  "European Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p87: …ed in the future. The expansion of the great [European Powers] have changed the conditions for which it suf…
+  "Evidently" (1): no candidate fits: Q5418362 Evidently Chickentown (undated and little known (2 sitelinks): a namesake)
+        c103-p12: …precision, and in exactness of application.” [Evidently] he had grown dissatisfied with the theory of…
+  "Exchanges" (1): no candidate fits: Q103843914 Exchanges of singing at night (undated and little known (0 sitelinks): a namesake); Q77202774 Exchanges : poems by women in Wales (undated and little known (0 sitelinks): a namesake)
+        c304-p48: …ugh this alert and intimate sympathy between [Exchanges], there is the still more important fact that…
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p26: …tpone their venture. Finally it was not till [February] 6th that Roquefeuil was seen to leave Brest …
+  "First Sea Lord" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p120: … said, who as Sir Charles Middleton was then [First Sea Lord], objected to the requirements as excessive, …
+  "FLEET OPERATIONS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-p01: I. DEFENSIVE [FLEET OPERATIONS]—“A FLEET IN BEING”
+  "FORMS OF NAVAL OPERATIONS" (1): Wikidata has no item of that name
+        c301-p15: II. TYPICAL [FORMS OF NAVAL OPERATIONS]
+  "Forties" (1): no candidate fits: Q127429258 Forties (undated and little known (1 sitelinks): a namesake); Q5472620 Forties (undated and little known (1 sitelinks): a namesake); Q141867934 Q141867934 (undated and little known (1 sitelinks): a namesake)
+        c202-p06: …rmed 20-gun ships, and between them and the “[Forties]” there was nothing. Below them, but again wi…
+  "Fortunately" (1): no candidate fits: Q17635420 Fortunately, the Milk (dated 2013, after 1911)
+        c106-p19: [Fortunately] for her the circumstances did not call for t…
+  "Fortune of War" (1): no candidate fits: Q119719479 Fortune of War (undated and little known (0 sitelinks): a namesake); Q55230394 Fortune of War (undated and little known (0 sitelinks): a namesake)
+        c302-p24: … of a real decision is all we can ask of the [Fortune of War].
+  "Fourthly" (1): Wikidata has no item of that name
+        c304-p47: [Fourthly], there is the relation between the speed of …
+  "French Government" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p35: …om Brest and break the cruiser blockade. The [French Government] actually ordered a portion of the fleet to m…
+  "General Maitland" (1): no candidate fits: Q119847262 General Maitland (undated and little known (0 sitelinks): a namesake)
+        c304-p117: …iew is abundant. In 1800, for instance, when [General Maitland] was charged with an expedition against Belle…
+  "General Von Caemmerer" (1): Wikidata has no item of that name
+        c106-p11: Clausewitz, at any rate, as [General Von Caemmerer] has pointed out,[7] was far too practical a …
+  "German Staff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p27: …ce the unlimited outlook in the pages of the [German Staff] history. In dealing with the Japanese plan o…
+  "Germans" (1): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c106-p18: …ar of 1870 it had all the aspect of what the [Germans] call “a trial of strength.” Such a war is on…
+  "Great Ship" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p05: …” of that time differed not at all from the “[Great Ship]” in their functions, but only in their desig…
+  "Imperial Navy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p42: …ervice knew to be beyond the strength of the [Imperial Navy]. Nor did Napoleon even approach a solution o…
+  "Isle of Batz" (1): Wikidata has no item of that name
+        c302-p23: …de of Brest, and took up a position near the [Isle of Batz] between the enemy’s main fleet and the army’…
+  "Italians" (1): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c302-p23: …be taken as an analogous case. But there the [Italians], treating the territorial attack as a real a…
+  "Joint Staff" (1): no candidate fits: Q2663809 Intelligence Bureau (undated and little known (12 sitelinks): a namesake); Q22075564 Joint Staff Department of the Central Military Commission (first dated 2016, after 1911)
+        c304-p123: … balance of risk is set up, which the higher [Joint Staff] must adjust. It will be the duty of the Nava…
+  "Journal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c303-p21: … unfortunate battle may be,” he wrote in his [Journal], “God Almighty only knows, but this I dare b…
+  "July the Italians" (1): Wikidata has no item of that name
+        c304-p114: …re he practically dominated the Adriatic. In [July the Italians], owing to the failure of the army, were conf…
+  "L’Esprit" (1): no candidate fits: Q139810032 L'esprit du jeu chez les Aztèques (undated and little known (0 sitelinks): a namesake); Q131180826 L'Esprit d'escalier (dated 2007, after 1911)
+        c203-n03: [11] Daveluy, [L’Esprit] de la Guerre Navale, vol. i, p. 27, note.
+  "La Politique" (1): no candidate fits: Q78226400 La Politique du rire : satires, caricatures et blasphèmes (XVIe-XXIe siècles) (undated and little known (0 sitelinks): a namesake); Q107567921 La politique québécoise: élections, scandales et réformes - 1950-1990 (dated 2021, after 1911)
+        c101-p23: …Precis de l’art de la Guerre, is devoted to “[La Politique] de la Guerre.” In it he classifies wars into…
+  "Lessons of the War" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c302-p06: …It appears now,” wrote Admiral Mahan, in his [Lessons of the War] with Spain, “not only that the eastward voya…
+  "Liao-yang the Russian" (1): Wikidata has no item of that name
+        c106-p22: …ncentration could be completed. Not only was [Liao-yang the Russian] point of concentration, but it also was a so…
+  "Limited Wars" (1): Wikidata has no item of that name
+        c103-p10: …at he deals with what Clausewitz would call “[Limited Wars].” Citing as an example Frederick the Great’s…
+  "Majesty" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p31: …he said, “of the greatest consequence to his [Majesty]’s service to prevent the landing of these tr…
+  "Maritime School" (1): no candidate fits: Q1715155 maritime college (undated and little known (3 sitelinks): a namesake)
+        c103-p01: …nental School of Strategy and the British or [Maritime School]—that is, our own traditional School, which t…
+  "Marshal Gneisenau" (1): Wikidata has no item of that name
+        c101-p14: …n, and died in 1831 as Chief of the Staff to [Marshal Gneisenau]. For the fifty years that followed his death…
+  "Marshal Saxe" (1): Wikidata has no item of that name
+        c304-p25: …at Tilbury; but complete as was the secrecy, [Marshal Saxe], who was to command, could not face the pass…
+  "Meanwhile Howe" (1): Wikidata has no item of that name
+        c203-p36: …onth beat up and down in ineffective search. [Meanwhile Howe], sending his cruisers ahead to the convoy’s …
+  "Measuring" (1): no candidate fits: Q54826536 Measuring with no tape (first dated 2017, after 1911)
+        c203-p23: …ible to see what it was he had to deal with. [Measuring] the elasticity of the British naval distribu…
+  "Navy List" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p30: …r duties were of course exceptional, and the [Navy List] did not carry as a rule sufficient numbers f…
+  "Navy Record Society" (1): Wikidata has no item of that name
+        c202-n29: …n wind and water. See Fighting Instructions ([Navy Record Society]), p. 13.
+  "Nelson Despatches" (1): Wikidata has no item of that name
+        c302-n56: …] To Evan Nepean, 4 September 1801. Nicolas, [Nelson Despatches], iv, 484.
+  "Nore Division" (1): Wikidata has no item of that name
+        c304-p27: …y winds, he reached the Downs and joined the [Nore Division] there on the 28th. History usually speaks of…
+  "North Breton" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p57: …h served the same purpose for the Norman and [North Breton] ports. To complete the system there were flo…
+  "Northerly" (1): no candidate fits: Q3344205 Northerly Island (undated and little known (7 sitelinks): a namesake); Q122549420 Northerly (undated and little known (0 sitelinks): a namesake); Q49664248 Northerly Island (undated and little known (1 sitelinks): a namesake)
+        c203-p36: …ndred miles west of the Skelligs to meet it. [Northerly] winds prevented his reaching the right latit…
+  "Observation Squadron" (1): no candidate fits: Q112187609 observation squadron (undated and little known (0 sitelinks): a namesake)
+        c202-p35: …e first designation it received was that of “[Observation Squadron].” It remained for Nelson to endeavour to end…
+  "OBTAINING A DECISION" (1): Wikidata has no item of that name
+        c302-p01: I. ON [OBTAINING A DECISION]
+  "On Great Invasions" (1): Wikidata has no item of that name
+        c104-p08: …ithout clearly detaching it. In his chapter “[On Great Invasions] and Distant Expeditions,” he points out how …
+  "Pacific Power" (1): no candidate fits: Q2045479 PacifiCorp (undated and little known (7 sitelinks): a namesake); Q7122633 Pacific Power (undated and little known (1 sitelinks): a namesake)
+        c106-p19: …e sign of her ability to assert herself as a [Pacific Power]. Her abstract quarrel with Russia could ther…
+  "Pinnaces" (1): Wikidata has no item of that name
+        c202-p04: …ne by the “Row-barges” and newly introduced “[Pinnaces]” of the flotilla, while as for commerce prot…
+  "Precis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p23: …e same. The first chapter of his final work, [Precis] de l’art de la Guerre, is devoted to “La Pol…
+  "Preparatory Notice" (1): Wikidata has no item of that name
+        c103-n15: [3] Ibid, [Preparatory Notice], p. vii.
+  "Real War" (1): no candidate fits: Q72873092 Anita Alaire Afoke Asuoha (first dated 1990, after 1911)
+        c101-p15: …ripe study of history told him at once that “[Real War]” was something radically different. It was t…
+  "Rear Admiral Martin" (1): Wikidata has no item of that name
+        c105-n15: …iew of the essential factor was expressed to [Rear Admiral Martin], who was sent to Spain by the Admiralty to c…
+  "Row-barges" (1): Wikidata has no item of that name
+        c202-p04: …rstand them. Fleet scouting was done by the “[Row-barges]” and newly introduced “Pinnaces” of the flot…
+  "Russian Baltic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p15: …fensive attitude in its own waters which the [Russian Baltic] fleet would have to break down to attain its…
+  "Russian Staff" (1): Wikidata has no item of that name
+        c304-p129: …f. The precise effect of this feint upon the [Russian Staff] cannot be measured with certainty. All we kn…
+  "Sole Bay" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p14: …t moments of exhaustion, as the Dutch did at [Sole Bay] and in the Medway. The difficulty of dealing…
+  "Solebay" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p28: …of Lord Sandwich’s flagship at the battle of [Solebay], and the destruction of the Spanish-Dutch fl…
+  "South Brittany" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p34: …idable forces from Havre and the Morbihan in [South Brittany]. To secure sufficient control there was to b…
+  "Spanish Armada" (1): no candidate fits: Q7573146 Spanish Armada in Ireland (undated and little known (4 sitelinks): a namesake)
+        c102-p13: … at Lissa, or our own operations against the [Spanish Armada]. Again, the defensive has acquired an ill na…
+  "Spanish-Dutch" (1): Wikidata has no item of that name
+        c202-p28: …attle of Solebay, and the destruction of the [Spanish-Dutch] fleet at Palermo by Duquesne. But as the “ni…
+  "Staff of Bluecher" (1): Wikidata has no item of that name
+        c101-p14: …arnhorst and Gneisenau, he had served on the [Staff of Bluecher] in 1813, he had been Chief of the Staff to W…
+  "Staff of Marshal Ney" (1): Wikidata has no item of that name
+        c101-p23: …of Clausewitz. It was obtained mainly on the [Staff of Marshal Ney] and subsequently on the Russian headquarter …
+  "Stakelberg" (1): no candidate fits: Q6298451 Stackelberg (undated and little known (8 sitelinks): a namesake); Q2329191 Stakelberger Bach (undated and little known (3 sitelinks): a namesake)
+        c304-p129: …measured with certainty. All we know is that [Stakelberg] was held back from his concentration so long…
+  "State-owned" (1): no candidate fits: Q1629075 State-owned Assets Supervision and Administration Commission of the State Council (first dated 2003, after 1911)
+        c302-p19: …re required for its effective use a fleet of [State-owned] ships specialised for war, with as little as…
+  "Strategical Science" (1): Wikidata has no item of that name
+        c106-n12: [7] Development of [Strategical Science].
+  "Takusan" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c304-p109: …n the surprise descents against Seoul and at [Takusan] the work of support was left entirely with t…
+  "Thereafter" (1): no candidate fits: Q103910077 Thereafter she clung close about Randver (undated and little known (0 sitelinks): a namesake); Q100698306 Thereafter Johnnie (dated 1991, after 1911)
+        c101-p14: …Prussian Army Corps in the campaign of 1815. [Thereafter] for more than ten years he was Director of t…
+  "Third Prussian Army Corps" (1): Wikidata has no item of that name
+        c101-p14: …t Davoust on the Lower Elbe, and also to the [Third Prussian Army Corps] in the campaign of 1815. Thereafter for more…
+  "Von Caemmerer" (1): Wikidata has no item of that name
+        c106-p11: …real teaching is beginning. In expounding it [Von Caemmerer] says, “Since the majority of the most promin…
+  "War Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c105-p11: …s time onward. In the method of our greatest [War Minister] we have not only the limit by contingent but…
+  "War Plans" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c103-p17: …active command. What he left of the book on “[War Plans]” he describes as “merely a track roughly cle…
+  "Western Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c106-p19: …ective in the same way as the quarrel of the [Western Powers] with Russia in 1854 crystallised into the co…
+  "Whereupon" (1): no candidate fits: Q59528645 Whereupon many will lose heart... The Last Days Series No.6 (first dated 1971, after 1911)
+        c304-p127: …stood the risk, and was prepared to take it. [Whereupon] the allied admirals replied that they were r…
+  "Whither" (1): no candidate fits: Q119824262 Whither (first dated 1912, after 1911); Q139874367 Whither Fanon? (undated and little known (0 sitelinks): a namesake)
+        c202-p36: …stop to further developments of either idea. [Whither] they would have led we cannot tell. But it i…
+  "Zoology" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p01: …ation has been found possible and helpful in [Zoology] or Botany, with the infinite and minute indi…

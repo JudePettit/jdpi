@@ -1,0 +1,716 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-26",
+ "input": "2026-12-26-97050ddf1122",
+ "generated": "2026-12-26T14:58:33.439Z",
+ "updated": "2026-12-26T14:58:33.439Z",
+ "window": {
+  "from": "2026-12-25T12:50:47.645Z",
+  "to": "2026-12-26T12:50:47.645Z"
+ },
+ "storeGenerated": "2026-12-26T12:50:47.645Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 10,
+   "lead": "s1-7",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+     "published": "2026-12-25T17:47:16.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-christmas-ceasefire-attack-violations-b3108445.html",
+     "published": "2026-12-25T21:06:22.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Finland's president says object shot down 'likely' a Russian missile",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/25/Finland-president-object-shot-down-likely-Russian-missile/6511798221835/",
+     "published": "2026-12-25T18:48:19.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+     "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+     "published": "2026-12-25T12:58:02.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Finland downed suspected Russian cruise missile, Stubb says",
+     "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-25T13:45:00.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+     "published": "2026-12-26T07:46:15.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Finnish president says downed object was likely a Russian cruise missile",
+     "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-downed-object-likely-russian-cruise/",
+     "published": "2026-12-25T15:15:55.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Finnish president blames Russia for possible cruise missile incursion",
+     "url": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-blames-russia-possible-cruise/",
+     "published": "2026-12-25T16:57:09.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Finland Claims Russian Cruise Missile Shot Down over Its Territory",
+     "url": "https://www.breitbart.com/europe/2026/12/25/finland-claims-russian-cruise-missile-shot-down-over-its-territory/",
+     "published": "2026-12-25T14:30:36.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Finland Says Explosive Russian Cruise Missile Flew at Its Weapons Depot – Hornet Pilot Shot It Down",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-finland-says-explosive-russian-cruise-missile-flew/",
+     "published": "2026-12-25T16:00:53.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "\"It Contained Explosives\": Likely Russian Cruise Missile Roamed Finnish Skies For 35 Minutes Before A Fighter Jet Downed It",
+     "url": "https://www.zerohedge.com/geopolitical/it-contained-explosives-likely-russian-cruise-missile-roamed-finnish-skies-35-minutes",
+     "published": "2026-12-25T13:40:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s1-1",
+       "s1-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s1-3",
+       "s1-4",
+       "s1-5",
+       "s1-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s1-7",
+       "s1-8"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s1-9",
+       "s1-10",
+       "s1-11"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 9,
+   "lead": "s2-2",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+     "published": "2026-12-26T09:05:51.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+     "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-26T07:40:00.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+     "published": "2026-12-25T22:23:34.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "published": "2026-12-26T06:05:34.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian missiles target Kyiv after Christmas truce ends",
+     "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
+     "published": "2026-12-26T06:58:51.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia strikes Ukraine hour after Christmas ceasefire ends: 'Ballistic missile attack' leaves one dead and 13 injured",
+     "url": "https://www.dailymail.com/news/article-16394569/Russia-strikes-Ukraine-hour-Christmas-ceasefire.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-26T10:42:27.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+     "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+     "published": "2026-12-26T06:07:58.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+     "url": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
+     "published": "2026-12-25T17:05:47.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia Hits Kyiv With Missiles and Drones Hours After U.S.-Brokered Christmas Truce Ends",
+     "url": "https://amgreatness.com/2026/12/26/russia-hits-kyiv-with-missiles-and-drones-hours-after-u-s-brokered-christmas-truce-ends/",
+     "published": "2026-12-26T10:30:31.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s2-2",
+       "s2-3",
+       "s2-4",
+       "s2-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 3,
+      "headlines": [
+       "s2-6",
+       "s2-7",
+       "s2-8"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s2-9"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 4,
+   "lead": "s3-1",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Trinidad And Tobago Pulls Diplomats From Cuba As Fears Of A US Military Intervention Heighten",
+     "url": "https://www.huffpost.com/entry/ap-cb-trinidad-cuba-diplomatic-relations_n_6b2f1470e4b03813b7a6e216",
+     "published": "2026-12-26T01:19:58.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trinidad and Tobago downgrades diplomatic relations with Cuba",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/25/trinidad-downgrades-diplomatic-relations-Cuba/5421798227618/",
+     "published": "2026-12-25T20:18:32.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a U.S. military intervention",
+     "url": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/",
+     "published": "2026-12-25T19:49:19.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Trinidad and Tobago Downgrades Ties With Communist Cuba, Pulls Its Diplomats Out of Havana",
+     "url": "https://www.thegatewaypundit.com/2026/12/trinidad-tobago-downgrades-ties-communist-cuba-pulls-its/",
+     "published": "2026-12-26T03:30:24.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s3-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 3,
+   "lead": "s4-1",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Sheikh Hasina plans to return to Bangladesh on December 28",
+     "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-26T07:09:00.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex PM Hasina to return to Bangladesh on Monday",
+     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+     "published": "2026-12-26T09:36:30.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+     "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-25T13:34:00.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
+     "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+     "published": "2026-12-26T09:27:39.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ex-PM Hasina plans to enter Bangladesh",
+     "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+     "published": "2026-12-25T16:42:59.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Bangladesh’s ousted leader Hasina to return home as tensions rise in the country",
+     "url": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
+     "published": "2026-12-26T08:05:22.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s4-1",
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 3,
+   "lead": "s5-1",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. Warship Spotted Off Coast Of Cuba",
+     "url": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+     "published": "2026-12-26T01:33:49.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US Navy warship spotted off the coast of Cuba",
+     "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+     "published": "2026-12-26T04:09:33.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US warship spotted off the coast of Cuba amid mounting tensions",
+     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+     "published": "2026-12-26T11:11:43.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US warship spotted off Cuban coast",
+     "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+     "published": "2026-12-26T10:48:12.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s5-2",
+       "s5-3",
+       "s5-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

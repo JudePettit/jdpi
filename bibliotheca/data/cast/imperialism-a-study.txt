@@ -1,0 +1,408 @@
+Imperialism: A Study: the cast — 286 names the lake does not know, seen at least twice (Wikidata: 0 requests, 2618 answers from the cache)
+  resolved 145 into 140 records: 140 auto (fed to the lake), 0 review (fed once a human flips them); 80 unresolved; 61 skipped by the overrides
+  threshold 0.75; 173 overrides; era 1870–1902, names bound to 1902 (1902 for a name only a note uses)
+
+Auto: fed to the lake: 140
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.80  Q48        place                    Asia (44) + ASIA                                Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.80  Q15        place                    Africa (43) + AFRICA                            Africa — continent
+  0.71  Q8733      war          1636–1912   Chinese (41)                                    Qing dynasty — Manchu-led dynasty of China (1644–1912)
+  0.85  Q46        place                    Europe (33) + EUROPE                            Europe — terrestrial continent located in north-western Eurasia
+  0.90  Q45256     place                    Australasia (19)                                Australasia — subregion of Oceania
+  0.57  Q1301901   null         1843–1910   Natal (16)                                      Colony of Natal — British colony from 1843 to 1910
+  0.66  Q174193    polity       1801–1927   Britain (14)                                    United Kingdom of Great Britain and Ireland — historical sovereign state (1801–1922)
+  0.75  Q19825     person       1853–1902   Rhodes (13) + Cecil Rhodes                      Cecil John Rhodes — British businessman, mining magnate and politician in South Africa (1853-1902)
+  0.92  Q550374    polity       1852–1902   Transvaal (13)                                  South African Republic — independent Boer-ruled country in Southern Africa between 1856–1902
+  0.72  Q1110907   null         1854–1966   Colonial Office (11)                            Colonial Office — UK former government ministry
+  0.38  Q5155572   null         1890–       Rhodesia (11)                                   company rule in Rhodesia — overview about the company rule in Rhodesia
+  0.91  Q11010     organisation 1801–       Parliament (10)                                 Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.87  Q669037    place                    West Indies (10)                                West Indies — island region in the Caribbean
+  0.61  Q315999    person       1836–1914   Chamberlain (8)                                 Joseph Chamberlain — British politician (1836-1914)
+  0.48  Q918320    null         1889–1965   Chartered Company (8)                           British South Africa Company — former mining and colonial enterprises company
+  0.74  Q11005     null         1801–       House of Commons (8)                            House of Commons — lower house in the Parliament of the United Kingdom
+  0.87  Q1097943   polity       1894–1962   Uganda (8) + UGANDA                             Uganda Protectorate — former British protectorate
+  0.70  Q918126    null         1814–1966   British Guiana (7)                              British Guiana — British possession in the Guianas region between 1814–1966
+  0.72  Q42225     place                    Far East (7)                                    Far East — geographical region located at the easternmost point of the Asian continent
+  0.69  Q310794    person       1857–1936   Professor Pearson (7)                           Karl Pearson — English mathematician, biometrician, and eugenicist (1857–1936)
+  0.53  Q541455    polity       1899–1956   Soudan (7)                                      Anglo-Egyptian Sudan — condominium of the United Kingdom and Egypt in Sudan (1899–1956)
+  0.90  Q2340665   polity       1884–1966   Basutoland (6)                                  Basutoland — Basutoland was a British Crown colony that existed from 1884 to 1966 in present-day L
+  0.65  Q333336    person       1851–1917   Earl Grey (6)                                   Albert Grey, 4th Earl Grey — British politician and Governor General of Canada (1851-1917)
+  0.78  Q27407     place                    East Africa (6)                                 East Africa — easterly region of the African continent
+  0.67  Q208664    place                    Pemba (6)                                       Pemba Island — island in Zanzibar, Tanzania
+  0.65  Q181870    person       1855–1931   Professor Giddings (6)                          Franklin Henry Giddings — American economist (1855–1931)
+  0.44  Q587808    place                    Rand (6)                                        Witwatersrand — scarp in Gauteng, South Africa
+  0.72  Q80338     place                    Bengal (5)                                      Bengal — historical and geographical region in the east region of the Indian subcontinent
+  0.63  Q641707    null                     Christendom (5)                                 Christendom — Christian-majority countries and the countries in which Christianity dominates or pr
+  0.87  Q76048     polity       1885–1908   Congo Free State (5)                            Congo Free State — area in Central Africa controlled by Leopold II of Belgium (1885–1908)
+  0.61  Q961773    person       1837–1910   Giffen (5)                                      Robert Giffen — British statistician (1837-1910)
+  0.62  Q2677      person       1859–1941   Kaiser (5)                                      Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
+  0.87  Q125905    place        1873–       Kimberley (5)                                   Kimberley — city in the Northern Cape, South Africa
+  0.57  Q2108217   null         1843–       Macmillan (5)                                   Macmillan Publishers — international publishing company
+  0.81  Q722071    polity       1670–1902   Ashantee (4) + Ashanti                          Ashanti Empire — former Akan empire centered around modern day Ghana
+  0.66  Q747314    polity       1885–1966   Bechuanaland (4)                                Bechuanaland Protectorate — British protectorate in southern Africa, became Botswana in 1966
+  0.54  Q188201    null                     Boers (4)                                       Boer — descendants of the Dutch settlers in the Dutch Cape Colony
+  0.82  Q2642989   polity       1893–1907   British Central Africa (4) + BRITISH CENTRAL A  British Central Africa Protectorate — British protectorate from 1893 to 1907
+  0.84  Q876185    polity       1895–1920   British East Africa (4) + BRITISH EAST AFRICA,  East Africa Protectorate — former British colony in Africa
+  0.72  Q336497    person       1838–1922   Bryce (4)                                       James Bryce, 1st Viscount Bryce — British academic (1838-1922)
+  0.57  Q2376315   polity       1824–1948   Burma (4)                                       British rule in Myanmar — 1824–1948 British colonial rule on Burma
+  0.56  Q1960581   person       1848–1914   Colquhoun (4)                                   Archibald Ross Colquhoun — Rhodesian politician (1848–1914)
+  0.44  Q192626    place                    Hawaii (4)                                      Hawaiian Islands — archipelago in the Pacific Ocean
+  0.92  Q34647     polity       1886–       Johannesburg (4)                                Johannesburg — largest city in South Africa
+  0.62  Q9312      person       1724–1804   Kant (4)                                        Immanuel Kant — German philosopher (1724-1804)
+  0.82  Q84        place        47–         London (4)                                      London — capital and largest city of England and the United Kingdom
+  0.66  Q244620    person       1847–1929   Lord Rosebery (4)                               Archibald Primrose, 5th Earl of Rosebery — British Liberal politician and Prime Minister of the Un
+  0.73  Q55643     place                    Oceania (4) + OCEANIA                           Oceania — geographic region comprising Australasia, Melanesia, Micronesia, and Polynesia
+  0.59  Q16748905  person       1871–1951   Professor Ireland (4)                           Alleyne Ireland — British traveller and author (1871-1951)
+  0.77  Q3348870   person       1848–1909   Romesh Dutt (4)                                 Romesh Chunder Dutt — Historian, economist, writer, translator, civil servant, politician (1848-19
+  0.76  Q43407     place                    Shan-tung (4) + Shantung                        Shandong — province in East China
+  0.83  Q30059027  polity       1808–1961   Sierra Leone (4)                                Sierra Leone Colony and Protectorate — British colony and protectorate in Africa from 1808 until 1
+  0.57  Q107019616 null                     Statesman’s Year-book (4)                       The Statesman's year-book
+  0.75  Q4412      place                    West Africa (4)                                 West Africa — western-most geographic region of the continent of Africa, adjacent to the Atlantic 
+  0.84  Q27496     place                    Western Europe (4)                              Western Europe — western part of the European continent
+  0.58  Q157904    polity       1856–1890   Zanzibar (4)                                    Sultanate of Zanzibar — 1856–1964 monarchy in the Indian Ocean
+  0.87  Q1156      polity       1507–       Bombay (3)                                      Mumbai — capital city in Maharashtra, India
+  0.81  Q2645837   polity       1884–1902   British New Guinea (3)                          British New Guinea — British possession on the island of New Guinea
+  0.77  Q27433     place                    Central Africa (3)                              Central Africa — core region of the African continent
+  0.67  Q471891    null         1888–       De Beers (3)                                    De Beers — International corporation that specialises in diamond exploration, diamond mining, diam
+  0.75  Q38060     polity                   Gaul (3)                                        Gaul — historical region of Western Europe inhabited by Celtic tribes
+  0.83  Q3110133   person       1823–1910   Goldwin Smith (3)                               Goldwin Smith — British historian and journalist (1823–1910)
+  0.71  Q310035    person       1833–1885   Gordon (3)                                      Charles George Gordon — British army officer and administrator
+  0.51  Q434446    person       1858–1916   Kidd (3)                                        Benjamin Kidd — British sociologist (1858–1916)
+  0.33  Q472146    null         1862–1906   Lagos (3)                                       Lagos Colony — 1862-1906 UK possession in Western Africa
+  0.66  Q23077     polity                   Lancashire (3)                                  Lancashire — ceremonial county in North-West England, United Kingdom
+  0.50  Q16785354  person       1840–1919   Lilly (3)                                       William Samuel Lilly — English barrister and man of letters
+  0.52  Q2256907   person       1857–1943   Loria (3)                                       Achille Loria — Italian economist (1857–1943)
+  0.34  Q2984260   null         1610–1907   Newfoundland (3)                                Newfoundland Colony — English, later British colony on the island of Newfoundland (1610–1907)
+  0.84  Q2566427   polity       1891–1900   Niger Coast Protectorate (3)                    Niger Coast Protectorate — 1891–1900 UK possession in Western Africa
+  0.86  Q1142179   polity       1902–1910   Orange River Colony (3)                         Orange River Colony — British colony in South Africa (1902-1910)
+  0.81  Q90        place        300 BC–     Paris (3)                                       Paris — capital and most populous city in France
+  0.59  Q7210236   null         1886–       Political Science Quarterly (3)                 Political Science Quarterly — journal
+  0.59  Q4723627   person       1867–1942   Professor Flux (3)                              Alfred William Flux — British economist and statistician (1867-1942)
+  0.60  Q3182374   person       1834–1895   Professor Seeley (3)                            John Robert Seeley — British historian (1834–1895)
+  0.90  Q36074     polity       1859–       Queensland (3)                                  Queensland — state of Australia
+  0.41  Q622778    place                    Tonking (3)                                     Tonkin — northern part of Vietnam, to the west of the Gulf of Tonkin
+  0.49  Q6818990   person       1831–1911   Townsend (3)                                    Meredith Townsend — British newspaper editor
+  0.66  Q128323    place                    Trinidad (3)                                    Trinidad — larger of the two major islands which make up Trinidad and Tobago
+  0.83  Q729768    polity       1816–1897   Zululand (3)                                    Zulu Kingdom — former monarchy in Southern Africa
+  0.51  Q929695    person       1848–1927   Adams (2)                                       Brooks Adams — American political writer (1848–1927)
+  0.48  Q5536138   person       1857–1935   Albu (2)                                        George Albu — businessman
+  0.66  Q2826232   place        1655–       Angola (2)                                      Portuguese Angola — 1575-1975 Portuguese possession in West Africa
+  0.69  Q51614     place                    Asia Minor (2)                                  Anatolia — peninsula in Western Asia
+  0.85  Q28513     polity       1867–1918   Austria-Hungary (2)                             Austria–Hungary — 1867–1918 empire in Central Europe
+  0.51  Q77802     person       1853–1906   Beit (2)                                        Alfred Beit — German born businessman and mining magnate in South Africa (1853-1906)
+  0.83  Q64        polity       1244–       Berlin (2)                                      Berlin — federated state, capital and largest city of Germany
+  0.75  Q2256      polity       601–        Birmingham (2)                                  Birmingham — large city in the West Midlands region of England; classed as the 'second city' of th
+  0.58  Q8442      person       1815–1898   Bismarck (2)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.62  Q16572     place                    Canton (2)                                      Guangzhou — capital city of Guangdong Province, China
+  0.58  Q1035      person       1809–1882   Darwin (2)                                      Charles Darwin — English naturalist and biologist (1809–1882)
+  0.65  Q192687    null         1680–       Downing Street (2)                              Downing Street — street in London, England
+  0.46  Q5148320   null         1874–1970   Fiji (2)                                        Colony of Fiji — British Crown colony (1874–1970), which is now the present-day nation of Fiji
+  0.70  Q18086799  person       1837–1909   Fox Bourne (2)                                  Henry Richard Fox Bourne — UK author and reformer
+  0.52  Q3557236   polity       1821–1965   Gambia (2)                                      Gambia Colony and Protectorate — British colony and protectorate in Africa from 1821 until 1965
+  0.56  Q161841    person       1737–1794   Gibbon (2)                                      Edward Gibbon — English historian and politician (1737–1794)
+  0.80  Q538478    person       1866–1957   Gilbert Murray (2)                              Gilbert Murray — Anglo-Australian scholar (1866-1957)
+  0.76  Q160852    person       1809–1898   Gladstone (2)                                   William Ewart Gladstone — British Liberal prime minister (1809–1898)
+  0.58  Q1530782   null         1984–       Glen Grey Act (2)                               Glen Grey Act — 1894 legislation in the Cape Colony
+  0.71  Q5879      person       1749–1832   Goethe (2)                                      Johann Wolfgang von Goethe — German writer, artist, natural scientist and politician (1749–1832)
+  0.24  Q388037    null         1899–1907   Hague Conference (2)                            Hague Peace Conferences — series of international meetings (1899, 1907)
+  0.67  Q509441    person       1837–1904   Hanna (2)                                       Mark Hanna — American businessman and politician (1837–1904)
+  0.67  Q5660363   person       1859–1936   Harold Cox (2)                                  Harold Cox — Liberal MP (UK)
+  0.81  Q1054923   place        1841–1997   Hong-Kong (2)                                   British Hong Kong — British colony and dependent territory from 1841 to 1997
+  0.62  Q1661231   null         1858–1947   Indian Civil Service (2)                        Indian Civil Service — civil service of India during British rule from 1858 to 1947
+  0.56  Q11812     person       1743–1826   Jefferson (2)                                   Thomas Jefferson — Founding Father, U.S. president from 1801 to 1809 (1743–1826)
+  0.52  Q772064    person       1858–1927   Johnston (2)                                    Harry Johnston — British explorer, botanist, linguist and colonial administrator (1858-1927)
+  0.87  Q182059    place        1680–       Kumasi (2)                                      Kumasi — capital city of Ashanti Region
+  0.74  Q15175     place                    Kwang-tung (2) + Kwang-Tung                     Guangdong — province of China
+  0.62  Q128664    person       1841–1919   Laurier (2)                                     Wilfrid Laurier — 7th prime minister of Canada (1841-1919)
+  0.82  Q1390927   person       1845–1894   Lobengula (2)                                   Lobengula — King of Matabeleland
+  0.45  Q335845    person       1831–1890   Lord Carnarvon (2)                              Henry Herbert, 4th Earl of Carnarvon — British politician and leading member of the Conservative P
+  0.49  Q356361    person       1854–1925   Lord Milner (2)                                 Alfred Milner, 1st Viscount Milner — British statesman and colonial administrator (1854-1925)
+  0.48  Q243705    person       1830–1903   Lord Salisbury (2)                              Robert Gascoyne-Cecil, 3rd Marquess of Salisbury — British politician and prime minister (1830-190
+  0.64  Q1399      person       1469–1527   Macchiavelli (2)                                Niccolò Machiavelli — Florentine statesman, diplomat, and political theorist (1469–1527)
+  0.46  Q5501842   null         1897–1958   Madagascar (2)                                  French Madagascar — former French colony in Southeast Africa
+  0.77  Q18125     polity       1301–       Manchester (2)                                  Manchester — city in Greater Manchester, England
+  0.70  Q81126     place                    Manchuria (2)                                   Manchuria — geographic region in Northeast Asia
+  0.78  Q235525    person       1862–1900   Mary Kingsley (2)                               Mary Kingsley — British ethnographer, scientific writer and explorer (1862–1900)
+  0.49  Q335501    person       1785–1846   Metcalfe (2)                                    Charles Metcalfe, 1st Baron Metcalfe — British colonial governor (1785-1846)
+  0.57  Q5991023   person       1810–1855   Molesworth (2)                                  Sir William Molesworth, 8th Baronet — British politician
+  0.79  Q40285     place                    New Guinea (2)                                  New Guinea — island in the Pacific Ocean
+  0.81  Q3392      place                    Nile (2)                                        Nile — major river in northeastern Africa
+  0.64  Q956       place                    Pekin (2)                                       Beijing — capital city of China
+  0.83  Q54168     person       1837–1913   Pierpont Morgan (2)                             J. P. Morgan — American financier, banker, and art collector (1837–1913)
+  0.72  Q14555010  place                    Pondoland (2)                                   Pondoland — natural region of South Africa, formerly occupied by the Pondo Kingdom and Pondo peopl
+  0.60  Q160278    person       1839–1937   Rockefeller (2)                                 John D. Rockefeller — American industrialist and philanthropist (1839–1937)
+  0.59  Q7362459   null                     Romanes Lecture (2)                             Romanes Lecture — public lecture given annually at the Sheldonian Theatre, Oxford, England
+  0.49  Q1747689   polity       753 BC–476  Romans (2)                                      Ancient Rome — country that began growing on the Italian Peninsula from the 8th century BC
+  0.80  Q1658411   polity       1841–1946   Sarawak (2)                                     Raj of Sarawak — 1841–1946 kingdom on northern Borneo
+  0.77  Q42448     place        701–        Sheffield (2)                                   Sheffield — city in South Yorkshire, England, United Kingdom
+  0.52  Q869       polity       1768–       Siam (2)                                        Thailand — country in Southeast Asia
+  0.88  Q34366     polity       1825–       Tasmania (2)                                    Tasmania — state of Australia
+  0.41  Q15939896  null         1898–1930   Wei-hai-wei (2)                                 British Weihaiwei — British leased territory (1898–1930)
+  0.77  Q138846659 work         1899–       West African Studies (2)                        West African Studies — 1899 book by Mary H. Kingsley
+  0.77  Q5413      place                    Yang-Tse (2)                                    Yangtze River — longest river in Asia and third-longest in the world
+  0.59  Q3555069   null         1878–       Cyprus Convention (1)                           Cyprus Convention — treaty
+  0.79  Q857982    war          1893–1894   first Matabele war (1)                          First Matabele War — war
+  0.59  Q916340    null         1895–1896   Jameson Raid (1)                                Jameson Raid — 1895 raid on Transvaal Republic
+  0.79  Q233657    war          1896–1897   second Matabele war (1)                         Second Matabele War — war fought between 1896 and 1897 in the area then known as Rhodesia, now Zim
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 32, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Britain": 'Q174193', // United Kingdom of Great Britain and Ireland (in the shelf)
+  "Rhodes": 'Q19825', // Cecil John Rhodes (in the shelf)
+  "Chamberlain": 'Q315999', // Joseph Chamberlain (in the shelf)
+  "Earl Grey": 'Q333336', // Albert Grey, 4th Earl Grey (in the shelf)
+  "Giffen": 'Q961773', // Robert Giffen (in the shelf)
+  "Kaiser": 'Q2677', // Wilhelm II (in the shelf)
+  "Bryce": 'Q336497', // James Bryce, 1st Viscount Bryce (in the shelf)
+  "Colquhoun": 'Q1960581', // Archibald Ross Colquhoun (in the shelf)
+  "Gordon": 'Q310035', // Charles George Gordon (in the shelf)
+  "Kidd": 'Q434446', // Benjamin Kidd (in the shelf)
+  "Lagos": 'Q472146', // Lagos Colony (in the shelf)
+  "Lilly": 'Q16785354', // William Samuel Lilly (in the shelf)
+  "Newfoundland": 'Q2984260', // Newfoundland Colony (in the shelf)
+  "Professor Seeley": 'Q3182374', // John Robert Seeley (in the shelf)
+  "Townsend": 'Q6818990', // Meredith Townsend (in the shelf)
+  "Adams": 'Q929695', // Brooks Adams (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Darwin": 'Q1035', // Charles Darwin (in the shelf)
+  "Fiji": 'Q5148320', // Colony of Fiji (in the shelf)
+  "Gambia": 'Q3557236', // Gambia Colony and Protectorate (in the shelf)
+  "Gibbon": 'Q161841', // Edward Gibbon (in the shelf)
+  "Hanna": 'Q509441', // Mark Hanna (in the shelf)
+  "Jefferson": 'Q11812', // Thomas Jefferson (in the shelf)
+  "Johnston": 'Q772064', // Harry Johnston (in the shelf)
+  "Laurier": 'Q128664', // Wilfrid Laurier (in the shelf)
+  "Lord Salisbury": 'Q243705', // Robert Gascoyne-Cecil, 3rd Marquess of Salisbury (in the shelf)
+  "Madagascar": 'Q5501842', // French Madagascar (in the shelf)
+  "Metcalfe": 'Q335501', // Charles Metcalfe, 1st Baron Metcalfe (in the shelf)
+  "Molesworth": 'Q5991023', // Sir William Molesworth, 8th Baronet (in the shelf)
+  "Rockefeller": 'Q160278', // John D. Rockefeller (in the shelf)
+  "Romans": 'Q1747689', // Ancient Rome (in the shelf)
+  "Siam": 'Q869', // Thailand (in the shelf)
+
+Skipped by the overrides: 61
+  "British" (233) → Q1973 British Columbia: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "European" (51) → Q46 Europe: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Indian" (25) → Q1415 Indiana: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "English" (23) → Q34640 English Channel: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Crown" (20) → Q28513 Austria–Hungary: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "American" (16) → Q12612 Western United States: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "East" (15) → Q77 Uruguay: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "North" (14) → Q1454 North Carolina: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "German" (13) → Q2677 Wilhelm II: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "South African" (13) → Q215112 Second Boer War: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Eastern" (12) → Q77 Uruguay: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Kaffirs" (11) → Q119081212 Kaffirs and Rebel Hottentots Attacking a Wagon Train: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Asiatic" (10) → Q51614 Anatolia: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "French" (9) → Q30971 French Polynesia: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Anglo-Saxon" (6) → Q212746 Anglo-Saxon Chronicle: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Co" (6) → Q1261 Colorado: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Englishmen" (6) → Q106683343 Englishmen in the Alps: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Christian" (5) → Q160422 Theo van Doesburg: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Congo" (5) → Q3503 Congo River: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Dutch" (5) → Q115148 Dutchess County: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Home Government" (5) → Q5888396 Home Government Association: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "West African" (5) → Q66065 Sahel: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Bovill" (4) → Q1511115 Bovill: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Briton" (4) → Q156877 Brythonic: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Morris" (4) → Q1924160 Morris: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "October" (4) → Q116476883 October: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Americans" (3) → Q141817 German Americans: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Beers" (3) → Q41843 Beersheba: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Britons" (3) → Q185103 Roman Britain: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Egyptian" (3) → Q173959 Al-Azhar University: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Hindu" (3) → Q129286 British Raj: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Problems" (3) → Q19088331 Bring me the sunset in a cup: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Roman" (3) → Q202458 Roman: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Russian" (3) → Q34266 Russian Empire: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Western States" (3) → Q12612 Western United States: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Arabs" (2) → Q143487 Arab world: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Bechuana" (2) → Q747314 Bechuanaland Protectorate: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Belgian" (2) → Q1095 Limburg: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Canterbury" (2) → Q29303 Canterbury: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Cape" (2) → Q5465 Cape Town: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Chalmers" (2) → Q836805 Chalmers University of Technology: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Chinese Government" (2) → Q936190 government of the People's Republic of China: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Christians" (2) → Q2415 Kristiansand Municipality: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Consuls" (2) → Q107138978 Consuls de l'année 1603 - Charles Galleri - Musée des Beaux-Arts de Narbonne: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Egyptians" (2) → Q19923925 Egyptians Raising Water from the Nile: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Hall" (2) → Q103691 Halland County: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Her Majesty" (2) → Q62378 Tower of London: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Matabele" (2) → Q857982 First Matabele War: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Murray" (2) → Q482822 Murray: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Op" (2) → Q131479 Dominican Order: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Oriental" (2) → Q77 Uruguay: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Pearson" (2) → Q1916402 Pearson plc: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Privy Council" (2) → Q683120 Privy Council of the United Kingdom: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Rev" (2) → Q1770 Tallinn: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Richard Martin" (2) → Q3954881 Richard Martin: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Romana" (2) → Q382223 Romana: not the item the search found: a word, or a name with no item of its own (26 December 2026)
+  "Slavonic" (2) → Q1727398 Slavonice: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Speeches" (2) → Q131559364 Speeches: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Teutonic" (2) → Q48189 Teutonic Order: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Woollen" (2) → Q52149437 Woollen Mills at Millbeck: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Yes" (2) → Q302 Jesus Christ: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+
+Unresolved: 80
+  "European States" (13): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: …s a more or less conscious policy by several [European States] and threatens to break down the political is…
+  "Imperial Government" (11): no candidate fits: Q117269410 Imperial Railway Board (first dated 1908, after 1902)
+        c01-p12: … under the despotic political control of the [Imperial Government] or its local nominees. This, the normal cond…
+  "European Powers" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p54: …ce of our Empire against some combination of [European Powers], which is now used to scare the nation into …
+  "Although" (7): no candidate fits: Q19884659 Although the Negro was used to lynching he found this an opportune time for him to leave where one had occurred (undated and little known (0 sitelinks): a namesake); Q3684076 Although of Course You End Up Becoming Yourself (dated 2010, after 1902); Q119439252 Although Janis Joplin … (Idiot Board) (first dated 1997, after 1902)
+        c102-p02: [Although] the volume and value of home industries are …
+  "Europeans" (7): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1902); Q110723730 Europeans Throughout The World (first dated 1984, after 1902)
+        c101-p34: …settlers, while in those few districts where [Europeans] can work and breed, as in parts of South Afr…
+  "Imperialists" (7): no candidate fits: Q1721681 Imperial Army (undated and little known (13 sitelinks): a namesake)
+        c104-p10: These men are [Imperialists] by conviction; a pushful policy is good for …
+  "Australian" (6): no candidate fits: Q3258 Australian Capital Territory (first dated 1911, after 1902); Q781365 Australian Broadcasting Corporation (first dated 1932, after 1902)
+        c206-p05: …ut favoured this growing independence of her [Australian] and American colonies. During the very perio…
+  "Cabinet" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p91: …f the autocracy, whether it be a Kaiser or a [Cabinet], that all effective party criticism is unpat…
+  "Kaffir" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p46: …bility to be exploited chiefly by Coolie and [Kaffir] labour, and the great tropical hinterland fe…
+  "APPENDIX" (5): no candidate fits: Q620858 Appendix Vergiliana (undated and little known (18 sitelinks): a namesake)
+        c101-p40: [APPENDIX]
+  "Englishman" (5): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c202-p21: “Probably every-one would agree that an [Englishman] would be right in considering his way of loo…
+  "Indians" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p52: …olling Power and of the world at large. That [Indians] or Egyptians are better off to-day than they…
+  "Italian" (5): no candidate fits: Q38 Italy (first dated 1946, after 1902); Q214195 Italian National Institute of Statistics (first dated 1926, after 1902)
+        c101-p21: [Italian] aspirations took similar shape from 1880 onw…
+  "Rhodesian" (5): no candidate fits: Q2444955 Rhodesian Bush War (first dated 1964, after 1902); Q1185174 Rhodesian Front (first dated 1962, after 1902); Q111936909 Rhodesian White People's Party (first dated 1976, after 1902)
+        c203-p33: …nothing of grievances, excepting through the [Rhodesian] press, which fashioned them!
+  "Year-book" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p07: …es, by figures derived from the “Statesman’s [Year-book].”
+  "April" (4): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1902); Q2858967 April (first dated 1996, after 1902)
+        c105-n18: … the War Debt.” In his Budget Speech on 14th [April] 1902, Sir Michael Hicks-Beach estimated the …
+  "Australasian" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …parate “nationalism” than in the case of the [Australasian] and Canadian colonies, because of the wider …
+  "Chamber of Mines" (4): no candidate fits: Q28943012 Chamber of Minerals and Energy of Western Australia (undated and little known (1 sitelinks): a namesake); Q7565440 Minerals Council South Africa (first dated 1968, after 1902)
+        c204-p141: …e determined, not by competition, but by the [Chamber of Mines]; the houses they will occupy will be the pro…
+  "History of Colonisation" (4): Wikidata has no item of that name
+        c101-n12: [6] (Compiled from Morris’ “[History of Colonisation],” vol. ii. p. 87, and “Statesman’s Year-book…
+  "January" (4): no candidate fits: Q223786 January Jones (first dated 1978, after 1902); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c101-n10: … a paper read before the Colonial Institute, [January] 1898.
+  "Jingoism" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p48: … of this degradation of interest in sport is [Jingoism] in relation to the practice of war. Jingoism…
+  "Native Commissioners" (4): Wikidata has no item of that name
+        c204-n97: …n his report states his conviction “that the [Native Commissioners], in the first instance, endeavoured to obtai…
+  "West Indian" (4): no candidate fits: Q119362942 West Indian (first dated 1973, after 1902)
+        c201-p103: … the advent of the East Indian Nabob and the [West Indian] planter into English society and politics, b…
+  "Anglo-Saxondom" (3): Wikidata has no item of that name
+        c203-p38: … politics. In England, and indeed throughout [Anglo-Saxondom], a sort of cheery optimism has commonly usur…
+  "British Government" (3): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c101-p33: …licy are subject to the absolute rule of the [British Government], or of some British official, while the gene…
+  "British Possessions" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-v18: Trade with Foreign Countries and [British Possessions] (in Million £). Imports.                    …
+  "British States" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c206-p10: …ly agree that a voluntary federation of free [British States], working peacefully for the common safety an…
+  "Cd" (3): no candidate fits: Q974 Democratic Republic of the Congo (first dated 1960, after 1902); Q49762 Christian Democratic Union (first dated 1945, after 1902); Q273749 Christian Democratic Appeal (first dated 1980, after 1902)
+        c102-n25: …tatistical Abstract of Colonial Possessions, [Cd]. 307.
+  "Chartered Companies" (3): no candidate fits: Q100161785 Chartered Companies Act 1837 (undated and little known (0 sitelinks): a namesake); Q100161787 Chartered Companies Act 1884 (undated and little known (0 sitelinks): a namesake)
+        c101-p03: …se claim, the entire territories assigned to [Chartered Companies], and the native or feudatory States in India…
+  "December" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-p30: … following statement[16] for the year ending [December] 1901:—
+  "European Power" (3): no candidate fits: Q1275627 Epex Spot SE (first dated 2008, after 1902); Q131883794 Q131883794 (undated and little known (0 sitelinks): a namesake)
+        c101-p03: …red since 1870 may have been ear-marked by a [European Power] at some earlier date. But care is taken to i…
+  "February" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-n20: [3] W. Clarke, Progressive Review, [February] 1897.
+  "Industrial Commission" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p138: …ument. The testimony of witnesses before the [Industrial Commission] in 1897 was unanimous in favouring such comp…
+  "Libertas" (3): no candidate fits: Q1418382 Libertas.eu (first dated 2008, after 1902); Q69042 Libertas Schulze-Boysen (first dated 1913, after 1902); Q12324376 Libertas (first dated 1986, after 1902)
+        c202-n77: [54] “Imperium et [Libertas],” by Bernard Holland, p. 12.
+  "Tommy" (3): no candidate fits: Q170587 Tommy Lee Jones (first dated 1946, after 1902); Q920220 Tommy Körberg (first dated 1948, after 1902); Q131293948 Tommy (undated and little known (0 sitelinks): a namesake)
+        c201-p64: …lly the civilian says he won’t play with the [Tommy] any more. In soldiers’ eyes lying, theft, dr…
+  "Unfortunately" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-p95: …peoples they have a fair amount of efficacy. [Unfortunately], these natural forces are somewhat slow, and…
+  "Abide" (2): no candidate fits: Q10730425 Abide (undated and little known (4 sitelinks): a namesake); Q102049036 Abidemi Emmanuel Omonisi (undated and little known (0 sitelinks): a namesake); Q106583678 Abideen (undated and little known (0 sitelinks): a namesake)
+        c203-p24: …ed their dirge and Gordon’s favourite hymn, ‘[Abide] with Me’; a gunboat on the river crashed out…
+  "Average Duty" (2): Wikidata has no item of that name
+        c206-v26: Canadian Import Duties. Year ending     [Average Duty]     Average Duty June         on British    …
+  "Averages" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-v15: …eign       British     Foreign       British [Averages]    Countries   Possessions   Countries   Pos…
+  "British Colonies" (2): Wikidata has no item of that name
+        c101-v11: [British Colonies] and Dependencies, 1900.                     …
+  "British Consul" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p16: … of the mercantile uses of Christianity by a [British Consul] leaves little to be desired in point of fran…
+  "Canadian" (2): no candidate fits: Q461761 Canadian Broadcasting Corporation (first dated 1936, after 1902); Q624798 Canadian National Railway (first dated 1919, after 1902)
+        c01-p12: …sm” than in the case of the Australasian and [Canadian] colonies, because of the wider divergence, a…
+  "Chancellor of the Exchequer" (2): no candidate fits: Q106156722 Chancellor of the Exchequer (Ireland) Act 1823 (undated and little known (0 sitelinks): a namesake)
+        c105-n18: … Expenditure as laid before the House by the [Chancellor of the Exchequer] when opening the Budget,” but omitting the “…
+  "Chinaman" (2): no candidate fits: Q2313456 Chinaman (undated and little known (2 sitelinks): a namesake); Q135979750 Chinaman Mortar Site (undated and little known (1 sitelinks): a namesake); Q39047834 Chinaman: The Legend of Pradeep Mathew (dated 2011, after 1902)
+        c203-p20: … must be very difficult,” writes an educated [Chinaman], “for the mandarins to dissociate the missio…
+  "Civil Service" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p18: …erative in military, clerical, academic, and [Civil Service] circles, and furnish an interested bias towa…
+  "Colonial Secretary" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c201-p19: … present as a rule at all in any responsible [Colonial Secretary] in Great Britain.
+  "Committee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-n58: …on the excellent work of the Society and the [Committee] here named. They have handled well and accur…
+  "Dutch Republics" (2): Wikidata has no item of that name
+        c206-p06: …iculties, the forcible annexation of the two [Dutch Republics], and the coercion of Cape Colony, has brough…
+  "Eastern Empire" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c203-p19: …eful factor in the civilisation of the great [Eastern Empire]. But the introduction in the nineteenth cent…
+  "Egyptian Soudan" (2): Wikidata has no item of that name
+        c101-v05: …          400,000                  9,734,405 [Egyptian Soudan]                              1882           …
+  "Englander" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p45: …applied as a limiting condition by a “little [Englander]” or as an expansive principle to justify imp…
+  "European State" (2): no candidate fits: Q1376986 Eustafor (undated and little known (1 sitelinks): a namesake)
+        c104-p45: … that a great war could be undertaken by any [European State], or a great State, loan subscribed, if the h…
+  "Fly" (2): no candidate fits: Q50286798 Fly (undated and little known (2 sitelinks): a namesake)
+        c203-p28: “[Fly], happy, happy sails, and bear the Press, Fly…
+  "Foreign Countries" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-v18: Trade with [Foreign Countries] and British Possessions (in Million £). Impo…
+  "Free Trader" (2): no candidate fits: Q5500129 Free Trader (undated and little known (1 sitelinks): a namesake); Q134532641 Free Trader on the High Seas (undated and little known (0 sitelinks): a namesake)
+        c205-p61: …llow platitudes by which the less instructed [Free Trader] sometimes attempts to shirk this vital issue…
+  "Frenchmen" (2): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c202-p26: …could undertake to govern France better than [Frenchmen] can govern her?” I heard put as an ironical …
+  "Germans" (2): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c201-p94: …land, and conscious of their real worth, the [Germans] must watch the development of foreign States…
+  "History of Rhodesia" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-n98: …ng the administration of the Company in his “[History of Rhodesia]” (Blackwood & Sons), admits the practice, th…
+  "Imperial Council" (2): no candidate fits: Q6079571 Ottoman Council of State (undated and little known (6 sitelinks): a namesake)
+        c206-p11: …r imperial affairs under the Crown, or of an [Imperial Council], on which colonial representatives must sit …
+  "Imperial Zollverein" (2): Wikidata has no item of that name
+        c107-p32: …hide its exclusive side and masquerade as an [Imperial Zollverein]. Great economic changes, requiring the use o…
+  "Indian Government" (2): no candidate fits: Q2767140 Government of India (first dated 1991, after 1902); Q121078894 Indian Government Information Service (undated and little known (0 sitelinks): a namesake)
+        c101-p06: …s which have passed under the control of our [Indian Government] as native or feudatory States, but of which …
+  "Irish" (2): no candidate fits: Q27 Ireland (first dated 1937, after 1902); Q129821 Oireachtas (first dated 1937, after 1902)
+        c01-p03: …om as in the successes; and the struggles of [Irish], Poles, Finns, Hungarians, and Czechs to res…
+  "Journal of the Statistical Society" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-n42: [19] [Journal of the Statistical Society], vol. xlii. p. 9.
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c201-n100: …mons” (Mr. John E. Ellis, M.P., The Speaker, [June] 7, 1902).
+  "March-Phillips" (2): Wikidata has no item of that name
+        c201-p63: …ciency. How clearly this is set forth by Mr. [March-Phillips] in his admirable appreciation of the common …
+  "Mashowing" (2): Wikidata has no item of that name
+        c204-n120: …ts: “That it was not a general rising of the [Mashowing] people is certain, because there were not mo…
+  "Native Affairs" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c204-n144: …en ready and willing to work” (“Blue-book on [Native Affairs],” C. 31, p. 75). For the Transvaal mine-owne…
+  "North Borneo Company" (2): Wikidata has no item of that name
+        c101-v05: …           24,849                    620,000 [North Borneo Company]                         1881               3…
+  "November" (2): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c204-n116: …supply of labour for the mines” (Times, 28th [November] 1896).
+  "Pan-Teutonic" (2): Wikidata has no item of that name
+        c207-p15: … which animates an Anglo-Saxon alliance or a [Pan-Teutonic] empire, is deliberately to choose a longer, …
+  "Percentages" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c102-v26:               [Percentages]   Percentages                of Imports    o…
+  "Political Life" (2): no candidate fits: Q55708796 Political Life (undated and little known (3 sitelinks): a namesake); Q5869216 Political Life of Sultan Ahmad Shah (undated and little known (1 sitelinks): a namesake)
+        c104-n54: …n doctored in the volume, “Cecil Rhodes: his [Political Life] and Speeches,” by “Vindex” (p. 823).
+  "Protectionists" (2): Wikidata has no item of that name
+        c106-p14: …h America for their most profitable chances; [Protectionists] by principle and practice, they will insist …
+  "Soudanese" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p03: …veiled Protectorate” of Egypt, with its vast [Soudanese] claim, the entire territories assigned to Ch…
+  "South African States" (2): Wikidata has no item of that name
+        c101-p31: …sponsible self-government; and even in these [South African States] there is no serious intention, either on the…
+  "Spanish" (2): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1902); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1902)
+        c101-p26: …and the taking over of the relics of ancient [Spanish] empire not only adds a new formidable compet…
+  "Speaker" (2): no candidate fits: Q203966 Paul Ryan (first dated 1970, after 1902); Q2291295 Speaker for the Dead (dated 1986, after 1902)
+        c00-p08: …nditure from 1870, and to the editors of the [Speaker], the Contemporary Review, the Political Scie…
+  "Transkei" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-v05: …          213,000                    200,000 [Transkei]                                1879–1885    …
+  "Western Powers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c205-p61: …th which she is commonly accredited, and the [Western Powers] are able to have their will in developing he…
+  "Westerns" (2): no candidate fits: Q7988573 Westerns EP (dated 2006, after 1902); Q104651381 Westerns III (first dated 1965, after 1902)
+        c205-p53: …hey have naturally mistrusted the motives of [Westerns] who, calling themselves Christians, quarrell…

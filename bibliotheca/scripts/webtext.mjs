@@ -9,6 +9,7 @@
 //               'wikisource'  a page of English Wikisource with no scan behind it, read at one revision (title, revision)
 //               'legislation' an Act of the English Parliament as enacted at legislation.gov.uk (…/aep/…/enacted; read
 //                             from its data.xml), the text of The Statutes of the Realm (23 December 2026)
+//               'marxists'    a book the Marxists Internet Archive types a chapter a page (web.pages; 26 December 2026)
 //     url      the page as a reader opens it; read, the day it was read; document, the FRUS document's id ("d475")
 // build-book.mjs calls sourceOf, which keeps the page as it came (cache/web-<slug>.html, or .json for Wikisource's
 // wikitext; never committed) and writes the plain text it makes of it to cache/web-<slug>.txt, in the shape the
@@ -50,6 +51,12 @@
 //          page's divisions (<div class="courtopinion">) go, and a <blockquote> is a paragraph of its own, as {{quote|…}}
 //          is (wikisource.mjs). The Acts of Congress (the Homestead and Dawes Acts, the same day): {{PD-USGov}} goes,
 //          and so does the page's gallery of pictures of the enrolled sheets, with the heading over it.
+//   marxists  the book's words, page by page in the order web.pages lists them (each kept as cache/web-<slug>-<page>.html,
+//          fetched one at a time, three seconds apart): the chapter's heading on two lines ("CHAPTER XX", its title), its
+//          paragraphs, a line of a quotation or a signature set apart by a line break a paragraph of its own; the book's
+//          footnotes, which the site sets at the end of the page, each after the paragraph that cites it, its number
+//          "[n]" the site's (the print has asterisks); nothing of the site's: its headers, links, pictures and the notes
+//          web.notesOut names (a transcriber's own), each with its mark. The site's " – " is the print's "—".
 // A page whose shape is not the one expected stops the build.
 //   legislation-pdf  (24 December 2026: the Importation Act 1846) an Act of which legislation.gov.uk gives no text,
 //          only the original print PDF of the Act as enacted, four scanned pages whose text layer is the scanner's OCR
@@ -224,6 +231,35 @@ export function wikisourcePageText(wikitext, { marks = null } = {}) {
   return { text: `${text}\n`, left: [] };
 }
 
+/** One page of a book at the Marxists Internet Archive (see the header); notesOut, the numbers of this page's notes that
+    are the transcriber's own. */
+export function marxistsText(html, { notesOut = [] } = {}) {
+  const head = html.match(/<h1>([\s\S]*?)<\/h1>/);
+  const end = html.search(/<h4><a href=/);
+  if (!head || end < 0) throw new Error('Marxists Internet Archive: the page has no heading, or no line of links after its text');
+  const clean = s => strip(s).replace(/\s*[–―]\s*/g, '—').replace(/ ?(\[\d+\])/g, '$1');
+  const at = html.indexOf(head[0]) + head[0].length;
+  const body = html.slice(at, end).replace(/<em>\s*<\/em>/g, '');
+  const cut = body.search(/<h3>Notes?<\/h3>/);
+  const main = cut < 0 ? body : body.slice(0, cut);
+  const notes = new Map();
+  if (cut >= 0) for (const m of body.slice(cut).matchAll(/<p class="endnote"><a id="n(\d+)"[^>]*>\d+\.<\/a>([\s\S]*?)<\/p>/g)) notes.set(+m[1], clean(m[2]));
+  const heading = strip(head[1].replace(/<br\s*\/?>/g, ' ')).replace(/^(CHAPTER [IVXL]+)\s*/, '$1\n\n');
+  const out = [heading], used = new Set();
+  for (const m of main.matchAll(/<(p|li)\b[^>]*>([\s\S]*?)<\/\1>/g)) {
+    const text = m[2].replace(/<span class="note"><a id="f(\d+)"[^>]*>\[\d+\]<\/a><\/span>/g, (x, n) => (notesOut.includes(+n) ? '' : `[${n}]`));
+    const parts = text.split(/<br\s*\/?>/).map(clean).filter(Boolean);
+    for (const p of parts) {
+      out.push(p);
+      for (const c of p.matchAll(/\[(\d+)\]/g)) { const n = +c[1]; if (!notes.has(n)) throw new Error(`note [${n}] is cited and is not on the page`); used.add(n); out.push(`[${n}] ${notes.get(n)}`); }
+    }
+  }
+  const left = main.replace(/<(p|li)\b[^>]*>[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, '').trim();
+  if (left) throw new Error(`Marxists Internet Archive: text outside the paragraphs: ${left.slice(0, 120)}`);
+  for (const n of notes.keys()) if (!used.has(n) && !notesOut.includes(n)) throw new Error(`note ${n} is on the page and is not cited`);
+  return out.join('\n\n');
+}
+
 /** The page as it came, from the cache or the site. */
 async function fetched(web, file, refresh) {
   if (!refresh && existsSync(file)) return readFileSync(file, 'utf8');
@@ -300,6 +336,17 @@ export async function sourceOf(entry, file, { refresh = false } = {}) {
       all.push(...left);
     }
     if (all.length) console.log(`left out, the editors' corrections in italic between brackets: ${all.join(' ')}`);
+    writeFileSync(file, `${texts.join('\n\n')}\n`);
+    return readFileSync(file, 'utf8');
+  }
+  if (entry.web.site === 'marxists') {
+    const texts = [];
+    for (const { page, notesOut } of entry.web.pages) {
+      const kept = file.replace(/\.txt$/, `-${page}.html`);
+      if (refresh || !existsSync(kept)) await new Promise(r => setTimeout(r, 3000));
+      const raw = await fetched({ ...entry.web, url: new URL(`${page}.htm`, entry.web.url).href }, kept, refresh);
+      try { texts.push(marxistsText(raw, { notesOut })); } catch (e) { throw new Error(`${page}: ${e.message}`); }
+    }
     writeFileSync(file, `${texts.join('\n\n')}\n`);
     return readFileSync(file, 'utf8');
   }

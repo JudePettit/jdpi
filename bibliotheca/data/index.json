@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:15:04.551Z",
+ "generated": "2026-12-26T12:38:50.664Z",
  "books": [
   {
    "slug": "the-prince",
@@ -1083,8 +1083,8 @@
    "words": 114102,
    "chapters": 23,
    "paragraphs": 886,
-   "terms": 1987,
-   "generated": "2026-12-26T07:15:03.486Z",
+   "terms": 1989,
+   "generated": "2026-12-26T12:38:49.508Z",
    "context": {
     "kind": "sensitive",
     "decided": "BI-32",
@@ -1971,6 +1971,130 @@
    "paragraphs": 533,
    "terms": 2084,
    "generated": "2026-12-26T02:11:06.784Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "my-life-trotsky",
+   "title": "My Life: An Attempt at an Autobiography",
+   "shelf": "books",
+   "author": "Leon Trotsky",
+   "translator": null,
+   "year": 1930,
+   "era": [
+    1879,
+    1929
+   ],
+   "words": 228478,
+   "chapters": 46,
+   "paragraphs": 2058,
+   "terms": 6983,
+   "generated": "2026-12-26T12:38:40.899Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a work of remarkable self-analysis, as well as imaginative history",
+     "source": {
+      "name": "the historian Dmitri Volkogonov, quoted in English Wikipedia, My Life (Trotsky)",
+      "url": "https://en.wikipedia.org/wiki/My_Life_(Trotsky)",
+      "read": "2026-12-26",
+      "locator": "the second paragraph (revision 1384386425)"
+     }
+    },
+    "facts": [
+     {
+      "text": "This is the autobiography of Leon Trotsky, the Russian revolutionary and Communist leader, written in the first year of his exile in Turkey. It runs from his youth through the revolutions of 1905 and 1917 and the Russian Civil War to his struggle against Stalinism and his expulsion from the Communist Party.",
+      "source": {
+       "name": "English Wikipedia, My Life (Trotsky)",
+       "url": "https://en.wikipedia.org/wiki/My_Life_(Trotsky)",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "He says in the foreword that the book “is not a dispassionate photograph of my life” but “a component part of it”, and that in it “I continue the struggle to which my whole life is devoted”: “narrating, I also defend myself, and more often attack”.",
+      "source": {
+       "name": "the book itself, Foreword (Marxists Internet Archive)",
+       "url": "https://www.marxists.org/archive/trotsky/1930/mylife/foreword.htm",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "He was People’s Commissar for Military Affairs from 1918 to 1925, built the Red Army and led it in the civil war. Some of his wartime actions are controversial, such as his defence of the Red Terror and the violent suppression of the Kronstadt rebellion of March 1921, in which thousands of sailors died.",
+      "source": {
+       "name": "English Wikipedia, Leon Trotsky",
+       "url": "https://en.wikipedia.org/wiki/Leon_Trotsky",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "The party expelled him in 1927 and the Soviet Union deported him in 1929. Ramón Mercader, a Stalinist agent, attacked him with an ice axe in Mexico City on 20 August 1940, and he died the next day.",
+      "source": {
+       "name": "English Wikipedia, Leon Trotsky",
+       "url": "https://en.wikipedia.org/wiki/Leon_Trotsky",
+       "read": "2026-12-26"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "imperialism-a-study",
+   "title": "Imperialism: A Study",
+   "shelf": "books",
+   "author": "J. A. Hobson",
+   "translator": null,
+   "year": 1902,
+   "era": [
+    1870,
+    1902
+   ],
+   "words": 109078,
+   "chapters": 16,
+   "paragraphs": 963,
+   "terms": 3123,
+   "generated": "2026-12-26T12:38:45.172Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a politico-economic discourse about the negative financial, economic, and moral aspects of imperialism as a nationalistic business enterprise",
+     "source": {
+      "name": "English Wikipedia, Imperialism (Hobson book)",
+      "url": "https://en.wikipedia.org/wiki/Imperialism_(Hobson_book)",
+      "read": "2026-12-26",
+      "locator": "the first sentence (revision 1387237556)"
+     }
+    },
+    "facts": [
+     {
+      "text": "Hobson writes of the peoples under colonial rule as “lower races”. One passage reads: “A rational stirpiculture in the wider social interest might, however, require a repression of the spread of degenerate or unprogressive races”.",
+      "source": {
+       "name": "the book itself, Part II, chapters II and IV (Internet Archive)",
+       "url": "https://archive.org/details/imperialismastu00goog",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "The book alludes to the power and influence of Jewish financiers, saying that finance is controlled “by men of a single and peculiar race”. Hobson’s writings on the Second Boer War, particularly The War in South Africa: Its Causes and Effects, attribute that war partly to Jewish influence.",
+      "source": {
+       "name": "English Wikipedia, Imperialism (Hobson book)",
+       "url": "https://en.wikipedia.org/wiki/Imperialism_(Hobson_book)",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "Lenin drew much from it for Imperialism, the Highest Stage of Capitalism (1916), though he disagreed with Hobson’s opinion that capitalism could be separated from imperialism.",
+      "source": {
+       "name": "English Wikipedia, Imperialism (Hobson book)",
+       "url": "https://en.wikipedia.org/wiki/Imperialism_(Hobson_book)",
+       "read": "2026-12-26"
+      }
+     }
+    ]
+   },
    "positionNone": "applies-none"
   },
   {

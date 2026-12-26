@@ -1,0 +1,77 @@
+{
+ "slug": "my-life-trotsky",
+ "built": "2026-12-26",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "trotsky-at-desk-1918",
+   "place": "front",
+   "file": "File:Portret van Leon Trotski achter een bureau, RP-F-F02908 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Leon_Trotski_achter_een_bureau,_RP-F-F02908_(cropped).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Portret_van_Leon_Trotski_achter_een_bureau%2C_RP-F-F02908_%28cropped%29.jpg/500px-Portret_van_Leon_Trotski_achter_een_bureau%2C_RP-F-F02908_%28cropped%29.jpg",
+   "width": 500,
+   "height": 540,
+   "title": "Identificatie Titel(s): Portret van Leon Trotski achter een bureau Objecttype: foto Objectnummer: RP-F-F02908 Opschriften / Merken: opschrift, verso,…",
+   "author": "Rijksmuseum",
+   "date": "1918",
+   "licence": "CC0",
+   "licenceUrl": null,
+   "basis": "cc",
+   "bytes": 61916,
+   "read": "2026-12-26",
+   "alt": "Leon Trotsky in pince-nez sits at a desk with a pen in his hand and looks up at the camera, a photograph of 1917 or 1918 in the Rijksmuseum",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     52,
+     30,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "trotsky-1897",
+   "place": {
+    "chapters": [
+     7,
+     7
+    ]
+   },
+   "file": "File:Lev Trotsky 1897-1.1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lev_Trotsky_1897-1.1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Lev_Trotsky_1897-1.1.jpg/500px-Lev_Trotsky_1897-1.1.jpg",
+   "width": 500,
+   "height": 615,
+   "title": "Lev Trotsky as 18 years old young man, 1897. On the back of this photograph which he gave to Alexandra Lvovna in Nikolaev, Trotsky had written: \"Let the…",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1897",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 108485,
+   "read": "2026-12-26",
+   "alt": "Lev Bronstein, later Trotsky, at eighteen in 1897, with thick swept-back hair and a dotted shirt buttoned to the neck under a dark jacket",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     45,
+     35,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

@@ -1,0 +1,1043 @@
+My Life: An Attempt at an Autobiography: the cast — 800 names the lake does not know, seen at least twice (Wikidata: 2 requests, 6634 answers from the cache)
+  resolved 420 into 377 records: 377 auto (fed to the lake), 0 review (fed once a human flips them); 200 unresolved; 180 skipped by the overrides
+  threshold 0.75; 539 overrides; era 1879–1929, names bound to 1930 (1930 for a name only a note uses)
+
+Auto: fed to the lake: 377
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.91  Q1394      person       1870–1924   Lenin (800) + LENIN, Vladimir Ilyich, Ilyich,   Vladimir Lenin — Russian revolutionary, politician, political theorist, and founder of the Soviet 
+  0.69  Q855       person       1878–1953   Stalin (247) + STALIN                           Joseph Stalin — politician and leader of the Union of Soviet Socialist Republics from 1924 to 1953
+  0.79  Q649       place                    Moscow (188)                                    Moscow — capital and most populous city of Russia
+  0.96  Q33391     person       1879–1940   Trotsky (182) + TROTSKY, Comrade Trotsky, Lev   Leon Trotsky — Russian Marxist revolutionary (1879–1940)
+  0.87  Q656       place        1703–       Petrograd (169) + Petersburg                    Saint Petersburg — federal city and former capital of Russia
+  0.98  Q83372     organisation 1903–       Bolsheviks (148) + Bolshevik                    Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
+  0.71  Q48211     person       1881–1970   Kerensky (88)                                   Alexander Kerensky — Russian politician, prime minister in 1917 (1881–1970)
+  0.68  Q207459    person       1883–1936   Zinoviev (78) + ZINOVIEV                        Grigory Zinoviev — Russian revolutionary (1883-1936)
+  0.85  Q46        place                    Europe (74) + European                          Europe — terrestrial continent located in north-western Eurasia
+  0.81  Q165854    person       1883–1936   Kamenev (67) + KAMENEV                          Lev Kamenev — Russian revolutionary and Soviet politician (1883–1936)
+  0.71  Q215505    person       1873–1923   Martov (63)                                     Yuly Martov — Russian politician (1873–1923)
+  0.97  Q191515    organisation 1903–1924   Mensheviks (62) + Menshevik                     Mensheviks — faction of the Russian Social Democratic Labour Party
+  0.91  Q90        place        300 BC–     Paris (59) + PARIS                              Paris — capital and most populous city in France
+  0.89  Q140147    place        1017–       Brest-Litovsk (58)                              Brest — city of Belarus, capital of Byerastsye Region
+  0.85  Q1874      place        1500–       Odessa (51)                                     Odesa — city in southwestern Ukraine, administrative center of Odesa Oblast and Odesa Raion
+  0.78  Q216109    person       1873–1948   Kühlmann (49) + Kuhlmann                        Richard von Kühlmann — German diplomat and industrialist (1873-1948)
+  0.93  Q1741      polity       100 BC–     Vienna (46)                                     Vienna — capital of and state in Austria
+  0.48  Q753652    place                    Yanovka (45)                                    Bereslavka — village in Bobrynets Raion, Kirovohrad Oblast, Ukraine
+  0.75  Q219560    null         1900–1905   Iskra (44)                                      Iskra — Russian revolutionary newspaper (1900-1905)
+  0.53  Q842008    null         1917–1991   Politbureau (42) + Political Bureau of the Cen  Politburo of the Central Committee of the Communist Party of the Soviet Union — highest policy-mak
+  0.98  Q900       polity       1005–       Kazan (41)                                      Kazan — city in the Republic of Tatarstan, Russia
+  0.44  Q728971    null                     Smolny (38)                                     Smolny Institute — school building
+  0.82  Q182905    person       1856–1918   Plekhanov (37)                                  Georgi Plekhanov — Russian philosopher (1856–1918)
+  0.94  Q64        polity       1244–       Berlin (36)                                     Berlin — federated state, capital and largest city of Germany
+  0.75  Q318330    person       1883–1927   Joffe (36) + Adolph Abramovich                  Adolph Joffe — Soviet diplomat (1883-1927)
+  0.82  Q186709    person       1888–1938   Bukharin (35)                                   Nikolai Bukharin — Russian revolutionary and politician (1888–1938)
+  0.76  Q60        polity       1624–       New York (35)                                   New York City — most populous city in the United States
+  0.71  Q78560     person       1872–1932   Czernin (33) + Count Czernin                    Ottokar Czernin — Czech diplomat and politician (1872–1932)
+  0.67  Q186185    person       1881–1969   Voroshilov (33)                                 Kliment Voroshilov — Soviet marshal and politician
+  0.89  Q84        place        47–         London (32) + LONDON                            London — capital and largest city of England and the United Kingdom
+  0.86  Q5428      place                    Siberia (32)                                    Siberia — geographical region of Russia comprising North Asia
+  0.65  Q61027     person       1869–1927   Hoffmann (31) + General Hoffmann                Max Hoffmann — German general (1869–1927)
+  0.91  Q41572     place        1789–       Nikolayev (31)                                  Mykolaiv — capital city of Mykolaiv Oblast in southern Ukraine
+  0.55  Q543149    person       1906–1938   Lyova (29)                                      Lev Sedov — son of Leon Trotsky, communist oppositionist and writer (1906–1938)
+  0.76  Q1990775   person       1892–1925   Sklyansky (29)                                  Ephraim Sklyansky — Soviet politician (1892–1925)
+  0.70  Q914       place        1589–       Tsaritsin (29)                                  Volgograd — city and administrative center of Volgograd Oblast in southern Russia
+  0.90  Q1717770   place        1551–       Sviyazhsk (28)                                  Sviyazhsk — village in Zelenodolsky District, Tatarstan, Russia
+  0.70  Q3334751   null                     Nashe Slovo (27) + Paris Nashe Slovo            Nashe Slovo — Russian language newspaper in France
+  0.67  Q188570    person       1877–1926   Dzerzhinsky (26)                                Felix Dzerzhinsky — Bolshevik revolutionary and founder of the first Soviet secret police organs (
+  0.71  Q9061      person       1818–1883   Marx (25)                                       Karl Marx — German-born philosopher (1818–1883)
+  0.73  Q298384    person       1885–1919   Svyerdlov (24)                                  Yakov Sverdlov — Soviet politician
+  0.81  Q76520     person       1840–1913   Bebel (23)                                      August Bebel — German social democrat politician (1840–1913)
+  0.75  Q76586     person       1854–1938   Kautsky (23)                                    Karl Kautsky — Czech-Austrian Marxist theorist (1854–1938)
+  0.87  Q47805     polity                   Cossacks (22) + Cossack                         Cossacks — military estate of East Slavic people
+  0.67  Q1899      place        482–        Kiev (22)                                       Kyiv — capital and largest city of Ukraine
+  0.73  Q217009    organisation 1902–1940   Socialist-Revolutionists (22)                   Socialist Revolutionary Party — political party of the Russian Empire, the Russian Republic and So
+  0.72  Q4426244   organisation 1917–1946   Soviet of People (22) + Soviet of Commissaries  Council of People's Commissars — Soviet government institution formed shortly after the October Re
+  0.72  Q261965    person       1862–1933   Yudenich (22)                                   Nikolai Yudenich — Russian general
+  0.64  Q347350    person       1850–1928   Axelrod (21)                                    Pavel Axelrod — Russian Menshevik (1850–1928)
+  0.61  Q731050    person       1854–1924   Buchanan (21)                                   George Buchanan — British diplomat (1854-1924)
+  0.88  Q16869     place        330–1922    Constantinople (21)                             Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.63  Q133274    null         1420–       Kremlin (21)                                    Kremlin — fortified complex in Moscow, Russia
+  0.82  Q58579     person       1865–1937   Ludendorff (21)                                 Erich Ludendorff — German general and politician (1865–1937)
+  0.76  Q350857    person       1873–1941   Rakovsky (21)                                   Christian Rakovsky — Soviet diplomat (1873-1941)
+  0.73  Q234980    person       1849–1919   Zasulitch (21) + Vera Ivanovna, Vera Zasulitch  Vera Zasulich — Russian revolutionary, editor (1849-1919)
+  0.79  Q215637    person       1869–1939   Krupskaya (20) + KRUPSKAYA, Nadyezhda Konstant  Nadezhda Krupskaya — Russian revolutionary and politician (1869–1939)
+  0.92  Q75886     person       1871–1919   Liebknecht (20) + Karl Liebknecht               Karl Liebknecht — German socialist, editor, and co-founder of the Spartacus League (1871-1919)
+  0.51  Q946380    null         1917–1937   Central Executive Committee (19)                All-Russian Central Executive Committee — legislature of the Russian SFSR (1917-1937)
+  0.73  Q380286    person       1859–1943   Miliukoff (19)                                  Pavel Milyukov — Russian politician and historian (1859-1943)
+  0.55  Q1456019   person       1908–1937   Seryozha (19)                                   Sergei Sedov — Soviet Great Purge victim (1908–1937)
+  0.73  Q591884    place        1767–       Bobrinetz (18)                                  Bobrynets — city of Ukraine
+  0.87  Q83969     organisation 1100–       Hohenzollern (18) + Hohenzollerns               House of Hohenzollern — German royal and imperial dynasty
+  0.81  Q626       place                    Volga (18)                                      Volga — river in Russia; the longest river in Europe
+  0.72  Q132387    person       1881–1959   Tzereteli (17)                                  Irakli Tsereteli — Georgian politician (1881-1959)
+  0.77  Q35493     place        1854–       Alma-Ata (16)                                   Almaty — largest city of Kazakhstan
+  0.89  Q15682     place        1100 BC–    Cadiz (16)                                      Cádiz — municipality and capital city of the province of Cádiz, Spain
+  0.72  Q373421    person       1870–1926   Krassin (16) + Comrade Krassin                  Leonid Krasin — Russian revolutionary (1870-1926)
+  0.79  Q241969    person       1874–1934   Menzhinsky (16)                                 Vyacheslav Menzhinsky — Soviet politician (1874-1934)
+  0.97  Q183644    organisation 1912–1991   Pravda (16)                                     Pravda — Soviet and Russian newspaper
+  1.00  Q72        place        200–        Zurich (16)                                     Zurich — most populous city in Switzerland and capital of the canton of Zurich
+  0.81  Q108314    person       1872–1947   Denikin (15)                                    Anton Denikin — Russian military and political leader (1872–1947)
+  0.68  Q57848     person       1877–1941   Hilferding (15)                                 Rudolf Hilferding — German politician (1877-1941)
+  0.77  Q372008    person       1877–1937   Muralov (15)                                    Nikolay Muralov — Soviet revolutionary (1877-1937)
+  0.73  Q1397465   person       1878–1943   Yaroslavsky (15) + Yar-os-lavsky                Yemelyan Yaroslavsky — Soviet politician (1878-1943)
+  0.76  Q332915    person       1869–1949   Clynes (14)                                     John Robert Clynes — British politician and trade unionist (1869-1949)
+  0.79  Q84266     person       1885–1939   Radek (14)                                      Karl Radek — Russian revolutionary (1885-1939)
+  0.64  Q1649453   organisation 1906–1917   Duma (13)                                       State Duma — legislative assembly in the Russian Empire
+  0.77  Q12688     person       1859–1914   Jaurés (13) + Jaurès                            Jean Jaurès — French / Occitan socialist leader (1859-1914)
+  0.70  Q57552     person       1867–1924   Parvus (13)                                     Alexander Parvus — German political activist (1867–1924)
+  0.68  Q294339    person       1881–1938   Rykov (13)                                      Alexei Rykov — Premier of Russia and the Soviet Union (1881-1938)
+  0.67  Q262376    person       1882–1962   Sedova (13)                                     Natalia Sedova — Russian revolutionary and second wife of Leon Trotsky (1882-1962)
+  0.77  Q35600     place                    Urals (13) + Ural                               Ural Mountains — mountain range in Eurasia
+  0.78  Q18869     place                    Caucasus (12)                                   Caucasus — region spanning Europe and Asia
+  0.64  Q548471    person       1873–1952   Chernov (12)                                    Viktor Chernov — Russian politician (1873–1952)
+  0.74  Q158292    place        1754–       Elizavetgrad (12)                               Kropyvnytskyi — city in central Ukraine, administrative center of the Kirovohrad Oblast
+  0.65  Q229828    person       1875–1946   Kalinin (12) + KALININ                          Mikhail Ivanovich Kalinin — Soviet politician (1875–1946)
+  0.79  Q276193    person       1870–1918   Kornilov (12)                                   Lavr Kornilov — Imperial Russian Army general (1870–1918)
+  0.64  Q259843    person       1886–1937   Ordzhonikidze (12)                              Sergo Ordzhonikidze — Soviet politician (1886-1937)
+  0.73  Q2249009   null         1917–1924   Petrograd Soviet (12)                           Petrograd Soviet — Representing Body of the Russian Empire
+  0.66  Q1675972   person       1881–1936   Smirnov (12) + Ivan Nikitich                    Ivan Nikitich Smirnov — Russian revolutionary (1881-1936)
+  0.34  Q474757    null         1794–1795   Thermidor (12) + Thermidorian                   Thermidorian Reaction — The period in the French Revolution between Robespierre's fall on 27 July 
+  0.67  Q34787     person       1820–1895   Engels (11)                                     Friedrich Engels — German philosopher, sociologist and economist (1820–1895)
+  0.94  Q42308     place        1654–       Kharkoff (11)                                   Kharkiv — capital city of Kharkiv Oblast in eastern Ukraine
+  0.75  Q18809     person       1875–1933   Lunacharsky (11)                                Anatoly Lunacharsky — Russian Soviet revolutionary, politician and writer (1875–1933)
+  0.80  Q885       person       1867–1935   Pilsudski (11)                                  Józef Piłsudski — Polish politician, First Marshall, and Prime Minister (1867–1935)
+  0.93  Q182147    place        1754–       Winter Palace (11)                              Winter Palace — former imperial palace in Saint Petersburg, Russia
+  0.41  Q665844    null         1915–1915   Zimmerwald (11)                                 Zimmerwald Conference — 1915 international socialist conference in Switzerland
+  0.88  Q820767    place        1593–       Berezov (10)                                    Beryozovo — human settlement in Beryozovsky District, Khanty-Mansi Autonomous Okrug, Russia
+  0.90  Q894       place        1586–       Samara (10)                                     Samara — city in Samara Oblast, Russia
+  0.69  Q707040    person       1873–1938   Vatzetis (10)                                   Jukums Vācietis — Soviet army commander (1873-1938)
+  0.60  Q2492405   person       1855–1941   Deutsch (9)                                     Leo Deutsch — Russian politician (1855–1941)
+  0.90  Q215669    organisation 1914–1918   Entente (9)                                     Allies of the First World War — opposing side to the Central Powers in World War I
+  0.88  Q12706     person       1868–1936   Gorky (9) + Maxim Gorky                         Maxim Gorky — Russian and Soviet writer (1868–1936)
+  0.87  Q2141      place        1749–       Halifax (9)                                     Halifax — municipality in the province of Nova Scotia, Canada
+  0.61  Q1757      place        1550–       Helsingfors (9)                                 Helsinki — capital and most populous city of Finland
+  0.73  Q7325      null                     Jews (9)                                        Jewish people — ethnoreligious group and nation from the Levant
+  0.61  Q3262600   person       1875–1949   Malvy (9)                                       Louis Malvy — French politician (1875-1949)
+  0.73  Q2236850   organisation             Military-Revolutionary Committee (9)            Petrograd Military Revolutionary Committee
+  0.70  Q359754    person       1827–1907   Pobedonostzev (9)                               Konstantin Pobedonostsev — Russian academic and politician (1827-1907)
+  0.93  Q1754      place        1187–       Stockholm (9)                                   Stockholm — capital and largest city of Sweden
+  0.92  Q366845    person       1852–1918   Victor Adler (9)                                Victor Adler — foreign minister of Austria, editor (1852–1918)
+  0.78  Q270       place                    Warsaw (9)                                      Warsaw — capital and largest city of Poland
+  0.68  Q155329    person       1849–1915   Witte (9) + WITTE                               Sergei Witte — Russian statesman and first Prime Minister of the Russian Empire (1849-1915)
+  0.66  Q328866    person       1891–1938   Byeloborodov (8)                                Alexandre Beloborodov — Russian politician (1891-1938)
+  0.75  Q438913    person       1863–1919   Haase (8)                                       Hugo Haase — German jurist, politician (SPD), and pacifist (1863-1919)
+  0.83  Q65968     organisation 1001–1780   Hapsburg (8)                                    House of Habsburg — European imperial dynasty
+  0.66  Q4220163   null         1906–1918   Kievskaya Mysl (8)                              Kievskaya Mysl — newspaper
+  0.72  Q46841     place                    Lena (8)                                        Lena River — river in Eastern Siberia, Russia
+  0.74  Q62671     person       1875–1967   Löbe (8)                                        Paul Löbe — German politician (1875-1967)
+  0.75  Q372463    person       1890–1937   Pyatakov (8)                                    Georgy Pyatakov — Soviet Ukrainian politician (1890-1937)
+  0.71  Q7231      person       1871–1919   Rosa (8)                                        Rosa Luxemburg — Polish-German Marxist revolutionary (1871–1919)
+  0.56  Q40811     place                    Sukhum (8)                                      Sokhumi — Capital of Autonomous Republic of Abkhazia, considered part of Georgia by most countries
+  0.82  Q1492      place                    Barcelona (7)                                   Barcelona — city in Catalonia, Spain
+  0.76  Q313623    person       1872–1936   Chicherin (7)                                   Georgy Vasil'evič Chicherin — Marxist revolutionary and Soviet politician
+  0.68  Q504419    person       1864–1926   Chiedze (7)                                     Nikolay Chkheidze — Georgian politician (1864-1926)
+  0.66  Q944478    person       1872–1959   Kler (7) + Krzhizhanovsky                       Gleb Krzhizhanovsky — Russian and Soviet power engineer, academician of the Academy of Sciences of
+  0.77  Q185718    person       1874–1920   Kolchak (7)                                     Alexander Kolchak — Russian admiral and military leader of the White movement (1874-1920)
+  0.75  Q444914    person       1883–1938   Krestinsky (7) + KRESTINSKY                     Nikolai Krestinsky — Soviet diplomat (1883-1938)
+  0.62  Q166646    person       1866–1937   MacDonald (7) + Macdonald                       Ramsay MacDonald — British prime minister in 1924 and 1929 to 1935 (1866–1937)
+  0.63  Q132899    person       1890–1986   Molotov (7)                                     Vyacheslav Molotov — Soviet politician, statesman and diplomat (1890–1986)
+  0.94  Q1726      place        1158–       Munich (7)                                      Munich — capital and most populous city of Bavaria, Germany
+  0.68  Q2703181   null         1918–1934   Revolutionary Military Council (7) + Revolutio  Revolutionary Military Council — council that had supreme military authority over Soviet Military
+  0.83  Q377725    person       1870–1944   Struve (7) + Peter Struve                       Peter Struve — Russian journalist (1870–1944)
+  0.91  Q994       place        455–        Tiflis (7)                                      Tbilisi — capital and the largest city of Georgia (country)
+  0.72  Q7243      person       1828–1910   Tolstoy (7)                                     Leo Tolstoy — Russian author (1828–1910)
+  0.60  Q1621200   place                    Tsarskoye Syelo (7)                             Tsarskoye Selo — palace and World Heritage Site in Pushkin, Russia
+  0.60  Q286556    person       1866–1938   Vandervelde (7)                                 Émile Vandervelde — Belgian politician (1866-1938)
+  0.65  Q2677      person       1859–1941   Wilhelm (7) + Kaiser                            Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
+  0.59  Q270084    person       1872–1938   Alexandra Lvovna (6) + Alexandra Lvovna Sokolo  Aleksandra Sokolovskaya — Russian revolutionary (1872-1938)
+  0.63  Q627083    null         1889–       Arbeiter-Zeitung (6) + Vienna Arbeiter-Zeitung  Arbeiter-Zeitung — daily newspaper of the Social Democrat Party and published in Austria (1889-199
+  0.80  Q239       place                    Brussels (6)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.65  Q9592      organisation 1–          Catholic (6)                                    Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+  0.89  Q171730    person       1841–1929   Clémenceau (6)                                  Georges Clemenceau — Prime Minister of France, 1906–1909 and 1917–1920 (1841–1929)
+  0.64  Q2387933   organisation 1920–1937   Council of Defense (6)                          Council of Labour and Defence — organization
+  0.74  Q7835      place                    Crimea (6)                                      Crimea — Eastern European peninsula, in the Black Sea and Sea of Azov, disputed between Ukraine (d
+  0.58  Q588449    person       1871–1947   Dan (6)                                         Fyodor Dan — Russian revolutionary (1871-1947)
+  0.64  Q977006    person       1866–1955   General Niessel (6) + Niessel                   Henri Niessel — French general (1866–1955)
+  0.78  Q155863    place        1703–       Kronstadt (6)                                   Kronstadt — port city in Kronshtadtsky District, Russia
+  0.82  Q465386    person       1876–1938   Longuet (6) + Jean Longuet                      Jean Longuet — French politician and journalist (1876–1938)
+  0.57  Q23482     place        600 BC–     Marseilles (6)                                  Marseille — French city and commune
+  0.48  Q3294528   null         1905–1905   Novaya Zhizn (6) + Bolshevik Novaya Zhizn       Novaya Zhizn — bolshevik daily newspaper
+  0.69  Q6494      place        1595–       Obdorsk (6)                                     Salekhard — city in the north of Russia
+  0.60  Q38646     place        1703–       Peter-Paul (6)                                  Peter and Paul Fortress — original citadel of St. Petersburg, Russia
+  0.57  Q2907485   null         1905–1905   Petersburg Soviet (6)                           Saint Petersburg Soviet — 1905 workers' council in Saint Petersburg
+  0.67  Q128511    person       1886–1937   Pryeobrazhensky (6)                             Yevgeni Preobrazhensky — Russian economist and politician (1886–1937)
+  0.81  Q251395    organisation 1918–1946   Red Army (6)                                    Red Army — Soviet army and air force from 1918 to 1946
+  0.54  Q160208    null         –1918       Reichstag (6)                                   Reichstag — parliament of Germany from 1871 to 1918
+  0.59  Q277112    person       1885–1938   Skobelev (6)                                    Matvei Skobelev — Russian politician (1885-1938)
+  0.74  Q1022      polity                   Stuttgart (6)                                   Stuttgart — city on the Neckar river and capital of the federal state Baden-Württemberg, Germany
+  0.67  Q676093    place        1783–       Taurid Palace (6)                               Tauride Palace — palace
+  0.73  Q2770      place                    Tula (6)                                        Tula — city in the center of European Russia
+  0.67  Q366790    person       1873–1918   Uritzky (6)                                     Moisei Uritsky — Soviet politician (1873-1918)
+  0.64  Q34296     person       1856–1924   Wilson (6)                                      Woodrow Wilson — 28th President of the United States (1913–1921)
+  0.73  Q470594    place        1764–       Amherst (5)                                     Amherst — shire town of Cumberland County, Nova Scotia, Canada
+  0.54  Q1458300   person       1862–1931   Austerlitz (5)                                  Friedrich Austerlitz — Austrian journalist and politician (1862–1931)
+  0.69  Q545       place                    Baltic (5)                                      Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.86  Q166       place                    Black Sea (5)                                   Black Sea — sea between Europe and Asia
+  0.79  Q152283    organisation 1914–1918   Central Powers (5)                              Central Powers — military coalition in World War I
+  0.69  Q4492160   person       1881–1975   Fotiyeva (5)                                    Lydia Fotiyeva — Russian revolutionary (1881–1975)
+  0.60  Q191882    person       1885–1925   Frunze (5)                                      Mikhail Frunze — Soviet army officer (1885–1925)
+  0.90  Q1563      place        1515–       Havana (5)                                      Havana — capital and largest city of Cuba
+  0.88  Q6576      place        1661–       Irkutsk (5)                                     Irkutsk — capital city of Irkutsk Oblast, Siberia, in eastern Russia
+  0.61  Q35448     person       1869–1947   Krasnov (5) + General Krasnov                   Pyotr Krasnov — White movement Cossack (1869－1947)
+  0.37  Q2512830   null         1730–2017   Kresty (5)                                      Kresty Prison — former prison in Saint Petersbourg, Russia
+  0.66  Q10555398  place                    Kuban (5)                                       Kuban — geographic and historic region of Southern Russia
+  0.43  Q4052578   null         1907–1907   London congress (5)                             5th Congress of the Russian Social Democratic Labor Party — 1907 meeting in London
+  0.70  Q3087687   person       1881–1960   Monatte (5)                                     Pierre Monatte — French trade unionist
+  0.89  Q891       polity       1221–       Nijni-Novgorod (5)                              Nizhny Novgorod — capital of the Nizhny Novgorod Oblast and the Volga Federal District in central 
+  0.76  Q7200      person       1799–1837   Pushkin (5)                                     Alexander Pushkin — Russian poet, playwright, and novelist (1799–1837)
+  0.38  Q190704    null         1917–1918   Rada (5)                                        Central Rada — former Parliament
+  0.57  Q1422290   person       1892–1939   Raskolnikov (5)                                 Fyodor Raskolnikov — Soviet diplomat (1892-1939)
+  0.73  Q597991    person       1870–1938   Ryazanov (5)                                    David Riazanov — Russian-Soviet political revolutionary, Marxist theoretician, and archivist
+  0.83  Q10313     place        1180–       San Sebastian (5)                               San Sebastián — municipality in Basque Country, Spain
+  0.45  Q2638162   null         1903–1903   Second Congress of the Russian Social Democrat  2nd Congress of the Russian Social Democratic Labor Party — 1903 party congress
+  0.87  Q5627      place        1648–       Simbirsk (5)                                    Ulyanovsk — city in Ulyanovsk Oblast, Russia
+  0.60  Q337483    person       1864–1937   Snowden (5)                                     Philip Snowden, 1st Viscount Snowden — British politician (1864–1937)
+  0.42  Q4053308   null         1923–1923   twelfth congress (5)                            12th Congress of the Russian Communist Party — 1923 meeting in Moscow
+  0.90  Q196964    place        1631–       Ust-Kut (5)                                     Ust-Kut — human settlement in Ust-Kutsky District, Irkutsk Oblast, Russia
+  0.80  Q4109164   place        1641–       Verkholensk (5)                                 Verholensk — village in Irkutsk Oblast, Russia
+  0.45  Q467800    null         1876–       Vorwaerts (5)                                   Vorwärts — party newspaper from Germany (1876-)
+  0.81  Q104309    organisation 1917–1922   White Guards (5) + White Guard                  White movement — major faction in the Russian Civil War
+  0.72  Q120180    person       1845–1894   Alexander III (4)                               Alexander III of Russia — Emperor of Russia from 1881 to 1894
+  0.87  Q1851      place        1584–       Archangel (4)                                   Arkhangelsk — city in the northwest of Russia
+  0.54  Q168713    null                     Aurora (4)                                      Aurora — 1900 Pallada-class cruiser
+  0.76  Q23522     place                    Balkan (4) + Balkans                            Balkans — geopolitical and cultural region of Southeast Europe
+  0.45  Q940855    null         1905–1917   Black Hundred (4)                               Black Hundreds — early 20th century Russian monarchist movement
+  0.60  Q335142    person       1873–1928   Bogdanov (4)                                    Alexander Bogdanov — Russian physician, philosopher and revolutionary (1873–1928)
+  0.65  Q179888    person       1862–1932   Briand (4)                                      Aristide Briand — politician, statesman, and Nobel Peace Prize laureate from France (1862-1932)
+  0.87  Q302       person       7 BC–30     Christ (4)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.41  Q4053345   null         1927–1927   fifteenth congress (4)                          15th Congress of the All-Union Communist Party — 1927 meeting of Soviet delegates
+  0.69  Q6913738   person       1869–1933   Hillquit (4)                                    Morris Hillquit — Riga-born American lawyer, politician and art collector (1869-1933)
+  0.49  Q1021090   polity                   Hirschberg (4)                                  Doksy — town in the Czech Republic
+  0.83  Q200201    place        1776–       Irun (4)                                        Irun — municipality of Basque Country, Spain
+  0.68  Q4501877   person       1877–1919   Khrustalyov (4)                                 Georgiy Khrustalyov-Nosar — Russian revolutionary (1877–1919)
+  0.63  Q342730    person       1843–1904   Labriola (4)                                    Antonio Labriola — Italian philosopher (1843-1904)
+  0.55  Q247589    person       1859–1940   Lansbury (4)                                    George Lansbury — British politician and reformer (1859–1940)
+  0.69  Q4255453   person       1884–1928   Lashevich (4)                                   Mikhail Lashevich — Soviet military and party leader (1884–1928)
+  0.82  Q134982    person       1863–1945   Lloyd George (4)                                David Lloyd George — Prime Minister of the United Kingdom from 1916 to 1922
+  0.62  Q947865    person       1878–1952   Lozovsky (4)                                    Solomon Lozovsky — Soviet revolutionary (1878-1952)
+  0.57  Q18806     person       1846–1919   Mehring (4)                                     Franz Mehring — German communist historian, philosopher, and politician (1846–1919)
+  0.84  Q787001    organisation 1879–1887   Narodnaya Volya (4) + Narodovoletz              Narodnaya Volya — revolutionary political organization in the Russian Empire
+  0.66  Q208003    person       1821–1878   Nekrassov (4)                                   Nikolay Nekrasov — Russian poet, writer, critic, editor and publisher (1821–1878)
+  0.70  Q645       place                    Neva (4)                                        Neva — river in Russia connecting Lake Ladoga and the Baltic Sea
+  0.69  Q45745     null         1921–1928   New Economic Policy (4)                         New Economic Policy — economic policy of Soviet Russia proposed by Vladimir Lenin, who described i
+  0.66  Q5671789   person       1858–1913   Quelch (4)                                      Harry Quelch — British trade unionist (1858–1913)
+  0.62  Q11726     person       1870–1950   Renner (4)                                      Karl Renner — first President of Austria (1870–1950)
+  0.90  Q2746      place        1095–       Ryazan (4)                                      Ryazan — city in Russia
+  0.84  Q21195     place                    Scandinavia (4)                                 Scandinavia — region in Northern Europe
+  0.74  Q138487    person       1862–1911   Stolypin (4)                                    Pyotr Stolypin — Russian politician (1862–1911)
+  0.60  Q103955    person       1878–1929   Stresemann (4)                                  Gustav Stresemann — German politician, statesman, and Nobel Peace Prize laureate (1878-1929)
+  0.87  Q168782    place        1587–       Tobolsk (4)                                     Tobolsk — town in Tyumen Oblast, Russia
+  0.63  Q2603570   person       1870–1928   Tzyurupa (4)                                    Alexander Tsiurupa — Russian commissar (1870-1928)
+  0.61  Q5384      place                    Viatka (4) + Vyatka                             Kirov — capital of Kirov Oblast, Russia
+  0.65  Q83171     person       1818–1881   Alexander II (3)                                Alexander II of Russia — The 12th Emperor of Russia (1855–1881)
+  0.71  Q48        place                    Asia (3)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.89  Q3927      place        1558–       Astrakhan (3)                                   Astrakhan — city in the south of Russia
+  0.67  Q28513     polity       1867–1918   Austro-Hungarian (3)                            Austria–Hungary — 1867–1918 empire in Central Europe
+  0.75  Q1267638   place                    Beloostrov (3)                                  Beloostrov — city municipality in Saint Petersburg, Russia
+  0.82  Q70        place        1191–       Berne (3)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.91  Q19660     place        1459–       Bucharest (3)                                   Bucharest — capital and largest city of Romania
+  0.37  Q203023    null         1917–1922   Che-Ka (3)                                      Cheka — national security agency of Soviet Russia (1917–1922)
+  0.24  Q1789256   null                     Christianiafjord (3)                            SS Kristianiafjord — historical Ship
+  0.55  Q183493    null         1859–       Darwinism (3)                                   Darwinism — theory of biological evolution driven by natural selection
+  0.71  Q334993    person       1855–1926   Debs (3)                                        Eugene V. Debs — American labor and political leader (1855–1926)
+  0.82  Q40855     place                    Dnieper (3)                                     Dnieper — river in Eastern Europe
+  0.55  Q48256     place        1526–       Ekaterinoslav (3)                               Dnipro — city and administrative center of Dnipropetrovsk Oblast, Ukraine
+  0.76  Q93503     person       1879–1960   Friedrich Adler (3)                             Friedrich Adler — Austrian politician (1879-1960)
+  0.68  Q710797    person       1879–1937   Ganetsky (3)                                    Yakov Ganetsky — Soviet politician (1879-1937)
+  0.61  Q299681    person       1870–1906   Gapon (3)                                       Georgy Gapon — Russian priest (1870-1906)
+  0.68  Q1127836   person       1855–1920   Gherea (3)                                      Constantin Dobrogeanu-Gherea — Romanian academic, writer and politician (1855-1920)
+  0.73  Q5879      person       1749–1832   Goethe (3)                                      Johann Wolfgang von Goethe — German writer, artist, natural scientist and politician (1749–1832)
+  0.50  Q4133950   person       1861–       Harting (3)                                     Arkady Harting — Russian Empire spy
+  0.53  Q764182    person       1871–1944   Hervé (3)                                       Gustave Hervé — French politician (1871-1944)
+  0.62  Q1423660   place                    Hütteldorf (3)                                  Hütteldorf — quarter of Vienna
+  0.73  Q192567    place                    Ili (3)                                         Ili River — river in Kazakhstan and China
+  0.64  Q155820    polity       1905–1917   Kadets (3)                                      Constitutional Democratic Party — political party in the Russian Empire
+  0.89  Q3159      place        1032–       Kursk (3)                                       Kursk — city in the south-west of Russia
+  0.67  Q75677     person       1850–1947   Ledebour (3)                                    Georg Ledebour — German politician and journalist (1850-1947)
+  0.62  Q75809     organisation 1517–       Lutheran (3)                                    Lutheranism — form of Protestantism commonly associated with the teachings of Martin Luther
+  0.60  Q2506401   person       1867–1926   Makhaisky (3)                                   Jan Wacław Machajski — Polish anarchist (1867-1926)
+  0.56  Q1809997   person       1877–1937   Mdivani (3)                                     Polikarp Mdivani — Georgian Russian revolutionary and Soviet politician (1877-1937)
+  0.67  Q3880816   person       1865–1944   Morgari (3)                                     Oddino Morgari — Italian politician and journalist (1865–1944)
+  0.55  Q512305    null         1883–       Neue Zeit (3)                                   Die Neue Zeit — periodical literature
+  0.52  Q3185419   person       1864–1944   Noulens (3)                                     Joseph Noulens — French politician and diplomat (1864–1944)
+  0.44  Q337463    null         1918–1991   order of the Red Flag (3)                       Order of the Red Banner — Soviet award for Heroism in combat or long service in the armed forces (
+  0.90  Q915       place        1723–       Perm (3)                                        Perm — city in Russia
+  0.87  Q9361      place        1825–       Pishpek (3)                                     Bishkek — capital city of Kyrgyzstan
+  0.75  Q156747    place                    Poltava (3)                                     Poltava — capital city of Poltava Oblast in central Ukraine
+  0.68  Q5749      person       1809–1865   Proudhon (3)                                    Pierre-Joseph Proudhon — French politician, philosopher, anarchist and socialist (1809-1865)
+  0.87  Q2214      place        903–        Pskov (3)                                       Pskov — city and administrative center of Pskov Oblast in northwestern Russia
+  0.33  Q2117923   null                     Pulkovo (3)                                     Pulkovo Heights — Hill chain near Saint Petersburg, Russia
+  0.86  Q43989     person       1869–1916   Rasputin (3)                                    Grigori Rasputin — Russian mystic (1869–1916)
+  0.67  Q1359270   person       1877–1964   Rosmer (3)                                      Alfred Rosmer — French politician (1877-1964)
+  0.90  Q5332      place        1590–       Saratov (3)                                     Saratov — city in Saratov Oblast, Russia
+  0.70  Q206493    place                    Sèvres (3)                                      Sèvres — commune in Hauts-de-Seine, France
+  0.86  Q8686      place        751–        Shanghai (3)                                    Shanghai — provincial-level municipality in China
+  0.50  Q153132    person       1881–1943   Sikorsky (3)                                    Władysław Sikorski — Polish military and political leader (1881-1943)
+  0.50  Q697730    null         1896–1944   Simplicissimus (3)                              Simplicissimus — periodical literature
+  0.68  Q975129    person       1892–1937   Smilga (3)                                      Ivar Smilga — Latvian Communist politician (1892-1937)
+  0.48  Q472       place                    Sophia (3)                                      Sofia — capital city of Bulgaria
+  0.43  Q836763    null         1922–1923   State Political Board (3)                       State Political Directorate — Soviet national security agency (1922-1923)
+  0.41  Q2011216   null         1917–       Supreme Economic Council (3)                    Supreme Soviet of the National Economy — Soviet government executive body
+  0.66  Q297726    person       1828–1893   Taine (3)                                       Hippolyte Taine — French literary critic and historian (1828-1893)
+  0.83  Q269       place                    Tashkent (3)                                    Tashkent — capital of Uzbekistan
+  0.40  Q1986381   null         1921–1921   tenth congress (3)                              10th Congress of the Russian Communist Party — 1921 conference held in Moscow
+  0.72  Q142141    person       1893–1937   Tukhachevsky (3)                                Mikhail Tukhachevsky — Marshal of the Soviet Union (1893—1937)
+  0.85  Q2288      place        1135–       Tver (3)                                        Tver — town and administrative center of Tver region in western Russia
+  0.61  Q1376429   person       1879–1938   Unschlicht (3)                                  Józef Unszlicht — Soviet politician (1879-1938)
+  0.54  Q274464    person       1840–1915   Vaillant (3)                                    Édouard Vaillant — politician (1840-1915)
+  0.69  Q739358    person       1891–1918   Volodarsky (3)                                  V. Volodarsky — Russian revolutionary (1891-1918)
+  0.88  Q1957      place        1147–       Vologda (3)                                     Vologda — city in the northwest of Russia
+  0.84  Q3426      place        1586–       Voronezh (3)                                    Voronezh — capital city of Voronezh Oblast in central Russia
+  0.55  Q332442    person       1859–1947   Webb (3)                                        Sidney Webb — English socialist economist (1859–1947)
+  0.63  Q124539    place                    Whitechapel (3)                                 Whitechapel — district within East London, England, UK
+  0.85  Q41746     person                   Achilles (2)                                    Achilles — Greek mythological hero of the Trojan War
+  0.60  Q2628638   polity       1922–1938   All-Union Central Executive Committee (2)       Central Executive Committee of the Soviet Union — governing body of the USSR, 1922–1938
+  0.59  Q984045    person       1856–1938   Ansele (2)                                      Edward Anseele — Belgian politician (1856-1938)
+  0.71  Q718108    place        1900–       Arys (2)                                        Arys — city in Kazakhstan
+  0.69  Q76516     person       1843–1896   Avenarius (2)                                   Richard Avenarius — German philosopher (1843-1896)
+  0.85  Q104564    place        1701–       Balashov (2)                                    Balashov — town in Saratov Oblast, Russia
+  0.65  Q2628246   person       1881–1902   Balmashov (2)                                   Stepan Balmashov — Russian assassin (1881–1902)
+  0.80  Q19185     person       1856–1950   Bernard Shaw (2)                                George Bernard Shaw — Irish playwright, critic, and polemicist (1856–1950)
+  0.55  Q75786     person       1850–1932   Bernstein (2)                                   Eduard Bernstein — German politician and theorist (1850–1932)
+  0.58  Q8442      person       1815–1898   Bismarck (2)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.63  Q16030008  person       1858–1930   Bourderon (2)                                   Albert Bourderon — French politician and cooper
+  0.67  Q465104    place                    Brody (2)                                       Brody — city in the Lviv Oblast, Ukraine
+  0.43  Q79854     null         1898–1991   Communist Party (2)                             Communist Party of the Soviet Union — Marxist–Leninist founding and ruling party of the Soviet Uni
+  0.85  Q1748      place        1167–       Copenhagen (2)                                  Copenhagen — capital and largest city of Denmark
+  0.68  Q216063    person       1768–1793   Corday (2)                                      Charlotte Corday — Figure of the French Revolution (1768-1793)
+  0.59  Q65782     person       1864–1945   Count Westarp (2)                               Kuno von Westarp — German lawyer, civil servant and politician (DkP, DNVP, KVP), MdR (1864-1945)
+  0.59  Q40787     person       1868–1918   Czar Nicholas (2)                               Nicholas II of Russia — 14th and last Emperor of Russia (1894–1917)
+  0.61  Q14430     person       1866–1936   Dashinsky (2)                                   Ignacy Daszyński — Polish politician (1866-1936)
+  0.65  Q3202584   person       1865–1922   Doroshevich (2)                                 Vlas Doroshevich — Russian journalist, novelist, and essayist (1865–1922)
+  0.62  Q1164831   place                    Dubna (2)                                       Dubna — river in Vladimir, Moscow, and Tver Oblasts, Russia
+  0.78  Q180086    place                    Galicia (2)                                     Galicia — historical and geographic region in western Ukraine and southern Poland
+  0.71  Q7436      place                    Gatchina (2)                                    Gatchina — city in Gatchinsky District of Leningrad Oblast, Russia
+  0.40  Q2745155   null         1926–1926   general strike in England (2)                   1926 United Kingdom general strike — May 1926 UK labour dispute
+  0.45  Q841555    place                    Gorki (2)                                       Gorki Leninskiye — city in Russia
+  0.76  Q34274     work                     Gospels (2)                                     Gospel — book which describes the life and teachings of Jesus
+  0.51  Q115645    person       1881–1958   Grimm (2)                                       Robert Grimm — Swiss politician (1881-1958)
+  0.68  Q2083549   person       1862–1936   Guchkov (2)                                     Alexander Guchkov — Russian politician (1862–1936)
+  0.50  Q4152716   person       1874–1933   Gusev (2)                                       Sergey Gusev — Russian revolutionary and politician (1874–1933)
+  0.70  Q2966      place                    Heidelberg (2)                                  Heidelberg — large city in Karlsruhe Government Region, Baden-Württemberg, Germany
+  0.52  Q57158     person       1876–1931   Hermann Mueller (2)                             Hermann Müller — German politician (1876–1931)
+  0.66  Q274344    person       1872–1957   Herriot (2)                                     Édouard Herriot — French Radical politician (1872–1957)
+  0.73  Q36661     person       1828–1906   Ibsen (2)                                       Henrik Ibsen — Norwegian playwright and theatre director (1828–1906)
+  0.76  Q7996      person       1530–1584   Ivan the Terrible (2)                           Ivan the Terrible — Tsar of all Russia from 1547 to 1584
+  0.67  Q463739    person       1856–1919   Izvolsky (2)                                    Alexander Izvolsky — Russian diplomat (1856-1919)
+  0.82  Q544003    place        1681–       Izyum (2)                                       Izium — city of Ukraine
+  0.70  Q3150      place                    Jena (2)                                        Jena — city in Thuringia, Germany
+  0.84  Q379699    person       1845–1922   Jules Guesde (2)                                Jules Guesde — French socialist journalist and politician (1845–1922)
+  0.52  Q2495529   person       1883–1920   Kappel (2)                                      Vladimir Kappel — Russian White Army general (1883–1920)
+  0.48  Q4215862   person       1874–1917   Karpovich (2)                                   Pyotr Karpovich — revolutionary (1874-1917)
+  0.40  Q4226904   person       1876–1927   Kozlovsky (2)                                   Mieczysław Kozłowski — Polish lawyer (1876-1927)
+  0.49  Q4237770   person       1870–1939   Krasikov (2)                                    Pyotr Krasikov — Russian politician (1870-1939)
+  0.61  Q239246    person       1872–1971   Kseshinskaya (2)                                Mathilde Kschessinska — Russian ballet dancer and princess
+  0.54  Q443703    person       1888–1935   Kuybyshev (2)                                   Valerian Kuybyshev — Soviet politician (1888-1935)
+  0.60  Q538379    person       1895–1926   Larissa Reisner (2)                             Larisa Reisner — Russian writer, editor (1895–1926)
+  0.61  Q639137    null         1861–1942   Le Temps (2)                                    Le Temps — French newspaper (1861-1942)
+  0.78  Q3992      place        800–        Liége (2) + Liège                               Liège — city of the province of Liège within the region of Wallonia, in Belgium, Europe
+  0.52  Q5959786   person       1839–1909   Lippert (2)                                     Julius Lippert — Czech member of Czech council, historian and high school educator (1839–1909)
+  0.77  Q7732      person       1754–1793   Louis XVI (2)                                   Louis XVI of France — King of France and Navarre from 1774 to 1791, then King of the French from 1
+  0.56  Q93996     person       1838–1916   Mach (2)                                        Ernst Mach — Austrian physicist (1838–1916)
+  0.85  Q467498    polity       600 BC–     Mangalia (2)                                    Mangalia — city in Constanța County, Romania
+  0.64  Q2839912   person       1871–1925   Merrheim (2)                                    Alphonse Merrheim — French copper smith and trade union leader (1871-1925)
+  0.65  Q2542168   person       1893–1938   Mezhlauk (2)                                    Valery Mezhlauk — Soviet political activist (1893–1938)
+  0.70  Q274540    person       1859–1943   Millerand (2)                                   Alexandre Millerand — French lawyer and statesman (1859–1943)
+  0.89  Q2280      place        1067–       Minsk (2)                                       Minsk — capital and largest city of Belarus
+  0.63  Q1612159   person       1851–1927   Molkenbuhr (2)                                  Hermann Molkenbuhr — German politician (1851-1927)
+  0.63  Q751498    person       1888–1936   Mrachkovsky (2)                                 Sergey Mrachkovsky — Russian politician (1888-1936)
+  0.50  Q4307741   person       1880–1918   Muravyov (2)                                    Mikhail Artemyevich Muravyov — Russian general (1880-1918)
+  0.63  Q581994    place                    Nauen (2)                                       Nauen — town in Brandenburg state, Germany
+  0.48  Q111718    person       1858–1926   Nemec (2)                                       Antonín Němec — Czech politician and publicist (1858-1926)
+  0.69  Q973       place                    Ob (2)                                          Ob — second-longest river in Russia
+  0.89  Q585       place        1048–       Oslo (2)                                        Oslo — capital city of Norway
+  0.70  Q177888    place        1777–       Pavlovsk (2)                                    Pavlovsk — city municipality in Saint Petersburg, Russia
+  0.79  Q178310    place        1711–       Peterhof (2)                                    Peterhof — city in Russia
+  0.85  Q1085      polity       800–        Prague (2)                                      Prague — capital city of the Czech Republic
+  0.48  Q4647488   person       1872–1935   Purcell (2)                                     Alf Purcell — British trade unionist (1872-1935)
+  0.69  Q1418376   organisation 1917–1919   Red Guards (2)                                  Red Guards — Russian volunteer paramilitary units
+  0.52  Q41116     null         1500–       Red Square (2)                                  Red Square — the main square in Moscow, Russia
+  0.57  Q157155    person       1823–1892   Renan (2)                                       Ernest Renan — French philosopher and writer (1823–1892)
+  0.64  Q3386778   person       1871–1935   Renaudel (2)                                    Pierre Renaudel — French politician (1871–1935)
+  0.58  Q1770      place                    Reval (2)                                       Tallinn — capital and most populous city of Estonia
+  0.49  Q92432     person       1877–1943   Rosenfeld (2)                                   Kurt Rosenfeld — German politician (1877-1943)
+  0.71  Q5599      person       1577–1640   Rubens (2)                                      Peter Paul Rubens — Flemish painter (1577–1640)
+  0.37  Q2028759   null         1863–1918   Russkiya Vedomosti (2)                          Russkiye Vedomosti — Russian periodical (1863-1918)
+  0.71  Q159950    war          1904–1905   Russo-Japanese (2)                              Russo-Japanese War — conflict between the Russian and Japanese empires from 1904 to 1905
+  0.81  Q6583      place                    Sahara (2)                                      Sahara — desert on the African continent
+  0.68  Q381859    person       1879–1925   Savinkov (2)                                    Boris Savinkov — Russian writer (1879-1925)
+  0.69  Q70581     person       1865–1939   Scheidemann (2)                                 Philipp Scheidemann — German politician (1865-1939)
+  0.42  Q67667     person       1776–1861   Schloesser (2)                                  Friedrich Christoph Schlosser — German historian
+  0.64  Q1822011   person       1886–1937   Sosnovsky (2)                                   Lev Sosnovsky — Russian author (1886-1937)
+  0.85  Q3544      place        1636–       Tambov (2)                                      Tambov — city in central Russia
+  0.53  Q5815      place        1586–       Tiumen (2)                                      Tyumen — city in the Aziatic part of Russia
+  0.64  Q449630    person       1880–1936   Tomsky (2)                                      Mikhail Tomsky — Soviet politician (1880-1936)
+  0.66  Q44160     place                    Toulon (2)                                      Toulon — commune of France
+  0.56  Q5474      place                    Tyan-Shan (2)                                   Tianshan Mountains — Asian mountain range separating northwest China from Central Asia and Russia
+  0.57  Q364490    person       1868–1937   Varski (2)                                      Adolf Warski — Polish politician (1868-1937)
+  0.80  Q27496     place                    Western Europe (2)                              Western Europe — western part of the European continent
+  0.55  Q108260    person       1878–1928   Wrangel (2)                                     Pyotr Wrangel — Russian army general of Baltic German origin (1878-1928)
+  0.87  Q2423      place        1010–       Yaroslavl (2)                                   Yaroslavl — city in Yaroslavl Oblast, Russia
+  0.59  Q529934    person       1901–1933   Zinushka (2)                                    Zinaida Volkova — Russian revolutionary (1901–1933)
+  0.73  Q504       person       1840–1902   Zola (2)                                        Émile Zola — French novelist, journalist, playwright, and poet (1840–1902)
+  0.51  Q1851730   null         1926–1926   coup d’état in Poland (1)                       May Coup — May 1926 coup d'état in Poland
+  0.32  Q1667647   null         1907–       International Socialist Congress at Stuttgart   International Socialist Congress, Stuttgart 1907 — 7th Congress of the Socialist International
+  0.37  Q2369584   null         1917–1917   Kornilov days (1)                               Kornilov affair — attempted military coup d'état by the Commander-in-Chief of the Russian Army
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 71, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Lenin": 'Q1394', // Vladimir Lenin (in the shelf)
+  "LENIN": 'Q1394', // Vladimir Lenin (in the shelf)
+  "Ilyich": 'Q1394', // Vladimir Lenin (in the shelf)
+  "Lev Davydovich": 'Q33391', // Leon Trotsky (in the shelf)
+  "LEV DAVYDOVICH": 'Q33391', // Leon Trotsky (in the shelf)
+  "European": 'Q46', // Europe (in the shelf)
+  "Yanovka": 'Q753652', // Bereslavka (in the shelf)
+  "New York": 'Q60', // New York City (in the shelf)
+  "Lyova": 'Q543149', // Lev Sedov (in the shelf)
+  "Marx": 'Q9061', // Karl Marx (in the shelf)
+  "Bebel": 'Q76520', // August Bebel (in the shelf)
+  "Cossack": 'Q47805', // Cossacks (in the shelf)
+  "Buchanan": 'Q731050', // George Buchanan (in the shelf)
+  "Vera Ivanovna": 'Q234980', // Vera Zasulich (in the shelf)
+  "Nadyezhda Konstantinovna": 'Q215637', // Nadezhda Krupskaya (in the shelf)
+  "Seryozha": 'Q1456019', // Sergei Sedov (in the shelf)
+  "Hilferding": 'Q57848', // Rudolf Hilferding (in the shelf)
+  "Radek": 'Q84266', // Karl Radek (in the shelf)
+  "Duma": 'Q1649453', // State Duma (in the shelf)
+  "Ural": 'Q35600', // Ural Mountains (in the shelf)
+  "Ivan Nikitich": 'Q1675972', // Ivan Nikitich Smirnov (in the shelf)
+  "Zimmerwald": 'Q665844', // Zimmerwald Conference (in the shelf)
+  "Witte": 'Q155329', // Sergei Witte (in the shelf)
+  "WITTE": 'Q155329', // Sergei Witte (in the shelf)
+  "Rosa": 'Q7231', // Rosa Luxemburg (in the shelf)
+  "Kler": 'Q944478', // Gleb Krzhizhanovsky (in the shelf)
+  "MacDonald": 'Q166646', // Ramsay MacDonald (in the shelf)
+  "Macdonald": 'Q166646', // Ramsay MacDonald (in the shelf)
+  "Tolstoy": 'Q7243', // Leo Tolstoy (in the shelf)
+  "Wilhelm": 'Q2677', // Wilhelm II
+  "Kaiser": 'Q2677', // Wilhelm II (in the shelf)
+  "Alexandra Lvovna": 'Q270084', // Aleksandra Sokolovskaya (in the shelf)
+  "Dan": 'Q588449', // Fyodor Dan (in the shelf)
+  "Longuet": 'Q465386', // Jean Longuet (in the shelf)
+  "Peter-Paul": 'Q38646', // Peter and Paul Fortress (in the shelf)
+  "Wilson": 'Q34296', // Woodrow Wilson (in the shelf)
+  "London congress": 'Q4052578', // 5th Congress of the Russian Social Democratic Labor Party (in the shelf)
+  "Rada": 'Q190704', // Central Rada (in the shelf)
+  "Snowden": 'Q337483', // Philip Snowden, 1st Viscount Snowden (in the shelf)
+  "twelfth congress": 'Q4053308', // 12th Congress of the Russian Communist Party (in the shelf)
+  "Balkan": 'Q23522', // Balkans (in the shelf)
+  "fifteenth congress": 'Q4053345', // 15th Congress of the All-Union Communist Party (in the shelf)
+  "Hillquit": 'Q6913738', // Morris Hillquit (in the shelf)
+  "Hirschberg": 'Q1021090', // Doksy (in the shelf)
+  "Lloyd George": 'Q134982', // David Lloyd George (in the shelf)
+  "Renner": 'Q11726', // Karl Renner (in the shelf)
+  "Viatka": 'Q5384', // Kirov (in the shelf)
+  "Alexander II": 'Q83171', // Alexander II of Russia (in the shelf)
+  "Christianiafjord": 'Q1789256', // SS Kristianiafjord (in the shelf)
+  "Harting": 'Q4133950', // Arkady Harting (in the shelf)
+  "Hervé": 'Q764182', // Gustave Hervé (in the shelf)
+  "Sophia": 'Q472', // Sofia (in the shelf)
+  "Taine": 'Q297726', // Hippolyte Taine (in the shelf)
+  "tenth congress": 'Q1986381', // 10th Congress of the Russian Communist Party (in the shelf)
+  "Webb": 'Q332442', // Sidney Webb (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Communist Party": 'Q79854', // Communist Party of the Soviet Union (in the shelf)
+  "Czar Nicholas": 'Q40787', // Nicholas II of Russia
+  "general strike in England": 'Q2745155', // 1926 United Kingdom general strike (in the shelf)
+  "Grimm": 'Q115645', // Robert Grimm (in the shelf)
+  "Herriot": 'Q274344', // Édouard Herriot (in the shelf)
+  "Ibsen": 'Q36661', // Henrik Ibsen (in the shelf)
+  "Lippert": 'Q5959786', // Julius Lippert (in the shelf)
+  "Purcell": 'Q4647488', // Alf Purcell (in the shelf)
+  "Renan": 'Q157155', // Ernest Renan (in the shelf)
+  "Rubens": 'Q5599', // Peter Paul Rubens (in the shelf)
+  "Scheidemann": 'Q70581', // Philipp Scheidemann (in the shelf)
+  "Zinushka": 'Q529934', // Zinaida Volkova (in the shelf)
+  "Zola": 'Q504', // Émile Zola (in the shelf)
+  "coup d’état in Poland": 'Q1851730', // May Coup (in the shelf)
+  "Kornilov days": 'Q2369584', // Kornilov affair (in the shelf)
+
+Skipped by the overrides: 180
+  "German" (225) → Q2677 Wilhelm II: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Russian" (218) → Q34266 Russian Empire: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Soviet" (109) → Q15180 Soviet Union: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "French" (87) → Q30971 French Polynesia: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "October" (87) → Q116476883 October: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "St" (77) → Q656 Saint Petersburg: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Central Committee" (68) → Q50963 Central Committee of the Chinese Communist Party: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Czar" (50) → Q16869 Constantinople: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ivan Vasilyevich" (49) → Q7996 Ivan the Terrible: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "English" (45) → Q34640 English Channel: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "British" (39) → Q1973 British Columbia: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Social Democratic" (31) → Q49768 Social Democratic Party of Germany: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "American" (30) → Q26013 War of 1812: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "August" (29) → Q84 London: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ukrainian" (28) → Q133356 Ukrainian Soviet Socialist Republic: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Austrian" (27) → Q131964 Austrian Empire: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "God" (20) → Q302 Jesus Christ: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Adler" (18) → Q176878 Adler Microdistrict: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Polish" (18) → Q172107 Polish–Lithuanian Commonwealth: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ignat" (17) → Q44281 Ignatius of Loyola: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Jewish" (17) → Q666186 Jewish Telegraphic Agency: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Russians" (17) → Q19216930 Russians: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "September" (16) → Q137927450 September in Australia: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Leningrad" (13) → Q656 Saint Petersburg: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Nachalo" (13) → Q4315163 Nachalovo: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Oh" (13) → Q1397 Ohio: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Czech" (12) → Q33946 Czechoslovakia: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Austria-Hungary" (11) → Q28513 Austria–Hungary: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Gamov" (10) → Q59478 George Gamow: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Krizhanovsky" (10) → Q116474803 Vladimir Krizhanovsky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Mayer" (10) → Q57171 Robert Mayer: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Paul" (10) → Q9200 Paul the Apostle: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Siberian" (10) → Q4344243 Trans-Siberian Railway Panorama: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Bulgarian" (9) → Q219 Bulgaria: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "David" (9) → Q41370 David: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Georgian" (9) → Q34030 Kartvelian: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Italian" (9) → Q214195 Italian National Institute of Statistics: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Turkish" (9) → Q12560 Ottoman Empire: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Viennese" (9) → Q1501458 Meister der Wunder von Mariazell: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Yablonovsky" (9) → Q1676876 Yablonovsky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Afanasy" (8) → Q314212 Afanasy Fet: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Masha" (8) → Q121157 Mashhad: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Monya" (8) → Q168658 doll: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Christian" (7) → Q160422 Theo van Doesburg: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Kaminsky" (7) → Q2465021 Adolfo Kaminsky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Kherson" (7) → Q156732 Kherson: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Lvov" (7) → Q36036 Lviv: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "May-day" (7) → Q10327830 May Day: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Vining" (7) → Q1880998 Vining: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Bulanov" (6) → Q4098740 Bulanovo: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Latvian" (6) → Q211 Latvia: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Zhukovsky" (6) → Q1934904 Zhukovsky Air Force Engineering Academy: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Arkhip" (5) → Q353628 Arkhip Kuindzhi: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Chasles" (5) → Q318067 Michel Chasles: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Chinese" (5) → Q865 Taiwan: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Easter" (5) → Q77 Uruguay: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Eiffel Tower" (5) → Q19018655 Champs de Mars, the Red Tower: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Latin" (5) → Q19814 Romance langages: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Luzin" (5) → Q374024 Nikolai Luzin: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Mashka" (5) → Q12122054 Olena Mashkara: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ostyak" (5) → Q33563 Khanty: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Sergey Ivanovich" (5) → Q324968 Sergey Vavilov: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Yefimov" (5) → Q4824 Yefimovsky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Yurchenko" (5) → Q4535208 Iurchenkove: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Abram" (4) → Q9181 Abraham: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Alexander" (4) → Q8409 Alexander the Great: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Alexandrov" (4) → Q103377 Alexandrov: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Danilov" (4) → Q134770 Danilov: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ekaterina Mikhailovna" (4) → Q12098135 Kateryna Mykhailivna Hrushevska: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Fleming" (4) → Q6233420 John Fleming: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Foma" (4) → Q1438624 Fort Matanzas National Monument: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Liza" (4) → Q646620 Estella-Lizarra: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Novy Mir" (4) → Q4326724 Novy Mir: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Philip" (4) → Q80976 Prince Philip, Duke of Edinburgh: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Sasha" (4) → Q110550687 Sasha: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Spassky" (4) → Q26776825 Aleksey Andreyevich Spassky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Swedish" (4) → Q34 Sweden: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Yanovsky" (4) → Q12173768 Vladimir Yanovsky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Anton" (3) → Q1340 Antonio Vivaldi: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Bashkir" (3) → Q809806 Bashkir Autonomous Soviet Socialist Republic: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Browning" (3) → Q233265 Robert Browning: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Christians" (3) → Q2415 Kristiansand Municipality: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Co" (3) → Q1261 Colorado: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Czar Maximilian" (3) → Q154842 Max Ernst: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ivan" (3) → Q42831 Ivan Turgenev: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Katy" (3) → Q321107 Katyn: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Korotkov" (3) → Q13708512 Elena Korotkova: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Machen" (3) → Q1016939 Macheng: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "New World" (3) → Q127834 New World: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Olga" (3) → Q466639 Olga Boznańska: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Peter Pavlovich" (3) → Q4133347 Peter Gansky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ragaz" (3) → Q95759 Bad Ragaz: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Re" (3) → Q222 Albania: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Reds" (3) → Q56400582 The Red Guard of Finland: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Solovyov" (3) → Q1291993 Nicolai Soloviev: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Sosva" (3) → Q615083 Sosva: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Taurid" (3) → Q1540321 Taurida Governorate: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Turks" (3) → Q20531759 Turks: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Victor" (3) → Q535 Victor Hugo: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Vladimir" (3) → Q2684 Vladimir: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Zyryan" (3) → Q2139924 Altai: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Ai" (2) → Q1017 Aachen: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Alexandrovka" (2) → Q4061190 Alexandrovka: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Alexeyev" (2) → Q103427 Alexeyevka: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Anglo-American" (2) → Q26013 War of 1812: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Anna Osipovna" (2) → Q104207408 Hanna Karabanka: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Aunt Rachel" (2) → Q124081677 Aunt Rachel: A Rustic Sentimental Comedy: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Australian" (2) → Q3258 Australian Capital Territory: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Babinsky" (2) → Q2559754 Václav Babinský: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Bohemian" (2) → Q352 Adolf Hitler: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Bonapartist" (2) → Q2985263 Bonapartist Central Committee: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Bravo" (2) → Q445147 Helia Bravo Hollis: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Burgundy" (2) → Q530670 Kingdom of Burgundy: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Byzantine" (2) → Q12544 Byzantine Empire: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Canadian" (2) → Q624798 Canadian National Railway: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Capoul" (2) → Q1084573 Capoulet-et-Junac: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Constantine" (2) → Q8413 Constantine the Great: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Constituent Assembly" (2) → Q876424 National Constituent Assembly: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Czecho-Slovak" (2) → Q33946 Czechoslovakia: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Dad" (2) → Q468557 Miami-Dade County: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Davydov" (2) → Q4153831 Davydovka: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Dorn" (2) → Q750239 Vatra Dornei: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Eberts" (2) → Q22532 Ebertsheim: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "En Route" (2) → Q5375104 En route: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Fascist" (2) → Q468823 March on Rome: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Fein" (2) → Q1383169 Feings: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Finns" (2) → Q1015949 Finnsnes: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "French Socialist" (2) → Q2379359 French Socialist Party: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Fyodorov" (2) → Q4494130 Fyodorovka: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Galician" (2) → Q185003 Jew's harp: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Geyer" (2) → Q57891 Geyer: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Greek" (2) → Q9129 Greek: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Gretchen" (2) → Q253384 Loretta Young: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Grisha" (2) → Q3116590 Grisha: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Hm" (2) → Q131198 Heard Island and McDonald Islands: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Holland" (2) → Q102911 Holland: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Holy Ghost" (2) → Q687562 Holy Ghost Fathers: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "I’m" (2) → Q729850 Ivan Murray Johnston: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Iberian" (2) → Q34030 Kartvelian: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Immaculate Conception" (2) → Q5392381 Immaculate Conception: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Julian" (2) → Q154946 Juliana of the Netherlands: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Julius" (2) → Q1048 Julius Caesar: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Karelian" (2) → Q649144 Karelian Autonomous Soviet Socialist Republic: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Kishkin" (2) → Q26732 Hampi: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Kozlov" (2) → Q159124 Michurinsk: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Lavergne" (2) → Q1025773 La Vergne: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Lev" (2) → Q7243 Leo Tolstoy: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Lomonosov" (2) → Q157688 Lomonosov: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Mauser" (2) → Q166203 Mauser: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Merino" (2) → Q2303147 Merino: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Morris" (2) → Q1924160 Morris: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Muscovites" (2) → Q45823 Barents Sea: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Nataliya Ivanovna" (2) → Q4085773 Nataliya Bessarabova: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "New York I" (2) → Q1109408 New York Institute of Photography: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Ninochka" (2) → Q15838998 Ninochka: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Oldenburg" (2) → Q2936 Oldenburg: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Olya" (2) → Q110846775 Olyana Nicheporuk: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Olympus" (2) → Q819979 Mount Olympus: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Oudry" (2) → Q737137 Jean-Baptiste Oudry: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Owing" (2) → Q2789943 Owingsville: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Prokhor" (2) → Q44717 Seraphim of Sarov: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Psyche" (2) → Q843382 Psyche: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Ram" (2) → Q160213 Rama: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Russland" (2) → Q34266 Russian Empire: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Saturdays" (2) → Q110684825 Saturdays Head Dress of Procida, leaf from 'A Collection of Dresses by David Allan Mostly from Nature' - David Allan: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Semyon Lvovich" (2) → Q2269293 Semyon Goldshtab: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "September I" (2) → Q137927450 September in Australia: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Serbian" (2) → Q241748 Kingdom of Serbia: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Social-Democratic" (2) → Q49768 Social Democratic Party of Germany: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "State Bank" (2) → Q1340361 State Bank of India: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "State Publishing House" (2) → Q12101343 Dnipro: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "To the Slanderers" (2) → Q4223169 To the Slanderers of Russia: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Trans-Siberian" (2) → Q4344243 Trans-Siberian Railway Panorama: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Tunguses" (2) → Q34230 Tungusic: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Volyn" (2) → Q1333965 Volhynian Governorate: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Volynsky" (2) → Q2631324 Artemy Volynsky: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Westminster" (2) → Q11010 Parliament of the United Kingdom: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "York" (2) → Q42462 York: not the item the search found: a school fellow, a word, or a name with no item of its own (26 December 2026)
+  "Zabolotye" (2) → Q9385401 Zabalaccie: read against the book: a common name or word, or a person or place with no item of its own (26 December 2026)
+  "Zarya" (2) → Q18408030 Zarya: not the item the search found: Wikidata’s Q18408030 is a Slavophile magazine of 1869 to 1872, and Trotsky’s Zarya is the review of the Iskra editors of 1901 and 1902, for which the search gave no item (read at the landing, 26 December 2026)
+
+Unresolved: 200
+  "February" (46): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p19: …; I spent a year on the Chinese frontier; in [February], 1929, I was deported to Turkey, and I am no…
+  "January" (43): no candidate fits: Q223786 January Jones (first dated 1978, after 1930); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p19: In [January], 1928, I was sent into exile by the present …
+  "Germans" (33): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c02-p10: …r their services, some were Poles, some were [Germans], and some were Jews who had been able to buy…
+  "Marxist" (33): no candidate fits: Q499632 Marxist–Leninist Party of Germany (first dated 1982, after 1930); Q2344321 Communist Party of Canada (Marxist–Leninist) (first dated 1970, after 1930); Q550026 Marxist–Leninist Party of Quebec (first dated 1970, after 1930)
+        c06-p01: …eties brought with them workers’ strikes and [Marxist] ideas. The new tide reached its culmination …
+  "December" (28): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p14: …death struggle. But that they learned in the [December] days.
+  "Yermolyenko" (27): Wikidata has no item of that name
+        c25-p09: …ocument produced (the deposition of corporal [Yermolyenko], which so far has played the leading role in…
+  "November" (24): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c01-p19: …d the death sentence on Alexander II. And on [November] 19th an attempt was made to dynamite the Cza…
+  "Moissey Filippovich" (23): Wikidata has no item of that name
+        c03-p02: “Hello, boy,” said [Moissey Filippovich], “come here.”
+  "Burnande" (22): Wikidata has no item of that name
+        c03-p42: …in the form of the letter X on his forehead. [Burnande] was disliked unanimously, and with reason. A…
+  "Syermuks" (21): Wikidata has no item of that name
+        c34-p23: …hout my assisting stenographers, Glazman and [Syermuks], and the younger assistant, Nechayev. They w…
+  "Markin" (20): no candidate fits: Q5813205 Markin (undated and little known (6 sitelinks): a namesake); Q3849623 Markinch (undated and little known (15 sitelinks): a namesake); Q604810 Markina-Xemein (first dated 1952, after 1930)
+        c24-p23: … through him, or rather through a collective [Markin], the October revolution was victorious.
+  "April" (19): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1930); Q2858967 April (first dated 1996, after 1930)
+        c12-p22: …long time; in fact, it never disappeared. In [April], 1904, Martov, in writing to Axelrod, referr…
+  "Czarism" (19): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: … year of the first dynamite assaults against [Czarism]. The recently formed terrorist party, the “P…
+  "Spanish" (17): no candidate fits: Q10859 Spanish Civil War (first dated 1936, after 1930); Q478249 Spanish River (undated and little known (10 sitelinks): a namesake); Q41705771 Spanish Biographical Dictionary (dated 2011, after 1930)
+        c21-p03: …jni-Novgorod fair—he knew them all. He spoke [Spanish] and knew the country. The other, tall and da…
+  "Czarist" (16): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p14: …in the archives of the revolution and of the [Czarist] police department and published with detaile…
+  "Finnish" (16): no candidate fits: Q5700 Lapland (first dated 2010, after 1930); Q1138982 Christian Democrats (first dated 1958, after 1930); Q72729671 Finnish Biodiversity Information Facility (first dated 2012, after 1930)
+        c13-p31: … of September I moved still farther into the [Finnish] interior and took up my quarters in the wood…
+  "Fanny Solomonovna" (14): Wikidata has no item of that name
+        c03-p15: At dinner [Fanny Solomonovna][1] said to me, smiling strangely: “How about…
+  "June" (13): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c16-p25: …ypin’s constitution after the coup d’état of [June] 3, 1907, fully corresponded to the stage of …
+  "July" (12): no candidate fits: Q16183076 July (first dated 1980, after 1930)
+        c26-p02: …ep. But it had already become obvious in the [July] encounter that Kerensky had no “democratic” …
+  "Mukhin" (12): no candidate fits: Q86933587 Victor Mukhin (first dated 1949, after 1930); Q19911092 Mukhino, Amur Oblast (undated and little known (9 sitelinks): a namesake); Q4308952 Mukhino, Gryazovetsky District, Vologda Oblast (undated and little known (6 sitelinks): a namesake)
+        c07-p13: …gan screened our conversation from the rest. [Mukhin], a thin man with a pointed beard and a sort …
+  "Sunday" (12): no candidate fits: Q2366171 Sunday (first dated 1987, after 1930); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c02-p49: The following [Sunday] my father took me to the colony and placed m…
+  "Kasimir Antonovich" (11): Wikidata has no item of that name
+        c02-p01: …first rich husband, she married her manager, [Kasimir Antonovich], who was twenty years younger than herself. …
+  "Shvigovsky" (11): Wikidata has no item of that name
+        c06-p18: …ame intimately acquainted with the gardener, [Shvigovsky], who was a Czech by origin. He was the first…
+  "Norwegian" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p02: …th my family and a few other Russians on the [Norwegian] boat Christianiafjord on the twenty-seventh …
+  "Poznansky" (10): no candidate fits: Q11826167 Q11826167 (undated and little known (2 sitelinks): a namesake); Q134701159 Katerina Poznansky (undated and little known (0 sitelinks): a namesake); Q12141617 Poznansky Sergey Vladimirovich (first dated 1972, after 1930)
+        c24-p38: … the Circus are enemies.” It was the student [Poznansky]. From then on he was always with me. Through…
+  "Bidet" (9): no candidate fits: Q12404435 Bidet a-Sha'ab (undated and little known (1 sitelinks): a namesake); Q95614102 Bidetarte (undated and little known (0 sitelinks): a namesake)
+        c21-p40: …the chief of the so-called juridical police, [Bidet]-“Fauxpas,” played an important part. He was …
+  "Guetier" (9): Wikidata has no item of that name
+        c41-p12: … man, unsullied by the traits of a courtier, [Guetier] was attached to Lenin and Krupskaya by a gen…
+  "Lyubimov" (9): no candidate fits: Q4271547 Liubymivka (undated and little known (8 sitelinks): a namesake); Q18788430 Lyubimovka (undated and little known (7 sitelinks): a namesake); Q12552102 Lyubimovka (undated and little known (5 sitelinks): a namesake)
+        c03-p38: The teacher of history was [Lyubimov], a large and imposing man with gold-rimmed g…
+  "Modern Circus" (9): Wikidata has no item of that name
+        c24-p32: The mass meetings in the [Modern Circus] were for me quite special. My opponents like…
+  "Sokolovsky" (9): no candidate fits: Q4427408 Sokolovsky slesoviet (undated and little known (3 sitelinks): a namesake)
+        c06-p26: …e second lecturer, the elder of the brothers [Sokolovsky], to write a play. We even left the commune t…
+  "Christmas" (8): no candidate fits: Q31063 Christmas Island (first dated 1958, after 1930)
+        c01-p12: …d it together. My older brother, at home for [Christmas], instantly announced that he could make a ca…
+  "Blagonravov" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c33-p19: …urned sharply around toward the door. It was [Blagonravov], former lieutenant in the Czar’s army, a you…
+  "I’ll" (7): no candidate fits: Q66362758 I'll (first dated 1994, after 1930)
+        c02-p43: … It’s 1885! Repeat that and remember it, for [I’ll] ask you again.” I could not comprehend the m…
+  "Vakker" (7): no candidate fits: Q24539842 Vakkerinsaari (undated and little known (2 sitelinks): a namesake); Q101186797 Vakkerfjellet (undated and little known (0 sitelinks): a namesake)
+        c03-p40: …it. This in itself was an event. Immediately [Vakker], the fawner, arose and, with a smirk, remark…
+  "Falz-Fein" (6): no candidate fits: Q4481022 Falz-Fein (undated and little known (2 sitelinks): a namesake); Q12137539 Falz-Fein Palace (undated and little known (1 sitelinks): a namesake)
+        c02-p29: …Whom do these belong to?” one would ask. “To [Falz-Fein].” You met a hay-wagon on the road. Whom was …
+  "Kostya" (6): no candidate fits: Q106494 Konstantin Novoselov (first dated 1974, after 1930); Q36230312 Kostya (undated and little known (1 sitelinks): a namesake); Q24898883 Kostya Ostrikov (undated and little known (2 sitelinks): a namesake)
+        c03-p54: …ummy with Kostya R., the son of a physician. [Kostya] was one year younger than I, smaller in size…
+  "Marxian" (6): no candidate fits: Q109331196 Marxiáns (undated and little known (1 sitelinks): a namesake); Q112516025 Marxiano Melotti (first dated 1970, after 1930)
+        c09-p31: …paper. We learned from them that there was a [Marxian] newspaper published abroad, the Iskra, which…
+  "Zaytzev" (6): no candidate fits: Q5820710 Ekaterina S. Zaytzeva (first dated 1968, after 1930)
+        c40-p22: …and swans to the table of Ivan the Terrible. [Zaytzev] has no interest in moorcocks, woodcocks, or …
+  "Anguillano" (5): Wikidata has no item of that name
+        c21-p17: …lists. The secretary of the Socialist party, [Anguillano], whom I intended to visit, was serving a pri…
+  "Carlson" (5): no candidate fits: Q113331801 Carlson Manuel (undated and little known (3 sitelinks): a namesake); Q63537246 Carlson (undated and little known (0 sitelinks): a namesake); Q19724671 Radisson Hotel Group (first dated 1962, after 1930)
+        c03-p27: … Binneman himself,” explained my new friend, [Carlson]. “He’s a terribly wise man, the wisest in Od…
+  "Gabier" (5): no candidate fits: Q131798504 Q131798504 (first dated 2005, after 1930)
+        c21-p17: …giving me the address of a French Socialist, [Gabier]. He was the director of an insurance company…
+  "Glasser" (5): no candidate fits: Q3108560 Glasser (first dated 1983, after 1930); Q61993822 David Glasser (first dated 1936, after 1930)
+        c39-p32: …tions. Lenin’s two secretaries, Fotiyeva and [Glasser], did service as liaison officers. This is wh…
+  "Glazman" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c34-p23: …possible without my assisting stenographers, [Glazman] and Syermuks, and the younger assistant, Nec…
+  "Jew" (5): no candidate fits: Q229018 Jewel (first dated 1974, after 1930)
+        c02-p53: …At the opposite end lived a tall, dark, thin [Jew] who had the name of being a horse-thief and …
+  "Klyachko" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p32: …rticle. The next day, an old Russian émigré, [Klyachko], with whom I was very friendly, informed me …
+  "Kruglyakov" (5): Wikidata has no item of that name
+        c04-p21: …r theatrical in which a boy from our school, [Kruglyakov], played the part of a servant. Kruglyakov wa…
+  "Nesterenko" (5): no candidate fits: Q240121 Yulia Nestsiarenka (first dated 1979, after 1930)
+        c07-p23: …has and omegas, the beginnings and endings.” [Nesterenko], a carpenter, who, like his son, was a membe…
+  "Nina" (5): no candidate fits: Q234271 Nina Hartley (first dated 1959, after 1930); Q174957 Nina Simone (first dated 1933, after 1930); Q159099 Nina Hagen (first dated 1955, after 1930)
+        c43-p45: On the ninth of June, my daughter [Nina], my ardent supporter, died in Moscow. She wa…
+  "Schpentzer" (5): Wikidata has no item of that name
+        c03-p07: [Schpentzer] was about to marry the principal of the Stat…
+  "Schpentzers" (5): Wikidata has no item of that name
+        c03-p07: …ollowing spring; there I would live with the [Schpentzers] and attend the gymnasium. The tailor of the …
+  "Schwannebach" (5): Wikidata has no item of that name
+        c03-p32: …irector’s power had passed from the hands of [Schwannebach] into those of Nikolay Antonovich Kaminsky. H…
+  "Serebrovsky" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p17: …ent at the technology institute, a man named [Serebrovsky], who came of a wealthy family, but in his yo…
+  "Sundays" (5): no candidate fits: Q3357257 Sundays River (undated and little known (15 sitelinks): a namesake); Q124329480 Sundays (dated 2023, after 1930)
+        c01-p50: …me home for Christmas from their schools. On [Sundays], Ivan Vasilyevich, all washed and shaved, an…
+  "Sverchkov" (5): no candidate fits: Q20637731 Sverchkovo (undated and little known (5 sitelinks): a namesake); Q3006982 Sverchkovo, Ust-Kubinsky District, Vologda Oblast (undated and little known (5 sitelinks): a namesake); Q4410228 Sverchkovo (undated and little known (5 sitelinks): a namesake)
+        c14-p20: …m” was elected, and I was at the head of it. [Sverchkov], one of the prominent members of the Soviet,…
+  "Trotskyists" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c42-p05: … only to a limited degree, turned them into “[Trotskyists]” of the second order in the eyes of the bure…
+  "Zemstvo" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p112: …newspapers about it. It was spoken of in the [Zemstvo], and an inspector was sent to Yanovka. My fa…
+  "Bolshevist" (4): no candidate fits: Q112240388 Bolshevistic party festivity 1930 (undated and little known (0 sitelinks): a namesake)
+        c27-p02: …of the building that was preparing to rear a [Bolshevist] head over the city and the country.
+  "Donyetzk" (4): Wikidata has no item of that name
+        c36-p34: …hat we need is not an operative unity in the [Donyetzk] district but a general unity against Denikin…
+  "Frenchman" (4): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c04-p28: … grade with Burnande, whom we nicknamed “The [Frenchman],” though he was really a Swiss. In the schoo…
+  "Gromokley" (4): no candidate fits: Q12097964 Gromokliya River (undated and little known (7 sitelinks): a namesake)
+        c01-p23: …as not kept very accurately in the colony of [Gromokley], and many entries were made after the date o…
+  "Hence" (4): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c08-p19: …more slowly than the old was being cut down. [Hence], the attempt, so common in history, to prese…
+  "Kavalersky" (4): Wikidata has no item of that name
+        c30-p11: The [Kavalersky] building, opposite the Potyeshny Palace, bef…
+  "Kologrivov" (4): no candidate fits: Q4228105 Kologrivovka (undated and little known (3 sitelinks): a namesake); Q23847136 Kologrivovo (undated and little known (2 sitelinks): a namesake)
+        c05-p60: …y contact with two classmates, Rodzevich and [Kologrivov].
+  "Menshevism" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p22: … illness. But it has quite a definite name: “[Menshevism].” In an epoch of revolution, opportunism mea…
+  "Moissey Kharitonovich" (4): Wikidata has no item of that name
+        c02-p13: …y. They were a queer, mad lot. Their father, [Moissey Kharitonovich], was sixty years old, and was distinguished …
+  "Paulina Petrovna" (4): Wikidata has no item of that name
+        c01-p57: [Paulina Petrovna], a lady from Bobrinetz, came to stay with us…
+  "Red Flag" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c34-p28: … a whole was decorated with the order of the [Red Flag].
+  "Semyonov-Tyanshansky" (4): Wikidata has no item of that name
+        c43-p09: …. Before we left Moscow, Seryozha had got us [Semyonov-Tyanshansky]’s book on Turkestan, a scientific work, and …
+  "Soviet of Workers" (4): Wikidata has no item of that name
+        c14-p03: … “I did not attribute much importance to the [Soviet of Workers]. Nor did it have any.” This only proves that…
+  "Stupishin" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c30-p17: …several emperors in their time. One of them, [Stupishin], a little, clean-shaven man, was a dutiful f…
+  "Uncle Abram" (4): Wikidata has no item of that name
+        c02-p52: …r. On the same courtyard, in the main house, [Uncle Abram] ruled. He treated his nephews and nieces wit…
+  "Uncle Gregory" (4): Wikidata has no item of that name
+        c01-p43: … into the stoves and watch it blaze up. Once [Uncle Gregory] found my younger sister and me alone in the …
+  "Andreyeva" (3): no candidate fits: Q20446683 Andrejeva (undated and little known (3 sitelinks): a namesake); Q32228097 Andreyeva (undated and little known (1 sitelinks): a namesake); Q32228103 Andreyeva (undated and little known (1 sitelinks): a namesake)
+        c16-p03: …sheviks. With him was the well-known actress [Andreyeva]. We went about London together.
+  "Austro-German" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p55: …f the Czech party were more radical than the [Austro-German] party, and that the legitimate dissatisfacti…
+  "Babbitts" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p14: …n leader, usually the most prosperous of the [Babbitts]. They tolerate all ideas, provided they do n…
+  "Babenko" (3): no candidate fits: Q4074287 Babenkove (undated and little known (10 sitelinks): a namesake); Q3920806 Babenkove (undated and little known (7 sitelinks): a namesake); Q47113467 Babenko (undated and little known (0 sitelinks): a namesake)
+        c07-p28: …ed me to a friend of his, another sectarian, [Babenko], who had a little house of his own with appl…
+  "Binneman" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p29: … with the boys.” This heavy-jawed admirer of [Binneman] turned out to be a most obstinate sluggard a…
+  "Butov" (3): no candidate fits: Q11706192 Butov (undated and little known (3 sitelinks): a namesake); Q11706195 Butovice (undated and little known (5 sitelinks): a namesake); Q11706194 Butovice (undated and little known (2 sitelinks): a namesake)
+        c43-p21: …Syermuks and Poznansky were sent into exile. [Butov], the quiet industrious Butov, was arrested, …
+  "Byeloborodova" (3): Wikidata has no item of that name
+        c43-p07: …ons burst out, followed by our women guests, [Byeloborodova] and Joffe. They all forced their way through…
+  "Chairman of the Revolutionary Military Council" (3): Wikidata has no item of that name
+        c34-n02: [1] The train of the [Chairman of the Revolutionary Military Council].—Translator.
+  "Dasha" (3): no candidate fits: Q125157260 Dasha (first dated 2000, after 1930); Q2302686 Dasha Astafieva (first dated 1985, after 1930); Q3016743 Dasha (first dated 1976, after 1930)
+        c03-p11: … noticeable rôle in my life. The first maid, [Dasha], made me her secret confidant, entrusting he…
+  "Eintracht" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p27: … stanchion of support in the workers’ union, [Eintracht], which was international in its membership. …
+  "Esthonian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c34-p24: …ilt machine which my excellent chauffeur, an [Esthonian] named Puvi, considered the very best machine…
+  "Fahrenheit" (3): no candidate fits: Q202009 Fahrenheit 451 (first dated 1951, after 1930)
+        c09-p02: …r wide open, at a temperature of 35 degrees ([Fahrenheit]) below zero.
+  "Fisher" (3): no candidate fits: Q4963747 Brian Fisher (first dated 1964, after 1930); Q21259007 Elizabeth M. C. Fisher (undated and little known (1 sitelinks): a namesake); Q131547856 Fisher (first dated 2004, after 1930)
+        c32-p58: …but nonsense is just as tenacious. Professor [Fisher] of America, in a big book describing the fir…
+  "Grafov" (3): no candidate fits: Q21335816 Grafovka, Shebekinsky District, Belgorod Oblast (undated and little known (10 sitelinks): a namesake); Q21335818 Grafovka (undated and little known (9 sitelinks): a namesake); Q117319171 Boris Grafov (undated and little known (0 sitelinks): a namesake)
+        c26-p15: …The canteen was in charge of a soldier named [Grafov]. When the baiting of the Bolsheviks was at i…
+  "Hall of Columns" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c34-p07: …said to the young commanders gathered in the [Hall of Columns] in Moscow: “Give me three thousand deserters…
+  "Hello" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p38: …spite of being offended, I do not run away. “[Hello]!” says the old man, climbing the barn stairs…
+  "House of Preliminary Detention" (3): Wikidata has no item of that name
+        c15-p01: … the Peter-Paul fortress, and finally in the [House of Preliminary Detention]. Before we were sent to Siberia we were move…
+  "Kaloshino" (3): no candidate fits: Q4210306 Kaloshino (undated and little known (4 sitelinks): a namesake)
+        c40-p21: …van Vasilyevich Zaytzev, from the village of [Kaloshino], on the river Dubna. This locality is known …
+  "Kostya R" (3): no candidate fits: Q465577 Kostyantyn Rurak (first dated 1974, after 1930); Q36608478 Konstantyn Romaschenko (first dated 1969, after 1930)
+        c03-p54: … preparatory class I became very chummy with [Kostya R]., the son of a physician. Kostya was one yea…
+  "Kurday" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c43-p16: …ifficult part of the journey. We crossed the [Kurday] mountain range. Bitter cold. The weight of t…
+  "Leitner" (3): no candidate fits: Q57069835 Rupert Leitner (first dated 1958, after 1930)
+        c16-p33: …er Austrian Marxists privately admitted that [Leitner], the foreign-news editor, had gone too far. …
+  "Lenin-Trotsky" (3): Wikidata has no item of that name
+        c22-p13: …s well. She waged many a battle against the “[Lenin-Trotsky]” régime, only to bow most movingly later on …
+  "Little Tatyana" (3): Wikidata has no item of that name
+        c01-p103: …would be lying side by side, Big Tatyana and [Little Tatyana]. Afanasy, the stable boy, son of Pud the ste…
+  "Organizational" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c37-p06: “The [Organizational] and Political Bureau of the Central Committe…
+  "Paul School" (3): no candidate fits: Q107005342 Paul Schoolmeesters (undated and little known (1 sitelinks): a namesake)
+        c03-p24: The St. [Paul School] had originally been a German institution. It…
+  "Pokrovsky Alley" (3): Wikidata has no item of that name
+        c03-p08: …s ahead. There was the pier, the cabman, the [Pokrovsky Alley], and a big old house where the School for Gi…
+  "Police Department" (3): no candidate fits: Q7895202 University of California Police Department (first dated 1947, after 1930)
+        c12-p42: …man named Harting, afterward reported to the [Police Department] that “the Brussels police were surprised to …
+  "Roshkovsky" (3): Wikidata has no item of that name
+        c15-p22: … residents in Berezov was the land-surveyor, [Roshkovsky]. I discussed the question of escape with him…
+  "Shrentsel" (3): Wikidata has no item of that name
+        c07-p33: …ly learned in conversation that the mechanic [Shrentsel], who had been posing as a full-fledged engin…
+  "Social Revolution" (3): no candidate fits: Q30601436 Socialist Revolutionary Party (undated and little known (2 sitelinks): a namesake); Q139723188 Social Revolutions in the Modern World (undated and little known (0 sitelinks): a namesake)
+        c13-p14: …ies brought me closer to the problems of the [Social Revolution], and, for me, definitely transformed the con…
+  "South Russian Workers" (3): Wikidata has no item of that name
+        c07-p34: We called our organization the [South Russian Workers]’ Union, intending to include workers from ot…
+  "Stalinites" (3): Wikidata has no item of that name
+        c34-p23: …lution. Glazman was driven to suicide by the [Stalinites], and Syermuks has been shut away in the wild…
+  "Thälmanns" (3): no candidate fits: Q15060355 Thalmannsfeld (undated and little known (2 sitelinks): a namesake); Q77476294 Thalmannsbach (undated and little known (0 sitelinks): a namesake)
+        c28-p07: …riod of the epigone decline, by the Cachins, [Thälmanns], and others of the hangers-on of the October…
+  "Theodosia Antonovna" (3): Wikidata has no item of that name
+        c01-p25: …red to Dembovsky. Put down, too, that I gave [Theodosia Antonovna] one hundred roubles when I was in Elizavetgr…
+  "Ukrainians" (3): no candidate fits: Q1976275 Ukrainian Argentine (undated and little known (7 sitelinks): a namesake)
+        c31-p40: …imself records in his diary, in inciting the [Ukrainians] to come out against the Soviet delegation wi…
+  "Yashka" (3): no candidate fits: Q6568598 Yashka (undated and little known (4 sitelinks): a namesake); Q34958168 Yashka (undated and little known (1 sitelinks): a namesake); Q34958179 Yashka (undated and little known (1 sitelinks): a namesake)
+        c01-p81: The fireman [Yashka] was a surly, red-haired man of thirty who ne…
+  "Yavitch" (3): Wikidata has no item of that name
+        c08-p03: … the same cell with a young bookbinder named [Yavitch]. The cell was a very large one; it could hol…
+  "Admiral Zelenoy" (2): Wikidata has no item of that name
+        c03-p65: …rsonage in town was the governor, the former [Admiral Zelenoy] 2d. He combined absolute power with an uncur…
+  "Akashev" (2): Wikidata has no item of that name
+        c33-p17: …tion service. I called up an engineer-pilot, [Akashev], who, though an anarchist by conviction, was…
+  "Antid Oto" (2): Wikidata has no item of that name
+        c09-p08: …y eye. So for several years I signed myself “[Antid Oto],” and jestingly explained to my friends that…
+  "Aunt Fenya" (2): Wikidata has no item of that name
+        c01-p12: …yed with dolls which we made ourselves. Once [Aunt Fenya] and Aunt Raisa, my father’s sisters, made so…
+  "Big Tatyana" (2): Wikidata has no item of that name
+        c01-p103: …he two Tatyanas would be lying side by side, [Big Tatyana] and Little Tatyana. Afanasy, the stable boy,…
+  "Bloody Sunday" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-n12: …. The day has become known in Russia as “The [Bloody Sunday].”—Translator.
+  "Bolshevik Central Committee" (2): Wikidata has no item of that name
+        c13-p20: …n whom I met in Kiev. He was a member of the [Bolshevik Central Committee] and had at his disposal a large and well-equ…
+  "Bolshevik-Leninists" (2): Wikidata has no item of that name
+        c44-p14: …or the war of real extermination against the [Bolshevik-Leninists]. The world bourgeoisie and the world Menshev…
+  "Bolshevists" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p27: …in opposition to the majority of the leading [Bolshevists], I proposed boycotting the pre-parliament, L…
+  "British General Council" (2): Wikidata has no item of that name
+        c42-p23: … its hope of an evolution to the left by the [British General Council], and of a gradual and painless penetration o…
+  "Catholics" (2): no candidate fits: Q1736306 Catholics (dated 1972, after 1930)
+        c05-p42: “We are [Catholics],” came the answer.
+  "Chief Concessions Committee" (2): Wikidata has no item of that name
+        c42-p29: …s came to me by scores in the offices of the [Chief Concessions Committee]. Many younger comrades thought the patent ba…
+  "Colonel Morris" (2): Wikidata has no item of that name
+        c23-p06: …til the next morning did the camp commander, [Colonel Morris], in answer to our repeated demands and prote…
+  "Control Commission" (2): no candidate fits: Q190319 Control Commission of the Communist Party of the Soviet Union (undated and little known (10 sitelinks): a namesake)
+        c39-p58: … that Ordzhonikidze would become head of the [Control Commission] that Lenin was planning to create to fight S…
+  "Cupid" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c30-p15: …hours in a thin, silver voice from beneath a [Cupid] and Psyche. Everything in the room was incom…
+  "Czardom" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p04: …e Russian revolutionaries to make peace with [Czardom]. Now he was going to Petrograd to invite the…
+  "Czechs" (2): no candidate fits: Q139733783 CZECHS, GERMANS, JEWS? (undated and little known (0 sitelinks): a namesake)
+        c16-p55: …row all or even the principal blame upon the [Czechs]. There was plenty of evidence that the rank …
+  "Dembovskys" (2): Wikidata has no item of that name
+        c02-p01: …or less from Yanovka lay the property of the [Dembovskys]. My father leased land from them and was con…
+  "Dunka" (2): no candidate fits: Q4170830 Dunka (undated and little known (1 sitelinks): a namesake); Q5315341 Dunka River (undated and little known (2 sitelinks): a namesake); Q5315345 Dunkard Creek (undated and little known (2 sitelinks): a namesake)
+        c01-p85: …hka, the housemaid, came in to tell us. “But [Dunka] isn’t here, she has gone home for the holida…
+  "Falz" (2): no candidate fits: Q21535528 Falz (first dated 1990, after 1930); Q1395044 Falzer Kopf (undated and little known (6 sitelinks): a namesake)
+        c02-p30: … founder of this family, who was called only [Falz] in those days, without the Fein, had been a …
+  "Fascists" (2): no candidate fits: Q139685568 Fascists (undated and little known (0 sitelinks): a namesake)
+        c15-p48: …ctivists were friendly. In 1917, they became [Fascists], and bitter enemies of the October revolutio…
+  "Fauxpas" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p40: …ef of the so-called juridical police, Bidet-“[Fauxpas],” played an important part. He was the heart…
+  "General Lavergne" (2): Wikidata has no item of that name
+        c29-p64: …eral Niessel was replaced by the insinuating [General Lavergne]. The truce did not last long, however. The F…
+  "Georgian Bolsheviks" (2): Wikidata has no item of that name
+        c41-p10: …governor-general. Lenin’s note promising the [Georgian Bolsheviks] his full support against Stalin, Dzherzhinsk…
+  "Georgy Valentinovitch" (2): Wikidata has no item of that name
+        c12-p06: …esting and superior manner characteristic of [Georgy Valentinovitch] on such occasions. But of course Lenin could…
+  "Ghertopanov" (2): Wikidata has no item of that name
+        c02-p12: …peak of aristocratic ruin was reached in the [Ghertopanov] family. A large village and a whole county w…
+  "Gregorian" (2): no candidate fits: Q4993501 Gregorian Bivolaru (first dated 1952, after 1930)
+        c14-n02: …lution, and corresponds to October 30 in the [Gregorian] calendar a difference of thirteen days. Wher…
+  "Guesdists" (2): Wikidata has no item of that name
+        c11-p26: …I took part in a street demonstration of the [Guesdists] and shouted diligently, with the rest, all s…
+  "Gushchino" (2): no candidate fits: Q579164 Gushchino (undated and little known (5 sitelinks): a namesake); Q18774006 Gushchino (undated and little known (3 sitelinks): a namesake); Q4153155 Gushchino (undated and little known (3 sitelinks): a namesake)
+        c40-p23: “We shall go to [Gushchino], the duck rested there in the evening.”
+  "House of Commons" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c37-p13: … Bonar Law, then the British Premier, in the [House of Commons] quoted my letter to the French communists as…
+  "International Socialist Congress" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p25: …ian mystic who, a few months earlier, at the [International Socialist Congress] at Stuttgart, had prophesied the date and ho…
+  "Ioltukhovksy" (2): Wikidata has no item of that name
+        c25-p20: …enko had no disclosures to make. The name of [Ioltukhovksy] was no secret to any one. During the war, th…
+  "Kantian" (2): no candidate fits: Q12881454 Nea Koroni (undated and little known (5 sitelinks): a namesake); Q24515703 Kantiansaari (undated and little known (2 sitelinks): a namesake); Q49372477 Ba Kantiang Bay (undated and little known (2 sitelinks): a namesake)
+        c11-p29: …ld Kuno Fischer, but I wasn’t tempted by his [Kantian] teaching. The normative philosophy was forei…
+  "Katya" (2): no candidate fits: Q76861 Katja Kassin (first dated 1979, after 1930); Q21592158 Katya Zamolodchikova (first dated 1982, after 1930); Q5215874 Yekaterina Samutsevich (first dated 1982, after 1930)
+        c10-p37: …Russia, you may ring my bell, even at night. [Katya], Katya,” he called out suddenly. His Russian…
+  "Kiev Hostelry" (2): Wikidata has no item of that name
+        c24-p17: … I found with great difficulty a room in the [Kiev Hostelry]. On our second day there, a resplendent youn…
+  "Kirghizes" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c43-p24: …In the bazaar in the centre of the town, the [Kirghizes] sat in the mud at the doorsteps of their sho…
+  "Kuzmyenko" (2): Wikidata has no item of that name
+        c42-p10: …ft with a diplomatic passport in the name of [Kuzmyenko], a member of the Ukrainian collegium of the …
+  "Laborites" (2): Wikidata has no item of that name
+        c45-p30: … priests. Until now, I had thought the pious [Laborites], though little informed in matters of Social…
+  "Litkens" (2): Wikidata has no item of that name
+        c13-p22: …te bound me for a long time after. It was in [Litkens]’ house on Zabalkansky Prospect, in the schoo…
+  "Loghinov" (2): Wikidata has no item of that name
+        c24-p17: …. “You don’t recognize me?” I did not. “I am [Loghinov].” And as I looked at the debonair young offi…
+  "Lyovik" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p32: “When [Lyovik] entered the school, the question of religion…
+  "Madame Sumenson" (2): Wikidata has no item of that name
+        c25-p28: …aries, Ganetsky and Kozlovsky, and a certain [Madame Sumenson], of whom no one could give any information a…
+  "Minister of the Interior" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n28: …Education, in 1901. Balmashov shot Sipyagin, [Minister of the Interior], in 1902.—Translator.
+  "Mizkevic" (2): Wikidata has no item of that name
+        c05-p48: …odox Russians in White Russia and Lithuania. [Mizkevic], a lanky, dark-skinned boy, turned green and…
+  "Monday" (2): no candidate fits: Q93969529 Monday (first dated 2002, after 1930)
+        c03-p53: … village and back. When Carlson showed up on [Monday] with a sunburned nose from which the skin wa…
+  "Monserrat" (2): no candidate fits: Q284342 Monserrato (first dated 1991, after 1930); Q27922267 Victor J. Monserrat (undated and little known (1 sitelinks): a namesake); Q114407256 Monserrath Felix-Portillo (undated and little known (0 sitelinks): a namesake)
+        c21-p65: … the Spanish Transatlantic Company’s steamer [Monserrat], which delivered its live and dead cargo at …
+  "Monsieur Bidet" (2): Wikidata has no item of that name
+        c21-p44: “But, [Monsieur Bidet], you were not very polite to me in Paris.”
+  "Nazar Stodolya" (2): no candidate fits: Q12132169 Nazar Stodolya (undated and little known (2 sitelinks): a namesake)
+        c04-p20: …uite wasted. “It seems you did not like the ‘[Nazar Stodolya]’ at all—did you?” asked Moissey Filippovich.…
+  "New Year" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p73: …the boat congratulates every one else on the [New Year]. Two New Years of the war I have spent in Fr…
+  "Ninushka" (2): Wikidata has no item of that name
+        c43-n50: [3] Ninochka and [Ninushka], Zinochka and Zinushka, are endearing diminu…
+  "Novak" (2): no candidate fits: Q3074670 Novak (undated and little known (10 sitelinks): a namesake); Q5812 Novak Djokovic (first dated 1987, after 1930); Q13631994 Novaki, Sopje (undated and little known (12 sitelinks): a namesake)
+        c06-p08: …e private gymnasium maintained by the Czech, [Novak]; that there had been arrests; that Novak, wh…
+  "Objectivity" (2): no candidate fits: Q20195760 Objectivity (first dated 1962, after 1930); Q7075090 Objectivity and Liberal Scholarship (dated 1997, after 1930)
+        c00-p07: [Objectivity] is not the pretended indifference with which…
+  "Oglbu" (2): Wikidata has no item of that name
+        c15-p48: …h my family in a comfortable little place in [Oglbu], near Helsingfors, where some time afterward…
+  "Oliver Twist" (2): no candidate fits: Q164974 Oliver Twist (first dated 2026, after 1930); Q7087902 Oliver Twist (undated and little known (9 sitelinks): a namesake)
+        c04-p14: …nd by way of consolation was given Dickens’ “[Oliver Twist].” The remark of the doctor in the nursing ho…
+  "Organizational Bureau" (2): Wikidata has no item of that name
+        c39-p24: … so unexpectedly. “That seems to be it.” The [Organizational Bureau] meant the very heart of Stalin’s apparatus.
+  "Pastor Binneman" (2): Wikidata has no item of that name
+        c03-p27: …that speaking?” I asked, all agitated. “It’s [Pastor Binneman] himself,” explained my new friend, Carlson. …
+  "Perevyerzev" (2): Wikidata has no item of that name
+        c25-p25: …about it. Even the poor minister of justice, [Perevyerzev], was not informed of it. That is the meaning…
+  "Province of Kherson" (2): Wikidata has no item of that name
+        c01-p112: … In the years when the harvest was good, the [Province of Kherson] alone would require two or three hundred tho…
+  "Provisional Russian" (2): Wikidata has no item of that name
+        c23-p18: …dy from the German embassy, to overthrow the [Provisional Russian] government.” This, at least, was plain speak…
+  "Public Library" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p32: … increased in number. At the entrance of the [Public Library], I met a spectacled worker. We looked at eac…
+  "Purin" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c35-p41: …tar fell in battle. Comrades Prede, Draudin, [Purin], Chernyavtzev, Kuprievich, and Tesnek were w…
+  "Quantum" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p19: …the doctor would ask. “Yes,” I would reply. “[Quantum] satis?” he continued. “Quantum satis,” I ans…
+  "Red Petrograd" (2): no candidate fits: Q139685269 Red Petrograd (undated and little known (0 sitelinks): a namesake)
+        c35-p16: …e rest of the world the news spread that the [Red Petrograd] had fallen. A Swedish newspaper wrote of “a …
+  "Rodzevich" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p60: …cuttingly in my contact with two classmates, [Rodzevich] and Kologrivov.
+  "Roumanian Socialist" (2): Wikidata has no item of that name
+        c17-p26: …Rakovsky was the organizer and leader of the [Roumanian Socialist] party, which later joined the Communist Inte…
+  "Russian Gazette" (2): Wikidata has no item of that name
+        c14-p07: …newspapers. With Parvus I took over the tiny [Russian Gazette] and transformed it into a fighting organ for…
+  "Saturday" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p18: …e me to take to the rabbi to have killed for [Saturday].” The penetrating shrieks continued at regul…
+  "Scheidemanns" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p20: …oo great for him. And beyond him one saw the [Scheidemanns], the Eberts, the Welses.
+  "Second Congress" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p03: …ves felt. Later on, through the split at the [Second Congress] of the party, the Iskra adherents were divid…
+  "Second Duma" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p14: …esented the Social Democratic faction in the [Second Duma]. Even in those early days, he was a splendid…
+  "Serbians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p09: …usly pleased with it, and spoke abusively of [Serbians] and Russians, making little distinction betw…
+  "Sergeant Olsen" (2): Wikidata has no item of that name
+        c23-p05: …liation before a dozen men. I still remember [Sergeant Olsen], a Swedish-Canadian with a red head of the c…
+  "Siberian Union" (2): Wikidata has no item of that name
+        c09-p31: …ewspaper articles, and proclamations for the [Siberian Union] immediately looked small and provincial to m…
+  "Skoropis-Ioltukhovsky" (2): Wikidata has no item of that name
+        c25-p21: …ral staff) and that he stayed at the home of [Skoropis-Ioltukhovsky], as I later learned for myself.” And that’s …
+  "Socialist-Revolutionist" (2): Wikidata has no item of that name
+        c24-p05: …oostrov, Uritzky was assassinated by a young [Socialist-Revolutionist].[1] It was in the welcoming delegation that …
+  "Stundists" (2): Wikidata has no item of that name
+        c07-p13: …other day I explained the whole truth to the [Stundists] with navy-beans.”
+  "Technological Institute" (2): no candidate fits: Q25403118 Technological Institute of Ciudad Victoria (first dated 1975, after 1930); Q5917829 Technological Institute of Chetumal (first dated 1975, after 1930)
+        c13-p18: …his own shadow, then with a professor at the [Technological Institute], then with some widow who had liberal views.…
+  "Teryeschenko" (2): Wikidata has no item of that name
+        c25-p01: …irs (in May, it was no longer Miliukoff, but [Teryeschenko]) I described my Atlantic Odyssey. My argumen…
+  "Thunderer" (2): no candidate fits: Q131445082 Thunderer (dated 2007, after 1930)
+        c21-p41: … War Commissariat informed me that Bidet—the [Thunderer], Bidet—was under arrest in one of the Soviet…
+  "Tolstoyan" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p59: …cialist sympathies, tinged with Populist and [Tolstoyan] ideas. Political subjects were never openly …
+  "Valyentinov" (2): Wikidata has no item of that name
+        c43-p39: …obrazhensky’s proposals wrong. Byeloborodov, [Valyentinov].’ From Rakovsky, I received a letter yesterd…
+  "Vetrova" (2): no candidate fits: Q11837508 Vetrová skala (undated and little known (5 sitelinks): a namesake); Q7923777 Vetrovala Peak (undated and little known (4 sitelinks): a namesake); Q21611687 Zinaida I. Vetrova (first dated 1931, after 1930)
+        c07-p04: … heroes. In February, 1897, a woman student, [Vetrova], burned herself to death in the Peter-Paul f…
+  "Vienna Pravda" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p05: …d to-day a follower of Stalin, writes of the [Vienna Pravda] in his memoirs: “In this paper, he [Trotsky]…
+  "Vikentiyev" (2): Wikidata has no item of that name
+        c14-p06: … Petersburg. Under the names of Mr. and Mrs. [Vikentiyev], we rented a room in the apartment of a man …
+  "Vperyodovists" (2): Wikidata has no item of that name
+        c36-p53: …ged to the group of the extreme left, or the [Vperyodovists], as they were called from the name of their …
+  "War Commissariat" (2): Wikidata has no item of that name
+        c21-p41: … the summer of 1918, a telephone call to the [War Commissariat] informed me that Bidet—the Thunderer, Bidet—…
+  "Whence" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p60: …he existing order, of injustice, of tyranny. [Whence] did it come? It came from the conditions exi…
+  "Yarmolyenko" (2): Wikidata has no item of that name
+        c25-p15: …In April, a Ukrainian officer by the name of [Yarmolyenko] came to General Alexeyev at Headquarters.” W…
+  "You’d" (2): no candidate fits: Q2526547 You Don't Come Close (dated 2001, after 1930)
+        c05-p09: …ythe, if you go on like this,” said Arkhip. “[You’d] better learn from your father.” A woman bind…
+  "Zhivodyor" (2): Wikidata has no item of that name
+        c36-p14: …ial representative in Moscow, a sailor named [Zhivodyor], to extort supplies for its army. When we ti…
+  "Zlotchansky" (2): Wikidata has no item of that name
+        c03-p36: The second mathematician, [Zlotchansky], was the opposite of Yurchenko. He was thin,…

@@ -695,7 +695,7 @@ Review: not fed until a human flips them (overrides): 219
   0.74  Q102728    place                    Ypres (1)                                       Ypres — city in West Flanders, Belgium
         the name is its label; undated; 84 sitelinks; 1 mention; next: Q7384956 Ypres Tower
 
-Book-only names: 41, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+Book-only names: 40, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
   "Iranian Upland": 'Q237660', // Iranian plateau (in the shelf)
   "Sinan": 'Q5826', // Xi'an (in the shelf)
   "middle classes": 'Q241588', // middle class (in the shelf)
@@ -718,7 +718,6 @@ Book-only names: 41, names the lake does not get as aliases, since they would ta
   "Kottbus": 'Q3214', // Cottbus (in the shelf)
   "Liauho": 'Q559661', // Liao River (in the shelf)
   "Lloyd George": 'Q134982', // David Lloyd George (in the shelf)
-  "Lord Rosebery": 'Q244620', // Archibald Primrose, 5th Earl of Rosebery (in the shelf)
   "Magellan": 'Q1496', // Ferdinand Magellan (in the shelf)
   "Mejerdeh": 'Q340043', // Medjerda River (in the shelf)
   "Mr. H. G. Wells": 'Q42511', // H. G. Wells (in the shelf)

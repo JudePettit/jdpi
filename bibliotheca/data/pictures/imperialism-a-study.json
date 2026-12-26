@@ -1,0 +1,90 @@
+{
+ "slug": "imperialism-a-study",
+ "built": "2026-12-26",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "imperial-federation-map-1886",
+   "place": "front",
+   "file": "File:Imperial Federation, Map of the World Showing the Extent of the British Empire in 1886.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Imperial_Federation,_Map_of_the_World_Showing_the_Extent_of_the_British_Empire_in_1886.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Imperial_Federation%2C_Map_of_the_World_Showing_the_Extent_of_the_British_Empire_in_1886.jpg/500px-Imperial_Federation%2C_Map_of_the_World_Showing_the_Extent_of_the_British_Empire_in_1886.jpg",
+   "width": 500,
+   "height": 372,
+   "title": "A map of the world in 1886: areas under British control are highlighted in red.",
+   "author": "Walter Crane",
+   "date": "1886-07-24",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Walter Crane",
+     "year": 1915,
+     "source": "https://www.wikidata.org/wiki/Q660917"
+    }
+   ],
+   "bytes": 85235,
+   "read": "2026-12-26",
+   "alt": "A map of the world of 1886 with the British Empire in red, set in a border where Britannia sits on a globe among figures of the peoples and animals of its colonies",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     55,
+     1.04
+    ],
+    "to": [
+     60,
+     45,
+     1.14
+    ],
+    "seconds": 28
+   }
+  },
+  {
+   "id": "rhodes-colossus-punch-1892",
+   "place": {
+    "chapters": [
+     203,
+     203
+    ]
+   },
+   "file": "File:Rhodes Colossus Punch 1892 (crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhodes_Colossus_Punch_1892_(crop).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Rhodes_Colossus_Punch_1892_%28crop%29.jpg/500px-Rhodes_Colossus_Punch_1892_%28crop%29.jpg",
+   "width": 500,
+   "height": 669,
+   "title": "The Rhodes Colossus - Striding from Cape Town to Cairo : Caricature of Cecil John Rhodes , after he announced plans for a telegraph line and railroad from Cape…",
+   "author": "Edward Linley Sambourne",
+   "date": "10 December 1892",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Edward Linley Sambourne",
+     "year": 1910,
+     "source": "https://www.wikidata.org/wiki/Q504621"
+    }
+   ],
+   "bytes": 118856,
+   "read": "2026-12-26",
+   "alt": "Cecil Rhodes, drawn as a giant in a cartoon in Punch of 1892, stands over a map of Africa with one foot in Cairo and the other at the Cape, a telegraph wire held between his outstretched hands and a sun helmet in one of them",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     35,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

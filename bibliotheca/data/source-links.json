@@ -8738,6 +8738,145 @@
    "entry": true
   },
   {
+   "work": "my-life-trotsky",
+   "wq": "Q3273600",
+   "part": null,
+   "subject": {
+    "q": "Q33391",
+    "label": "Leon Trotsky",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "He signs the foreword in 1929 and tells his own life in the first person, from Yanovka (chapter 1) to his exile in Turkey (chapter 45).",
+   "source": [
+    {
+     "book": "my-life-trotsky",
+     "ch": 0
+    },
+    {
+     "book": "my-life-trotsky",
+     "ch": 1
+    },
+    {
+     "book": "my-life-trotsky",
+     "ch": 45
+    }
+   ],
+   "confidence": "high",
+   "why": "His own account of his life.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "my-life-trotsky",
+   "wq": "Q3273600",
+   "part": null,
+   "subject": {
+    "q": "Q42976",
+    "label": "October Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 12
+    }
+   ],
+   "evidence": "Chapter 27 tells the night of the rising in Petrograd from inside the Smolny, where he, chairman of the Petrograd Soviet (chapter 24), was one of its leaders; Wikidata dates the revolution to 1917, within his life.",
+   "source": [
+    {
+     "book": "my-life-trotsky",
+     "ch": 24
+    },
+    {
+     "book": "my-life-trotsky",
+     "ch": 27
+    },
+    {
+     "wd": "Q33391",
+     "p": "P569"
+    },
+    {
+     "wd": "Q33391",
+     "p": "P570"
+    },
+    {
+     "wd": "Q42976",
+     "p": "P580"
+    },
+    {
+     "wd": "Q42976",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1879,
+     "Q33391",
+     "P569"
+    ],
+    "died": [
+     1940,
+     "Q33391",
+     "P570"
+    ],
+    "start": [
+     1917,
+     "Q42976",
+     "P580"
+    ],
+    "end": [
+     1917,
+     "Q42976",
+     "P582"
+    ],
+    "written": [
+     1929,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "One of the leaders of the rising tells it as he lived it.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
+   "work": "imperialism-a-study",
+   "wq": "Q5552559",
+   "part": null,
+   "subject": {
+    "q": "Q7260",
+    "label": "imperialism",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "OUTSIDE",
+   "flags": [],
+   "evidence": "The preface calls the book a study of modern imperialism and one of social pathology: Part I traces its economic origins with statistics, and Part II investigates its theory and practice and its effects on the subject peoples and on the nations engaged in it. The author writes as its critic, not its exponent.",
+   "source": [
+    {
+     "book": "imperialism-a-study",
+     "ch": 0
+    },
+    {
+     "book": "imperialism-a-study",
+     "ch": 106
+    },
+    {
+     "book": "imperialism-a-study",
+     "ch": 202
+    }
+   ],
+   "confidence": "medium",
+   "why": "The whole book is an account and critique of imperialism.",
+   "judged": "2026-12-26",
+   "entry": true
+  },
+  {
    "work": "free-trade",
    "wq": null,
    "part": null,

@@ -635,6 +635,8 @@ describe('Screens only: pictures and screens in turn', () => {
       'hind-swaraj': 'no Kino film has its scenes yet',
       'the-jewish-state': 'no Kino film has its scenes yet',
       'memoirs-of-a-chinese-revolutionary': 'no Kino film has its scenes yet',
+      'my-life-trotsky': 'no Kino film has its scenes yet',
+      'imperialism-a-study': 'no Kino film has its scenes yet',
       'free-trade': 'no Kino film has its scenes yet',
       'j-accuse': 'no Kino film has its scenes yet',
       'junius-pamphlet': 'no Kino film has its scenes yet',

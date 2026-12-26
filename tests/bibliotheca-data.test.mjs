@@ -392,6 +392,8 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
         // (or, since 25 December 2026, a text the National Archives transcribes that no officer of the government wrote: the
         // Zimmermann telegram's decode)
         || (e.web.site === 'nara' && /^https:\/\/www\.archives\.gov\/milestone-documents\/[\w-]+$/.test(e.web.url) && /National Archives.*public domain/.test(e.web.licence))
+        // (or, since 26 December 2026, a book as the Marxists Internet Archive transcribes it, page by page: Trotsky's My Life)
+        || (e.web.site === 'marxists' && /^https:\/\/www\.marxists\.org\/archive\/[\w\/-]+\/$/.test(e.web.url) && e.web.pages?.length > 0 && /public domain/.test(e.web.licence))
         // (or, since 23 December 2026, a treaty as Foreign Relations of the United States prints it: an official act)
         || (e.web.site === 'frus' && e.author?.role === 'parties' && /Foreign Relations of the United States.*public domain/.test(e.web.licence))
         // (or, since 24 December 2026, an Act legislation.gov.uk keeps only as its original print PDF, typed from the PDF's page
@@ -844,6 +846,11 @@ const STATED = {
   'the-jewish-state': { n: range(0, 5), notes: 9, verse: 0, words: [27900, 28500] },
   // Sun Yat-sen's Memoirs of a Chinese Revolutionary: the preface (0), the eight chapters and the two appendices (9, 10).
   'memoirs-of-a-chinese-revolutionary': { n: range(0, 10), notes: 3, verse: 0, words: [58200, 59000] },
+  // Trotsky's My Life: the foreword (0), the forty-five chapters and the forty-three notes.
+  'my-life-trotsky': { n: range(0, 45), notes: 43, verse: 0, words: [227500, 229400] },
+  // Hobson's Imperialism: the preface (0), the introduction (1), Part I's seven chapters (101-107) and Part II's seven (201-207);
+  // 143 paragraphs of notes, and the twenty-nine tables, which are verse.
+  'imperialism-a-study': { n: [0, 1, ...range(101, 107), ...range(201, 207)], notes: 143, verse: 29, words: [108600, 109600] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -1007,6 +1014,14 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.match(book.edition.url, /^https:\/\/www\.legislation\.gov\.uk\/ukpga\//, at('edition url'));
       assert.ok(existsSync(join(ROOT, 'bibliotheca/scripts/typed', e.web.typed)), at('the typed text is in the repository'));
       assert.match(book.edition.licence, /typed from the PDF’s .* page images and checked word by word against that layer\. Contains public sector information licensed under the Open Government Licence v3\.0\./, at('licence'));
+    } else if (e.web?.site === 'marxists') {
+      // A book as the Marxists Internet Archive transcribes it (webtext.mjs; 26 December 2026: Trotsky's My Life), compared with
+      // the scanned print; its author dead over seventy years, no government's work.
+      assert.ok(!e.rights.usGovernment && !e.rights.official && !e.rights.licence, at('a book by its author'));
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/www\.marxists\.org\/archive\//, at('edition url'));
+      assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
+      assert.match(book.edition.licence, /Marxists Internet Archive’s transcription.*compared word by word.*public domain\.$/, at('licence'));
     } else if (e.web) {
       // A work of the United States Government read on one page of the government's own (webtext.mjs): the Office of
       // the Historian's Foreign Relations of the United States, the National Archives' transcript, or (since 23 December 2026)
@@ -1153,7 +1168,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // International's Theses and Statutes, Hind Swaraj, The Jewish State and Sun Yat-sen's Memoirs.
   // and step 8's Batch 12 (26 December 2026): Corbett's Some Principles of Maritime Strategy, Franklin's Autobiography,
   // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
-  assert.equal(files.length, 129);
+  // And Trotsky's My Life and Hobson's Imperialism (26 December 2026).
+  assert.equal(files.length, 131);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1236,6 +1252,11 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('the-jewish-state', 5, /^How much has been left unexplained/, /for the good of humanity\.$/);
   ends('memoirs-of-a-chinese-revolutionary', 0, /^For thirty-one years I have toiled hard/, /the 7th Year of the Republic \(1918\)\.$/);
   ends('memoirs-of-a-chinese-revolutionary', 10, /^\(A Speech by Sun-Yat-Sen\)$/, /the foundation of the Government of China\.$/);
+  ends('my-life-trotsky', 0, /^Our times again are rich in memoirs/, /^L\. Trotsky\. 1929$/);
+  ends('my-life-trotsky', 1, /^Childhood is looked upon as the happiest time of life\./, /./);
+  ends('my-life-trotsky', 45, /^We found ourselves in Constantinople, first in the consulate building/, /I subscribe to them\.$/);
+  ends('imperialism-a-study', 0, /^THIS study of modern Imperialism is designed to give more precision/, /^August 1902\.$/);
+  ends('imperialism-a-study', 207, /^IF Imperialism may no longer be regarded as a blind inevitable destiny/, /its penalty is unalterable in the order of nature\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);

@@ -20,6 +20,7 @@ import { ideaDecisions } from './ideas.mjs';
 import { openings as EQ_OPENINGS, respell as EQ_RESPELL, fix as EQ_FIX } from './eastern-question.mjs';
 import { SPIRIT_FIXES_1, SPIRIT_FIXES_2 } from './spirit-fixes.mjs';
 import { GRANT_LAYOUT, GRANT_FIX, grantBasis } from './grant-memoirs.mjs';
+import { TROTSKY_MENDS, TROTSKY_TITLES } from './trotsky-my-life.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -12852,6 +12853,9 @@ export const SHELF = [
       // Pindar is in the index only through Thoreau (Wikidata: influenced by), whom Hind Swaraj’s cast feeds since Batch 8, so
       // the book names him itself, as Gibbon’s volumes do, and keeps the two links the builder’s copy had (26 December 2026).
       Pindar: 'Q134929',
+      // Æschylus likewise is in the index only through Thoreau: the two links the builder’s copy had (c20-p25, c90-p18), which
+      // the re-tag against the joined index of Batch 12 no longer gave, are given back by name (26 December 2026).
+      'Æschylus': 'Q40939',
     },
   },
 
@@ -16381,6 +16385,325 @@ export const SHELF = [
     },
   },
   {
+    // Trotsky's own account of his life to his exile in Turkey, whole, in the unsigned English published in New York in 1930, from
+    // the Marxists Internet Archive's transcription of that edition, mended from the print. On Books (step 8, 26 December 2026).
+    slug: 'my-life-trotsky',
+    title: 'My Life: An Attempt at an Autobiography',
+    author: { name: 'Leon Trotsky', qid: 'Q33391', born: 1879, died: 1940 },
+    // The title page and the copyright page name no translator (the Internet Archive's scan mylife0000leon: "LEON TROTSKY / MY LIFE / An
+    // Attempt at an Autobiography / 1930 / CHARLES SCRIBNER'S SONS / NEW YORK"; "COPYRIGHT, 1930, BY CHARLES SCRIBNER'S SONS"), nor do
+    // the title page of the London issue (Thornton Butterworth, 1930; the scan dli.ministry.17606), HathiTrust's record 001968105,
+    // English Wikipedia's article on the book or the transcription's own pages (all read 26 December 2026).
+    translator: null,
+    // The work: Wikidata Q3273600; the foreword is signed "L. Trotsky. 1929".
+    work: { qid: 'Q3273600', written: 1929, published: 1930 },
+    // From his birth, on "October 26 (or November 7, according to the new calendar), 1879", to the year he wrote in.
+    era: [1879, 1929],
+    web: {
+      site: 'marxists', url: 'https://www.marxists.org/archive/trotsky/1930/mylife/', read: '2026-12-26',
+      pages: [{ page: 'foreword' }, ...Array.from({ length: 45 }, (_, i) => ({ page: `ch${String(i + 1).padStart(2, '0')}`, ...(i === 44 && { notesOut: [2] }) }))],
+      source: 'Marxists Internet Archive', id: 'Leon Trotsky, My Life (transcription and markup by David Walters, 1998)', printed: 1930,
+      licence: 'The Marxists Internet Archive’s transcription of the edition of 1930, its foreword and forty-five chapters. It was compared word by word with the text layers of five scanned copies of the '
+        + 'print (Internet Archive: mylife0000leon, mylife0000leon_r3f5, mylife0000leon_w2i0, mylife0000leon_w7y6 and bwb_P8-AGR-599), and about 1,200 slips and changed spellings were put back as the print has '
+        + 'them. The site’s preface to the Norwegian edition is left out, since it is no part of this edition, and so is one note of the transcriber’s; the print’s plates, facsimiles and index are not carried. The '
+        + 'text is in the public domain.',
+    },
+    published: 1930,
+    edition: 'My Life: An Attempt at an Autobiography, by Leon Trotsky (New York: Charles Scribner’s Sons, 1930)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Leon Trotsky died on 21 August 1940 (English Wikipedia, Leon Trotsky, revision 1393124073; Wikidata Q33391), so the UK and Irish term in his work (life plus 70 years) ended on 31 December 2010. '
+        + 'The English text is unsigned: neither the New York nor the London edition of 1930 names a translator, and no catalogue record read does (HathiTrust 001968105; the Internet Archive’s records). A work of '
+        + 'unknown authorship is protected for 70 years from its publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)), so that term ended on 31 December '
+        + '2000 (all read on 26 December 2026). And every work published before 1931 is in the public domain in the United States; HathiTrust marks its copies so. '
+        + 'The footnotes signed “Translator” are the same unknown hand’s.',
+      checked: '2026-12-26',
+    },
+    // The context mark (BI-32; the brief of 25 December 2026): the class in the words of the historian Dmitri Volkogonov, as English
+    // Wikipedia quotes him, and what kind of account this is.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'a work of remarkable self-analysis, as well as imaginative history',
+        source: { name: 'the historian Dmitri Volkogonov, quoted in English Wikipedia, My Life (Trotsky)', url: 'https://en.wikipedia.org/wiki/My_Life_(Trotsky)', read: '2026-12-26', locator: 'the second paragraph (revision 1384386425)' } },
+      facts: [
+        { text: 'This is the autobiography of Leon Trotsky, the Russian revolutionary and Communist leader, written in the first year of his exile in Turkey. It runs from his youth through the revolutions of 1905 and 1917 and the Russian Civil War to his struggle against Stalinism and his expulsion from the Communist Party.',
+          source: { name: 'English Wikipedia, My Life (Trotsky)', url: 'https://en.wikipedia.org/wiki/My_Life_(Trotsky)', read: '2026-12-26' } },
+        { text: 'He says in the foreword that the book “is not a dispassionate photograph of my life” but “a component part of it”, and that in it “I continue the struggle to which my whole life is devoted”: “narrating, I also defend myself, and more often attack”.',
+          source: { name: 'the book itself, Foreword (Marxists Internet Archive)', url: 'https://www.marxists.org/archive/trotsky/1930/mylife/foreword.htm', read: '2026-12-26' } },
+        { text: 'He was People’s Commissar for Military Affairs from 1918 to 1925, built the Red Army and led it in the civil war. Some of his wartime actions are controversial, such as his defence of the Red Terror and the violent suppression of the Kronstadt rebellion of March 1921, in which thousands of sailors died.',
+          source: { name: 'English Wikipedia, Leon Trotsky', url: 'https://en.wikipedia.org/wiki/Leon_Trotsky', read: '2026-12-26' } },
+        { text: 'The party expelled him in 1927 and the Soviet Union deported him in 1929. Ramón Mercader, a Stalinist agent, attacked him with an ice axe in Mexico City on 20 August 1940, and he died the next day.',
+          source: { name: 'English Wikipedia, Leon Trotsky', url: 'https://en.wikipedia.org/wiki/Leon_Trotsky', read: '2026-12-26' } },
+      ],
+    },
+    // No position on the work itself: the site's Politics course names Trotsky in its unit on the far left, for permanent revolution
+    // (fe/learning/politics.md, "Thinkers of the far left"), not this book, and no source read for this entry places the book on the
+    // line from left to right.
+    positionNone: 'applies-none',
+    // The foreword, then forty-five chapters, each under its own title; the notes follow the paragraph that cites them. The words the
+    // transcription has wrong are mended from the print (trotsky-my-life.mjs).
+    layout: {
+      start: /^FOREWORD$/,
+      fix: [['CHAPTER XX\n\nIN POWER', 'CHAPTER XXIX\n\nIN POWER'], ...TROTSKY_MENDS.map(([, ...m]) => m)],
+      sections: [{ heading: /^FOREWORD$/, n: 0, title: 'Foreword' }],
+      chapter: { heading: /^CHAPTER ([IVXL]+)$/, title: 'next', count: 45, titles: TROTSKY_TITLES },
+      notes: 'bracket', verse: false,
+    },
+    // Tagging decisions (read 26 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Tagging decisions (see the Prince's for the form), read against the book on 26 December 2026. The states are those of
+      // the day the sentence speaks of: Germany the Empire to 1918 and the Republic after; Austria Austria-Hungary; Russia the
+      // Empire to 1917, the Soviet Republic after it and the Soviet Union from 1923; Finland the Grand Duchy to 1917; the
+      // Ukraine of Brest-Litovsk the People's Republic, that of the civil war the Soviet one; Turkey the Ottoman Empire at
+      // Brest-Litovsk and the Republic in 1929. A land with no state of its own on the day is left plain.
+      Germany: 'Q43287',
+      ...at('Germany', 'Q41304', 'c35-p12', 'c37-p20', 'c42-p08', 'c42-p16', 'c43-p60', 'c44-p39', 'c45-p10#1', 'c45-p10#2', 'c45-p12', 'c45-p13', 'c45-p14', 'c45-p16#1', 'c45-p16#2', 'c45-p17#1', 'c45-p17#2', 'c45-p17#3', 'c45-p20#1', 'c45-p20#2', 'c45-p23', 'c45-p24', 'c45-p44', 'c45-p47'),
+      Austria: 'Q28513', France: 'Q70802', England: 'Q174193', Roumania: 'Q203493', Serbia: 'Q241748', Bulgaria: 'Q147909', Persia: 'Q63158027', China: 'Q13426199', Italy: 'Q172579', India: 'Q129286',
+      ...at('England', 'Q145', 'c43-p63', 'c45-p28', 'c45-p29#1', 'c45-p29#2', 'c45-p47'),
+      'Great Britain': 'Q174193', 'New York': 'Q60', America: 'Q30',
+      Russia: 'Q34266',
+      ...at('Russia', 'Q159', 'c00-p05', 'c30-p38#1', 'c30-p38#2'),
+      ...at('Russia', 'Q2305208', 'c29-p64', 'c30-p22', 'c31-p37', 'c31-p42', 'c32-p23', 'c32-p35', 'c39-p17'),
+      ...at('Russia', 'Q15180', 'c42-p08', 'c43-p63#1', 'c43-p63#2', 'c43-p63#3', 'c45-p46', 'c45-p49'),
+      'European Russia': null, 'White Russia': null, 'Great Russia': null, 'Soviet Russia': 'Q2305208', 'Soviet Republic': 'Q2305208', Soviets: 'Q211201',
+      Finland: 'Q33',
+      ...at('Finland', 'Q62633', 'c13-p23', 'c13-p31', 'c14-p04', 'c14-p20', 'c15-p45', 'c15-p46', 'c16-p48', 'c17-p07', 'c24-p01', 'c31-p24', 'c40-p15'),
+      Ukraine: 'Q133356',
+      ...at('Ukraine', 'Q243610', 'c31-n39', 'c31-p41#1', 'c31-p41#2', 'c31-p42#1', 'c31-p42#2', 'c31-p42#3', 'c32-p41', 'c33-p02'),
+      ...at('Ukraine', null, 'c22-p17', 'c25-p17', 'c25-p19'),
+      Poland: 'Q207272',
+      ...at('Poland', null, 'c31-p24', 'c33-p02'),
+      Esthonia: 'Q191',
+      ...at('Esthonia', null, 'c32-p19#1', 'c32-p19#2'),
+      Latvia: null,
+      Georgia: 'Q130229',
+      ...at('Georgia', null, 'c24-p14'),
+      Turkey: 'Q43',
+      ...at('Turkey', 'Q12560', 'c00-p17'),
+      // The lake's matches that are not the book's: "Social Democrats" is the Danish party there, "Congress" the Indian one,
+      // "paper" the material, "Republic" a word, "Left" a wing.
+      ...untag('Congress', 'Republic', 'Republicans', 'Social Democrats', 'Social Democracy', 'Social Democrat', 'Social Democratic Party', 'Democrats',
+        'Democrat', 'Liberals', 'Labor Party', 'Tenth', 'Man', 'North', 'paper', 'Paper', 'Left', 'Socialists', 'Action', 'Victory', 'National'),
+      // The parties, by the phrases that say which.
+      'German Social Democracy': 'Q49768', 'German Social Democrats': 'Q49768', 'German Social Democratic': 'Q49768', 'Austrian Social Democracy': 'Q179111',
+      'Austrian Social Democrats': 'Q179111', 'Austrian Social Democratic': 'Q179111', 'Russian Social Democracy': 'Q204911', 'Russian Social Democratic': 'Q204911',
+      'Russian Social Democrats': 'Q204911', 'British Labor Party': 'Q9630', 'Kuomintang': 'Q31113',
+      // The People's Will and the Populists before 1905; in 1917 (c24) the word is the Socialist-Revolutionists', left plain.
+      'People’s Will': 'Q787001', Populist: 'Q216741', Populists: 'Q216741',
+      ...at('Populists', null, 'c24-p07', 'c24-p10'),
+      ...at('Populist', null, 'c05-p59', 'c24-n06'),
+      'St. Petersburg': 'Q656', 'St. Petersburg Soviet': 'Q2907485', 'South African war': 'Q215112',
+      // The events, by the book's own phrases (the congresses of 1903 to 1927 come in with the cast).
+      'revolution of 1905': 'Q184928', '1905 revolution': 'Q184928', 'October revolution': 'Q42976', 'October Revolution': 'Q42976', 'February revolution': 'Q101534',
+      'November revolution': 'Q42976',
+      ...at('November revolution', null, 'c42-p15'),
+      'July days': 'Q1322251', 'World War': 'Q361', 'World war': 'Q361', 'Great War': 'Q361', 'Balkan war': 'Q165725', 'Balkan wars': 'Q165725',
+      'Polish war': 'Q186284',
+      ...at('Polish war', null, 'c37-p13'),
+      'Brest-Litovsk peace': 'Q122371', 'Brest peace': 'Q122371', 'peace of Brest-Litovsk': 'Q122371', 'peace at Brest-Litovsk': 'Q122371',
+      'treaty of Versailles': 'Q8736', 'Dreyfus case': 'Q173457', 'Kronstadt rebellion': 'Q208300', 'Turkish War': 'Q174205', 'Russo-Turkish War': 'Q174205', 'Russo-Japanese war': 'Q159950', 'Japanese war': 'Q159950',
+      'civil war': 'Q79911', 'Civil war': 'Q79911', 'Civil War': 'Q79911', 'civil-war': 'Q79911',
+      ...at('civil war', 'Q8465', 'c00-p08', 'c27-p15', 'c29-p49', 'c37-p08#1', 'c37-p08#2'),
+      ...at('second congress', 'Q2638162', 'c12-p49', 'c12-p57'),
+      ...at('Second Congress', 'Q2638162', 'c12-p03'),
+      ...at('London Congress', 'Q2638162', 'c12-p50'),
+      'English general strike': 'Q2745155', 'Executive Committee of the Communist International': 'Q2497902',
+      // (The "All-Union" committee Trotsky spoke to in October 1918 is the All-Russian: the Union is of 1922.)
+      // "Central Executive Committee" is that of the Soviets of 1917 and after, but of the Soviet Union where the U.S.S.R. is
+      // meant and in 1927, and of the Ukraine in c31-p42, left plain. "Hoffmann", "Buchanan" and the rest below are the book's own.
+      'Central Executive Committee': 'Q946380',
+      ...at('Central Executive Committee', 'Q2628638', 'c29-n45#1', 'c29-n45#2', 'c29-n45#3', 'c29-n45#4', 'c42-p34#1', 'c42-p34#2', 'c42-p34#3'),
+      'All-Union Central Executive Committee': 'Q2628638',
+      ...at('All-Union Central Executive Committee', 'Q946380', 'c31-p32'),
+      ...at('Central Executive Committee', null, 'c31-p42'),
+      'Executive Committee': null,
+      // Links of the index that the sentences do not bear out, and names the index gives to another.
+      glasses: 'Q37501',
+      ...at('glasses', null, 'c03-p04#1', 'c03-p04#2'),
+      'river Ob': 'Q973', 'order of the Red Flag': 'Q337463', Trinity: 'Q37090', African: null, 'Black Friday': null, Roumanian: null, Pantheon: null, Gorky: 'Q12706', Geneva: 'Q71', Rome: 'Q220',
+      ...at('Novaya Zhizn', null, 'c25-p05'),
+      ...at('Revolutionary War', null, 'c30-p33'),
+      'Revolutionary War Council': 'Q2703181', 'Alexander III': 'Q120180',
+      ...at('Charles II', 'Q122553', 'c45-p29'),
+      ...at('Prince of Wales', 'Q20875', 'c01-p20'),
+      ...at('Socialist International', 'Q188592', 'c16-p08'),
+      ...at('secession', null, 'c16-p56'),
+      'Ukrainian Communist Party': null, populism: 'Q216741', Populism: 'Q216741',
+      ...at('Versailles', 'Q8736', 'c32-p52', 'c42-p11', 'c42-p15'),
+      Lenin: 'Q1394', LENIN: 'Q1394', Ilyich: 'Q1394', Lyova: 'Q543149', Marx: 'Q9061', Bebel: 'Q76520', Buchanan: 'Q731050', Radek: 'Q84266', Ural: 'Q35600',
+      Rosa: 'Q7231', Witte: 'Q155329', WITTE: 'Q155329', Balkan: 'Q23522', MacDonald: 'Q166646', Macdonald: 'Q166646', Dan: 'Q588449', Wilson: 'Q34296',
+      'Peter-Paul': 'Q38646', Rada: 'Q190704', Snowden: 'Q337483', Renner: 'Q11726', Viatka: 'Q5384', Harting: 'Q4133950', Hervé: 'Q764182', Sophia: 'Q472',
+      Taine: 'Q297726', Webb: 'Q332442', Grimm: 'Q115645', Herriot: 'Q274344', Ibsen: 'Q36661', Lippert: 'Q5959786', Purcell: 'Q4647488', Renan: 'Q157155',
+      Rubens: 'Q5599', Shakespeare: 'Q692', Zola: 'Q504',
+      Kler: 'Q944478', Seryozha: 'Q1456019', Zinushka: 'Q529934', 'Vera Ivanovna': 'Q234980', 'Alexandra Lvovna': 'Q270084', 'Nadyezhda Konstantinovna': 'Q215637', 'Ivan Nikitich': 'Q1675972',
+      'Lev Davydovich': 'Q33391', 'LEV DAVYDOVICH': 'Q33391', Bismarck: 'Q8442', Hirschberg: 'Q1021090', Yanovka: 'Q753652', Christianiafjord: 'Q1789256',
+      'London congress': 'Q4052578', 'tenth congress': 'Q1986381', 'twelfth congress': 'Q4053308', 'fifteenth congress': 'Q4053345', 'general strike in England': 'Q2745155',
+      // "Wilhelm" alone is a school monitor and a pupil (c04-p67, c06-p04); the emperor is "Kaiser Wilhelm" (c30-p08).
+      'Kaiser Wilhelm': 'Q2677',
+      'coup d’état in Poland': 'Q1851730', 'Kornilov days': 'Q2369584',
+      // Names other books keep to themselves, kept to this one too.
+      Scheidemann: 'Q70581', Hillquit: 'Q6913738', Hilferding: 'Q57848', Longuet: 'Q465386', Tolstoy: 'Q7243', Kaiser: 'Q2677', 'Alexander II': 'Q83171', Duma: 'Q1649453',
+      Cossack: 'Q47805', 'Communist Party': 'Q79854', European: 'Q46', 'Lloyd George': 'Q134982',
+      'Independent Labor Party': 'Q1507913',
+      // Whole names, so that no part of one stands alone; "Narcissus Kerensky" is Kerensky.
+      'Baron von Kühlmann': 'Q216109', 'Baron Wrangel': 'Q108260', 'Nikolay Lenin': 'Q1394', 'Lev Davydovich Bronstein': 'Q33391', 'Narcissus Kerensky': 'Q48211',
+      'All-Union Communist Party': 'Q79854',
+      // Before 1912 and in c24-p16 and c41-p41 "the Pravda" is Trotsky's own Vienna paper, not the Bolsheviks'; "Politiken" is
+      // Höglund's paper at Stockholm; the Struve of c03 is a teacher; the first "Zimmerwald" of c19-p16 is the village.
+      Pravda: 'Q183644',
+      ...at('Pravda', null, 'c17-p02', 'c17-p03#1', 'c17-p03#2', 'c17-p03#3', 'c17-p04', 'c17-p05', 'c17-p09', 'c17-p15', 'c17-p37', 'c24-p16', 'c41-p41'),
+      Politiken: null, Struve: 'Q377725',
+      ...at('Struve', null, 'c03-p41#1', 'c03-p41#2', 'c03-p41#3'),
+      Zimmerwald: 'Q665844', ...at('Zimmerwald', null, 'c19-p16#1'),
+      // Read at the landing (26 December 2026), each a name the book uses in a second sense. The Sophia of c04-p07 is a
+      // girl, a distant relative, not the Bulgarian capital of c17-p26. "The Luxembourg" of c11-p25 is the museum in
+      // Paris, named beside the Louvre, not the country. The Reichstag of chapter XLV is the Republic's of 1929, and the
+      // entry the name is given is the Empire's parliament, which ended in 1918. And nothing read shows that the station
+      // of Gorki where the train was wrecked (c34-p31) is the Gorki of Lenin's illness (c40-p43), so it is left plain.
+      // "Zarya" (c11-p11, c11-p17) is the review of the Iskra editors of 1901 and 1902, which has no entry: the item a
+      // search gives for the name is a Slavophile magazine of 1869 to 1872 (the cast skips it), so the name stays plain.
+      Zarya: null,
+      ...at('Sophia', null, 'c04-p07#1', 'c04-p07#2'), ...at('Luxembourg', null, 'c11-p25'),
+      ...at('Reichstag', null, 'c45-p08', 'c45-p11', 'c45-p22', 'c45-p32#1', 'c45-p32#2'), ...at('Gorki', null, 'c34-p31'),
+    },
+  },
+  {
+    // Hobson's study of British imperialism, whole, in the first edition of 1902, read from the two open scans of it. On Books
+    // (step 8, 26 December 2026).
+    slug: 'imperialism-a-study',
+    title: 'Imperialism: A Study',
+    author: { name: 'J. A. Hobson', qid: 'Q962155', born: 1858, died: 1940 },
+    translator: null,
+    // The work: Wikidata Q5552559; the preface is signed "August 1902".
+    work: { qid: 'Q5552559', written: 1902, published: 1902 },
+    // The years its argument runs through: from 1870, which it takes "as indicative of the beginning of a conscious policy of
+    // Imperialism", to the year it was written in.
+    era: [1870, 1902],
+    scan: {
+      id: 'imperialismastu00goog', typed: 'imperialism-a-study.txt', read: '2026-12-26',
+      from: /study of mode(?:rn|m) Imperialism is designed/, to: /unalterable in the order/, agree: 0.85,
+      // (the preface's pages v to viii, given in figures, then the text's)
+      pages: '5-8,1-390',
+      licence: 'Internet Archive scan imperialismastu00goog, Google’s copy of Harvard University’s book: London, James Nisbet & Co., 1902. The words are those on which its text layer and that of the other open copy of the first edition agree '
+        + '(hobson_j_a_1850_1940_imperialism: New York, James Pott & Co., 1902, set again by the Moulin Digital Editions); where the two differ, the page image or the plain sense of the misread letters decided. Every table was typed '
+        + 'from the page images and its sums tried. The notes, numbered from 1 on each page in the print, are numbered through the book here and follow the paragraph that cites them. Three things are not carried: the map “British Africa '
+        + 'in 1902” (page 28), the diagram of the national expenditure that chapter VII of Part I speaks of, and the index. Part II, chapter V has two sections headed IV, as the print has. The text is in the public domain.',
+    },
+    published: 1902,
+    edition: 'Imperialism: A Study, by J. A. Hobson (London: James Nisbet & Co., Limited, 1902)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'J. A. Hobson died on 1 April 1940 (English Wikipedia, J. A. Hobson, revision 1392644781; Wikidata Q962155), so the UK and Irish term in his work (life plus 70 years) ended on 31 December 2010. The book was first published in 1902 '
+        + '(the title pages of the London and New York issues; Internet Archive imperialismastu00goog and hobson_j_a_1850_1940_imperialism), and every work published before 1931 is in the public domain in the United States. The preface '
+        + 'is Hobson’s own, signed “August 1902”; the book has no other hand in it. Nothing is taken from the revised edition of 1938 (all read on 26 December 2026).',
+      checked: '2026-12-26',
+    },
+    // The context mark (BI-32; the brief of 26 December 2026).
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'a politico-economic discourse about the negative financial, economic, and moral aspects of imperialism as a nationalistic business enterprise',
+        source: { name: 'English Wikipedia, Imperialism (Hobson book)', url: 'https://en.wikipedia.org/wiki/Imperialism_(Hobson_book)', read: '2026-12-26', locator: 'the first sentence (revision 1387237556)' } },
+      facts: [
+        { text: 'Hobson writes of the peoples under colonial rule as “lower races”. One passage reads: “A rational stirpiculture in the wider social interest might, however, require a repression of the spread of degenerate or unprogressive races”.',
+          source: { name: 'the book itself, Part II, chapters II and IV (Internet Archive)', url: 'https://archive.org/details/imperialismastu00goog', read: '2026-12-26' } },
+        { text: 'The book alludes to the power and influence of Jewish financiers, saying that finance is controlled “by men of a single and peculiar race”. Hobson’s writings on the Second Boer War, particularly The War in South Africa: Its Causes and Effects, attribute that war partly to Jewish influence.',
+          source: { name: 'English Wikipedia, Imperialism (Hobson book)', url: 'https://en.wikipedia.org/wiki/Imperialism_(Hobson_book)', read: '2026-12-26' } },
+        { text: 'Lenin drew much from it for Imperialism, the Highest Stage of Capitalism (1916), though he disagreed with Hobson’s opinion that capitalism could be separated from imperialism.',
+          source: { name: 'English Wikipedia, Imperialism (Hobson book)', url: 'https://en.wikipedia.org/wiki/Imperialism_(Hobson_book)', read: '2026-12-26' } },
+      ],
+    },
+    // No position: the site's courses do not name Hobson or this book (fe/learning, searched 26 December 2026), and no source read
+    // for this entry places the book on the line from left to right.
+    positionNone: 'applies-none',
+    // The preface and the introduction, then two parts of seven chapters each; the four appendices stand at the end of the chapters
+    // they follow, and the numbered sections stay in the text.
+    layout: {
+      opens: /^PREFACE$/,
+      sections: [
+        { heading: /^PREFACE$/, n: 0, title: 'Preface' },
+        { heading: /^NATIONALISM AND IMPERIALISM$/, n: 1, title: 'Nationalism and Imperialism' },
+      ],
+      part: { heading: /^PART (I|II)$/, label: 'Part', title: 'next', count: 2 },
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, numbering: 'roman', title: 'next', within: true, count: 14 },
+      notes: 'bracket', verse: false, tables: 'rows',
+    },
+    // Tagging decisions (read 26 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Tagging decisions (see the Prince's for the form), read against the book on 26 December 2026. The states are those of
+      // 1902, the day the book speaks from; where a sentence speaks of an older time, the state of that time or none.
+      ...untag('States', 'African', 'Republic', 'Smith', 'Congress', 'Malaysia', 'Wales', 'Nigeria', 'Eritrea', 'Somaliland', 'paper', 'nucleus', 'internationality', 'Professor'),
+      'Great Britain': 'Q174193', England: 'Q174193', Britain: 'Q174193',
+      ...at('Britain', null, 'c01-p16', 'c104-p17', 'c201-p105', 'c206-p10'),
+      Germany: 'Q43287',
+      ...at('Germany', null, 'c01-p16', 'c01-p19', 'c202-p75', 'c207-p21'),
+      France: 'Q70802',
+      ...at('France', 'Q70972', 'c201-p77', 'c204-p80'),
+      ...at('France', null, 'c01-p19', 'c202-p29#1', 'c202-p29#2', 'c202-p29#3', 'c202-p75'),
+      Russia: 'Q34266', China: 'Q8733', Austria: 'Q28513',
+      ...at('Austria', null, 'c01-p16'),
+      Italy: 'Q172579',
+      ...at('Italy', null, 'c01-p19', 'c202-p29', 'c202-p44', 'c202-p75'),
+      ...at('Italy', 'Q913582', 'c207-p19', 'c207-p21', 'c207-p23'),
+      ...at('Spain', null, 'c01-p16'),
+      India: 'Q129286', Egypt: 'Q127861', Turkey: 'Q12560', Persia: 'Q63158027', Siam: 'Q869', Finland: 'Q62633', Armenia: 'Q211263',
+      Greece: 'Q209065',
+      ...at('Greece', 'Q11772', 'c201-p103', 'c202-p44'),
+      Netherlands: 'Q55',
+      ...at('Netherlands', null, 'c01-p16'),
+      Norway: null, Balkans: 'Q23522',
+      Holland: 'Q55',
+      ...at('Holland', null, 'c01-p04', 'c202-n77', 'c206-n53'),
+      ...at('Holland', 'Q170072', 'c202-p75', 'c204-p80'),
+      Transvaal: 'Q550374', Natal: 'Q1301901', Q1036: null, Q43048: null, Australia: 'Q408', 'New Zealand': 'Q664', 'West Australia': null, 'South Australia': null,
+      // South Africa is the region, eight years before the Union; America the United States but where the continent or the old colonies are meant.
+      'South Africa': 'Q27394', America: 'Q30',
+      ...at('America', 'Q828', 'c204-p78', 'c204-p80'),
+      ...at('America', 'Q179997', 'c206-n47'),
+      Rome: 'Q1747689',
+      ...at('Rome', 'Q17167', 'c202-p75'),
+      Romans: 'Q1747689', 'President Roosevelt': 'Q33866', Kaiser: 'Q2677',
+      ...at('Kaiser', null, 'c01-p16', 'c201-p91'),
+      Ireland: null,
+      ...at('Ireland', 'Q22890', 'c206-p08#1', 'c206-p08#2', 'c206-p17'),
+      // "The Chartered Company" is the British South Africa Company, but once the kind; Sir Gordon Sprigg is not the general of Khartoum.
+      ...at('Chartered Company', null, 'c204-n27#1'),
+      ...at('Gordon', null, 'c204-p118'),
+      'K. Pearson': 'Q310794',
+      'Cape Parliament': null, 'Imperial Parliament': null, Pacific: null,
+      ...at('Pacific', 'Q98', 'c101-p01', 'c106-p14', 'c201-p48', 'c204-p04', 'c205-p69', 'c206-p41', 'c206-p42'),
+      ...at('Parliament', null, 'c204-p118'),
+      // The wars, the thinkers and the places named once or twice.
+      'South African war': 'Q215112', 'Boer war': 'Q215112', 'Franco-German war': 'Q46083', 'Crimean war': 'Q254106', 'Monroe doctrine': 'Q181026', 'pax Britannica': 'Q545701', stirpiculture: 'Q170480',
+      Vico: 'Q178709', Dante: 'Q1067', Lessing: 'Q34628', Rousseau: 'Q6527', Condorcet: 'Q201477', Priestley: 'Q159636', Franklin: 'Q34969', Lamartine: 'Q188697', Taine: 'Q297726', 'Charles V': 'Q32500',
+      'Peter the Great': 'Q8479', Catherine: null,
+      ...at('Catherine', 'Q36450', 'c01-p16'),
+      Elizabeth: null,
+      ...at('Elizabeth', 'Q7207', 'c01-p06'),
+      Carlyle: 'Q151403', Kingsley: null,
+      ...at('Kingsley', 'Q353238', 'c202-p19'),
+      'James Mill': 'Q271666', 'Sir Thomas More': 'Q42544', Ricardo: 'Q160270', Malthus: 'Q13526', Burke: 'Q165792', Peel: 'Q181875', 'Marcus Aurelius': 'Q1430', Newton: 'Q935', Copernicus: 'Q619', Mahomet: 'Q9458',
+      Byron: 'Q5679', Stevenson: 'Q1512', Tennyson: 'Q173869', Lecky: 'Q725927', 'Paul Leroy-Beaulieu': 'Q3371692', 'Sir Charles Dilke': 'Q338114', 'Frederick Harrison': 'Q347222', Munro: 'Q2992949', Rothschild: 'Q159386',
+      Trieste: 'Q546', Sicily: 'Q4951156', Naples: 'Q173065', 'Central Europe': 'Q27509', Moscow: 'Q649', Vienna: 'Q1741', Rhine: 'Q584', Danube: 'Q1653', Judaea: 'Q1003997', Flanders: 'Q157070', Tyre: 'Q82070', Carthage: 'Q6343',
+      Malta: 'Q6744657', Cyprus: 'Q644636', Mauritius: 'Q2656389', Madagascar: 'Q5501842', Angola: 'Q2826232', Borneo: 'Q36117', 'North Borneo': null, 'Channel Islands': 'Q42314', Jamaica: 'Q2526023', 'Solomon Islands': 'Q148966', 'Cape Verde Islands': 'Q31878253',
+      Thibet: 'Q17252', Formosa: 'Q22502', Annam: 'Q10828323', Mysore: 'Q266923', Golconda: 'Q4141623', Sikkim: 'Q3960459', Socotra: 'Q82859', Virginia: 'Q1070529', Edinburgh: 'Q23436', Glasgow: 'Q4093', Yorkshire: 'Q163', Madras: 'Q1352',
+      ...at('Edinburgh', null, 'c204-n37'),
+      'New York': 'Q60', 'Hudson’s Bay Company': 'Q76039', 'Roman Catholic': 'Q9592', Protestant: 'Q23540', Protestants: 'Q23540', Jesuits: 'Q36380', Nestorians: 'Q168414', 'The Times': 'Q50008',
+      // Names other books keep for others of the name, or that this book alone gives.
+      'Earl Grey': 'Q333336', Newfoundland: 'Q2984260', Rhodes: 'Q19825', Macmillan: 'Q2108217', Colquhoun: 'Q1960581', Gordon: 'Q310035', Townsend: 'Q6818990', Adams: 'Q929695', 'Hong-Kong': 'Q1054923', Johnston: 'Q772064',
+      Metcalfe: 'Q335501', Molesworth: 'Q5991023', Uganda: 'Q1097943', Giffen: 'Q961773', 'Lord Salisbury': 'Q243705', Rockefeller: 'Q160278', 'Professor Seeley': 'Q3182374',
+      // Surnames Wikidata has as given names or other men's too: here one man each.
+      Chamberlain: 'Q315999', Bryce: 'Q336497', Kidd: 'Q434446', Lilly: 'Q16785354', Bismarck: 'Q8442', Darwin: 'Q1035', Gibbon: 'Q161841', Hanna: 'Q509441', Jefferson: 'Q11812', Laurier: 'Q128664',
+      ...at('Bismarck', null, 'c101-v42'),
+      // Crown colonies and protectorates of the day, not the States that followed; none of its own for the rest.
+      Fiji: 'Q5148320', Gambia: 'Q3557236', 'Sierra Leone': 'Q30059027', Philippines: null, Lagos: 'Q472146', Algeria: 'Q218272', Laos: 'Q1320058',
+      Brunei: null, 'Marshall Islands': null, Bahamas: null, Bhutan: null, Protectorate: null,
+      'first Matabele war': 'Q857982', 'second Matabele war': 'Q233657',
+      Shakspere: 'Q692', 'Contemporary Review': 'Q7727452', 'Nineteenth Century': 'Q7754213',
+    },
+  },
+  {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
     // types them from a scan of that edition.
@@ -19721,6 +20044,8 @@ const DEATH_SOURCES = {
   'Sylvie d’Avigdor': `${wdLater('Q15929708', 1954, '25 December 2026')}; Wikisource, Author:Sylvie d’Avigdor, revision 15193671, gives 1954, read the same day`,
   'Jacob De Haas': `${wdLater('Q1677683', 1937, '25 December 2026')} (21 March 1937); English Wikipedia, Jacob de Haas, revision 1377671947, gives 21 March 1937, read the same day`,
   'Sun Yat-sen': `${wdLater('Q8573', 1925, '25 December 2026')} (12 March 1925); English Wikipedia, Sun Yat-sen, revision 1392338404, gives 12 March 1925, read the same day`,
+  'Leon Trotsky': `${wdLater('Q33391', 1940, '26 December 2026')} (21 August 1940); English Wikipedia, Leon Trotsky, revision 1393124073, gives 21 August 1940, read the same day`,
+  'J. A. Hobson': `${wdLater('Q962155', 1940, '26 December 2026')} (1 April 1940); English Wikipedia, J. A. Hobson, revision 1392644781, gives 1 April 1940, read the same day`,
   'Mahatma Gandhi': `${wdLater('Q1001', 1948, '25 December 2026')} (30 January 1948); English Wikipedia, Mahatma Gandhi, revision 1391562654, gives 30 January 1948, read the same day`,
   'Vladimir Lenin': `${wdLater('Q1394', 1924, '25 December 2026')} (21 January 1924); Wikisource, Author:Vladimir Ilyich Lenin, gives public domain by a death in 1924, read the same day`,
   // Step 8, Batch 8 (25 December 2026).

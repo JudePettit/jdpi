@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T08:14:47.290Z",
+  "generated": "2026-12-26T12:51:32.609Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -2197,7 +2197,8 @@
         "integration/data/encyclopaedia-entities/28.json",
         "integration/data/encyclopaedia-entities/29.json",
         "integration/data/encyclopaedia-entities/30.json",
-        "integration/data/encyclopaedia-entities/31.json"
+        "integration/data/encyclopaedia-entities/31.json",
+        "integration/data/encyclopaedia-entities/32.json"
       ],
       "format": "json",
       "records": "records",
@@ -2253,7 +2254,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 27232,
+      "rows": 27543,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2266,7 +2267,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 7838085
+      "bytes": 7926823
     },
     {
       "id": "retrospective-wars",
@@ -3918,7 +3919,7 @@
           "description": "True when the subject has a Master Index entry today (read from the lake, not from the file)"
         }
       ],
-      "rows": 269,
+      "rows": 272,
       "licence": "Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.",
       "notes": [
         "Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named beside it (the book’s own words, by chapter, or a statement on Wikidata, read on the day it was judged), and checked by Vitruvian Manager’s rules; no person checked it.",
@@ -3937,7 +3938,7 @@
         "bibliotheca/data/index.json",
         "lake/data/index.json"
       ],
-      "bytes": 347767
+      "bytes": 352070
     }
   ]
 }

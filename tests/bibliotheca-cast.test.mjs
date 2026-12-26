@@ -525,9 +525,12 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 // either name); the lake has no entry for any of the four works. Left in sight the same way.
 // The Old Regime's one (the same day): the "Provincial Assembly of Lower Normandy" (four times), whose last word is the
 // province (Q15878), a term; the cast has the whole name unresolved, Wikidata having no item of it.
+// My Life's one (step 8, 26 December 2026): "the Central Committees of the Bolsheviks and the 'left' Socialist-Revolutionists",
+// twice in one paragraph, two bodies in one plural, which is no one entry's.
 const KNOWN_GAPS = { 'decline-and-fall-1': ['Militia Romana', 'Edificiis', 'Magnitudine Romana', 'Periplus'],
   'democracy-in-america-1': ['Collection of the Laws', 'Antiquities', 'Digest of the Laws'],
-  'old-regime-and-the-revolution': ['Provincial Assembly of Lower'] };
+  'old-regime-and-the-revolution': ['Provincial Assembly of Lower'],
+  'my-life-trotsky': ['Central Committees'] };
 test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
   assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
   const all = readLake(), feeds = castFeeds();

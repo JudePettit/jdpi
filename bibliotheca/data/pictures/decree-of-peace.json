@@ -1,0 +1,90 @@
+{
+ "slug": "decree-of-peace",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "smolny-gates-steinberg",
+   "place": "front",
+   "file": "File:At the gates of Smolny Institute 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:At_the_gates_of_Smolny_Institute_1.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/At_the_gates_of_Smolny_Institute_1.jpg/500px-At_the_gates_of_Smolny_Institute_1.jpg",
+   "width": 500,
+   "height": 364,
+   "title": "At the gates of Smolny Institute",
+   "author": "Yakov Vladimirovich Steinberg",
+   "date": "November 1917 (October 1917 in Julian calendar )",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Yakov Vladimirovich Steinberg",
+     "year": 1942,
+     "source": "https://www.wikidata.org/wiki/Q25846552"
+    }
+   ],
+   "bytes": 62121,
+   "read": "2026-12-25",
+   "alt": "Armed workers and soldiers at the gates of the Smolny Institute in Petrograd, where the congress met, photographed by Yakov Steinberg in November 1917",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     32,
+     50,
+     1.04
+    ],
+    "to": [
+     66,
+     50,
+     1.12
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "smolny-entrance-novitsky",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:The entrance to the Smolny October 1917.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_entrance_to_the_Smolny_October_1917.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/The_entrance_to_the_Smolny_October_1917.jpg/500px-The_entrance_to_the_Smolny_October_1917.jpg",
+   "width": 500,
+   "height": 360,
+   "title": "The entrance to the Smolny. October 1917. Photo by P. Novitsky",
+   "author": "Pyotr Novitsky",
+   "date": "1917-10",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Pyotr Novitsky",
+     "year": 1942,
+     "source": "https://www.wikidata.org/wiki/Q30101297"
+    }
+   ],
+   "bytes": 50875,
+   "read": "2026-12-25",
+   "alt": "Guards and a gun at the entrance of the Smolny in October 1917, photographed by Pyotr Novitsky",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     36,
+     50,
+     1.04
+    ],
+    "to": [
+     62,
+     46,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

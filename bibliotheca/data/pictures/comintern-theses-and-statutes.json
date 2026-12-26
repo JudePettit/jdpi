@@ -1,0 +1,123 @@
+{
+ "slug": "comintern-theses-and-statutes",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "second-congress-brodsky",
+   "place": "front",
+   "file": "File:Второй конгресс Коминтерна.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D1%81_%D0%9A%D0%BE%D0%BC%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D1%81_%D0%9A%D0%BE%D0%BC%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0.jpg/500px-%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D1%81_%D0%9A%D0%BE%D0%BC%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0.jpg",
+   "width": 500,
+   "height": 297,
+   "title": "Isaak Brodsky. Lenin's speech on the 2nd World Congress of the Comintern. 1924. State Historical Museum.",
+   "author": "Isaak Brodsky",
+   "date": "1924",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Isaak Brodsky",
+     "year": 1939,
+     "source": "https://www.wikidata.org/wiki/Q443199"
+    }
+   ],
+   "bytes": 72076,
+   "read": "2026-12-25",
+   "alt": "A crowded hall with red banners and white columns as Lenin speaks to the second congress of the Communist International, painted by Isaak Brodsky in 1924",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     55,
+     1.04
+    ],
+    "to": [
+     70,
+     50,
+     1.14
+    ],
+    "seconds": 28
+   }
+  },
+  {
+   "id": "third-international-poster-moor",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:1920. Да здравствует III Интернационал! Привет, товарищи!.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1920._%D0%94%D0%B0_%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82_III_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB!_%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82,_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B8!.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/1920._%D0%94%D0%B0_%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82_III_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%21_%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B8%21.jpg/500px-1920._%D0%94%D0%B0_%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B5%D1%82_III_%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%21_%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C_%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D1%89%D0%B8%21.jpg",
+   "width": 500,
+   "height": 772,
+   "title": "1920. Да здравствует III Интернационал! Привет, товарищи!",
+   "author": "Dmitry Moor",
+   "date": "1920",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Dmitry Moor",
+     "year": 1946,
+     "source": "https://www.wikidata.org/wiki/Q504262"
+    }
+   ],
+   "bytes": 142994,
+   "read": "2026-12-25",
+   "alt": "A smith at his anvil waves before the Kremlin over greetings in five languages, a poster of 1920 for the Third International by Dmitry Moor",
+   "motion": {
+    "kind": "still"
+   }
+  },
+  {
+   "id": "palace-square-bulla",
+   "place": {
+    "chapters": [
+     5,
+     5
+    ]
+   },
+   "file": "File:LeninPlazaDvortsovayaPetrogradoSegundoCongresoComintern19200719.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeninPlazaDvortsovayaPetrogradoSegundoCongresoComintern19200719.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/LeninPlazaDvortsovayaPetrogradoSegundoCongresoComintern19200719.jpg/500px-LeninPlazaDvortsovayaPetrogradoSegundoCongresoComintern19200719.jpg",
+   "width": 500,
+   "height": 386,
+   "title": "V. I. Lenin making a speech at a meeting dedicated to the laying of the foundation stone for a monument to K. Liebknecht and R. Luxemburg, in Dvorstsovaya…",
+   "author": "Viktor Bulla",
+   "date": "1920-07-19",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Viktor Bulla",
+     "year": 1938,
+     "source": "https://www.wikidata.org/wiki/Q2570003"
+    }
+   ],
+   "bytes": 66511,
+   "read": "2026-12-25",
+   "alt": "Lenin speaks to a crowd in Palace Square, Petrograd, on 19 July 1920, at the founding of a monument to Karl Liebknecht and Rosa Luxemburg, photographed by Viktor Bulla",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     45,
+     1.04
+    ],
+    "to": [
+     62,
+     55,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

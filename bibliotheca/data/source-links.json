@@ -7673,6 +7673,598 @@
    "entry": true
   },
   {
+   "work": "zimmermann-telegram",
+   "wq": "Q154091",
+   "part": null,
+   "subject": {
+    "q": "Q57910",
+    "label": "Arthur Zimmermann",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The message is Zimmermann’s own, sent as Germany’s Foreign Secretary; the decoded sheet ends with the word Signed and his name.",
+   "source": [
+    {
+     "book": "zimmermann-telegram",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own telegram, offering Mexico an alliance.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "zimmermann-telegram",
+   "wq": "Q154091",
+   "part": null,
+   "subject": {
+    "q": "Q361",
+    "label": "World War I",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The sender speaks for a government at war: he announces unrestricted submarine warfare from the first of February and offers Mexico an alliance against the United States; Wikidata dates the war from 1914 to 1918, within his life.",
+   "source": [
+    {
+     "book": "zimmermann-telegram",
+     "ch": 1
+    },
+    {
+     "wd": "Q57910",
+     "p": "P569"
+    },
+    {
+     "wd": "Q57910",
+     "p": "P570"
+    },
+    {
+     "wd": "Q361",
+     "p": "P580"
+    },
+    {
+     "wd": "Q361",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1864,
+     "Q57910",
+     "P569"
+    ],
+    "died": [
+     1940,
+     "Q57910",
+     "P570"
+    ],
+    "start": [
+     1914,
+     "Q361",
+     "P580"
+    ],
+    "end": [
+     1918,
+     "Q361",
+     "P582"
+    ],
+    "written": [
+     1917,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The telegram is an act of German policy in the war, about whom Germany would fight and beside whom.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "national-socialist-program",
+   "wq": "Q217334",
+   "part": null,
+   "subject": {
+    "q": "Q7320",
+    "label": "Nazi Party",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The text is the party’s own programme, its 25 demands as proclaimed in 1920, with its leader’s explanation of the seventeenth in 1928.",
+   "source": [
+    {
+     "book": "national-socialist-program",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The programme is the party’s own act.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "national-socialist-program",
+   "wq": "Q217334",
+   "part": null,
+   "subject": {
+    "q": "Q7310",
+    "label": "Nazism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The party states its demands in its own voice: citizenship by blood, the shutting out of Jews, new land for Germans, a strong central power.",
+   "source": [
+    {
+     "book": "national-socialist-program",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The founding statement of the ideology by the party that held it.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "national-socialist-program",
+   "wq": "Q217334",
+   "part": null,
+   "subject": {
+    "q": "Q22649",
+    "label": "antisemitism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Point 4 denies that a Jew can be a citizen, point 24 names a Jewish spirit as an enemy, and the explanation of point 17 turns it against Jewish companies.",
+   "source": [
+    {
+     "book": "national-socialist-program",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "A document of antisemitism by a party that held it, kept as evidence of it.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "decree-of-peace",
+   "wq": "Q1183741",
+   "part": null,
+   "subject": {
+    "q": "Q1394",
+    "label": "Vladimir Lenin",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Lenin wrote the decree, as Wikidata has it, and the new government speaks through it.",
+   "source": [
+    {
+     "book": "decree-of-peace",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own text, the first act of the government he led.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "decree-of-peace",
+   "wq": "Q1183741",
+   "part": null,
+   "subject": {
+    "q": "Q42976",
+    "label": "October Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The decree calls itself the word of the government made by the revolution of 24 and 25 October 1917 and was passed the next day.",
+   "source": [
+    {
+     "book": "decree-of-peace",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "An act of the revolution’s own congress.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "decree-of-peace",
+   "wq": "Q1183741",
+   "part": null,
+   "subject": {
+    "q": "Q361",
+    "label": "World War I",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The decree speaks for a state at war: it offers all the warring peoples an armistice of three months at least and a peace without annexations or indemnities; Wikidata dates the war from 1914 to 1918, within its author’s life.",
+   "source": [
+    {
+     "book": "decree-of-peace",
+     "ch": 1
+    },
+    {
+     "wd": "Q1394",
+     "p": "P569"
+    },
+    {
+     "wd": "Q1394",
+     "p": "P570"
+    },
+    {
+     "wd": "Q361",
+     "p": "P580"
+    },
+    {
+     "wd": "Q361",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1870,
+     "Q1394",
+     "P569"
+    ],
+    "died": [
+     1924,
+     "Q1394",
+     "P570"
+    ],
+    "start": [
+     1914,
+     "Q361",
+     "P580"
+    ],
+    "end": [
+     1918,
+     "Q361",
+     "P582"
+    ],
+    "written": [
+     1917,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "A warring government’s offer of peace, written during the war.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "comintern-theses-and-statutes",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q163931",
+    "label": "Communist International",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The pamphlet prints the International’s own statutes and the theses its second congress adopted in 1920.",
+   "source": [
+    {
+     "book": "comintern-theses-and-statutes",
+     "ch": 1
+    },
+    {
+     "book": "comintern-theses-and-statutes",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "The organisation’s statutes and resolutions are its own acts.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "comintern-theses-and-statutes",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q2468823",
+    "label": "Twenty-one Conditions",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Chapter 3 is the text of the conditions of admission, numbered as the congress passed them.",
+   "source": [
+    {
+     "book": "comintern-theses-and-statutes",
+     "ch": 3
+    }
+   ],
+   "confidence": "high",
+   "why": "The conditions themselves, in the International’s own printing.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "hind-swaraj",
+   "wq": "Q4996905",
+   "part": null,
+   "subject": {
+    "q": "Q1001",
+    "label": "Mahatma Gandhi",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Gandhi wrote the dialogue in 1909 and speaks in it as the Editor; the foreword and the reply to critics are his too.",
+   "source": [
+    {
+     "book": "hind-swaraj",
+     "ch": 0
+    },
+    {
+     "book": "hind-swaraj",
+     "ch": 20
+    }
+   ],
+   "confidence": "high",
+   "why": "His own statement of what he held.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "hind-swaraj",
+   "wq": "Q4996905",
+   "part": null,
+   "subject": {
+    "q": "Q2573608",
+    "label": "Swaraj",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapter 4 asks what Swaraj is, chapter 14 how India may become free, and the conclusion defines it as each person’s rule over himself.",
+   "source": [
+    {
+     "book": "hind-swaraj",
+     "ch": 4
+    },
+    {
+     "book": "hind-swaraj",
+     "ch": 14
+    },
+    {
+     "book": "hind-swaraj",
+     "ch": 20
+    }
+   ],
+   "confidence": "high",
+   "why": "The book is Gandhi’s own account of the idea.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "hind-swaraj",
+   "wq": "Q4996905",
+   "part": null,
+   "subject": {
+    "q": "Q194279",
+    "label": "satyagraha",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapter 17 sets out resistance by suffering instead of arms, which the English text calls passive resistance and soul-force and the foreword calls Satyagrah.",
+   "source": [
+    {
+     "book": "hind-swaraj",
+     "ch": 0
+    },
+    {
+     "book": "hind-swaraj",
+     "ch": 17
+    }
+   ],
+   "confidence": "high",
+   "why": "The method explained by the man who led it.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "the-jewish-state",
+   "wq": "Q1141090",
+   "part": null,
+   "subject": {
+    "q": "Q44003",
+    "label": "Theodor Herzl",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Herzl wrote the pamphlet in 1896 and speaks in it in the first person, of what led him to the plan and what he expects of it.",
+   "source": [
+    {
+     "book": "the-jewish-state",
+     "ch": 1
+    },
+    {
+     "book": "the-jewish-state",
+     "ch": 5
+    }
+   ],
+   "confidence": "high",
+   "why": "His own statement of his plan.",
+   "judged": "2026-12-25",
+   "entry": true,
+   "note": "This is about Herzl’s text (chapters 1 to 5 and the Author’s Preface); the other two prefaces are by Jacob De Haas."
+  },
+  {
+   "work": "the-jewish-state",
+   "wq": "Q1141090",
+   "part": null,
+   "subject": {
+    "q": "Q42388",
+    "label": "Zionism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Chapter 2 asks for sovereignty over a piece of land for the Jews and weighs Palestine and Argentine, and chapter 4 plans the state.",
+   "source": [
+    {
+     "book": "the-jewish-state",
+     "ch": 2
+    },
+    {
+     "book": "the-jewish-state",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "The programme set out by the man who then led the movement.",
+   "judged": "2026-12-25",
+   "entry": true,
+   "note": "This is about Herzl’s text (chapters 1 to 5 and the Author’s Preface); the other two prefaces are by Jacob De Haas."
+  },
+  {
+   "work": "memoirs-of-a-chinese-revolutionary",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q8573",
+    "label": "Sun Yat-sen",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Sun signs the preface at Shanghai on 30 December 1918 and tells in chapter 8, in the first person, of his work for the revolution since 1885.",
+   "source": [
+    {
+     "book": "memoirs-of-a-chinese-revolutionary",
+     "ch": 0
+    },
+    {
+     "book": "memoirs-of-a-chinese-revolutionary",
+     "ch": 8
+    }
+   ],
+   "confidence": "high",
+   "why": "His own account of his life’s work.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "memoirs-of-a-chinese-revolutionary",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q260998",
+    "label": "Three Principles of the People",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Appendix I is his statement of the three principles, nationalism, democracy and Socialism, one after another.",
+   "source": [
+    {
+     "book": "memoirs-of-a-chinese-revolutionary",
+     "ch": 9
+    }
+   ],
+   "confidence": "high",
+   "why": "The doctrine set out by the man who made it.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
+   "work": "memoirs-of-a-chinese-revolutionary",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q190517",
+    "label": "Xinhai Revolution",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "Chapter 8 tells of the risings he planned from 1895 on, of the rising at Wuchang in October 1911 and of his own part abroad; Wikidata dates the revolution within his life.",
+   "source": [
+    {
+     "book": "memoirs-of-a-chinese-revolutionary",
+     "ch": 8
+    },
+    {
+     "wd": "Q8573",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8573",
+     "p": "P570"
+    },
+    {
+     "wd": "Q190517",
+     "p": "P580"
+    },
+    {
+     "wd": "Q190517",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1866,
+     "Q8573",
+     "P569"
+    ],
+    "died": [
+     1925,
+     "Q8573",
+     "P570"
+    ],
+    "start": [
+     1911,
+     "Q190517",
+     "P580"
+    ],
+    "end": [
+     1912,
+     "Q190517",
+     "P582"
+    ],
+    "written": [
+     1918,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "An account by a leader of the revolution, written seven years after it.",
+   "judged": "2026-12-25",
+   "entry": true
+  },
+  {
    "work": "free-trade",
    "wq": null,
    "part": null,

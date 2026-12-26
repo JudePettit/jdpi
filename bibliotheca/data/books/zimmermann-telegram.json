@@ -1,0 +1,27 @@
+{
+ "slug": "zimmermann-telegram",
+ "title": "The Zimmermann Telegram (January 1917)",
+ "shelf": "books",
+ "author": {"name":"Arthur Zimmermann","qid":"Q57910","born":1864,"died":1940},
+ "translator": null,
+ "work": {"qid":"Q154091","written":1917,"published":1917},
+ "era": [1917,1917],
+ "edition": {"source":"National Archives","id":"Milestone Documents: Zimmermann Telegram (1917)","url":"https://www.archives.gov/milestone-documents/zimmermann-telegram","published":1917,"licence":"The decoded text as the National Archives transcribes it on its Milestone Documents page (Decimal File, 1910–1929, 862.20212/69, General Records of the Department of State, Record Group 59), read against a photograph of the sheet, which has “a proposal of alliance” where the transcript has “a proposal or alliance”, and the heading “Telegram received”, which the transcript leaves out. What it is, by the page’s account: a telegram in code from the German Foreign Secretary to the German Minister in Mexico, which British cryptographers deciphered in January 1917; Britain gave it to President Wilson on 24 February, the American press printed the news of it on 1 March, and Congress declared war on Germany on 6 April. The page’s own introduction is left out. The text is in the public domain."},
+ "rights": {"us":"pd","uk":"pd","basis":"Arthur Zimmermann, who sent the telegram as Germany’s Foreign Secretary, died in 1940 (Wikidata Q57910, date of death 6 June 1940; Wikisource, Author:Arthur Zimmermann, gives 1940; both read 25 December 2026), so his term in Ireland and the UK (life plus 70 years) ended on 31 December 2010. The English of the decode is unsigned: the sheet in the files of the Department of State names no translator, and Wikisource gives the translator as unknown; a work of unknown authorship is protected for 70 years from its publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)), so its term, from 1917, ended on 31 December 1987. It was published in 1917 (the National Archives: “news of the telegram was published widely in the American press on March 1”), and every work published before 1931 is in the public domain in the United States.","checked":"2026-12-25","eu":"pd","euBasis":{"rule":"life plus 70 years, from 1 January of the year after the death (Directive 2006/116/EC, articles 1 and 8; Ireland, Copyright and Related Rights Act 2000, s.24)","deaths":[{"name":"Arthur Zimmermann","role":"author","died":1940,"source":"Wikidata Q57910, date of death (P570) 1940, read 25 December 2026 (6 June 1940); Wikisource, Author:Arthur Zimmermann, gives 1864–1940, read the same day"}],"checked":"2026-12-25"}},
+ "positionNone": "applies-none",
+ "generated": "2026-12-26T02:10:39.242Z",
+ "entities": [["Q84","London"],["Q1119089","unrestricted submarine warfare"],["Q30","United States"],["Q96","Mexico"],["Q1439","Texas"],["Q1522","New Mexico"],["Q816","Arizona"],["Q313122","Venustiano Carranza"],["Q188712","Empire of Japan"],["Q174193","United Kingdom of Great Britain and Ireland"],["Q57910","Arthur Zimmermann"]],
+ "chapters": [
+  {
+   "n": 1,
+   "heading": "The Zimmermann Telegram",
+   "title": "The Zimmermann Telegram",
+   "words": 172,
+   "paragraphs": [
+    {"id":"c01-p01","kind":"para","text":"TELEGRAM RECEIVED."},
+    {"id":"c01-p02","kind":"para","text":"FROM 2nd from London # 5747.","t":[14,20,0]},
+    {"id":"c01-p03","kind":"para","text":"“We intend to begin on the first of February unrestricted submarine warfare. We shall endeavor in spite of this to keep the United States of America neutral. In the event of this not succeeding, we make Mexico a proposal of alliance on the following basis: make war together, make peace together, generous financial support and an understanding on our part that Mexico is to reconquer the lost territory in Texas, New Mexico, and Arizona. The settlement in detail is left to you. You will inform the President of the above most secretly as soon as the outbreak of war with the United States of America is certain and add the suggestion that he should, on his own initiative, invite Japan to immediate adherence and at the same time mediate between Japan and ourselves. Please call the President’s attention to the fact that the ruthless employment of our submarines now offers the prospect of compelling England in a few months to make peace.” Signed, ZIMMERMANN.","t":[45,75,1,124,148,2,203,209,3,362,368,3,407,412,4,414,424,5,430,437,6,500,509,7,577,601,2,682,687,8,748,753,8,785,794,7,904,911,9,952,962,10]}
+   ]
+  }
+ ]
+}

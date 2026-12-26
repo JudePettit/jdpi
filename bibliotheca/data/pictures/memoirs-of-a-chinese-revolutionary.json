@@ -1,0 +1,84 @@
+{
+ "slug": "memoirs-of-a-chinese-revolutionary",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "sun-four-friends-hong-kong",
+   "place": "front",
+   "file": "File:Si Da Kou.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Si_Da_Kou.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Si_Da_Kou.jpg/500px-Si_Da_Kou.jpg",
+   "width": 500,
+   "height": 356,
+   "title": "Sitting, from left to right: Yang Heling, Sun Yat-sen , Chen Shaobai and You Lie. Standing: Guan Jingliang.",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "香港歷史博物館 and 香港孫中山紀念館 claim 1888, while 中国国家博物馆 claims 1892,…",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 62105,
+   "read": "2026-12-25",
+   "alt": "Sun Yat-sen, second from the left, sits with three friends of his student days in Hong Kong before a painted screen, a fifth young man standing behind them",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     45,
+     1.04
+    ],
+    "to": [
+     65,
+     45,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "great-wall-ponting-1907",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Greatwall large.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Greatwall_large.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Greatwall_large.jpg/500px-Greatwall_large.jpg",
+   "width": 500,
+   "height": 578,
+   "title": "Photograph of The Great Wall of China from 1907.",
+   "author": "Herbert Ponting",
+   "date": "1907",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Herbert Ponting",
+     "year": 1935,
+     "source": "https://www.wikidata.org/wiki/Q127805"
+    }
+   ],
+   "bytes": 134736,
+   "read": "2026-12-25",
+   "alt": "The Great Wall of China runs from a square watchtower over bare hills, with three men resting on the parapet, photographed by Herbert Ponting in 1907",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     65,
+     1.04
+    ],
+    "to": [
+     55,
+     35,
+     1.14
+    ],
+    "seconds": 28
+   }
+  }
+ ]
+}

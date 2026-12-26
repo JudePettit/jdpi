@@ -62,7 +62,9 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { at: { anarchy: 'c07-p06' } },
     'fabian-essays-in-socialism': { words: ['anarchy'] },
     'eighteenth-brumaire': { words: ['anarchy'] },
+    'hind-swaraj': { words: ['anarchy'] },
     'leviathan': { words: ['anarchy'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['anarchy'] },
     'spirit-of-laws-1': { words: ['anarchy'] },
     'spirit-of-laws-2': { words: ['anarchy'] },
     'on-war': { at: { anarchy: 'c626-p01' } },
@@ -125,6 +127,7 @@ export const IDEAS = [
     'reflections-on-violence': { words: ['aristocracy'] },
     'rights-of-man': { words: ['aristocracy'] },
     'the-federalist': { words: ['aristocracy'], at: { aristocracies: 'c20-p05' } },
+    'the-jewish-state': { words: ['aristocracy'] },
     'wealth-of-nations-2': { words: ['aristocracy'], at: { aristocracies: 'c502-p06' } },
     'what-is-property': { words: ['aristocracies', 'aristocracy'] },
   } },
@@ -169,6 +172,7 @@ export const IDEAS = [
   } },
   { q: 'Q47433', idea: 'banknote', books: {
     'economic-consequences-of-the-peace': { words: ['bank-notes'], at: { 'paper money': 'c05-n04' } },
+    'memoirs-of-a-chinese-revolutionary': { words: ['bank-notes', 'paper money', 'banknote'] },
     'principles-of-political-economy-and-taxation': { words: ['paper currency', 'paper money', 'bank-notes'] },
     'protection-or-free-trade': { words: ['paper money'] },
     'reflections-on-the-revolution-in-france': { words: ['paper currency'], at: { 'paper money': 'c12-p09' } },
@@ -180,6 +184,7 @@ export const IDEAS = [
     'capital-and-interest': { at: { bankruptcy: 'c501-p30' } },
     'economic-consequences-of-the-peace': { words: ['bankruptcy'] },
     'karl-marx-and-the-close-of-his-system': { at: { bankruptcy: 'c03-p07' } },
+    'memoirs-of-a-chinese-revolutionary': { words: ['bankruptcy'] },
     'positive-theory-of-capital': { at: { bankruptcy: 'c501-p17' } },
     'reflections-on-the-revolution-in-france': { words: ['bankruptcy'] },
     'reflections-on-violence': { words: ['bankruptcy'], at: { bankruptcies: 'c103-p26' } },
@@ -206,6 +211,7 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { bartering: 'c45-p71' } },
     'economic-consequences-of-the-peace': { words: ['barter'] },
     'essay-on-the-principle-of-population': { words: ['barter'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['barter'] },
     'origin-of-money': { words: ['barter'] },
     'positive-theory-of-capital': { words: ['barter'], at: { bartering: 'c308-p02' } },
     'principles-of-political-economy-and-taxation': { words: ['barter'] },
@@ -253,6 +259,7 @@ export const IDEAS = [
     'peloponnesian-war': { words: ['blockade'] },
   } },
   { q: 'Q52090', idea: 'bourgeoisie', books: {
+    'comintern-theses-and-statutes': { words: ['bourgeoisie'] },
     'communist-manifesto': { words: ['bourgeoisie'] },
     'economic-consequences-of-the-peace': { at: { bourgeoisie: 'c06-p14' } },
     'fabian-essays-in-socialism': { words: ['bourgeoisie'] },
@@ -381,6 +388,7 @@ export const IDEAS = [
     'what-is-property': { at: { citizenship: 'c06-p194' } },
   } },
   { q: 'Q8465', idea: 'civil war', books: {
+    'comintern-theses-and-statutes': { words: ['civil war'] },
     'common-sense': { words: ['civil wars'] },
     'decline-and-fall-1': { words: ['civil wars', 'civil war'] },
     'decline-and-fall-2': { words: ['civil wars', 'civil war'] },
@@ -421,6 +429,8 @@ export const IDEAS = [
     'essay-on-the-principle-of-population': { words: ['civilization'] },
     'fabian-essays-in-socialism': { words: ['civilization', 'civilisation'] },
     'god-and-the-state': { words: ['civilization'] },
+    'hind-swaraj': { words: ['civilization'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['civilisation'] },
     'natural-value': { words: ['civilisation'] },
     'on-liberty': { words: ['civilisation'] },
     'representative-government': { words: ['civilization'] },
@@ -432,6 +442,7 @@ export const IDEAS = [
     'positive-theory-of-capital': { words: ['civilisation'] },
     'reflections-on-the-revolution-in-france': { words: ['civilization'] },
     'reflections-on-violence': { words: ['civilisation'] },
+    'the-jewish-state': { words: ['civilization'] },
     'wealth-of-nations-2': { words: ['civilization'] },
     'what-is-property': { words: ['civilization'] },
   } },
@@ -468,6 +479,7 @@ export const IDEAS = [
   } },
   { q: 'Q476300', idea: 'competition', books: {
     'capital-and-interest': { words: ['competition'], not: { Competition: 'c702-n19' } },
+    'comintern-theses-and-statutes': { words: ['competition'] },
     'communist-manifesto': { words: ['competition'] },
     'conquest-of-bread': { at: { competition: 'c08-p06 c11-p36 c16-p07 c17-p101' }, off: ['competition'] },
     'eastern-question': { words: ['competition'] },
@@ -476,12 +488,15 @@ export const IDEAS = [
     'essay-on-the-principle-of-population': { words: ['competition'] },
     'fabian-essays-in-socialism': { words: ['competition'] },
     'free-trade': { words: ['competition'] },
+    'hind-swaraj': { words: ['competition'] },
     'karl-marx-and-the-close-of-his-system': { words: ['competition'], not: { competition: 'c00-p25' } },
+    'memoirs-of-a-chinese-revolutionary': { words: ['competition'] },
     'natural-value': { words: ['competition'], not: { competition: 'c105-p02 c402-p12 c411-p01 c411-p03 c603-p05' } },
     'positive-theory-of-capital': { words: ['competition'] },
     'principles-of-political-economy-and-taxation': { words: ['competition'] },
     'protection-or-free-trade': { words: ['competition'] },
     'reflections-on-violence': { words: ['competition'], not: { competition: 'c106-p47 c106-p155' } },
+    'the-jewish-state': { words: ['competition'] },
     'wealth-of-nations-1': { words: ['competition'] },
     'wealth-of-nations-2': { words: ['competition'] },
     'what-is-property': { words: ['competition'] },
@@ -496,6 +511,7 @@ export const IDEAS = [
     'what-is-property': { words: ['confederation'] },
   } },
   { q: 'Q275038', idea: 'confiscation', books: {
+    'comintern-theses-and-statutes': { words: ['confiscation'] },
     'communist-manifesto': { at: { Confiscation: 'c02-p76' } },
     'decline-and-fall-1': { words: ['confiscations', 'confiscation'] },
     'decline-and-fall-2': { words: ['confiscations', 'confiscation'] },
@@ -527,6 +543,8 @@ export const IDEAS = [
   { q: 'Q7755', idea: 'constitution', books: {
     'common-sense': { words: ['constitution'] },
     'eastern-question': { at: { constitution: 'c04-p10 c24-p08', constitutions: 'c35-p09#1 c35-p09#2 c38-p06', Constitutions: 'c17-p03' } },
+    'hind-swaraj': { at: { constitution: 'c04-p05' } },
+    'memoirs-of-a-chinese-revolutionary': { words: ['constitution'] },
     'on-liberty': { words: ['constitution'], not: { constitution: 'c04-p18' } },
     'personal-memoirs-of-u-s-grant-1': { at: { constitution: 'c03-p08 c14-p03' } },
     'second-treatise-of-government': { words: ['constitution'], not: { constitution: 'c07-p10 c08-p04' } },
@@ -535,6 +553,7 @@ export const IDEAS = [
     'reflections-on-violence': { words: ['constitution'], not: { Constitution: 'c01-n90', constitution: 'c01-p104 c105-n19 c105-p23 c107-p75' } },
     'rights-of-man': { words: ['constitution'] },
     'the-federalist': { words: ['constitutions'], off: ['constitution'], at: { constitution: 'c16-p14 c18-p16 c18-p24 c20-p22#1 c20-p22#2 c21-p08#1 c21-p08#2 c30-p06 c30-p09 c39-p14 c43-p08#2 c43-p08#3 c47-p05#1 c47-p05#3 c47-p07#1 c47-p07#2 c47-p07#3 c47-p08#1 c47-p08#2 c47-p08#4 c47-p08#5 c47-p08#6 c48-p06#2 c49-p04#1 c49-p04#2 c49-p07 c52-p06 c57-p05#1 c61-p06#1 c63-p21#1 c63-p21#2 c69-p09 c78-p17 c81-p08 c81-p09 c83-p09 c84-p13 c84-p14#1' } },
+    'the-jewish-state': { words: ['constitution'] },
     'wealth-of-nations-2': { off: ['constitution'], at: { constitution: 'c402-p44 c407-p166#1 c407-p166#2 c407-p166#3 c407-p167#1 c407-p167#2 c501-p42 c501-p195 c501-p234 c502-p37 c503-p72 c503-p92' } },
   } },
   { q: 'Q1297822', idea: 'copyright', books: {
@@ -572,6 +591,7 @@ export const IDEAS = [
     'fabian-essays-in-socialism': { words: ['despotism'] },
     'god-and-the-state': { words: ['despotism', 'despotisms'] },
     'eastern-question': { words: ['despotism'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['despotism'] },
     'on-liberty': { words: ['despotism'] },
     'personal-memoirs-of-u-s-grant-2': { words: ['despotism'] },
     'second-treatise-of-government': { words: ['despotical power'] },
@@ -600,6 +620,7 @@ export const IDEAS = [
     'origin-of-species': { words: ['dimorphism'] },
   } },
   { q: 'Q331662', idea: 'disarmament', books: {
+    'comintern-theses-and-statutes': { words: ['disarmament'], not: { disarmament: 'c09-p14' } },
     'eastern-question': { words: ['disarmament'] },
     'economic-consequences-of-the-peace': { at: { disarmament: 'c05-n118' } },
     'on-war': { off: ['disarmament'] },
@@ -645,6 +666,7 @@ export const IDEAS = [
     'essay-on-the-principle-of-population': { words: ['divisions of labour'] },
     'fabian-essays-in-socialism': { words: ['division of labor'] },
     'free-trade': { words: ['division of labor'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['division of labour'] },
     'natural-value': { words: ['division of labour'] },
     'origin-of-species': { words: ['division of labour'] },
     'positive-theory-of-capital': { words: ['division of labour'] },
@@ -686,6 +708,7 @@ export const IDEAS = [
   { q: 'Q192068', idea: 'eclecticism', books: {
     'capital-and-interest': { words: ['eclecticism', 'eclectics', 'eclectic'] },
     'god-and-the-state': { words: ['eclecticism'] },
+    'hind-swaraj': { words: ['Eclecticism'] },
     'positive-theory-of-capital': { words: ['eclectic'] },
     'theory-of-moral-sentiments': { words: ['Eclectics'] },
     'what-is-property': { words: ['eclecticism', 'eclectics', 'eclectic'] },
@@ -724,6 +747,7 @@ export const IDEAS = [
     'eighteenth-brumaire': { words: ['emancipation'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['emancipation'] },
     'reflections-on-violence': { words: ['emancipation'] },
+    'the-jewish-state': { words: ['emancipation'] },
     'what-is-property': { words: ['emancipation'], not: { emancipation: 'c03-p13' } },
   } },
   { q: 'Q131683', idea: 'embryology', books: {
@@ -733,6 +757,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { words: ['emigration'] },
     'essay-on-the-principle-of-population': { words: ['emigration'] },
     'reflections-on-the-revolution-in-france': { at: { emigrations: 'c10-p88' } },
+    'the-jewish-state': { words: ['emigration'] },
     'wealth-of-nations-1': { at: { emigration: 'c111-p133' } },
   } },
   { q: 'Q681925', idea: 'English Poor Laws', books: {
@@ -760,6 +785,7 @@ export const IDEAS = [
     'essay-on-the-principle-of-population': { words: ['equality'] },
     'fabian-essays-in-socialism': { words: ['equality'] },
     'god-and-the-state': { words: ['equality'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['equality'] },
     'natural-value': { off: ['equality'], at: { equality: 'c207-p03' } },
     'on-liberty': { words: ['equality'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['equality'] },
@@ -786,6 +812,7 @@ export const IDEAS = [
   } },
   { q: 'Q1063', idea: 'evolution', books: {
     'fabian-essays-in-socialism': { words: ['evolution'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['evolution'] },
     'origin-of-species': { words: ['evolution'] },
   } },
   { q: 'Q328293', idea: 'ex post facto law', books: {
@@ -845,6 +872,7 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['bounties upon the exportation', 'bounty upon the exportation', 'bounties upon exportation', 'bounty upon exportation', 'bounties', 'bounty'], not: { bounty: 'c401-p30#1 c401-p30#2 c402-p18 c406-p32 c407-p153#1 c407-p153#2 c407-p153#3 c501-p179 c503-p02#1 c503-p02#2 c503-p65', bounties: 'c407-p04' } },
   } },
   { q: 'Q86757', idea: 'expropriation', books: {
+    'comintern-theses-and-statutes': { words: ['expropriation'] },
     'conquest-of-bread': { words: ['expropriation'] },
     'economic-consequences-of-the-peace': { words: ['expropriation'] },
     'fabian-essays-in-socialism': { words: ['expropriation'] },
@@ -867,6 +895,8 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['famine'] },
     'economic-consequences-of-the-peace': { words: ['famine'] },
     'essay-on-the-principle-of-population': { words: ['famines', 'famine'] },
+    'hind-swaraj': { words: ['famines', 'famine'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['famine'] },
     'on-war': { words: ['famine'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['famine'] },
     'origin-of-species': { at: { famines: 'c01-p44', famine: 'c15-p57' } },
@@ -902,6 +932,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { words: ['entails', 'entail'] },
   } },
   { q: 'Q37739', idea: 'feudalism', books: {
+    'comintern-theses-and-statutes': { words: ['feudal system', 'feudal'] },
     'communist-manifesto': { words: ['feudal aristocracy', 'feudal property', 'feudal society', 'feudal lords', 'feudal'], at: { 'feudal system': 'c01-p11', feudalism: 'c01-p32' } },
     'decline-and-fall-1': { words: ['feudal system'], at: { 'feudal tenures': 'c08-p91' } },
     'decline-and-fall-2': { at: { 'feudal government': 'c26-p19', 'feudal tenures': 'c17-p171' } },
@@ -914,6 +945,7 @@ export const IDEAS = [
     'eastern-question': { words: ['feudalism', 'feudal'] },
     'economic-consequences-of-the-peace': { at: { feudalism: 'c07-p65' } },
     'fabian-essays-in-socialism': { words: ['feudalism', 'feudal system'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['feudalism', 'feudal system'] },
     'natural-value': { at: { feudal: 'c207-p03' } },
     'old-regime-and-the-revolution': { words: ['feudal system', 'feudalism'] },
     'eighteenth-brumaire': { words: ['feudalism', 'feudal lords', 'feudal'] },
@@ -961,6 +993,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['religious freedom'] },
     'decline-and-fall-6': { at: { 'religious freedom': 'c59-p113' } },
     'eastern-question': { at: { 'religious liberty': 'c04-p08 c04-p09', 'religious freedom': 'c55-p44' } },
+    'national-socialist-program': { words: ['freedom of religion'] },
     'on-liberty': { words: ['religious freedom'], at: { 'freedom of worship': 'c02-n24', 'religious liberty': 'c01-p07' } },
   } },
   { q: 'Q22692', idea: 'freedom of speech', books: {
@@ -977,6 +1010,7 @@ export const IDEAS = [
     'democracy-in-america-1': { words: ['liberty of the press', 'freedom of the press'] },
     'democracy-in-america-2': { words: ['liberty of the press'] },
     'eastern-question': { at: { 'liberty of the press': 'c19-p06' } },
+    'hind-swaraj': { words: ['liberty of the press'] },
     'old-regime-and-the-revolution': { words: ['liberty of the press', 'freedom of the press'] },
     'eighteenth-brumaire': { at: { 'freedom of the press': 'c02-p07', 'liberty of the press': 'c04-p11' } },
     'on-liberty': { at: { 'liberty of the press': 'c02-p01', 'freedom of the press': 'c05-p20' } },
@@ -997,6 +1031,7 @@ export const IDEAS = [
     'reflections-on-violence': { at: { 'general staff': 'c105-n50' } },
   } },
   { q: 'Q49775', idea: 'general strike', books: {
+    'comintern-theses-and-statutes': { words: ['general strike'] },
     'reflections-on-violence': { words: ['general strike'], at: { 'general strikes': 'c105-p68' } },
   } },
   { q: 'Q1759670', idea: 'general will', books: {
@@ -1245,6 +1280,7 @@ export const IDEAS = [
     'positive-theory-of-capital': { at: { 'labour value theory': 'c608-p18', 'labour theory': 'c01-p06' } },
   } },
   { q: 'Q178790', idea: 'labor union', books: {
+    'comintern-theses-and-statutes': { words: ['trades unions', 'trade unions', 'trade union', 'labor unions'] },
     'communist-manifesto': { words: ["trades' unions"] },
     'fabian-essays-in-socialism': { words: ['Trades Unions', 'Trade Unions'] },
     'on-liberty': { at: { 'trades unions': 'c00-p20' } },
@@ -1295,6 +1331,7 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['logic'] },
     'decline-and-fall-5': { words: ['logic'] },
     'decline-and-fall-6': { at: { logic: 'c66-p116' } },
+    'memoirs-of-a-chinese-revolutionary': { words: ['logic'] },
     'on-liberty': { words: ['logic'], not: { logic: 'c04-p16' } },
     'wealth-of-nations-2': { words: ['logic'] },
     'what-is-property': { words: ['logic'], not: { logic: 'c01-p12 c01-p65 c01-p96 c03-p70 c03-p82 c03-p100 c04-p63 c04-p66 c06-p244 c06-p383#1 c06-p517' } },
@@ -1307,6 +1344,7 @@ export const IDEAS = [
     'conquest-of-bread': { words: ['luxuries', 'luxury'] },
     'discourses-on-livy': { words: ['luxury'] },
     'essay-on-the-principle-of-population': { words: ['luxuries', 'luxury'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['luxury'] },
     'principles-of-political-economy-and-taxation': { words: ['luxuries', 'luxury'] },
     'protection-or-free-trade': { words: ['luxuries', 'luxury'] },
     'reflections-on-violence': { at: { luxury: 'c107-p157' } },
@@ -1377,6 +1415,7 @@ export const IDEAS = [
   } },
   { q: 'Q260747', idea: 'means of production', books: {
     'capital-and-interest': { words: ['instruments of production', 'means of production'] },
+    'comintern-theses-and-statutes': { words: ['means of production'] },
     'communist-manifesto': { words: ['instruments of production', 'means of production'] },
     'conquest-of-bread': { words: ['instruments of production', 'means of production'] },
     'fabian-essays-in-socialism': { words: ['means of production', 'instruments of production'] },
@@ -1411,6 +1450,7 @@ export const IDEAS = [
     'decline-and-fall-5': { at: { metaphysics: 'c52-p78' } },
     'decline-and-fall-6': { at: { metaphysics: 'c66-p130' } },
     'god-and-the-state': { words: ['metaphysics'] },
+    'hind-swaraj': { words: ['metaphysics'] },
     'karl-marx-and-the-close-of-his-system': { at: { metaphysics: 'c00-p06' } },
     'leviathan': { at: { Metaphysiques: 'c46-p26#1 c46-p26#2 c46-p28 c46-p51 c47-p45' } },
     'on-liberty': { words: ['metaphysics'] },
@@ -1422,6 +1462,7 @@ export const IDEAS = [
     'what-is-property': { words: ['metaphysics'] },
   } },
   { q: 'Q1155875', idea: 'metayage', books: {
+    'comintern-theses-and-statutes': { words: ['metayers'] },
     'wealth-of-nations-1': { words: ['metayers', 'metayer'] },
   } },
   { q: 'Q241588', idea: 'middle class', books: {
@@ -1476,6 +1517,7 @@ export const IDEAS = [
   } },
   { q: 'Q153936', idea: 'militia', books: {
     'british-expedition-to-the-crimea': { at: { militia: 'c505-p18' } },
+    'comintern-theses-and-statutes': { words: ['militia'] },
     'eastern-question': { words: ['militia'] },
     'decline-and-fall-1': { words: ['militia'], not: { Militia: 'c01-n62 c01-n81 c06-n34' } },
     'decline-and-fall-3': { at: { militia: 'c31-p195' } },
@@ -1500,6 +1542,7 @@ export const IDEAS = [
   } },
   { q: 'Q1368', idea: 'money', books: {
     'essay-on-the-principle-of-population': { words: ['money'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['money'] },
     'origin-of-money': { words: ['money'] },
     'second-treatise-of-government': { words: ['money'] },
     'protection-or-free-trade': { words: ['money'] },
@@ -1514,6 +1557,7 @@ export const IDEAS = [
   } },
   { q: 'Q43637', idea: 'monopoly', books: {
     'capital-and-interest': { words: ['monopoly'], not: { monopoly: 'c00-p49' } },
+    'comintern-theses-and-statutes': { words: ['monopolies'] },
     'communist-manifesto': { at: { monopoly: 'c02-p77' } },
     'conquest-of-bread': { words: ['monopoly'] },
     'decline-and-fall-1': { at: { monopoly: 'c04-p42' } },
@@ -1524,6 +1568,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { at: { monopolies: 'c02-p04' } },
     'fabian-essays-in-socialism': { words: ['monopoly', 'monopolies'] },
     'karl-marx-and-the-close-of-his-system': { words: ['monopoly'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['monopoly', 'monopolies'] },
     'natural-value': { words: ['monopolies', 'monopoly'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['monopoly'] },
     'positive-theory-of-capital': { words: ['monopoly'], not: { monopoly: 'c01-p04' } },
@@ -1532,6 +1577,7 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { words: ['monopoly'], not: { monopoly: 'c10-p39' } },
     'reflections-on-violence': { off: ['monopoly'], at: { monopoly: 'c101-n13' } },
     'spirit-of-laws-1': { words: ['monopoly', 'monopolies'] },
+    'the-jewish-state': { words: ['monopoly'] },
     'wealth-of-nations-1': { words: ['monopolies', 'monopoly'] },
     'wealth-of-nations-2': { words: ['monopolies', 'monopoly'] },
     'what-is-property': { words: ['monopoly'], at: { monopolies: 'c06-p512' }, not: { monopoly: 'c06-p293 c06-p449' } },
@@ -1597,6 +1643,7 @@ export const IDEAS = [
   } },
   { q: 'Q43478', idea: 'natural selection', books: {
     'fabian-essays-in-socialism': { words: ['natural selection'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['natural selection'] },
     'origin-of-species': { words: ['natural selection'] },
   } },
   { q: 'Q841440', idea: 'naturalization', books: {
@@ -1618,6 +1665,7 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['nestorians', 'nestorian'] },
   } },
   { q: 'Q134737', idea: 'nobility', books: {
+    'comintern-theses-and-statutes': { words: ['nobility'] },
     'communist-manifesto': { words: ['nobility'] },
     'constitution-of-the-empire-of-japan': { words: ['nobility'] },
     'decline-and-fall-1': { words: ['nobility'], not: { nobility: 'c03-p01 c10-n04' } },
@@ -1637,6 +1685,7 @@ export const IDEAS = [
     'spirit-of-laws-1': { words: ['nobility'] },
     'spirit-of-laws-2': { words: ['nobility'] },
     'the-federalist': { words: ['nobility'] },
+    'the-jewish-state': { words: ['nobility'] },
     'the-prince': { off: ['nobility'], at: { nobility: 'c19-p10' } },
     'wealth-of-nations-1': { words: ['nobility'] },
     'wealth-of-nations-2': { words: ['nobility'] },
@@ -1724,11 +1773,13 @@ export const IDEAS = [
     'decline-and-fall-4': { at: { 'supremacy of the Roman pontiff': 'c47-p88', 'supremacy of the pope': 'c47-p202', 'supremacy of Rome': 'c47-p141' } },
     'decline-and-fall-5': { at: { 'supremacy of Rome': 'c49-p36' } },
     'decline-and-fall-6': { words: ['supremacy of the pope'], at: { 'supremacy of the popes': 'c70-p71' } },
+    'the-jewish-state': { words: ['supremacy of the Pope'] },
   } },
   { q: 'Q915342', idea: 'paradox of value', books: {
     'natural-value': { at: { 'PARADOX OF VALUE': 'c109-p10' } },
   } },
   { q: 'Q230568', idea: 'parliamentarism', books: {
+    'comintern-theses-and-statutes': { words: ['parliamentarism'] },
     'english-constitution': { words: ['parliamentary government', 'cabinet government'] },
     'reflections-on-violence': { words: ['parliamentarism'] },
   } },
@@ -1795,12 +1846,14 @@ export const IDEAS = [
     'on-liberty': { words: ['persecutions', 'persecution'] },
     'reflections-on-the-revolution-in-france': { words: ['persecutions', 'persecution'], not: { 'persécutions': 'c10-n128' } },
     'reflections-on-violence': { words: ['persecutions', 'persecution'] },
+    'the-jewish-state': { words: ['persecution', 'persecutions'] },
     'wealth-of-nations-2': { words: ['persecution'] },
   } },
   { q: 'Q484954', idea: 'pessimism', books: {
     'reflections-on-violence': { words: ['pessimism', 'pessimist'], at: { pessimists: 'c01-p24' } },
   } },
   { q: 'Q75617', idea: 'petite bourgeoisie', books: {
+    'comintern-theses-and-statutes': { words: ['petty bourgeoisie', 'petty bourgeois'] },
     'communist-manifesto': { words: ['petty bourgeoisie', 'petty bourgeois'] },
     'eighteenth-brumaire': { at: { 'small traders’ class': 'c01-p20 c01-p23 c02-p03 c03-p14#1 c03-p14#2 c03-p14#3 c03-p14#4 c03-p16 c03-p17 c03-p18 c03-p32' } },
   } },
@@ -1820,6 +1873,8 @@ export const IDEAS = [
     'decline-and-fall-4': { words: ['pilgrimages', 'pilgrimage'] },
     'decline-and-fall-5': { words: ['pilgrimages', 'pilgrimage'] },
     'decline-and-fall-6': { words: ['pilgrimage'], at: { pilgrimages: 'c61-p76' } },
+    'hind-swaraj': { words: ['pilgrimage'] },
+    'the-jewish-state': { words: ['pilgrimages'] },
     'urban-ii-at-clermont': { words: ['pilgrimage'] },
   } },
   { q: 'Q1393724', idea: 'political faction', books: {
@@ -1916,6 +1971,7 @@ export const IDEAS = [
   } },
   { q: 'Q555911', idea: 'private property', books: {
     'capital-and-interest': { words: ['private property'] },
+    'comintern-theses-and-statutes': { words: ['private property'] },
     'communist-manifesto': { words: ['private property'] },
     'conquest-of-bread': { words: ['private property'] },
     'decline-and-fall-1': { words: ['private property'] },
@@ -1955,6 +2011,7 @@ export const IDEAS = [
   { q: 'Q7247853', idea: 'productive and unproductive labour', books: {
     'capital-and-interest': { words: ['productive labourers', 'productive labour'], at: { 'unproductive labour': 'c105-p57' } },
     'essay-on-the-principle-of-population': { words: ['unproductive labourer', 'productive labourers', 'productive labourer', 'productive labour'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['productive labour', 'unproductive labour'] },
     'natural-value': { words: ['productive labour'] },
     'positive-theory-of-capital': { words: ['productive labourers', 'productive labour'] },
     'principles-of-political-economy-and-taxation': { words: ['unproductive labourers', 'unproductive labour', 'productive labour'] },
@@ -1968,8 +2025,10 @@ export const IDEAS = [
     'on-liberty': { off: ['prohibition'], at: { prohibition: 'c04-p20#1 c04-p20#2 c05-p09#1' } },
   } },
   { q: 'Q132603', idea: 'proletariat', books: {
+    'comintern-theses-and-statutes': { words: ['proletariat', 'proletarians'] },
     'communist-manifesto': { words: ['proletarians', 'proletariat', 'proletarian'] },
     'conquest-of-bread': { words: ['proletarians', 'proletariat', 'proletarian'] },
+    'decree-of-peace': { words: ['proletariat'] },
     'eastern-question': { words: ['proletariat', 'proletarian', 'proletarians'] },
     'economic-consequences-of-the-peace': { at: { proletariat: 'c06-p14' } },
     'fabian-essays-in-socialism': { words: ['proletariat', 'proletarians'] },
@@ -1979,6 +2038,7 @@ export const IDEAS = [
     'junius-pamphlet': { words: ['proletarians', 'proletariat'] },
     'reflections-on-violence': { words: ['proletarians', 'proletariat', 'proletarian'] },
     'socialism-utopian-and-scientific': { words: ['proletariat'] },
+    'the-jewish-state': { words: ['proletariat'] },
     'what-is-property': { words: ['proletariat'], at: { proletarian: 'c02-p08' } },
   } },
   // Marx's Free Trade (20 December 2026): "protection" in Engels's preface is the policy throughout ("Free Trade or
@@ -1992,6 +2052,7 @@ export const IDEAS = [
   { q: 'Q164142', idea: 'protectorate', books: {
     'eastern-question': { at: { protectorate: 'c01-p08 c04-p06' } },
     'economic-consequences-of-the-peace': { at: { protectorates: 'c04-p42' } },
+    'the-jewish-state': { words: ['protectorate'] },
   } },
   { q: 'Q23540', idea: 'Protestantism', books: {
     'bill-of-rights-1689': { words: ['protestant religion', 'protestants'] }, // the religion the Act settles (c01-p03, c01-p09, c01-p18, c01-p26, c01-p36)
@@ -2008,6 +2069,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { words: ['public opinion'] },
     'english-constitution': { words: ['public opinion'] },
     'fabian-essays-in-socialism': { words: ['public opinion'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['public opinion'] },
     'on-liberty': { words: ['public opinion'] },
     'representative-government': { words: ['public opinion'] },
     'democracy-in-america-1': { words: ['public opinion'] },
@@ -2022,6 +2084,7 @@ export const IDEAS = [
     'protection-or-free-trade': { words: ['public opinion'] },
     'reflections-on-violence': { words: ['public opinion'] },
     'the-federalist': { words: ['public opinion'] },
+    'the-jewish-state': { words: ['public opinion'] },
     'washington-farewell-address': { words: ['public opinion'] },
     'wealth-of-nations-1': { at: { 'public opinion': 'c110-p27' } },
     'what-is-property': { words: ['public opinion'] },
@@ -2049,8 +2112,11 @@ export const IDEAS = [
   } },
   { q: 'Q43109', idea: 'referendum', books: {
     'conquest-of-bread': { words: ['referendum'] },
+    'decree-of-peace': { words: ['plebiscite'] },
     'economic-consequences-of-the-peace': { words: ['plebiscite'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['referendum'] },
     'the-federalist': { at: { referendum: 'c20-p21' } },
+    'the-jewish-state': { words: ['plebiscite'] },
   } },
   { q: 'Q2086472', idea: 'religious toleration', books: {
     'capital-and-interest': { off: ['toleration'] },
@@ -2065,6 +2131,7 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { words: ['toleration'], not: { toleration: 'c10-p140 c10-p142' } },
     'rights-of-man': { words: ['toleration'] },
     'the-federalist': { off: ['toleration'] },
+    'the-jewish-state': { words: ['toleration'] },
     'what-is-property': { off: ['toleration'] },
   } },
   { q: 'Q188759', idea: 'representative democracy', books: {
@@ -2081,6 +2148,7 @@ export const IDEAS = [
     'english-constitution': { words: ['republic', 'Republic', 'republics'] },
     'eastern-question': { words: ['republic', 'republics'] },
     'eighteenth-brumaire': { words: ['republics', 'republic'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['republican government'] },
     'on-liberty': { at: { republics: 'c01-p14', republic: 'c01-p04' } },
     'second-treatise-of-government': { at: { republic: 'c18-p13' } },
     'discourses-on-livy': { words: ['republics', 'republic'] },
@@ -2104,6 +2172,7 @@ export const IDEAS = [
     'decline-and-fall-5': { at: { 'resurrection of the body': 'c50-p132' } },
   } },
   { q: 'Q10931', idea: 'revolution', books: {
+    'comintern-theses-and-statutes': { words: ['revolutions', 'revolution'], not: { revolution: 'c07-p03 c04-p10' } },
     'communist-manifesto': { words: ['revolutions', 'revolution'], not: { revolution: 'c00-p02 c00-p03 c00-p12 c02-p11 c03-p03', Revolution: 'c04-p02' } },
     'conquest-of-bread': { words: ['revolutions', 'revolution'], not: { revolution: 'c15-p10', Revolution: 'c00-p08 c00-p13 c04-p02 c05-p26#2 c05-n91#2', Revolutions: 'c16-p45' }, as: { 'Q6534': { Revolution: 'c00-p06 c02-p35#1 c02-p35#2 c05-p87#2 c05-p102#2 c05-p118 c07-p07 c13-p40#2 c16-p04' } } },
     'eastern-question': { at: { revolution: 'c01-p04#2 c05-p08#1 c05-p08#2 c08-p12 c08-p13#1 c08-p13#2 c12-p04 c16-p17 c24-p08 c25-p04 c29-p09 c43-p05 c49-p16 c51-p10 c52-p26 c53-p22 c56-p67 c56-p76 c57-p16 c63-p18 c64-p02 c72-p19 c77-p08 c80-p07 c83-p07 c83-p08 c99-p05', revolutions: 'c49-p17', Revolution: 'c03-p17#1 c03-p17#2 c03-p17#3 c08-p12 c17-p15#1 c17-p15#2 c17-p15#3 c43-p11 c65-p13 c93-p06' } },
@@ -2112,6 +2181,7 @@ export const IDEAS = [
     'fabian-essays-in-socialism': { at: { revolution: 'c00-p02 c04-n08 c09-p30' }, off: ['revolution', 'revolutions'] },
     'god-and-the-state': { at: { revolution: 'c00-p06 c01-p199', revolutions: 'c00-p05' }, off: ['revolution', 'revolutions'] },
     'eighteenth-brumaire': { words: ['revolutions', 'revolution'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['revolution'] },
     'on-liberty': { words: ['revolution'], not: { revolution: 'c00-p11' } },
     'peloponnesian-war': { words: ['revolution'], at: { revolutions: 'c01-p13' } },
     'personal-memoirs-of-u-s-grant-1': { words: ['revolution'] },
@@ -2202,15 +2272,20 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['seignorage'] },
   } },
   { q: 'Q156595', idea: 'self-determination', books: {
+    'comintern-theses-and-statutes': { words: ['self-determination'] },
     'economic-consequences-of-the-peace': { words: ['self-determination'] },
     'junius-pamphlet': { words: ['self-determination'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['self-determination'] },
+    'national-socialist-program': { words: ['self-determination'] },
   } },
   // (the book never says "separation of powers": Books XI and XII speak of "the three powers", the legislative, the
   // executive and the judiciary, and of their distribution, 24 December 2026)
   { q: 'Q79896', idea: 'separation of powers', books: {
+    'memoirs-of-a-chinese-revolutionary': { words: ['three powers'] },
     'spirit-of-laws-1': { words: ['three powers'] },
   } },
   { q: 'Q103350', idea: 'serfdom', books: {
+    'comintern-theses-and-statutes': { words: ['serfdom'] },
     'communist-manifesto': { words: ['serfs', 'serf'], at: { serfdom: 'c01-p56' } },
     'conquest-of-bread': { words: ['serfdom'] },
     'eastern-question': { words: ['serfs', 'serfdom'] },
@@ -2248,6 +2323,7 @@ export const IDEAS = [
   } },
   { q: 'Q8463', idea: 'slavery', books: {
     'british-expedition-to-the-crimea': { at: { slaves: 'c102-p15' } },
+    'comintern-theses-and-statutes': { words: ['slaves'] },
     'eastern-question': { words: ['slaves', 'slavery'] },
     'capital-and-interest': { words: ['slavery'] },
     'communist-manifesto': { off: ['slavery'] },
@@ -2263,6 +2339,7 @@ export const IDEAS = [
     'fabian-essays-in-socialism': { words: ['slavery'] },
     'gettysburg-and-second-inaugural': { words: ['slavery'] },
     'god-and-the-state': { words: ['slavery'], not: { slavery: 'c01-p60#1 c01-p60#2' } },
+    'hind-swaraj': { words: ['slavery', 'slaves'] },
     'natural-value': { at: { slavery: 'c00-p44' } },
     'on-liberty': { words: ['slavery'], not: { slavery: 'c02-p25' } },
     'personal-memoirs-of-u-s-grant-1': { words: ['slavery', 'slaves'] },
@@ -2302,6 +2379,7 @@ export const IDEAS = [
     'reflections-on-violence': { at: { 'social compact': 'c106-p42' } },
     'second-treatise-of-government': { at: { 'original compact': 'c08-p03' } },
     'the-federalist': { words: ['social compact'] },
+    'the-jewish-state': { words: ['social contract'] },
     'what-is-property': { words: ['social contract', 'social compact'], at: { 'ORIGINAL CONTRACT': 'c02-p87' } },
   } },
   { q: 'Q837076', idea: 'Socialists of the chair', books: {
@@ -2354,6 +2432,7 @@ export const IDEAS = [
     'theory-of-moral-sentiments': { words: ['stoical philosophy', 'stoics'] },
   } },
   { q: 'Q49776', idea: 'strike', books: {
+    'comintern-theses-and-statutes': { words: ['strikes', 'strike'] },
     'conquest-of-bread': { at: { strike: 'c11-p23' }, off: ['strike'] },
     'fabian-essays-in-socialism': { at: { strike: 'c01-p29 c05-p04 c05-p32' }, off: ['strike', 'strikes'] },
     'eastern-question': { at: { strikes: 'c26-p22 c30-p10 c39-p03' } },
@@ -2362,8 +2441,10 @@ export const IDEAS = [
   { q: 'Q3510630', idea: 'struggle for existence', books: {
     'essay-on-the-principle-of-population': { words: ['struggle for existence'] },
     'fabian-essays-in-socialism': { words: ['struggle for existence'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['struggle for existence', 'struggle for life'] },
     'origin-of-species': { words: ['struggle for existence', 'struggle for life'] },
     'protection-or-free-trade': { words: ['struggle for existence'] },
+    'the-jewish-state': { words: ['struggle for existence'] },
   } },
   { q: 'Q1966981', idea: 'Subjective theory of value', books: {
     'natural-value': { words: ['subjective value'] },
@@ -2386,6 +2467,7 @@ export const IDEAS = [
     'fabian-essays-in-socialism': { words: ['suffrage'] },
     'eighteenth-brumaire': { words: ['suffrage'] },
     'personal-memoirs-of-u-s-grant-2': { words: ['suffrage'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['suffrage'] },
     'reflections-on-violence': { words: ['suffrage'] },
     'representative-government': { words: ['suffrage'] },
     'spirit-of-laws-1': { words: ['suffrage', 'suffrages'] },
@@ -2410,8 +2492,10 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['superstition'], at: { superstitions: 'c61-p86' } },
     'eastern-question': { words: ['superstition'] },
     'eighteenth-brumaire': { words: ['superstition'] },
+    'hind-swaraj': { words: ['superstition'] },
     'leviathan': { words: ['superstition'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['superstition', 'superstitions'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['superstition', 'superstitions'] },
     'spirit-of-laws-1': { words: ['superstition'] },
     'spirit-of-laws-2': { words: ['superstition'] },
     'essay-on-the-principle-of-population': { words: ['superstition'] },
@@ -2434,9 +2518,11 @@ export const IDEAS = [
     'positive-theory-of-capital': { words: ['supply and demand'] },
     'principles-of-political-economy-and-taxation': { words: ['supply and demand', 'demand and supply'] },
     'protection-or-free-trade': { words: ['supply and demand'] },
+    'the-jewish-state': { words: ['supply and demand'] },
   } },
   { q: 'Q332425', idea: 'surplus value', books: {
     'capital-and-interest': { words: ['surplus value'], at: { 'surplus values': 'c800-p18' } },
+    'comintern-theses-and-statutes': { words: ['surplus value'] },
     'conquest-of-bread': { words: ['surplus value', 'surplus-value'] },
     'fabian-essays-in-socialism': { words: ['surplus value'] },
     'karl-marx-and-the-close-of-his-system': { words: ['surplus value'], at: { 'surplus values': 'c01-p19' } },
@@ -2447,6 +2533,7 @@ export const IDEAS = [
   } },
   { q: 'Q721322', idea: 'survival of the fittest', books: {
     'fabian-essays-in-socialism': { words: ['survival of the fittest'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['survival of the fittest'] },
     'origin-of-species': { words: ['survival of the fittest'] },
   } },
   { q: 'Q52389', idea: 'tariff', books: {
@@ -2547,6 +2634,7 @@ export const IDEAS = [
     'spirit-of-laws-2': { words: ['torture'] },
   } },
   { q: 'Q49780', idea: 'trade unionism', books: {
+    'comintern-theses-and-statutes': { words: ['Syndicalism'] },
     'conquest-of-bread': { at: { 'Trade-unionism': 'c00-p21' } },
     'fabian-essays-in-socialism': { words: ['Trade Unionism'] },
     'protection-or-free-trade': { words: ['trades unionism'] },
@@ -2612,6 +2700,7 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['tyranny'] },
     'economic-consequences-of-the-peace': { words: ['tyranny'] },
     'fabian-essays-in-socialism': { words: ['tyranny'] },
+    'hind-swaraj': { words: ['tyranny'] },
     'leviathan': { words: ['tyranny'] },
     'english-constitution': { words: ['tyranny'] },
     'spirit-of-laws-1': { words: ['tyranny'] },
@@ -2658,6 +2747,7 @@ export const IDEAS = [
     'english-constitution': { words: ['universal suffrage'] },
     'god-and-the-state': { words: ['universal suffrage', 'popular suffrage'] },
     'eastern-question': { words: ['universal suffrage'] },
+    'memoirs-of-a-chinese-revolutionary': { words: ['universal suffrage'] },
     'protection-or-free-trade': { words: ['universal suffrage'] },
     'reflections-on-violence': { words: ['universal suffrage'] },
     'representative-government': { words: ['universal suffrage'] },
@@ -2714,6 +2804,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { at: { Utopian: 'c05-p90', Utopia: 'c02-p02' } },
     'fabian-essays-in-socialism': { words: ['Utopias'] },
     'reflections-on-violence': { words: ['utopias', 'utopian', 'utopia'] },
+    'the-jewish-state': { words: ['Utopia', 'Utopian'] },
     'wealth-of-nations-2': { off: ['utopia'], at: { Utopia: 'c503-p72' } },
     'what-is-property': { words: ['utopias', 'utopia'] },
   } },
@@ -2732,6 +2823,7 @@ export const IDEAS = [
     'what-is-property': { at: { veto: 'c05-p199' } },
   } },
   { q: 'Q124490', idea: 'violence', books: {
+    'hind-swaraj': { words: ['violence'] },
     'reflections-on-violence': { words: ['violence'], at: { Violence: 'c105-p04' }, not: { Violence: 'c00-p03 c01-p18' } },
   } },
   { q: 'Q6821213', idea: 'wage', books: {
@@ -2755,6 +2847,7 @@ export const IDEAS = [
   } },
   { q: 'Q949973', idea: 'wage labor', books: {
     'capital-and-interest': { at: { 'wage-labour': 'c105-p16' } },
+    'comintern-theses-and-statutes': { words: ['wage labor'] },
     'communist-manifesto': { words: ['wage labor', 'wage-labor'] },
     'conquest-of-bread': { words: ['wage labour', 'wage-work'] },
     'fabian-essays-in-socialism': { words: ['wage labor'] },
@@ -2762,7 +2855,9 @@ export const IDEAS = [
     'positive-theory-of-capital': { at: { 'wage labour': 'c702-p12' } },
   } },
   { q: 'Q191159', idea: 'working class', books: {
+    'comintern-theses-and-statutes': { words: ['working classes', 'working class'] },
     'communist-manifesto': { words: ['working class'], at: { 'working classes': 'c00-p07' } },
+    'decree-of-peace': { words: ['laboring classes'] },
     'eastern-question': { words: ['working class', 'working classes', 'labouring classes'] },
     'economic-consequences-of-the-peace': { words: ['laboring classes'] },
     'fabian-essays-in-socialism': { words: ['working class', 'working classes'] },
@@ -2777,6 +2872,7 @@ export const IDEAS = [
   { q: 'Q42388', idea: 'Zionism', books: {
     // "Jewish Zionist aspirations": the movement's aims (20 December 2026).
     'balfour-declaration': { words: ['Zionist'] },
+    'the-jewish-state': { words: ['Zionism', 'Zionist', 'Zionists'] },
   } },
 ];
 

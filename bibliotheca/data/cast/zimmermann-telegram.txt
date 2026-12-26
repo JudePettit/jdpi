@@ -1,0 +1,33 @@
+The Zimmermann Telegram (January 1917): the cast — 12 names the lake does not know, seen at least once (Wikidata: 0 requests, 114 answers from the cache)
+  resolved 7 into 7 records: 7 auto (fed to the lake), 0 review (fed once a human flips them); 4 unresolved; 1 skipped by the overrides
+  threshold 0.75; 12 overrides; era 1917–1917, names bound to 1917 (1917 for a name only a note uses)
+
+Auto: fed to the lake: 7
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.47  Q313122    person       1859–1920   President (2)                                   Venustiano Carranza — 44th President of Mexico
+  0.78  Q816       polity       1912–       Arizona (1)                                     Arizona — state of the United States of America
+  0.74  Q84        place        47–         London (1)                                      London — capital and largest city of England and the United Kingdom
+  0.79  Q1522      polity       1912–       New Mexico (1)                                  New Mexico — state of the United States of America
+  0.84  Q1439      polity       1845–       Texas (1)                                       Texas — state of the United States of America
+  0.59  Q1119089   null                     unrestricted submarine warfare (1)              unrestricted submarine warfare — Military Doctrine
+  0.49  Q57910     person       1864–1940   ZIMMERMANN (1)                                  Arthur Zimmermann — German diplomat (1864–1940)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 2, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "President": 'Q313122', // Venustiano Carranza (in the shelf)
+  "ZIMMERMANN": 'Q57910', // Arthur Zimmermann (in the shelf)
+
+Skipped by the overrides: 1
+  "New" (1) → Q60 New York City: part of “New Mexico” (25 December 2026)
+
+Unresolved: 4
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: “We intend to begin on the first of [February] unrestricted submarine warfare. We shall end…
+  "Please" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: …me time mediate between Japan and ourselves. [Please] call the President’s attention to the fact t…
+  "Signed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: …ling England in a few months to make peace.” [Signed], ZIMMERMANN.
+  "TELEGRAM RECEIVED" (1): Wikidata has no item of that name
+        c01-p01: [TELEGRAM RECEIVED].

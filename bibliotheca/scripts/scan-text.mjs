@@ -1339,6 +1339,31 @@ export function shelfWords(slug, only = null) {
   return vocab;
 }
 /** A book read from its scan alone, its witness the second copy (ocrText). */
+/** A text read from the scan's page images and kept in bibliotheca/scripts/typed/<s.typed> (step 8, 25 December 2026: the short
+    documents and pamphlets whose one scan has a poor OCR, or stands in a volume of other documents). What the reader made
+    is checked against the item's own OCR layer (_djvu.txt, or `layer`: the item's file of another name): its words, between
+    the layer's lines `from` and `to` where the text is part of a volume, must stand there in the same order for at least the
+    share `agree`; every word that differs is printed, typed | layer. A paragraph of the typed file is one line, blank lines
+    between; a note is " [n] …" after the paragraph that cites it. */
+async function typedScan(entry) {
+  const s = entry.scan;
+  mkdirSync(CACHE, { recursive: true });
+  const typed = readFileSync(join(fileURLToPath(new URL('./typed/', import.meta.url)), s.typed), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  let layer = await fetchTo(`https://archive.org/download/${s.id}/${encodeURIComponent(s.layer ?? `${s.id}_djvu.txt`)}`, join(CACHE, `${s.id}_djvu.txt`));
+  layer = layer.replace(/\r\n?/g, '\n').replace(/<\/?[a-z][^<>\n]*>/gi, ' ');
+  for (const [k, cut] of [['from', i => layer.slice(i)], ['to', i => layer.slice(0, i)]]) if (s[k]) {
+    const m = s[k].exec(layer);
+    if (!m) throw new Error(`${entry.slug}: the scan's OCR layer has no line ${s[k]}`);
+    layer = cut(m.index);
+  }
+  const words = t => t.replace(/(\p{L})[-¬]\s*\n\s*(?=\p{Ll})/gu, '$1').toLowerCase().replace(/æ/g, 'ae').replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').split(/[^a-z0-9]+/).filter(Boolean);
+  const a = words(typed), b = words(layer);
+  const ops = align(a, b);
+  const same = ops.filter(o => o.op === 'eq').reduce((n, o) => n + o.i1 - o.i0, 0);
+  const differ = ops.filter(o => o.op !== 'eq').map(o => `${a.slice(o.i0, o.i1).join(' ') || '—'} | ${b.slice(o.j0, o.j1).join(' ') || '—'}`);
+  if (!(same / a.length >= s.agree)) throw new Error(`${entry.slug}: the typed text agrees with the scan's OCR layer on ${(100 * same / a.length).toFixed(1)}% of its words, under ${100 * s.agree}%`);
+  return { text: `${typed.trim()}\n`, problems: [], typed: { words: a.length, same, differ } };
+}
 async function scanAlone(entry, { log = [] } = {}) {
   const s = entry.scan;
   mkdirSync(CACHE, { recursive: true });
@@ -1428,6 +1453,7 @@ export function renumber(text, opens) {
 
 export async function scanText(entry, { log = [] } = {}) {
   const s = entry.scan;
+  if (s.typed) return typedScan(entry);
   if (!s.econlib) return scanAlone(entry, { log });
   mkdirSync(join(CACHE, 'econlib'), { recursive: true });
   const hocr = await fetchTo(`https://archive.org/download/${s.id}/${s.id}_hocr.html`, join(CACHE, `${s.id}_hocr.html`));
@@ -1488,10 +1514,13 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const entry = shelfEntry(slug);
   if (!entry.scan) throw new Error(`${slug} is a Project Gutenberg book: build-book.mjs reads its file`);
   const log = [];
-  const { text, stats, problems, alone } = await scanText(entry, { log });
+  const { text, stats, problems, alone, typed } = await scanText(entry, { log });
   const out = join(CACHE, `${entry.scan.id}.txt`);
   writeFileSync(out, text);
-  if (alone) console.log(`${entry.title}: ${stats.same.toLocaleString('en-GB')} words as both scans read them, ${stats.witness} put right from the witness, ${stats.gone} dropped as no words, ${stats.left.toLocaleString('en-GB')} left as the scan reads them`);
+  if (typed) {
+    console.log(`${entry.title}: the typed text has ${typed.words.toLocaleString('en-GB')} words, ${typed.same.toLocaleString('en-GB')} (${(100 * typed.same / typed.words).toFixed(1)}%) as the scan's OCR layer reads them, in the same order`);
+    if (process.argv.includes('--log')) console.log(`typed | layer\n${typed.differ.join('\n')}`);
+  } else if (alone) console.log(`${entry.title}: ${stats.same.toLocaleString('en-GB')} words as both scans read them, ${stats.witness} put right from the witness, ${stats.gone} dropped as no words, ${stats.left.toLocaleString('en-GB')} left as the scan reads them`);
   else {
     const [b, n] = stats;
     console.log(`${entry.title}: text ${b.same.toLocaleString('en-GB')} words as both read them, ${b.transcription.toLocaleString('en-GB')} the transcription's, ${b.scan} the scan's; notes ${n.same.toLocaleString('en-GB')}, ${n.transcription.toLocaleString('en-GB')}, ${n.scan}`);

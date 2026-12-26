@@ -1,0 +1,376 @@
+Theses and Statutes of the Third (Communist) International (1920), with the Twenty-One Conditions: the cast — 220 names the lake does not know, seen at least once (Wikidata: 0 requests, 1532 answers from the cache)
+  resolved 72 into 71 records: 68 auto (fed to the lake), 3 review (fed once a human flips them); 115 unresolved; 33 skipped by the overrides
+  threshold 0.75; 106 overrides; era 1864–1920, names bound to 1920 (1920 for a name only a note uses)
+
+Auto: fed to the lake: 68
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.66  Q132603    null                     proletariat (180)                               proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.76  Q52090     null                     bourgeoisie (96)                                bourgeoisie — Social class originating among medieval European townspeople, later denoting the pro
+  0.77  Q191159    null                     working class (67)                              working class — social class composed of members of the society employed in lower tier jobs
+  0.79  Q10931     null                     revolution (47)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.75  Q178790    null                     labor unions (27)                               labor union — organization of workers with common goals
+  0.71  Q2497902   null                     Executive Committee of the Communist Internati  Executive Committee of the Communist International — governing authority of the Comintern (1919 to
+  0.85  Q46        place                    Europe (15)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.73  Q230568    null                     parliamentarism (14)                            parliamentarism — political system in which an assembly of representatives of the people decides o
+  0.74  Q8465      war                      civil war (11)                                  civil war — war between organized groups within the same sovereign state or republic
+  0.49  Q75617     null                     petty bourgeois (9)                             petite bourgeoisie — social class
+  0.75  Q49776     null                     strike (9)                                      strike — work stoppage caused by the mass refusal of employees to work
+  0.92  Q83372     organisation 1903–       Bolsheviks (5)                                  Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
+  0.70  Q260747    null                     means of production (5)                         means of production — reference to physical, non-human inputs used in production to produce wealth
+  0.70  Q949973    null                     wage labor (5)                                  wage labor — relationship where a worker sells labour to an employer
+  0.40  Q37739     null                     feudal (4)                                      feudalism — combination of legal and military customs and form of government in medieval Europe
+  0.74  Q76586     person       1854–1938   Kautsky (4)                                     Karl Kautsky — Czech-Austrian Marxist theorist (1854–1938)
+  0.58  Q733392    person       1857–1932   Turati (4)                                      Filippo Turati — Italian politician and journalist (1857-1932)
+  0.41  Q617603    null         1920–1933   Communist Labor Party of Germany (3)            Communist Workers' Party of Germany — German political party
+  0.59  Q275038    null                     confiscation (3)                                confiscation — legal form of seizure by a public authority
+  0.65  Q282657    person       1850–1924   Gompers (3)                                     Samuel Gompers — (1850-1924) American labor leader (AFL)
+  0.57  Q465386    person       1876–1938   Longuet (3)                                     Jean Longuet — French politician and journalist (1876–1938)
+  0.79  Q555911    organisation             private property (3)                            private property — legal designation of the ownership of property by non-governmental legal entiti
+  0.35  Q47004377  null                     Shop Steward Committees (3)                     Shop Stewards Movement — movement in the United Kingdom
+  0.61  Q49780     null                     Syndicalism (3)                                 trade unionism — part of the workers movement to protect and gain rights through collective organi
+  0.80  Q727       place        1300–       Amsterdam (2)                                   Amsterdam — capital and most populous city of the Netherlands
+  0.64  Q331662    null                     disarmament (2)                                 disarmament — arms or troop cuts to ease tensions, cut costs, modernize or address personnel short
+  0.60  Q86757     null                     expropriation (2)                               expropriation — seizure of private property without full compensation under government authority
+  0.64  Q49775     null                     general strike (2)                              general strike — strike action in which a substantial proportion of the total labour force in a ci
+  0.84  Q1046722   organisation 1905–       Industrial Workers of the World (2)             Industrial Workers of the World — international union founded in 1905
+  0.69  Q155415    person       1879–1954   Jouhaux (2)                                     Léon Jouhaux — French trade unionist (1879–1954)
+  0.83  Q75886     person       1871–1919   Karl Liebknecht (2) + Liebknecht                Karl Liebknecht — German socialist, editor, and co-founder of the Spartacus League (1871-1919)
+  0.60  Q3818120   null         1919–1925   L’Ordine Nuovo (2)                              L'Ordine Nuovo — Italian weekly newspaper, 1919–1925
+  0.79  Q134737    polity                   nobility (2)                                    nobility — official privileged social class
+  0.37  Q2907485   null         1905–1905   Petrograd Soviet of Workers’ Deputies (2)       Saint Petersburg Soviet — 1905 workers' council in Saint Petersburg
+  0.77  Q15        place                    Africa (1)                                      Africa — continent
+  0.55  Q5359634   null         1919–1945   Amsterdam International (1)                     International Federation of Trade Unions — Historical trade union organization (1919-1945)
+  0.22  Q165755    null         1918–       Bucharest (1)                                   Treaty of Bucharest — 1918 peace treaty
+  0.49  Q476300    null                     competition (1)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.56  Q196860    person       1884–1956   Haeglund (1)                                    Zeth Höglund — Swedish politician (1884-1956)
+  0.58  Q5647579   war          1919–       Hands-off Russia (1)                            Hands Off Russia — Russian Civil War
+  0.53  Q57848     person       1877–1941   Hilferding (1)                                  Rudolf Hilferding — German politician (1877-1941)
+  0.61  Q6913738   person       1869–1933   Hillquit (1)                                    Morris Hillquit — Riga-born American lawyer, politician and art collector (1869-1933)
+  0.81  Q243652    polity       1919–1919   Hungarian Soviet Republic (1)                   Hungarian Soviet Republic — 1919 socialist state in Central Europe
+  0.61  Q7325      null                     Jews (1)                                        Jewish people — ethnoreligious group and nation from the Levant
+  0.56  Q48211     person       1881–1970   Kerensky (1)                                    Alexander Kerensky — Russian politician, prime minister in 1917 (1881–1970)
+  0.62  Q70585     person       1861–1920   Legien (1)                                      Carl Legien — German politician and trade unionist (1861-1920)
+  0.74  Q84        place        47–         London (1)                                      London — capital and largest city of England and the United Kingdom
+  0.52  Q166646    person       1866–1937   Macdonald (1)                                   Ramsay MacDonald — British prime minister in 1924 and 1929 to 1935 (1866–1937)
+  0.45  Q191515    organisation 1903–1924   Mensheviki (1)                                  Mensheviks — faction of the Russian Social Democratic Labour Party
+  0.34  Q1155875   null                     metayers (1)                                    metayage — cultivation of land for a proprietor by one who receives a proportion of the produce
+  0.61  Q153936    null                     militia (1)                                     militia — generally refers to an army or other fighting force that is composed of non-professional
+  0.45  Q3770496   person       1872–1947   Modigliani (1)                                  Giuseppe Emanuele Modigliani — Italian politician (1872–1947)
+  0.40  Q43637     null                     monopolies (1)                                  monopoly — market structure with a single firm dominating the market
+  0.64  Q649       place                    Moscow (1)                                      Moscow — capital and most populous city of Russia
+  0.76  Q90        place        300 BC–     Paris (1)                                       Paris — capital and most populous city in France
+  0.83  Q251395    organisation 1918–1946   Red Army (1)                                    Red Army — Soviet army and air force from 1918 to 1946
+  0.38  Q809806    polity       1922–1992   Republic of Bashkiria (1)                       Bashkir Autonomous Soviet Socialist Republic — autonomous soviet socialist republic of a union rep
+  0.66  Q70581     person       1865–1939   Scheidemann (1)                                 Philipp Scheidemann — German politician (1865-1939)
+  0.62  Q156595    null                     self-determination (1)                          self-determination — principle in international law; the right of peoples to freely choose their s
+  0.58  Q103350    null                     serfdom (1)                                     serfdom — status of many peasants under feudalism
+  0.27  Q8463      null                     slaves (1)                                      slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.61  Q332425    null                     surplus value (1)                               surplus value — central concept in Karl Marx's theory of value and critique of political economy
+  0.58  Q1140829   polity       1920–1990   Tartar Republic (1)                             Tatar Autonomous Soviet Socialist Republic — autonomous soviet socialist republic of a union repub
+  0.47  Q4041034   null         1918–       Third Congress of Soviets (1)                   3rd All-Russian Congress of Soviets — 1918 Russian congress
+  0.47  Q338294    person       1874–1949   Thomas (1)                                      James Henry Thomas — Welsh trade unionist and politician (1874-1949)
+  0.69  Q495       place                    Turin (1)                                       Turin — city and commune in Italy
+  0.76  Q27496     place                    Western Europe (1)                              Western Europe — western part of the European continent
+  0.74  Q8034744   organisation 1914–1924   Workers’ Socialist Federation (1)               Workers' Socialist Federation — political party in the United Kingdom
+
+Review: not fed until a human flips them (overrides): 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q5154287   organisation 1919–1920   Communist Labor Party (3)                       Communist Labor Party of America — political party in United States
+        the name’s words are in its name; 1919–1920, in the era 1864–1920; 6 sitelinks; 3 mentions; no other candidate
+  0.63  Q131337    polity       1920–1991   Soviet Republic (2)                             Azerbaijan Soviet Socialist Republic — constituent republic of the Soviet Union between 1922 and 1
+        the name’s words are in its name; 1920–1991, in the era 1864–1920; 97 sitelinks; 2 mentions; next: Q133356 Ukrainian Soviet Socialist Republic; held: Q133356 Ukrainian Soviet Socialist Republic is close behind
+  0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+        the name is its label; undated; 241 sitelinks; 1 mention; next: Q9005 Brussels metropolitan area
+
+Book-only names: 23, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Turati": 'Q733392', // Filippo Turati (in the shelf)
+  "Communist Labor Party of Germany": 'Q617603', // Communist Workers' Party of Germany (in the shelf)
+  "Gompers": 'Q282657', // Samuel Gompers (in the shelf)
+  "Longuet": 'Q465386', // Jean Longuet (in the shelf)
+  "Shop Steward Committees": 'Q47004377', // Shop Stewards Movement (in the shelf)
+  "Jouhaux": 'Q155415', // Léon Jouhaux (in the shelf)
+  "Petrograd Soviet of Workers’ Deputies": 'Q2907485', // Saint Petersburg Soviet (in the shelf)
+  "Bucharest": 'Q165755', // Treaty of Bucharest (in the shelf)
+  "Haeglund": 'Q196860', // Zeth Höglund (in the shelf)
+  "Hands-off Russia": 'Q5647579', // Hands Off Russia (in the shelf)
+  "Hilferding": 'Q57848', // Rudolf Hilferding (in the shelf)
+  "Hillquit": 'Q6913738', // Morris Hillquit (in the shelf)
+  "Legien": 'Q70585', // Carl Legien (in the shelf)
+  "Macdonald": 'Q166646', // Ramsay MacDonald (in the shelf)
+  "Modigliani": 'Q3770496', // Giuseppe Emanuele Modigliani (in the shelf)
+  "Republic of Bashkiria": 'Q809806', // Bashkir Autonomous Soviet Socialist Republic (in the shelf)
+  "Scheidemann": 'Q70581', // Philipp Scheidemann (in the shelf)
+  "Tartar Republic": 'Q1140829', // Tatar Autonomous Soviet Socialist Republic (in the shelf)
+  "Third Congress of Soviets": 'Q4041034', // 3rd All-Russian Congress of Soviets (in the shelf)
+  "Thomas": 'Q338294', // James Henry Thomas (in the shelf)
+  None proposed for 3, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "feudal" (Q37739 feudalism): the idea, by the book’s words “feudal system”, “feudal” (ideas.mjs), 25 December 2026
+    "metayers" (Q1155875 metayage): the idea, by the book’s words “metayers” (ideas.mjs), 25 December 2026
+    "monopolies" (Q43637 monopoly): the idea, by the book’s words “monopolies” (ideas.mjs), 25 December 2026
+
+Skipped by the overrides: 33
+  "Central Committee" (11) → Q190644 Central Committee of German Catholics: a committee of any party (25 December 2026)
+  "European" (7) → Q46 Europe: an adjective (25 December 2026)
+  "Social Democratic" (7) → Q49768 Social Democratic Party of Germany: an adjective (25 December 2026)
+  "Socialists" (5) → Q104212343 Socialists: a common name (25 December 2026)
+  "Central Committee of the Party" (4) → Q12360991 Central Committee of the Communist Party of Estonia: a committee of any party (25 December 2026)
+  "Anarchists" (2) → Q105368523 Anarchists: a common name (25 December 2026)
+  "Anglo-Saxon" (2) → Q212746 Anglo-Saxon Chronicle: an adjective (25 December 2026)
+  "New Order" (2) → Q52347 Galactic Empire: the Turin weekly, linked by decision (25 December 2026)
+  "Arabian" (1) → Q23406 Red Sea: an adjective (25 December 2026)
+  "Asia" (1) → Q48 Asia: linked by its own name (25 December 2026)
+  "Austrian" (1) → Q131964 Austrian Empire: an adjective (25 December 2026)
+  "Azerbeidjan" (1) → Q131337 Azerbaijan Soviet Socialist Republic: an adjective in the text (25 December 2026)
+  "Bolshevik" (1) → Q83372 Bolsheviks: an adjective (25 December 2026)
+  "British" (1) → Q1973 British Columbia: an adjective (25 December 2026)
+  "Central Committee of the Communist Party" (1) → Q12360991 Central Committee of the Communist Party of Estonia: a committee of any party (25 December 2026)
+  "Dutch" (1) → Q115148 Dutchess County: an adjective (25 December 2026)
+  "East" (1) → Q77 Uruguay: a common name of a region (25 December 2026)
+  "English" (1) → Q34640 English Channel: an adjective (25 December 2026)
+  "Executive" (1) → Q35525 White House: a common word (25 December 2026)
+  "French" (1) → Q30971 French Polynesia: an adjective (25 December 2026)
+  "Here" (1) → Q23129 Herefordshire: a common word (25 December 2026)
+  "Hungarian" (1) → Q243652 Hungarian Soviet Republic: an adjective (25 December 2026)
+  "Imperial" (1) → Q189022 Imperial College London: an adjective (25 December 2026)
+  "International Communist" (1) → Q1440524 International Communists of Germany: a common name (25 December 2026)
+  "Latin" (1) → Q19814 Romance langages: an adjective (25 December 2026)
+  "National Council" (1) → Q676078 National Council of Switzerland: the Italian party’s council (25 December 2026)
+  "October" (1) → Q116476883 October: a month (25 December 2026)
+  "Oriental" (1) → Q77 Uruguay: an adjective (25 December 2026)
+  "Socialist Federation" (1) → Q8034744 Workers' Socialist Federation: part of “Workers’ Socialist Federation” (25 December 2026)
+  "Thanks" (1) → Q499922 Porto Seguro: a common word (25 December 2026)
+  "Tsar" (1) → Q914 Volgograd: a title (25 December 2026)
+  "Turkish" (1) → Q12560 Ottoman Empire: an adjective (25 December 2026)
+  "Ukrainian" (1) → Q133356 Ukrainian Soviet Socialist Republic: an adjective (25 December 2026)
+
+Unresolved: 115
+  "Executive Committee" (35): no candidate fits: Q3544493 Executive Committee Range (undated and little known (17 sitelinks): a namesake); Q5419803 Executive Committee (undated and little known (2 sitelinks): a namesake)
+        c01-p23: § 5. The World Congress elects an [Executive Committee] of the Communist International which serves …
+  "Second Congress" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: Theses Adopted by the [Second Congress].
+  "World Congress" (10): no candidate fits: Q4127405 World Congress of Tatars (undated and little known (7 sitelinks): a namesake); Q902208 World Congress of Finno-Ugric Peoples‎ (first dated 1992, after 1920); Q2191938 World Congress of Families (first dated 1997, after 1920)
+        c01-p22: § 4. The [World Congress] of all parties and organizations which form …
+  "Communist Parties" (8): no candidate fits: Q115326462 Communist party of a Republic of the Soviet Union (undated and little known (0 sitelinks): a namesake)
+        c02-p14: …he above that for the moment the duty of the [Communist Parties] consists in accelerating the revolution, wit…
+  "Soviet Republics" (7): no candidate fits: Q4430597 Soviet Republics Esperanto Union (first dated 1921, after 1920)
+        c03-p27: …d to render every possible assistance to the [Soviet Republics] in their struggle against all counterrevolut…
+  "Second World Congress" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p03: The [Second World Congress] of the Communist International is convening …
+  "American" (2): no candidate fits: Q32396 American Airlines (first dated 1926, after 1920)
+        c08-p10: …g the subject nations (for example, Ireland, [American] negroes, etc.) and in the colonies.
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1920); Q2858967 April (first dated 1996, after 1920)
+        c04-p11: …declaration of their Constituent Congress in [April]) to the effect that they are forming a party…
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p03: 3. At the beginning of the [February] revolution of 1917, when the Soviets of Work…
+  "German" (2): no candidate fits: Q16957 East Germany (first dated 1949, after 1920); Q183 Germany (first dated 1949, after 1920); Q189266 Eastern Front (first dated 1941, after 1920)
+        c04-p16: …ommunists of Germany (in their appeal to the [German] proletariat of April 14th, 1920, signed “The…
+  "Independents" (2): no candidate fits: Q16847182 Independents (undated and little known (1 sitelinks): a namesake); Q2190198 Republican Independents (first dated 1928, after 1920); Q122594906 Independents (undated and little known (0 sitelinks): a namesake)
+        c04-p07: … struggle. So also has the right wing of the [Independents] of Germany, in all its compromising, referre…
+  "International of Labor Unions" (2): Wikidata has no item of that name
+        c06-p17: …other countries, as strike-breakers. But the [International of Labor Unions] had only a secondary importance before the w…
+  "International Soviet Republic" (2): Wikidata has no item of that name
+        c01-p13: …e International bourgeoisie and to create an [International Soviet Republic] as a transition stage to the complete abolit…
+  "Marxian" (2): no candidate fits: Q109331196 Marxiáns (undated and little known (1 sitelinks): a namesake); Q112516025 Marxiano Melotti (first dated 1970, after 1920)
+        c04-p11: …al. But in comparison with the revolutionary [Marxian] doctrine, i. e., with Communism, Syndicalism…
+  "Russian Communist Party" (2): no candidate fits: Q2046974 Russian Communist Party (undated and little known (2 sitelinks): a namesake); Q127419575 Russian Communist Party (internationalists) (first dated 2024, after 1920); Q124362437 Russian Communist Party (Bolsheviks) (first dated 2018, after 1920)
+        c04-p20: …nds of the working class. The history of the [Russian Communist Party], for three years at the head of such a vast …
+  "Russian Mensheviks" (2): Wikidata has no item of that name
+        c04-p07: … very beginning of the twentieth century the [Russian Mensheviks] (minimalists) of the time (the so-called “ec…
+  "Soviet Power" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p04: …erms: “Dictatorship of the Proletariat” and “[Soviet Power]”; and, 2) to point out what could and should…
+  "Syndicalist" (2): no candidate fits: Q3121556 Syndicalist Party (first dated 1932, after 1920); Q86219633 Antonio Díaz García (first dated 1925, after 1920); Q7662306 Syndicalist Popular Party (first dated 1945, after 1920)
+        c06-p01: …de unions in Germany and Austria, but by the [Syndicalist] unions in France as well.
+  "White Guards" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p26: …dy proved—will furnish plenty of men for the [White Guards] of the bourgeoisie after the victory of the …
+  "World Congresses" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p23: …al in the interval between the convention of [World Congresses], and is responsible only to the World Congre…
+  "Addendum" (1): no candidate fits: Q138936877 Addendum (dated 2014, after 1920); Q24833993 Addendum (dated 2015, after 1920); Q124248801 Addendum (first dated 1967, after 1920)
+        c02-n54: [1] [Addendum] to the pamphlet: “Final text of clause 17, o…
+  "All Communist" (1): Wikidata has no item of that name
+        c08-p14: …ils, the following must be borne in mind: 1) [All Communist] parties must give active support to the revo…
+  "Allied" (1): no candidate fits: Q2415901 allied-occupied Germany (first dated 1945, after 1920); Q1642179 Allied Irish Banks (first dated 1966, after 1920); Q19882988 Allied (first dated 1966, after 1920)
+        c08-p14: …ject country through the combined efforts of [Allied] Imperialism and the bourgeoisie of the given…
+  "AMENDMENT OF THE POLICY" (1): Wikidata has no item of that name
+        c02-p38: III. THE [AMENDMENT OF THE POLICY]—PARTLY ALSO OF THE MAKE-UP—OF THE PARTIES AD…
+  "American Communists" (1): Wikidata has no item of that name
+        c04-p26: …of the party (as was proposed by part of the [American Communists]), but on the contrary, it should empower its…
+  "Amsterdam International of Labor Unions" (1): Wikidata has no item of that name
+        c06-p18: … the growing unity of the working class. The [Amsterdam International of Labor Unions] is thus a substitute for the bankrupt Second…
+  "AND THE UTILIZATION OF THE BOURGEOIS PARLIAMENT" (1): Wikidata has no item of that name
+        c05-p11: …GLE FOR THE DICTATORSHIP OF THE PROLETARIAT, [AND THE UTILIZATION OF THE BOURGEOIS PARLIAMENT].
+  "Anti-parliamentarism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p28: 16. “[Anti-parliamentarism],” in principle, in the sense of an absolute …
+  "Bulgarian Communists" (1): Wikidata has no item of that name
+        c05-p22: …e Municipal Dumas, and the activities of the [Bulgarian Communists]).
+  "Central Committees" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p32: …s these conditions. In addition to this, the [Central Committees] of these parties should take care to acquain…
+  "Central Committees of Communist" (1): Wikidata has no item of that name
+        c05-p36: …ections in order to get into parliament. The [Central Committees of Communist] parties must sanction the candidacy of only …
+  "Central Committees of the Communist Parties" (1): Wikidata has no item of that name
+        c05-p39: …has already happened in several places), the [Central Committees of the Communist Parties] are bound radically to weed out the personne…
+  "Christian Associations" (1): Wikidata has no item of that name
+        c04-p14: …decidedly reactionary nature (yellow unions, [Christian Associations], etc.). The Communist Party carries on its w…
+  "Communes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n20: …able to encourage collective establishments ([Communes]).
+  "Communismus" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p55: … secretariat of the Communist International “[Communismus]” in Amsterdam, and by several of our Dutch c…
+  "Communist Society" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p19: …e realization of socialism—the first step of [Communist Society].
+  "Communist Trade Unions" (1): Wikidata has no item of that name
+        c01-p32: …Sections of the Communist International. The [Communist Trade Unions] send their representatives to the World Cong…
+  "Constituent Congress" (1): no candidate fits: Q5164073 Constituent Congress of Peru, 1822 (undated and little known (2 sitelinks): a namesake)
+        c04-p11: …rmany (in the programme-declaration of their [Constituent Congress] in April) to the effect that they are formin…
+  "Containing" (1): no candidate fits: Q139727767 Containing Balkan Nationalism (undated and little known (0 sitelinks): a namesake)
+        c06-p01: …re energetic warfare for capitalist profits. [Containing] chiefly the skilled workmen, the better paid…
+  "Democratic Conference" (1): Wikidata has no item of that name
+        c05-p22: …the Bolsheviks in the Imperial Duma, in the “[Democratic Conference],” in the “Parliament” of Kerensky, and lastl…
+  "District Council" (1): no candidate fits: Q1538334 District Council of Lower Eyre Peninsula (undated and little known (8 sitelinks): a namesake)
+        c02-p52: …ons which are stated, as propositions to the [District Council] of the Italian Socialist Party on behalf of …
+  "Exclusions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p33: …ould affiliate with the Third International. [Exclusions] are permitted only with the confirmation of …
+  "Executive Committee of the International League of Communist Youth" (1): Wikidata has no item of that name
+        c01-p33: …ecutive Committee. One representative of the [Executive Committee of the International League of Communist Youth] with a decisive vote is delegated to the Exe…
+  "Extraordinary Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p32: …f the Communist International, to convene an [Extraordinary Congress] in order to discuss these conditions. In add…
+  "Familienangehoerige" (1): Wikidata has no item of that name
+        c09-n10: …4—the number of workers with their families ([Familienangehoerige]) being 2,013,633. In Austria, according to t…
+  "Finnish" (1): no candidate fits: Q5700 Lapland (first dated 2010, after 1920); Q1138982 Christian Democrats (first dated 1958, after 1920); Q72729671 Finnish Biodiversity Information Facility (first dated 2012, after 1920)
+        c08-p08: …ia to the other Soviet Republics (Hungarian, [Finnish], Lettish, in the past; and the Azerbeidjan a…
+  "First Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p02: At the moment of the convocation of the [First Congress] in the majority of countries only Communist …
+  "First Constituent Congress" (1): no candidate fits: Q5391756 First Constituent Congress of Mexico (undated and little known (1 sitelinks): a namesake)
+        c03-p01: The [First Constituent Congress] of the Communist International did not draw …
+  "Fundamental Tasks" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n54: …nal text of clause 17, of the ‘Theses on the [Fundamental Tasks] of the Communist International’ (see page 23…
+  "German Communist Labor Party" (1): Wikidata has no item of that name
+        c05-p09: …e (I. W. W., the revolutionary Syndicalists, [German Communist Labor Party]).
+  "German Independents" (1): no candidate fits: Q121034318 German Independents (undated and little known (0 sitelinks): a namesake)
+        c02-p41: … Committee of the Third International to the [German Independents]; that it confirms its readiness to carry on …
+  "Grossbauern" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p13: 5. The landed peasants or farmers ([Grossbauern]) are capitalists in agriculture, managing th…
+  "Hands-off" (1): no candidate fits: Q5647579 Hands Off Russia (undated and little known (4 sitelinks): a namesake); Q136353226 Hands off China campaign 1938 (first dated 1938, after 1920)
+        c04-p13: …s of war invalids in various countries, the “[Hands-off] Russia” Committee in England, Proletarian Te…
+  "Hungarian Communists" (1): Wikidata has no item of that name
+        c03-p09: The unity between the [Hungarian Communists] and the so-called Left Social Democrats cost…
+  "Hungarian Proletariat" (1): Wikidata has no item of that name
+        c03-p09: …the so-called Left Social Democrats cost the [Hungarian Proletariat] very dearly.
+  "Hungarian Social-Democrats" (1): no candidate fits: Q15099528 Hungarian Social Democrats' Party - Szocdemek (first dated 2013, after 1920)
+        c02-p03: … repetition of such betrayals as that of the [Hungarian Social-Democrats], who had rapidly assumed the disguise of Com…
+  "Indeed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p27: … of development of revolutionary experience. [Indeed], it would be extremely erroneous in many of …
+  "Industrial Union" (1): no candidate fits: Q694821 IG Metall (first dated 1949, after 1920); Q42901897 Industrial Union (first dated 2017, after 1920); Q1662038 Industrial Union of Metal (first dated 1946, after 1920)
+        c04-p15: … now everywhere forming, are: Party, Soviet, [Industrial Union]. But the party of the proletariat, that is t…
+  "Industrial Unions" (1): Wikidata has no item of that name
+        c04-p22: …zations of modern times (Party, Soviets, and [Industrial Unions]), shall undergo some changes, and that gradu…
+  "Industrialists" (1): no candidate fits: Q13612721 Industry Will Save Georgia (first dated 1999, after 1920)
+        c04-p10: …al party. The revolutionary Syndicalists and [Industrialists] desire to fight against the dictatorship of …
+  "International League of Communist Youth" (1): Wikidata has no item of that name
+        c01-p33: § 15. The [International League of Communist Youth] is subordinate to the Communist Internationa…
+  "International League of Youth" (1): Wikidata has no item of that name
+        c01-p33: … decisive vote to the Executive organ of the [International League of Youth]. Organization relations between the League o…
+  "International Secretary of the Communist Women" (1): Wikidata has no item of that name
+        c01-p34: … of the Communist International confirms the [International Secretary of the Communist Women]’s Movement, and organizes a women’s section …
+  "International Unification of Red Labor Unions" (1): Wikidata has no item of that name
+        c03-p23: …should support by all means in its power the [International Unification of Red Labor Unions], adhering to the Communist International, wh…
+  "Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p14: …se of strengthening the power of Turkish and [Japanese] imperialists, of the nobility, of the large …
+  "Joint Industrial Councils" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p03: …ies to force upon the workers the policy of “[Joint Industrial Councils],” and legally to impede the leading of strik…
+  "Jugo-Slavia" (1): Wikidata has no item of that name
+        c03-p07: …in some of the large parties (Italy, Norway, [Jugo-Slavia], etc.), the majority of which adhere to the …
+  "July" (1): no candidate fits: Q16183076 July (first dated 1980, after 1920)
+        c07-p03: …the Soviets began to dwindle. Only after the [July] days and after the ill-success of Kornilov’s…
+  "Kapp-Lüttwitz" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p04: …unsuccessful counter-revolutionary revolt of [Kapp-Lüttwitz] in Germany, the Soviets again resumed their …
+  "Kein Partei" (1): Wikidata has no item of that name
+        c04-p11: …t one in the traditional sense of the word (“[Kein Partei] im überlieferten Sinne”)—is a capitulation b…
+  "Kornilov" (1): no candidate fits: Q4233408 Kornilov family (undated and little known (1 sitelinks): a namesake); Q4233397 Kornilovskaya (undated and little known (9 sitelinks): a namesake); Q4233403 Kornilovskaya (undated and little known (6 sitelinks): a namesake)
+        c07-p03: …r the July days and after the ill-success of [Kornilov]’s counter-revolutionary campaign, when the w…
+  "Labor Bureau" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p17: …egien, Jouhaux, Gompers, they are creating a [Labor Bureau] of the League of Nations, the organization o…
+  "Labor Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p10: …viks proclaimed the necessity of a so-called [Labor Congress], which was to replace the revolutionary part…
+  "Laborites" (1): Wikidata has no item of that name
+        c04-p10: …ry party of the working class; all kinds of “[Laborites]” of England and America, while consciously c…
+  "League of Youth" (1): no candidate fits: Q16917763 League of Youth (undated and little known (2 sitelinks): a namesake); Q689733 Blueshirts (first dated 1932, after 1920)
+        c01-p33: …of Youth. Organization relations between the [League of Youth] and the Communist party are basically define…
+  "Left Independents" (1): Wikidata has no item of that name
+        c07-p12: …he propaganda of some representatives of the [Left Independents] in Germany presenting the workers with a rea…
+  "Left Social Democrats" (1): Wikidata has no item of that name
+        c03-p09: …n the Hungarian Communists and the so-called [Left Social Democrats] cost the Hungarian Proletariat very dearly.
+  "Lefts" (1): no candidate fits: Q3829428 Left Side (first dated 1975, after 1920)
+        c04-p11: … step backward. The declaration made by the “[Lefts]” of the Communist Labor Party of Germany (in…
+  "Lettish" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p08: … other Soviet Republics (Hungarian, Finnish, [Lettish], in the past; and the Azerbeidjan and Ukrain…
+  "Municipal Dumas" (1): Wikidata has no item of that name
+        c05-p22: … the “Constituent Assembly,” and also in the [Municipal Dumas], and the activities of the Bulgarian Communi…
+  "NEW EPOCH AND THE NEW PARLIAMENTARISM" (1): Wikidata has no item of that name
+        c05-p01: I. THE [NEW EPOCH AND THE NEW PARLIAMENTARISM].
+  "PARTIES ADHERING OR WILLING TO ADHERE TO THE COMMUNIST INTERNATIONAL" (1): Wikidata has no item of that name
+        c02-p38: …THE POLICY—PARTLY ALSO OF THE MAKE-UP—OF THE [PARTIES ADHERING OR WILLING TO ADHERE TO THE COMMUNIST INTERNATIONAL].
+  "PARTLY ALSO OF THE MAKE-UP" (1): Wikidata has no item of that name
+        c02-p38: III. THE AMENDMENT OF THE POLICY—[PARTLY ALSO OF THE MAKE-UP]—OF THE PARTIES ADHERING OR WILLING TO ADHERE…
+  "Party Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-n54: …which had been last year decided upon by the [Party Congress] of Bologne, indicates a milestone along the …
+  "Petrograd Soviet" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p01: …a seizure of the power. And at that time the [Petrograd Soviet] was strong only as far as it had a chance of…
+  "Petrograd Soviet of Workers" (1): Wikidata has no item of that name
+        c07-p01: …ngmen was at its height. Already in 1905 the [Petrograd Soviet of Workers]’ Deputies was taking the first instinctive s…
+  "Placing" (1): no candidate fits: Q132199944 Placing (dated 1997, after 1920)
+        c06-p05: 5. [Placing] the object and the essence of labor organiza…
+  "Proletarian Tenants" (1): Wikidata has no item of that name
+        c04-p13: …the “Hands-off Russia” Committee in England, [Proletarian Tenants]’ Unions, and so forth. Of special importance…
+  "Russian Workers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p05: …tactics in the field of parliamentarism. The [Russian Workers]’ Party (Bolsheviks) had already worked out t…
+  "Second Congress of the Third" (1): Wikidata has no item of that name
+        c02-p57: The [Second Congress of the Third] international requests, therefore, all Commu…
+  "Second Congress of the Third Intern" (1): Wikidata has no item of that name
+        c02-p48: …lies to delegates of special congresses. The [Second Congress of the Third Intern]. must charge its Executive Committee to admi…
+  "Seeing" (1): no candidate fits: Q1216446 Seeing (dated 2004, after 1920); Q17149617 Seeing Like a State (dated 1998, after 1920); Q131517281 Seeing (dated 1976, after 1920)
+        c03-p04: …e Second International is completely broken. [Seeing] the complete helplessness of the Second Inte…
+  "Sinne" (1): no candidate fits: Q2837995 Sinne (undated and little known (11 sitelinks): a namesake); Q4416235 Sinne (undated and little known (11 sitelinks): a namesake); Q4416237 Sinne (undated and little known (8 sitelinks): a namesake)
+        c04-p11: …e of the word (“Kein Partei im überlieferten [Sinne]”)—is a capitulation before the views of Synd…
+  "Social Revolution" (1): no candidate fits: Q30601436 Socialist Revolutionary Party (undated and little known (2 sitelinks): a namesake); Q139723188 Social Revolutions in the Modern World (undated and little known (0 sitelinks): a namesake)
+        c06-p01: …or unions betrayed not only the cause of the [Social Revolution], but even also the struggle for the improvem…
+  "Socialist Parties" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p02: The attitude of the [Socialist Parties] towards parliamentarism was originally, at t…
+  "Socialistic" (1): no candidate fits: Q881 Vietnam (first dated 1976, after 1920); Q83286 Socialist Federal Republic of Yugoslavia (first dated 1946, after 1920); Q211092 Socialist Republic of Slovenia (first dated 1945, after 1920)
+        c06-p15: … of the reorganization of economic life on a [Socialistic] basis. The labor unions, developed as indust…
+  "Soviet of Workers" (1): Wikidata has no item of that name
+        c04-p30: …ans—although even in small numbers. In every [Soviet of Workers]’ Deputies, in every government institution, …
+  "Special Congresses" (1): Wikidata has no item of that name
+        c03-p35: … applies principally to the delegates at the [Special Congresses] of the party.
+  "Special World Congress" (1): Wikidata has no item of that name
+        c01-p25: § 7. A [Special World Congress] of the Communist International may be conven…
+  "STRUGGLE FOR THE DICTATORSHIP OF THE PROLETARIAT" (1): Wikidata has no item of that name
+        c05-p11: II. COMMUNISM, THE [STRUGGLE FOR THE DICTATORSHIP OF THE PROLETARIAT], AND THE UTILIZATION OF THE BOURGEOIS PARLIA…
+  "SUBSTANCE OF THE DICTATORSHIP OF THE PROLETARIAT AND OF THE SOVIET POWER" (1): Wikidata has no item of that name
+        c02-p05: I. THE [SUBSTANCE OF THE DICTATORSHIP OF THE PROLETARIAT AND OF THE SOVIET POWER].
+  "SUPPLEMENTARY THESES" (1): Wikidata has no item of that name
+        c08-p16: B.) [SUPPLEMENTARY THESES].
+  "Syndicalists" (1): Wikidata has no item of that name
+        c04-p10: …ganda against the Communist Party, which the [Syndicalists] and Industrialism desire to replace by the l…
+  "Third Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p29: …n the day of its dissolution, converting the [Third Congress] of Soviets into the centre of political even…
+  "Trade Union" (1): no candidate fits: Q980923 Trade Unionist and Socialist Coalition (first dated 2010, after 1920); Q224384 trade unions in the United Kingdom (undated and little known (1 sitelinks): a namesake)
+        c01-p32: … a representative with decisive vote, to the [Trade Union] section of the Communist International.
+  "Trade Union Sections" (1): Wikidata has no item of that name
+        c01-p32: …mmittee of the Communist International, form [Trade Union Sections] of the Communist International. The Communis…
+  "Trade Unions" (1): no candidate fits: Q17027246 trade unions in the Netherlands (undated and little known (5 sitelinks): a namesake); Q139772424 Trade Unions and Politics (undated and little known (0 sitelinks): a namesake); Q139773553 Trade Unions and the Coming of Democracy in Africa (undated and little known (0 sitelinks): a namesake)
+        c01-p32: § 14. The [Trade Unions] that have accepted the Communist platform an…
+  "Tsarism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p07: …bility of an open political struggle against [Tsarism], on the ground that the working class in gen…
+  "Turin Section of the Party" (1): Wikidata has no item of that name
+        c02-n54: …ouncil of the Italian Socialist Party by the [Turin Section of the Party] published in the journal “L’Ordine Nuovo” (T…
+  "Twentieth Century" (1): no candidate fits: Q434841 20th Century Studios (first dated 1935, after 1920); Q7857698 Twentieth Century (first dated 1937, after 1920)
+        c02-p57: …ons and the three Russian revolutions in the [Twentieth Century] especially, the fallacy of their above-state…
+  "Undermined" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …d slaughter, it suffered a complete failure. [Undermined] by opportunism and damaged by the treason of…
+  "Unions of Agricultural Workers" (1): Wikidata has no item of that name
+        c09-p29: …rkers. From this standpoint the promotion of [Unions of Agricultural Workers], the co-operation of Communists in the count…
+  "Universal Congress" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p26: …se representatives is to be confirmed by the [Universal Congress] of the Communist International. The remainin…
+  "West European" (1): no candidate fits: Q106507873 music of Western Europe (undated and little known (0 sitelinks): a namesake)
+        c02-p55: …t Party of Switzerland,” by the organ of the [West European] secretariat of the Communist International “…
+  "WHAT SHOULD THE IMMEDIATE PREPARATION FOR DICTATORSHIP OF THE PROLETARIAT CONSIST" (1): Wikidata has no item of that name
+        c02-p13: II. IN [WHAT SHOULD THE IMMEDIATE PREPARATION FOR DICTATORSHIP OF THE PROLETARIAT CONSIST]?

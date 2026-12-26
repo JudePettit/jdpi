@@ -1,0 +1,79 @@
+{
+ "slug": "the-jewish-state",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "herzl-pietzner-1897",
+   "place": "front",
+   "file": "File:Theodor Herzl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Theodor_Herzl.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Theodor_Herzl.jpg/500px-Theodor_Herzl.jpg",
+   "width": 500,
+   "height": 780,
+   "title": "Theodor Herzl",
+   "author": "Carl Pietzner",
+   "date": "2 January 1897",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Carl Pietzner",
+     "year": 1927,
+     "source": "https://www.wikidata.org/wiki/Q18507986"
+    }
+   ],
+   "bytes": 58696,
+   "read": "2026-12-25",
+   "alt": "Theodor Herzl with folded arms and a full dark beard, photographed by Carl Pietzner in 1897",
+   "motion": {
+    "kind": "still"
+   }
+  },
+  {
+   "id": "herzl-basel-lilien",
+   "place": {
+    "chapters": [
+     0,
+     0
+    ]
+   },
+   "file": "File:Herzl-balcony.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Herzl-balcony.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Herzl-balcony.jpg/500px-Herzl-balcony.jpg",
+   "width": 500,
+   "height": 690,
+   "title": "Theodor Herzl leaning over the balcony of the Hotel Les Trois Rois (Three King's hotel / Hotel drei Könige) in Basel , Switzerland , possibly during the Sixth…",
+   "author": "E.M. Lilien",
+   "date": "variously described as 1897, 1901, 1903, and 1904",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "E.M. Lilien",
+     "year": 1925,
+     "source": "https://www.wikidata.org/wiki/Q1273537"
+    }
+   ],
+   "bytes": 103528,
+   "read": "2026-12-25",
+   "alt": "Theodor Herzl leans on a hotel balcony above the Rhine at Basel and looks towards the bridge, photographed by E. M. Lilien",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     60,
+     35,
+     1.04
+    ],
+    "to": [
+     40,
+     55,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

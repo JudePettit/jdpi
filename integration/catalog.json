@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T23:46:24.366Z",
+  "generated": "2026-12-26T02:25:09.182Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -56,7 +56,7 @@
       "sources": [
         "The outlets' own RSS feeds, or Google News restricted to the outlet's site"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "refresh": "static",
       "page": "q/headlines.html?view=current",
       "derivedFrom": [
@@ -1003,7 +1003,7 @@
       "title": "Realtime Calendar: recent and upcoming events",
       "module": "rt",
       "submodule": "calendar",
-      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-25 to 2028-06-25 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
+      "description": "The Realtime Calendar's window: political events from six months ago to eighteen months ahead (2026-06-26 to 2028-06-26 at the last build): elections, referendums, summits, new leaders, coups, ceasefires, protests, court rulings and more.",
       "url": "integration/data/upcoming-political-events.json",
       "format": "json",
       "records": "records",
@@ -1074,7 +1074,7 @@
           "description": "month, when the date is known only to the month; absent when the day is known"
         }
       ],
-      "rows": 275,
+      "rows": 274,
       "licence": "Summaries from Wikipedia, CC BY-SA 4.0 (credit Wikipedia); facts from Wikidata (CC0) and UCDP/PRIO (CC BY 4.0); compilation © JDP-Iq. Leaders to 2015 after Archigos 4.1 (Goemans, Gleditsch and Chiozza), whose page states no licence: kept with its citation until VM’s owner decides.",
       "sources": [
         "Wikipedia national electoral calendars and lists of summits",
@@ -1094,7 +1094,7 @@
         "calendar/data/2010s.json",
         "calendar/data/2020s.json"
       ],
-      "bytes": 149711
+      "bytes": 149056
     },
     {
       "id": "intelligence-briefing-stories",
@@ -2252,20 +2252,20 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 26462,
+      "rows": 26736,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
         "Every Vitruvian Manager submodule that mentions the entity"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "refresh": "monthly",
       "page": "encyclopedia/index.html",
       "derivedFrom": [
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 7623121
+      "bytes": 7698219
     },
     {
       "id": "retrospective-wars",
@@ -3662,7 +3662,7 @@
       "sources": [
         "registry.json"
       ],
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "refresh": "on change",
       "page": "index.html",
       "derivedFrom": [
@@ -3917,7 +3917,7 @@
           "description": "True when the subject has a Master Index entry today (read from the lake, not from the file)"
         }
       ],
-      "rows": 240,
+      "rows": 258,
       "licence": "Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.",
       "notes": [
         "Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named beside it (the book’s own words, by chapter, or a statement on Wikidata, read on the day it was judged), and checked by Vitruvian Manager’s rules; no person checked it.",
@@ -3936,7 +3936,7 @@
         "bibliotheca/data/index.json",
         "lake/data/index.json"
       ],
-      "bytes": 310478
+      "bytes": 331005
     }
   ]
 }

@@ -382,11 +382,16 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
     // no transcription is free to reuse, a scan read on its own against a second scan (`witness`, no `econlib`); or the
     // proofread pages of a scan at English Wikisource (`wikisource`: wikisource.mjs); or a short work standing whole on
     // one English Wikisource page with no scan, at one revision (`web`, site "wikisource": webtext.mjs; step 8d).
-    const reading = e.scan && (e.scan.econlib ? /^https:\/\/www\.econlib\.org\//.test(e.scan.econlib) && Number.isInteger(e.scan.files) : /^[\w.-]+$/.test(e.scan.witness || ''));
+    const reading = e.scan && (e.scan.econlib ? /^https:\/\/www\.econlib\.org\//.test(e.scan.econlib) && Number.isInteger(e.scan.files) : /^[\w.-]+$/.test(e.scan.witness || '')
+      // (or, since 25 December 2026, typed from the scan's page images and checked against its own OCR layer: scan-text.mjs, typedScan)
+      || (/^[\w-]+\.txt$/.test(e.scan.typed || '') && e.scan.agree > 0 && /^\d{4}-\d{2}-\d{2}$/.test(e.scan.read || '')));
     const source = [Number.isInteger(e.gutenberg), Boolean(e.scan), Boolean(e.wikisource), Boolean(e.web)].filter(Boolean).length === 1
       && (!e.web || (e.web.site === 'wikisource' && Number.isInteger(e.web.revision) && /public domain.*CC BY-SA 4\.0/.test(e.web.licence))
         // (or, since 23 December 2026, an Act of the English Parliament as enacted at legislation.gov.uk: an official act)
         || (e.web.site === 'legislation' && e.author?.role === 'parties' && /Open Government Licence v3\.0/.test(e.web.licence))
+        // (or, since 25 December 2026, a text the National Archives transcribes that no officer of the government wrote: the
+        // Zimmermann telegram's decode)
+        || (e.web.site === 'nara' && /^https:\/\/www\.archives\.gov\/milestone-documents\/[\w-]+$/.test(e.web.url) && /National Archives.*public domain/.test(e.web.licence))
         // (or, since 23 December 2026, a treaty as Foreign Relations of the United States prints it: an official act)
         || (e.web.site === 'frus' && e.author?.role === 'parties' && /Foreign Relations of the United States.*public domain/.test(e.web.licence))
         // (or, since 24 December 2026, an Act legislation.gov.uk keeps only as its original print PDF, typed from the PDF's page
@@ -514,8 +519,9 @@ test('shelf: a work of the United States Government has the record of its making
     // printing (Brown v. Board of Education, from the scan of the United States Reports; the Homestead and Dawes Acts, on
     // pages of their own); its maker a person with a Wikidata item, or a body of the government (author.role "body":
     // NSC-68's State–Defense Policy Review Group, the Congress that passed an Act) with none.
-    const body = e.author?.role === 'body', src = e.web || e.wikisource;
-    assert.ok(e.title && (e.web?.url || e.wikisource?.parts) && /^\d{4}-\d{2}-\d{2}$/.test(src?.read || '') && (body ? e.author.name && e.author.qid === null : /^Q\d+$/.test(e.author?.qid || ''))
+    // or typed from the scan of its own printing (25 December 2026: the NSDAP's programme in Nazi Conspiracy and Aggression).
+    const body = e.author?.role === 'body', src = e.web || e.wikisource || e.scan;
+    assert.ok(e.title && (e.web?.url || e.wikisource?.parts || e.scan?.typed) && /^\d{4}-\d{2}-\d{2}$/.test(src?.read || '') && (body ? e.author.name && e.author.qid === null : /^Q\d+$/.test(e.author?.qid || ''))
       && e.layout?.chapter && Number.isInteger(e.work?.published) && e.era?.length === 2, at('is complete'));
     assert.deepEqual([r.us, r.uk, r.eu], ['pd', 'pd', 'pd'], at('pd in the US, the UK and the EU'));
     assert.equal(e.translator, null, at('no translator'));
@@ -815,6 +821,21 @@ const STATED = {
   'geographical-pivot-of-history': { n: [1, 2], notes: 4, verse: 0, words: [10950, 11200] },
   // The Balfour Declaration: the letter, one chapter.
   'balfour-declaration': { n: [1], notes: 0, verse: 0, words: [125, 135] },
+  // Step 8's Batch 8 (25 December 2026). The Zimmermann telegram's decode, one chapter; the programme of the National
+  // Socialist German Workers' Party in the United States Government's translation, one chapter with the note of 1928; the
+  // Decree of Peace, one chapter.
+  'zimmermann-telegram': { n: [1], notes: 0, verse: 0, words: [165, 180] },
+  'national-socialist-program': { n: [1], notes: 0, verse: 0, words: [1100, 1170] },
+  'decree-of-peace': { n: [1], notes: 0, verse: 0, words: [1020, 1070] },
+  // The Communist International's Theses and Statutes: the pamphlet's nine parts, its three footnotes.
+  'comintern-theses-and-statutes': { n: range(1, 9), notes: 3, verse: 0, words: [30000, 30700] },
+  // Gandhi's Hind Swaraj: the foreword with his reply to critics (0), the twenty dialogues and the appendices (21), whose
+  // table of prisons is verse.
+  'hind-swaraj': { n: range(0, 21), notes: 0, verse: 1, words: [27700, 28300] },
+  // Herzl's Jewish State: the three prefaces (0) and the five chapters, with the nine notes of De Haas.
+  'the-jewish-state': { n: range(0, 5), notes: 9, verse: 0, words: [27900, 28500] },
+  // Sun Yat-sen's Memoirs of a Chinese Revolutionary: the preface (0), the eight chapters and the two appendices (9, 10).
+  'memoirs-of-a-chinese-revolutionary': { n: range(0, 10), notes: 3, verse: 0, words: [58200, 59000] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -932,6 +953,10 @@ test('built: every book on the shelf follows the data contract, with the chapter
     } else if (e.scan) {
       assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], ['Internet Archive', e.scan.id, `https://archive.org/details/${e.scan.id}`], at('edition'));
       if (e.scan.econlib) assert.match(book.edition.licence, /OCR checked word by word against Econlib’s transcription.*public domain/, at('licence'));
+      else if (e.scan.typed) {
+        assert.ok(existsSync(join(ROOT, 'bibliotheca/scripts/typed', e.scan.typed)), at('the typed text is in the repository'));
+        assert.match(book.edition.licence, /public domain|A work of the United States Government\.$/, at('licence'));
+      }
       else assert.match(book.edition.licence, new RegExp(`OCR checked word by word against the OCR of a second (?:copy|scan).*archive\\.org/details/${e.scan.witness}.*No transcription is used.*public domain`), at('licence'));
     } else if (e.web?.site === 'wikisource') {
       // A short work standing whole on one English Wikisource page with no scan, at one revision (webtext.mjs; step 8d,
@@ -944,6 +969,12 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.deepEqual([e.web.source, e.web.url], ['Wikisource', `https://en.wikisource.org/w/index.php?oldid=${e.web.revision}`], at('edition url'));
       assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
       assert.match(book.edition.licence, /public domain.*CC BY-SA 4\.0/, at('licence'));
+    } else if (e.web?.site === 'nara' && !e.rights.usGovernment) {
+      // The Zimmermann telegram's decode (25 December 2026), under the lives route: the National Archives' transcript.
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/www\.archives\.gov\/milestone-documents\/[\w-]+$/, at('edition url'));
+      assert.equal(book.edition.published, e.web.printed ?? e.published, at('the year of the printing'));
+      assert.match(book.edition.licence, /National Archives.*public domain/, at('licence'));
     } else if (e.web?.site === 'legislation') {
       // An Act of the English Parliament as enacted, the text of The Statutes of the Realm as legislation.gov.uk gives it
       // (webtext.mjs; 23 December 2026), under the official act's route.
@@ -1110,7 +1141,9 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and, on 25 December 2026, Marx's Eighteenth Brumaire of Louis Bonaparte, Russell's British Expedition to the Crimea and
   // Marx's Eastern Question.
   // and step 8's card 10.1 (25 December 2026): Grant's Personal Memoirs in two volumes.
-  assert.equal(files.length, 118);
+  // And step 8's Batch 8 (25 December 2026): the Zimmermann telegram, the NSDAP's programme, the Decree of Peace, the Communist
+  // International's Theses and Statutes, Hind Swaraj, The Jewish State and Sun Yat-sen's Memoirs.
+  assert.equal(files.length, 125);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1170,6 +1203,17 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('british-expedition-to-the-crimea', 908, /^The departure of General della Marmora and the Sardinian Staff/, /as find favour in military circles\.$/);
   ends('eastern-question', 1, /^London, March 22, 1853$/, /burn the inhabitants, and carry off the cattle\.$/);
   ends('eastern-question', 113, /^The People’s Paper, April 26, 1856$/, /taking to task the Danaids for not filling the sieve\.$/);
+  ends('zimmermann-telegram', 1, /^TELEGRAM RECEIVED\.$/, /to make peace\.” Signed, ZIMMERMANN\.$/);
+  ends('national-socialist-program', 1, /^The program of the NSDAP$/, /the Jewish land-speculation companies\.$/);
+  ends('decree-of-peace', 1, /^Decree of Peace$/, /the liberation of the laboring and exploited\.$/);
+  ends('comintern-theses-and-statutes', 1, /^In London in 1864 was established the first International Association/, /the local members of the Third International\.$/);
+  ends('comintern-theses-and-statutes', 9, /^1\. No one but the city industrial proletariat/, /excursions of industrial workers into the country, etc\.$/);
+  ends('hind-swaraj', 0, /^Foreword$/, /M\. K\. GANDHI, Young India, 26th January, 1921\.$/);
+  ends('hind-swaraj', 21, /^Some Authorities\.$/, /in their commercial dealings\.”$/);
+  ends('the-jewish-state', 0, /^Preface to the Edition of 1917, by Jacob De Haas$/, /they shall earn it for themselves\.$/);
+  ends('the-jewish-state', 5, /^How much has been left unexplained/, /for the good of humanity\.$/);
+  ends('memoirs-of-a-chinese-revolutionary', 0, /^For thirty-one years I have toiled hard/, /the 7th Year of the Republic \(1918\)\.$/);
+  ends('memoirs-of-a-chinese-revolutionary', 10, /^\(A Speech by Sun-Yat-Sen\)$/, /the foundation of the Government of China\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);
@@ -1373,9 +1417,12 @@ test('built: every term is of its text’s time: first dated by the time the tex
   //   Zealand (a place) is; the lake dates it from the Dominion of 1907 (the shelf's decisions for the treaty, 20 December 2026).
   // - Hong Kong in the Treaty of Nanking (1842): "the Island of Hong-Kong" ceded by Article 3, the place the lake's Hong Kong
   //   is; the lake dates it from the Special Administrative Region of 1997 (the shelf's decisions, 20 December 2026).
+  // - Bashkiria in the Comintern's Theses and Statutes of 1920: the republic within the Russian federation the congress names, whose
+  //   item Wikidata dates from 1922; and Huizhou ("Huchow") in Sun Yat-sen's Memoirs, the city of the rising of 1900, which
+  //   Wikidata dates from 1988, the prefecture's year (the overrides marked "late" in their casts, 25 December 2026).
   const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112', 'Q760', 'Q45797', 'Q26180', 'Q1183', 'Q1216', 'Q26253', 'Q639421',
     'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946', 'Q753646', 'Q30', 'Q1140152',
-    'Q759', 'Q771', 'Q779', 'Q1384', 'Q1408', 'Q1400', 'Q1393', 'Q1391', 'Q1370', 'Q1456', 'Q1428', 'Q664', 'Q8646']);
+    'Q759', 'Q771', 'Q779', 'Q1384', 'Q1408', 'Q1400', 'Q1393', 'Q1391', 'Q1370', 'Q1456', 'Q1428', 'Q664', 'Q8646', 'Q809806', 'Q59173']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
     const book = readBookFile(join(BOOKS, `${row.slug}.json`));

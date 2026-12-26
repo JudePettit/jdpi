@@ -5,28 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-25 to 2028-06-25)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-06-26 to 2028-06-26)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:2d33975530981119@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:The Congress of Deputies approves a motion calling on the prime min
- ister Pedro Sánchez to face a vote of confidence (Spain)
-DESCRIPTION:In Spain\, the Congress of Deputies approves a motion calling o
- n the prime minister Pedro Sánchez to face a vote of confidence following
-  the escalation of corruption cases involving his PSOE party and his famil
- y.\n\nParliament vote: Spain\nReported by Reuters: https://www.reuters.com
- /world/spains-lower-house-calls-pm-sanchez-resign-non-binding-vote-2026-06
- -25/\nSource: https://en.wikipedia.org/wiki/Corruption_in_Spain\nText: Wik
- ipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Parliament vote
-URL:https://en.wikipedia.org/wiki/Corruption_in_Spain
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:079800f3449dcb83@jdpi.pages.dev
 DTSTAMP:20261219T105253Z

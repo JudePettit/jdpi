@@ -1,0 +1,90 @@
+{
+ "slug": "zimmermann-telegram",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "berryman-telegram-1917",
+   "place": "front",
+   "file": "File:Cartoon for a Telegram.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cartoon_for_a_Telegram.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Cartoon_for_a_Telegram.jpg/500px-Cartoon_for_a_Telegram.jpg",
+   "width": 500,
+   "height": 466,
+   "title": "Hand carving up a map of the Southwestern United States",
+   "author": "Clifford K. Berryman",
+   "date": "[1917 March 4.]",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Clifford K. Berryman",
+     "year": 1949,
+     "source": "https://www.wikidata.org/wiki/Q5132985"
+    }
+   ],
+   "bytes": 78473,
+   "read": "2026-12-25",
+   "alt": "Clifford K. Berryman’s cartoon of 4 March 1917: two hands, an eagle on the cuff of one, cut a map of the American Southwest with a knife; “For Mexico” is written across Arizona, New Mexico and Texas, “For Japan (?)” on California and “For Myself” on the land above them",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     70,
+     35,
+     1.04
+    ],
+    "to": [
+     35,
+     60,
+     1.14
+    ],
+    "seconds": 24
+   }
+  },
+  {
+   "id": "kirby-exploding-1917",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Exploding in his Hands.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Exploding_in_his_Hands.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Exploding_in_his_Hands.jpg/500px-Exploding_in_his_Hands.jpg",
+   "width": 500,
+   "height": 540,
+   "title": "Exploding in his Hands",
+   "author": "Rollin Kirby",
+   "date": "1917-03-17",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Rollin Kirby",
+     "year": 1952,
+     "source": "https://www.wikidata.org/wiki/Q3440493"
+    }
+   ],
+   "bytes": 122539,
+   "read": "2026-12-25",
+   "alt": "“Exploding in his hands”, Rollin Kirby’s cartoon in the New York World, March 1917: a bomb marked “Zimmermann note” goes off in the hands of the German Emperor, whose spiked helmet flies away behind him",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     20,
+     1.04
+    ],
+    "to": [
+     50,
+     50,
+     1.12
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

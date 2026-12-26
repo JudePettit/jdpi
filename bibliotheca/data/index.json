@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:39:26.181Z",
+ "generated": "2026-12-26T02:11:07.767Z",
  "books": [
   {
    "slug": "the-prince",
@@ -1581,6 +1581,268 @@
    "paragraphs": 6,
    "terms": 9,
    "generated": "2026-12-20T14:59:44.003Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "zimmermann-telegram",
+   "title": "The Zimmermann Telegram (January 1917)",
+   "shelf": "books",
+   "author": "Arthur Zimmermann",
+   "translator": null,
+   "year": 1917,
+   "era": [
+    1917,
+    1917
+   ],
+   "words": 172,
+   "chapters": 1,
+   "paragraphs": 3,
+   "terms": 15,
+   "generated": "2026-12-26T02:10:39.242Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "national-socialist-program",
+   "title": "Programme of the National Socialist German Workers’ Party (The 25 Points, 1920)",
+   "shelf": "books",
+   "author": "The National Socialist German Workers’ Party",
+   "translator": null,
+   "year": 1920,
+   "era": [
+    1914,
+    1928
+   ],
+   "words": 1133,
+   "chapters": 1,
+   "paragraphs": 31,
+   "terms": 21,
+   "generated": "2026-12-26T02:10:43.445Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "describedAs": {
+     "text": "a program that combined ultranationalism, extreme antisemitism, critiques of capitalism and social policies",
+     "source": {
+      "name": "the United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-party-platform",
+      "read": "2026-12-26",
+      "locator": "Nazi Party Platform, second paragraph"
+     }
+    },
+    "facts": [
+     {
+      "text": "This is the programme of the Nazi Party, a far-right, racist and antisemitic party led by Adolf Hitler.",
+      "source": {
+       "name": "Holocaust Encyclopedia, The Nazi Party",
+       "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-party-1",
+       "read": "2026-12-25"
+      }
+     },
+     {
+      "text": "Hitler, who helped to write it, presented it at a meeting in the Hofbräuhaus, a beer hall in Munich, on 24 February 1920. Point 4 denies German citizenship to Jews on grounds of race; points 5, 6 and 7 shut them out of its privileges; points 7 and 8 demand that foreigners, meaning Jews here, be driven out; and points 10, 11, 12, 16 and 18 use old slanders against Jews without naming them.",
+      "source": {
+       "name": "Holocaust Encyclopedia, Nazi Party Platform",
+       "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-party-platform",
+       "read": "2026-12-25"
+      }
+     },
+     {
+      "text": "In power from 1933, the party made these demands law: Jews were removed from government jobs in April 1933 and from newspapers in October 1933, and the Reich Citizenship Law of September 1935 made point 4 law. It annexed Austria and the Sudetenland in 1938 and invaded Poland in 1939 and the Soviet Union in 1941.",
+      "source": {
+       "name": "Holocaust Encyclopedia, Nazi Party Platform",
+       "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-party-platform",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "The Nazi German regime, with its allies and collaborators, murdered six million European Jews in the Holocaust, and persecuted and murdered millions of other victims.",
+      "source": {
+       "name": "Holocaust Encyclopedia, Introduction to the Holocaust",
+       "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust",
+       "read": "2026-12-25"
+      }
+     },
+     {
+      "text": "After Germany’s surrender in 1945 the Allies banned the party and declared it a criminal organization; it is banned in Germany to this day.",
+      "source": {
+       "name": "Holocaust Encyclopedia, The Nazi Party",
+       "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-party-1",
+       "read": "2026-12-25"
+      }
+     }
+    ],
+    "lawChecked": null
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "decree-of-peace",
+   "title": "Decree of Peace (November 1917)",
+   "shelf": "books",
+   "author": "Vladimir Lenin",
+   "translator": null,
+   "year": 1917,
+   "era": [
+    1917,
+    1917
+   ],
+   "words": 1042,
+   "chapters": 1,
+   "paragraphs": 12,
+   "terms": 26,
+   "generated": "2026-12-26T02:10:48.279Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "comintern-theses-and-statutes",
+   "title": "Theses and Statutes of the Third (Communist) International (1920), with the Twenty-One Conditions",
+   "shelf": "books",
+   "author": "The Second Congress of the Communist International",
+   "translator": null,
+   "year": 1920,
+   "era": [
+    1864,
+    1920
+   ],
+   "words": 30313,
+   "chapters": 9,
+   "paragraphs": 308,
+   "terms": 1238,
+   "generated": "2026-12-26T02:10:53.120Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "hind-swaraj",
+   "title": "Hind Swaraj, or Indian Home Rule",
+   "shelf": "books",
+   "author": "Mahatma Gandhi",
+   "translator": null,
+   "year": 1909,
+   "era": [
+    1757,
+    1921
+   ],
+   "words": 27983,
+   "chapters": 22,
+   "paragraphs": 342,
+   "terms": 681,
+   "generated": "2026-12-26T02:10:57.659Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a repudiation of European civilization",
+     "source": {
+      "name": "English Wikipedia, Hind Swaraj or Indian Home Rule",
+      "url": "https://en.wikipedia.org/wiki/Hind_Swaraj_or_Indian_Home_Rule",
+      "read": "2026-12-25",
+      "locator": "the lead (Gandhi repudiates European civilization; the book banned in 1910 as seditious; revision 1388169902)"
+     }
+    },
+    "facts": [
+     {
+      "text": "The British government in India banned the book in 1910 as a seditious text.",
+      "source": {
+       "name": "English Wikipedia, Hind Swaraj or Indian Home Rule",
+       "url": "https://en.wikipedia.org/wiki/Hind_Swaraj_or_Indian_Home_Rule",
+       "read": "2026-12-25"
+      }
+     },
+     {
+      "text": "It condemns railways, lawyers and doctors, and writes of Hindus and Muslims in the words of its day. Gandhi wrote in January 1921 that he withdrew nothing in it but one word, and that he did not think India ripe for the self-rule it describes.",
+      "source": {
+       "name": "the book itself, Reply to Critics (Project Gutenberg eBook #40461)",
+       "url": "https://www.gutenberg.org/ebooks/40461",
+       "read": "2026-12-25"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "the-jewish-state",
+   "title": "The Jewish State: An Attempt at a Modern Solution of the Jewish Question",
+   "shelf": "books",
+   "author": "Theodor Herzl",
+   "translator": "Sylvie d’Avigdor",
+   "year": 1896,
+   "era": [
+    1791,
+    1917
+   ],
+   "words": 28157,
+   "chapters": 6,
+   "paragraphs": 453,
+   "terms": 614,
+   "generated": "2026-12-26T02:11:01.943Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "one of the most important texts of modern Zionism",
+     "source": {
+      "name": "English Wikipedia, Der Judenstaat",
+      "url": "https://en.wikipedia.org/wiki/Der_Judenstaat",
+      "read": "2026-12-25",
+      "locator": "the lead (revision 1391405690)"
+     }
+    },
+    "facts": [
+     {
+      "text": "It argues that the best way to avoid antisemitism in Europe is to create an independent Jewish state, and proposes two regions for it, Argentina and Palestine. The Zionist movement culminated in the creation of the State of Israel in 1948.",
+      "source": {
+       "name": "English Wikipedia, Der Judenstaat",
+       "url": "https://en.wikipedia.org/wiki/Der_Judenstaat",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "The book does not speak of the Arabs of Palestine: the word Arab does not occur in it. Of Palestine and Argentina alike it says that a gradual infiltration of Jews is bound to end in disaster, because it goes on until the native population feels itself threatened.",
+      "source": {
+       "name": "the book itself (Internet Archive scan cu31924028579781)",
+       "url": "https://archive.org/details/cu31924028579781",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "In the 1930s the influx of Jews into Mandatory Palestine made the native Arab population feel threatened and led to the Arab revolt of 1936 to 1939, a point the article takes from Michael Stein.",
+      "source": {
+       "name": "English Wikipedia, Der Judenstaat",
+       "url": "https://en.wikipedia.org/wiki/Der_Judenstaat",
+       "read": "2026-12-26"
+      }
+     },
+     {
+      "text": "Herzl writes of races, peoples and Jews in the words of 1896, and repeats some charges against Jews in order to answer them.",
+      "source": {
+       "name": "the book itself (Internet Archive scan cu31924028579781)",
+       "url": "https://archive.org/details/cu31924028579781",
+       "read": "2026-12-25"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "memoirs-of-a-chinese-revolutionary",
+   "title": "Memoirs of a Chinese Revolutionary: A Programme of National Reconstruction for China",
+   "shelf": "books",
+   "author": "Sun Yat-sen",
+   "translator": null,
+   "year": 1927,
+   "era": [
+    1885,
+    1921
+   ],
+   "words": 58613,
+   "chapters": 11,
+   "paragraphs": 533,
+   "terms": 2084,
+   "generated": "2026-12-26T02:11:06.784Z",
    "positionNone": "applies-none"
   },
   {

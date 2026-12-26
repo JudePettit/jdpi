@@ -1,0 +1,380 @@
+The Jewish State: An Attempt at a Modern Solution of the Jewish Question: the cast — 237 names the lake does not know, seen at least once (Wikidata: 0 requests, 1872 answers from the cache)
+  resolved 97 into 96 records: 92 auto (fed to the lake), 4 review (fed once a human flips them); 99 unresolved; 41 skipped by the overrides
+  threshold 0.75; 128 overrides; era 1791–1917, names bound to 1917 (1896 for a name only a note uses)
+
+Auto: fed to the lake: 92
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.96  Q44003     person       1860–1904   Herzl (23) + Theodor Herzl                      Theodor Herzl — Austro-Hungarian journalist, writer, and father of modern political Zionism (1860–
+  0.77  Q187668    null                     emigration (16)                                 emigration — act of leaving one's country or region with the intent to settle permanently or tempo
+  0.89  Q1677683   person       1872–1937   Jacob De Haas (12) + JACOB DE HAAS              Jacob de Haas — British journalist (1872-1937)
+  0.77  Q8432      null                     civilization (10)                               civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.73  Q708764    null                     Jewish Question (10)                            Jewish question — debate in European society pertaining to the appropriate status and treatment of
+  0.81  Q46        place                    Europe (8)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.87  Q90        place        300 BC–     Paris (8)                                       Paris — capital and most populous city in France
+  0.59  Q42388     null                     Zionist (8)                                     Zionism — movement to create and develop a Jewish state in the Levant
+  0.58  Q851824    null                     persecution (7)                                 persecution — systematic mistreatment of an individual or group by another individual or group
+  0.59  Q476300    null                     competition (6)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.73  Q131156    null                     Utopia (6)                                      utopia — community or society possessing highly desirable or perfect qualities
+  0.59  Q7755      null                     constitution (5)                                constitution — set of fundamental principles or established precedents according to which a state 
+  0.59  Q132603    null                     proletariat (5)                                 proletariat — Social class rooted in ancient Rome, defined in Marxism as wage workers who lack the
+  0.82  Q84        place        47–         London (4)                                      London — capital and largest city of England and the United Kingdom
+  0.70  Q17946     null                     public opinion (4)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.82  Q134817    person       1842–1918   Sultan of Turkey (4)                            Abdul Hamid II — 34th Sultan of the Ottoman Empire (1876–1909)
+  0.82  Q27468     place                    Eastern Europe (3)                              Eastern Europe — eastern part of Europe
+  0.59  Q380351    null                     emancipation (3)                                emancipation — effort to procure economic and social rights, political rights or equality
+  0.71  Q2911482   organisation 1899–       Jewish Colonial Trust (3)                       Jewish Colonial Trust
+  0.65  Q1416315   null                     negotiorum gestio (3)                           Negotiorum gestio
+  0.33  Q1644573   null                     pilgrimages (3)                                 pilgrimage — journey or search of moral or spiritual significance
+  0.59  Q43739     person       1835–1914   Pope (3)                                        Pius X — Pope of the Catholic Church from 1903 to 1914, saint
+  0.59  Q6527      person       1712–1778   Rousseau (3)                                    Jean-Jacques Rousseau — Genevan philosopher, writer, and composer (1712-1778)
+  0.61  Q1432704   null                     Truck system (3)                                truck system — arrangement in which employees are paid in commodities or some currency substitute
+  0.83  Q64        polity       1244–       Berlin (2)                                      Berlin — federated state, capital and largest city of Germany
+  0.77  Q16869     place        330–1922    Constantinople (2)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.79  Q191787    person                   Ezra (2)                                        Ezra — human Biblical figure
+  0.79  Q2677      person       1859–1941   German Emperor (2)                              Wilhelm II — as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)
+  0.56  Q150642    person       1869–1947   King of Italy (2)                               Victor Emmanuel III of Italy — King of Italy from 1900 to 1946
+  0.24  Q1542489   null         1857–       Longchamps (2)                                  Longchamp Racecourse — horse racing venue
+  0.66  Q1326430   null                     social contract (2)                             social contract — concept in political philosophy
+  0.78  Q641       polity       421–        Venice (2)                                      Venice — capital city of Veneto, Italy
+  0.82  Q1741      polity       100 BC–     Vienna (2)                                      Vienna — capital of and state in Austria
+  0.61  Q72042     person       1846–1914   Ahlwardt (1)                                    Hermann Ahlwardt — German journalist (1846-1914)
+  0.35  Q14748650  null         1897–       aim of Zionism (1)                              Basel Program — ideological platform of the Zionist movement
+  0.64  Q310821    person       50–135      Akiba (1)                                       Akiva ben Joseph — Jewish scholar and sage (c. 50 – c.135)
+  0.56  Q443071    work         1902–       Altneuland (1)                                  The Old New Land — 1902 novel published by Theodor Herzl
+  0.75  Q123432    polity                   aristocracy (1)                                 aristocracy — form of government in which power is in the hands of a small, privileged, ruling cla
+  0.65  Q48        place                    Asia (1)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.52  Q45214     person       1831–1896   Baron de Hirsch (1)                             Maurice de Hirsch — German financier and philanthropist (1831–1896)
+  0.61  Q78        place                    Basle (1)                                       Basel — city on the Rhine in Switzerland
+  0.54  Q8442      person       1815–1898   Bismarck (1)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.77  Q876185    polity       1895–1920   British East Africa (1)                         East Africa Protectorate — former British colony in Africa
+  0.81  Q99        polity       1850–       California (1)                                  California — state of the United States of America
+  0.76  Q552238    work         1876–       Daniel Deronda (1)                              Daniel Deronda — novel by George Eliot
+  0.54  Q1035      person       1809–1882   Darwin (1)                                      Charles Darwin — English naturalist and biologist (1809–1882)
+  0.74  Q351593    person       1852–1899   David Kaufmann (1)                              David Kaufmann — Austrian academic (1852-1899)
+  0.52  Q2061437   person       1857–1927   Dr. P. Nathan (1)                               Paul Nathan — German politician, journalist and writer (1857–1927)
+  0.79  Q171826    person       1859–1935   Dreyfus (1)                                     Alfred Dreyfus — French artillery officer (1859–1935)
+  0.64  Q274297    person       1844–1917   Drumont (1)                                     Édouard Drumont — French journalist and writer (1844–1917)
+  0.23  Q739700    null                     East London (1)                                 East End of London — area of London, England
+  0.51  Q238452    place                    El Arisch (1)                                   Arish — city in Egypt
+  0.54  Q16129956  null         1901–1901   Fifth Zionist Congress (1)                      Fifth Zionist Congress — 5th congress of the World Zionist Organization
+  0.59  Q2470656   null         1897–1897   First Zionist Congress (1)                      First Zionist Congress — 1st congress of the World Zionist Organization
+  0.54  Q16130136  null         1900–1900   Fourth Zionist Congress (1)                     Fourth Zionist Congress — 4th congress of the World Zionist Organization
+  0.47  Q1794      place        100–        Frankfort (1)                                   Frankfurt — most populated city of Hesse, Germany
+  0.84  Q131333    person       1819–1880   George Eliot (1)                                George Eliot — English novelist, essayist, poet and journalist (1819–1880)
+  0.50  Q706670    null                     holy Coat (1)                                   Seamless robe of Jesus — robe said to have been worn by Jesus during or shortly before his crucifi
+  0.56  Q299200    person       1075–1141   Jehudah (1)                                     Judah Halevi — Spanish-Jewish philosopher, poet and physician (c.1075–1141)
+  0.80  Q696658    organisation 1901–       Jewish National Fund (1)                        Jewish National Fund — Jewish organization founded in 1901
+  0.53  Q943070    person       100–        John of Giskala (1)                             John of Giscala — Leader of the Jewish revolt against the Romans in the First Jewish-Roman War
+  0.76  Q111559    person       500 BC–160 BC Judas Maccabæus (1)                             Judah Maccabee — 2nd century BCE Jewish priest and leader of Maccabean Revolt against the Seleuc
+  0.52  Q34628     person       1729–1781   Lessing (1)                                     Gotthold Ephraim Lessing — German writer, philosopher, publicist, and art critic (1729-1781)
+  0.34  Q886181    null         1841–       London Jewish Chronicle (1)                     The Jewish Chronicle — London-based newspaper
+  0.67  Q3327      place                    Lourdes (1)                                     Lourdes — commune in Hautes-Pyrénées, France
+  0.64  Q8008681   person       1857–1913   Major Evans Gordon (1)                          William Evans-Gordon — British politician (1857-1913)
+  0.38  Q282352    null         1883–       Maxim guns (1)                                  Maxim gun — the first self-powered machine gun, invented by Sir Hiram Maxim in 1884
+  0.71  Q5806      place                    Mecca (1)                                       Mecca — Saudi Arabian city and capital of the Makkah province
+  0.63  Q43637     null                     monopoly (1)                                    monopoly — market structure with a single firm dominating the market
+  0.83  Q1726      place        1158–       Munich (1)                                      Munich — capital and most populous city of Bavaria, Germany
+  0.77  Q286611    work         1779–       Nathan the Wise (1)                             Nathan the Wise — play by Gotthold Ephraim Lessing (1779)
+  0.64  Q1025598   person       473 BC–403 BC Nehemiah (1)                                    Nehemiah — central figure of the Book of Nehemiah
+  0.75  Q134737    polity                   nobility (1)                                    nobility — official privileged social class
+  0.74  Q184382    place                    pampas (1)                                      Pampas — South American fertile, treeless lowland
+  0.60  Q43109     null                     plebiscite (1)                                  referendum — direct and universal vote in which an entire electorate is invited to vote on a parti
+  0.64  Q351927    person       1846–1904   Plehve (1)                                      Vyacheslav von Plehve — Russian politician (1846-1904)
+  0.47  Q164142    null                     protectorate (1)                                protectorate — territory that is protected diplomatically or militarily by a stronger state
+  0.56  Q16129989  null         1898–1898   Second Zionist Congress (1)                     Second Zionist Congress — 2nd congress of the World Zionist Organization
+  0.59  Q161396    null                     Shield of David (1)                             Star of David — Jewish national, cultural and religious symbol
+  0.55  Q16129975  null         1903–1903   Sixth Zionist Congress (1)                      Sixth Zionist Congress — 6th congress of the World Zionist Organization
+  0.77  Q472       place                    Sofia (1)                                       Sofia — capital city of Bulgaria
+  0.56  Q273117    person       50–135      Star-Son of Bethar (1)                          Simon bar Kokhba — Jewish leader
+  0.58  Q3510630   null                     struggle for existence (1)                      struggle for existence — concept
+  0.63  Q166656    null                     supply and demand (1)                           supply and demand — economic model of price determination in microeconomics
+  0.34  Q7132455   null                     supremacy of the Pope (1)                       papal supremacy — doctrine of the Roman Catholic Church that the pope, by reason of his office as 
+  0.77  Q670497    person       1845–1924   Theodor Hertzka (1)                             Theodor Hertzka — Hungarian-Austrian economist and journalist
+  0.55  Q16130158  null         1899–1899   Third Zionist Congress (1)                      Third Zionist Congress — 3rd congress of the World Zionist Organization
+  0.82  Q42544     person       1478–1535   Thomas More (1)                                 Thomas More — English statesman, lawyer and philosopher (1478–1535)
+  0.47  Q2086472   null                     toleration (1)                                  religious toleration — religious tolerance
+  0.79  Q3138      place        16 BC–      Trier (1)                                       Trier — city in Rhineland-Palatinate, Germany
+  0.56  Q155329    person       1849–1915   Witte (1)                                       Sergei Witte — Russian statesman and first Prime Minister of the Russian Empire (1849-1915)
+  0.59  Q587808    place                    Witwatersrand (1)                               Witwatersrand — scarp in Gauteng, South Africa
+
+Review: not fed until a human flips them (overrides): 4
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.67  Q465308    organisation 1906–       American (2)                                    American Jewish Committee — U.S. Jewish advocacy group
+        the name is one word of its name; 1906–, in the era 1791–1917; 24 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 24 sites
+  0.65  Q3206      polity       1901–       Western (2)                                     Western Australia — state of Australia
+        the name is one word of its name; 1901–, in the era 1791–1917; 150 sitelinks; 2 mentions; next: Q1144262 University of Western Ontario
+  0.60  Q219       polity       681–        Bulgarian (1)                                   Bulgaria — country in southeast Europe
+        the name is one word of its name; 681–, in the era 1791–1917; 361 sitelinks; 1 mention; next: Q147909 Kingdom of Bulgaria
+  0.49  Q302       person       7 BC–30     Yes (1)                                         Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+        only the start of its name matches; 7 BC–30, before the era; 348 sitelinks; 1 mention; next: Q35581 Hokkaidō; held: only the start of its name matches
+
+Book-only names: 25, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Herzl": 'Q44003', // Theodor Herzl (in the shelf)
+  "Sultan of Turkey": 'Q134817', // Abdul Hamid II (in the shelf)
+  "Pope": 'Q43739', // Pius X (in the shelf)
+  "Rousseau": 'Q6527', // Jean-Jacques Rousseau (in the shelf)
+  "King of Italy": 'Q150642', // Victor Emmanuel III of Italy (in the shelf)
+  "Longchamps": 'Q1542489', // Longchamp Racecourse (in the shelf)
+  "Ahlwardt": 'Q72042', // Hermann Ahlwardt (in the shelf)
+  "aim of Zionism": 'Q14748650', // Basel Program (in the shelf)
+  "Akiba": 'Q310821', // Akiva ben Joseph (in the shelf)
+  "Baron de Hirsch": 'Q45214', // Maurice de Hirsch (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Darwin": 'Q1035', // Charles Darwin (in the shelf)
+  "Dr. P. Nathan": 'Q2061437', // Paul Nathan (in the shelf)
+  "East London": 'Q739700', // East End of London (in the shelf)
+  "El Arisch": 'Q238452', // Arish (in the shelf)
+  "holy Coat": 'Q706670', // Seamless robe of Jesus (in the shelf)
+  "Jehudah": 'Q299200', // Judah Halevi (in the shelf)
+  "John of Giskala": 'Q943070', // John of Giscala (in the shelf)
+  "London Jewish Chronicle": 'Q886181', // The Jewish Chronicle (in the shelf)
+  "Major Evans Gordon": 'Q8008681', // William Evans-Gordon (in the shelf)
+  "Maxim guns": 'Q282352', // Maxim gun (in the shelf)
+  "Plehve": 'Q351927', // Vyacheslav von Plehve (in the shelf)
+  "Star-Son of Bethar": 'Q273117', // Simon bar Kokhba (in the shelf)
+  "Witte": 'Q155329', // Sergei Witte (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Utopia" (Q131156 utopia): the idea, by the book’s words “Utopia”, “Utopian” (ideas.mjs), 25 December 2026
+
+Skipped by the overrides: 41
+  "August" (9) → Q84 London: a common word (25 December 2026)
+  "European" (6) → Q46 Europe: an adjective (25 December 2026)
+  "French" (5) → Q30971 French Polynesia: an adjective (25 December 2026)
+  "English" (4) → Q34640 English Channel: an adjective (25 December 2026)
+  "Son" (4) → Q302 Jesus Christ: a common word (25 December 2026)
+  "Truck" (4) → Q506402 Truckee: part of a longer name, linked whole (25 December 2026)
+  "Baron" (3) → Q181499 Baron: a common word (25 December 2026)
+  "Palestinian" (3) → Q407199 Occupied Palestinian territory: an adjective (25 December 2026)
+  "Zion" (3) → Q205332 Zion: the land and the hope, not a place the index holds (25 December 2026)
+  "ANTI-SEMITISM" (2) → Q52833380 Anti-Semitism: Its History and Causes: in the index already, linked by the book’s own decision (25 December 2026)
+  "Argentine" (2) → Q414 Argentina: an adjective (25 December 2026)
+  "Divine" (2) → Q942467 Christ Child: an adjective (25 December 2026)
+  "Jewess" (2) → Q3817985 Jewess: a common name of a people or of believers, linked by the book’s own decisions where the index has the religion (25 December 2026)
+  "American Jewish" (1) → Q465308 American Jewish Committee: an adjective (25 December 2026)
+  "Ayes" (1) → Q2876220 Ayesha Al-Taymuriyya: a common word (25 December 2026)
+  "Bad" (1) → Q15679 Badajoz: a common word (25 December 2026)
+  "Bavarian" (1) → Q26678 BMW: an adjective (25 December 2026)
+  "Beggars" (1) → Q110391249 Beggars: a common word (25 December 2026)
+  "British" (1) → Q1973 British Columbia: an adjective (25 December 2026)
+  "Coat" (1) → Q208723 Coat-Méal: a common word (25 December 2026)
+  "Daumont" (1) → Q106799253 Daumont: a common word (25 December 2026)
+  "Eastern" (1) → Q77 Uruguay: an adjective (25 December 2026)
+  "Egyptian" (1) → Q173959 Al-Azhar University: an adjective (25 December 2026)
+  "German" (1) → Q2677 Wilhelm II: an adjective (25 December 2026)
+  "Ghettos" (1) → Q5556593 Ghettosocks: a common word (25 December 2026)
+  "Herein" (1) → Q116958600 HEREIN LIES WHAT THE MOUNTAIN-LIONS LEFT OF MUCHABONGO. GONE TO THE HAPPY HUNTING GROUNDS, WHERE GAME IS EVER PLENTIFUL, AND THE WHITE MAN NEVER INTRUDES.: a common word (25 December 2026)
+  "Jaffa" (1) → Q33935 Tel Aviv: the town of 1903; the run has the city that later took it in (25 December 2026)
+  "Joseph" (1) → Q128267 Saint Joseph: a common word (25 December 2026)
+  "Juden" (1) → Q263107 Judenburg: a common word (25 December 2026)
+  "Levi" (1) → Q191123 Levi Eshkol: part of a longer name, linked whole (25 December 2026)
+  "Liberal" (1) → Q1003630 Liberal: an adjective (25 December 2026)
+  "Maxim" (1) → Q154842 Max Ernst: part of a longer name, linked whole (25 December 2026)
+  "Nathan" (1) → Q69339 Nathaniel Hawthorne: part of a longer name, linked whole (25 December 2026)
+  "Noes" (1) → Q771979 Les Noës: a common word (25 December 2026)
+  "Provisions" (1) → Q96185105 Provisions Stored in the Temple, Tomb of Rekhmire: a common word (25 December 2026)
+  "Rip" (1) → Q6106 Portland: part of a longer name, linked whole (25 December 2026)
+  "Russian" (1) → Q34266 Russian Empire: an adjective (25 December 2026)
+  "State I" (1) → Q215727 Iturup: a common word (25 December 2026)
+  "Temple" (1) → Q427075 Temple: a common word (25 December 2026)
+  "Travail" (1) → Q1089790 Travaillan: a common word (25 December 2026)
+  "Winkle" (1) → Q1129589 Rip Van Winkle: part of a longer name, linked whole (25 December 2026)
+
+Unresolved: 99
+  "Jewish State" (35): no candidate fits: Q1552150 Meimad (first dated 1988, after 1917)
+        c00-p02: … demand for a new and cheaper edition of The [Jewish State] at this time is significant of the growing i…
+  "Jewish Company" (33): Wikidata has no item of that name
+        c01-p28: … of Jews.” In addition to it there will be a [Jewish Company], a self-supporting, paying body.
+  "Parliaments" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p02: Attacks in [Parliaments], in assemblies, in the press, in the pulpit,…
+  "Utopian" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p06: …chieved. Though the Jewish State idea may be [Utopian], which its advocates deny, its author sketch…
+  "Ghetto" (4): no candidate fits: Q13382550 Ghetto (undated and little known (3 sitelinks): a namesake); Q29603891 Getinjo (first dated 1990, after 1917); Q139884982 Ghetto (dated 1954, after 1917)
+        c02-p10: …ed on the nations of Europe. We are what the [Ghetto] made us. We have doubtless attained pre-emin…
+  "Hebrew" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p40: … the main movement from its true centre; the [Hebrew] tongue has found need and occasion to blosso…
+  "National Idea" (4): no candidate fits: Q12287846 National Ideal for Unity (first dated 2010, after 1917)
+        c02-p161: …ould have to be placed at the service of the [National Idea]. But should these gentlemen, who are natural…
+  "February" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p03: …Jewish State from its publication in 1896 to [February], 1904. Much has happened since which would d…
+  "Freiland" (3): no candidate fits: Q368380 Freiland bei Deutschlandsberg (undated and little known (17 sitelinks): a namesake); Q50709407 Freiland (undated and little known (1 sitelinks): a namesake); Q85367 Wolfgang Voigt (first dated 1961, after 1917)
+        c00-p53: An interesting book—“[Freiland],” by Dr. Theodor Hertzka—which appeared a fe…
+  "January" (3): no candidate fits: Q223786 January Jones (first dated 1978, after 1917); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p16: 1897, [January]—Founding of Zionist organ, “Die Welt.”
+  "Jew-baiting" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p12: …gles and sufferings as we have gone through. [Jew-baiting] has merely stripped off our weaklings; the s…
+  "Alien Immigration" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p33: …s witness before British Royal Commission on [Alien Immigration].
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1917); Q2858967 April (first dated 1996, after 1917)
+        c00-p02: …e ideas first published by Theodor Herzl, in [April], 1896. Since the outbreak of the War, in Aug…
+  "British Government" (2): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c00-p35: 1903, January—[British Government] offer, and expedition is sent to El Arisch, …
+  "British Royal Commission" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p33: …, August—Dr. Herzl appears as witness before [British Royal Commission] on Alien Immigration.
+  "Distance" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …ot been employed in the service of humanity. [Distance] has ceased to be an obstacle, yet we complai…
+  "Everybody" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p57: [Everybody] is familiar with the phenomenon of steam-pow…
+  "Jewish Frenchmen" (2): Wikidata has no item of that name
+        c01-p21: …thing does not concern them at all. They are [Jewish Frenchmen], well and good! This is a private affair for…
+  "July" (2): no candidate fits: Q16183076 July (first dated 1980, after 1917)
+        c00-p15: 1896, [July]—Dr. Herzl addresses East London mass meeting…
+  "June" (2): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c00-p04: [June] 1, 1917. JACOB DE HAAS.
+  "Maccabæans" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n22: … Haas: This refers to certain members of the [Maccabæans], an organization which, three months after t…
+  "Meantime" (2): no candidate fits: Q116205573 Meantime (dated 2022, after 1917); Q6804100 Meantime (dated 2012, after 1917); Q6804103 Meantime Brewery (first dated 2000, after 1917)
+        c05-p10: …because these cut the hands that wield them. [Meantime] hatred grows apace. The rich do not feel it …
+  "Zionists" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p57: …uch tea-kettle phenomena are the attempts of [Zionists] and of kindred associations to check Anti-Se…
+  "AND CARTELS" (1): Wikidata has no item of that name
+        c04-p67: RECIPROCITY [AND CARTELS].
+  "Antagonism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p06: …l brotherhood is not even a beautiful dream. [Antagonism] is essential to man’s greatest efforts.
+  "Anti-Semite of Jewish" (1): Wikidata has no item of that name
+        c01-p23: …reful inspection, to be nothing more than an [Anti-Semite of Jewish] origin disguised in the garb of a philanthro…
+  "Areas" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p76: …enclosed pieces of land in town and country. [Areas] not built over increase in value through sur…
+  "ATTEMPTS AT A SOLUTION" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p11: PREVIOUS [ATTEMPTS AT A SOLUTION]
+  "Budget" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p60: …stituting a new tax. Everybody who studies a [Budget] knows that this is the case. But even if it …
+  "Chancellor of the Exchequer" (1): no candidate fits: Q106156722 Chancellor of the Exchequer (Ireland) Act 1823 (undated and little known (0 sitelinks): a namesake)
+        c00-p60: …as already extant.” This is a fallacy. Every [Chancellor of the Exchequer] calculates in his estimate with suppositious…
+  "CLASSES OF DWELLINGS" (1): Wikidata has no item of that name
+        c02-p118: OTHER [CLASSES OF DWELLINGS].
+  "COMPANY’S FUNCTIONS" (1): Wikidata has no item of that name
+        c02-p144: SOME OF THE [COMPANY’S FUNCTIONS].
+  "Comprehensible" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p24: … towns and in which houses they are to live. [Comprehensible] drafts of the building plans previously refe…
+  "Cooks" (1): no candidate fits: Q23005962 Cooks (undated and little known (4 sitelinks): a namesake); Q142239 Cookshire-Eaton (first dated 2002, after 1917); Q11872149 The Chefs (first dated 1924, after 1917)
+        c02-p142: …xpenses. The middle classes will travel with [Cooks]’ tickets, the poorer classes in emigrant tra…
+  "Criminality" (1): no candidate fits: Q135396372 crime in Georgia (country) (undated and little known (2 sitelinks): a namesake)
+        c04-p73: …this point are worth reading, entitled, “The [Criminality] of Jews in Germany,” by Dr. P. Nathan, of Be…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p31: 1901, [December]—Fifth Zionist Congress held; scheme of organ…
+  "DEPARTURE OF THE MIDDLE CLASSES" (1): Wikidata has no item of that name
+        c03-p27: THE [DEPARTURE OF THE MIDDLE CLASSES].
+  "Die Welt" (1): no candidate fits: Q1217507 The World of Yesterday (dated 1942, after 1917)
+        c00-p16: 1897, January—Founding of Zionist organ, “[Die Welt].”
+  "Equatorial" (1): no candidate fits: Q983 Equatorial Guinea (first dated 1968, after 1917)
+        c00-p53: …nomy, and is as remote from actuality as the [Equatorial] mountain on which his dream State lies. “Fre…
+  "European Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p47: …putting itself under the protectorate of the [European Powers], if they prove friendly to the plan. We coul…
+  "Europeans" (1): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1917); Q110723730 Europeans Throughout The World (first dated 1984, after 1917)
+        c02-p40: …not set about the business in the fashion of [Europeans] of the fifth century. We should not take spe…
+  "Events" (1): no candidate fits: Q105491921 Events Preceding the Helvetican Renaissance (dated 2009, after 1917)
+        c01-p05: …world heretofore tremblingly scaled on foot. [Events] occurring in countries undiscovered when Eur…
+  "Fearful" (1): no candidate fits: Q139712774 Fearful Spirits, Reasoned Follies (undated and little known (0 sitelinks): a namesake); Q54802875 Fearful Symmetry (dated 2008, after 1917)
+        c00-p08: …active work, and some propaganda behind him. [Fearful], perhaps, of being regarded as a visionary, …
+  "Fifth Zionist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p31: 1901, December—[Fifth Zionist] Congress held; scheme of organization remode…
+  "Finance Ministers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p141: …d the Company itself will confer freely with [Finance Ministers] on the various points at issue. Ministers wi…
+  "First Zionist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p19: 1897, August—[First Zionist] Congress held, at which the national platfor…
+  "FORMS OF REALIZING NON-TRANSFERABLE PROPERTY" (1): Wikidata has no item of that name
+        c02-p122: SOME [FORMS OF REALIZING NON-TRANSFERABLE PROPERTY]
+  "Founding of Zionist" (1): Wikidata has no item of that name
+        c00-p16: 1897, January—[Founding of Zionist] organ, “Die Welt.”
+  "Fourth Zionist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p29: 1900, August—[Fourth Zionist] Congress held in London, and stability of Je…
+  "Freight" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p142: …every transmitter of goods on a large scale. [Freight] and carriage must be made as cheap as possib…
+  "Gangs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p154: … the agricultural or industrial undertaking. [Gangs] of workmen will thus be systematically draft…
+  "GESTOR OF THE JEWS" (1): Wikidata has no item of that name
+        c04-p20: THE [GESTOR OF THE JEWS].
+  "Great Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p11: …ns, and finally political recognition by the [Great Powers] of the loyalty, utility and representative c…
+  "His Majesty the Sultan" (1): Wikidata has no item of that name
+        c02-p52: …ith a force of marvellous potency. Supposing [His Majesty the Sultan] were to give us Palestine, we could in retur…
+  "Hungarian Liberals" (1): Wikidata has no item of that name
+        c01-p14: …tion by law would certainly not suffice. The [Hungarian Liberals], who have just given legal sanction to mixed…
+  "IMMIGRATION OF THE JEWS" (1): Wikidata has no item of that name
+        c04-p74: BENEFITS OF THE [IMMIGRATION OF THE JEWS].
+  "IN GROUPS" (1): Wikidata has no item of that name
+        c03-p06: EMIGRATION [IN GROUPS].
+  "Inactive" (1): no candidate fits: Q12913148 inactive (undated and little known (1 sitelinks): a namesake)
+        c03-p52: …inishing in inverse ratio to its own growth? [Inactive] capital yields this diminishing return, but …
+  "INTRINSIC QUALITIES" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p62: OUR [INTRINSIC QUALITIES].
+  "Jewish Chartered Company" (1): Wikidata has no item of that name
+        c02-p62: …at trading association. It might be called a [Jewish Chartered Company], though it cannot exercise sovereign power, …
+  "Judaising" (1): Wikidata has no item of that name
+        c03-p63: …ior education. Hence, indeed, the so-called “[Judaising]” of good professions. But even in economical…
+  "Local Groups" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p32: …hese three sections are: The Jewish Company, [Local Groups], and the Society of Jews. The Society is to …
+  "Ltd" (1): no candidate fits: Q6832945 private company limited by shares (undated and little known (10 sitelinks): a namesake); Q6460163 LTD (dated 1998, after 1896); Q5971734 Lauramay Tinsley Dempster (first dated 1905, after 1896)
+        c02-n36: …nist movement and the Jewish Colonial Trust, [Ltd]., respectively.
+  "Mahommedan" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p56: I shall merely refer quite briefly to the [Mahommedan] pilgrimages to Mecca, the Catholic pilgrimag…
+  "Meantime the Company" (1): Wikidata has no item of that name
+        c02-p96: [Meantime the Company] will always allow its employés the seven-hou…
+  "MEN OF THE LOCAL GROUPS" (1): Wikidata has no item of that name
+        c03-p15: RESPONSIBLE [MEN OF THE LOCAL GROUPS].
+  "Nineteenth Century" (1): no candidate fits: Q80587764 Nineteenth century New Zealand artists: a guide and handbook (dated 1980, after 1917)
+        c00-p02: …ontribution to the political idealism of the [Nineteenth Century].
+  "November" (1): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c00-p27: 1898, [November]—Dr. Herzl and Zionist deputation received by…
+  "OCCUPATION OF LAND" (1): Wikidata has no item of that name
+        c04-p33: THE [OCCUPATION OF LAND].
+  "OUTLINES" (1): no candidate fits: Q3058641 Outlines of Pyrrhonism (undated and little known (3 sitelinks): a namesake); Q3358641 Outlines (dated 1939, after 1917); Q142313201 Outlines of Moral Philosophy (undated and little known (0 sitelinks): a namesake)
+        c02-p61: [OUTLINES].
+  "PALESTINE OR ARGENTINA" (1): Wikidata has no item of that name
+        c02-p48: [PALESTINE OR ARGENTINA]?
+  "PHENOMENON OF MULTITUDES" (1): Wikidata has no item of that name
+        c03-p37: THE [PHENOMENON OF MULTITUDES].
+  "Pregnant" (1): no candidate fits: Q106765128 Pregnant (dated 2006, after 1917); Q104720811 pregnant person (undated and little known (0 sitelinks): a namesake)
+        c02-p100: [Pregnant] women will be relieved of all work, and will…
+  "President of the Republic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p45: … get half a million of people out there; the [President of the Republic] will drive à la Daumont; and the crowds will…
+  "Prophets of the Captivity" (1): Wikidata has no item of that name
+        c00-p10: …ch figures. Ezra and Nehemiah succeed to the [Prophets of the Captivity]; John of Giskala stands beside Judas Maccabæ…
+  "Publication of English" (1): Wikidata has no item of that name
+        c00-p13: 1896, April—[Publication of English] edition of “Jewish State.”
+  "Rabbis of Eastern Europe" (1): Wikidata has no item of that name
+        c00-p41: …e individuals who make up a nation, that the [Rabbis of Eastern Europe] have entered in full force into the vanguard…
+  "RAISING CAPITAL" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p157: METHOD OF [RAISING CAPITAL].
+  "Russian Government" (1): no candidate fits: Q4377076 Russian government prize for science and technology (undated and little known (3 sitelinks): a namesake)
+        c00-p36: … von Plehve and M. de Witte on behalf of the [Russian Government].
+  "Sabbath" (1): no candidate fits: Q111148364 Sabbath Sandy Obot (undated and little known (4 sitelinks): a namesake); Q106857265 Sabbath (first dated 1944, after 1917)
+        c03-p48: …ead-winning undisturbed. And if they find on [Sabbath] night that all their hard work has produced …
+  "Second Zionist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p26: 1898, August—[Second Zionist] Congress held, at which it was resolved to f…
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1917); Q150812 1939 Invasion of Poland (first dated 1939, after 1917)
+        c00-p42: …se, the London Jewish Chronicle, affirmed in [September], 1903, that in its opinion “the creation of …
+  "SEVEN-HOURS DAY" (1): Wikidata has no item of that name
+        c02-p90: THE [SEVEN-HOURS DAY].
+  "Shades of Anti-Jewish" (1): Wikidata has no item of that name
+        c02-p02: …best social circles and excluded from clubs. [Shades of Anti-Jewish] feeling are innumerable. But this is not to …
+  "Sixth Zionist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p37: 1903, August—[Sixth Zionist] Congress held, and offer from the British Go…
+  "SKILLED LABORERS" (1): Wikidata has no item of that name
+        c02-p155: SETTLEMENT OF [SKILLED LABORERS].
+  "Spanish-American Republic" (1): Wikidata has no item of that name
+        c00-p07: …lonies, in the pampas grass districts of the [Spanish-American Republic], in order to aid the Jews to remove themselv…
+  "State-creating" (1): Wikidata has no item of that name
+        c02-p45: …edged in its relations with Governments as a [State-creating] power. This acknowledgment will practically …
+  "State-forming" (1): Wikidata has no item of that name
+        c04-p29: …in the general part, to be acknowledged as a [State-forming] power. The free assent of many Jews will con…
+  "Steam" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p79: …rises which ruin both managers and employés. [Steam] crowded men together; electricity will proba…
+  "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1917); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake); Q15935273 Sunday (undated and little known (1 sitelinks): a namesake)
+        c03-p44: …he plain of Longchamps, near Paris, on a hot [Sunday] afternoon. The Baron, by promising them 10 f…
+  "Tammuz" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p46: New York, [Tammuz] 25, 5664.
+  "Third Zionist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p28: 1899, August—[Third Zionist] Congress held.
+  "Thrift" (1): no candidate fits: Q7798135 ThriftBooks (first dated 2003, after 1917)
+        c02-p98: … institutions, he can put a little money by. [Thrift], which is already a characteristic of our pe…
+  "TRANSMIGRATION" (1): no candidate fits: Q133528235 Transmigration (undated and little known (0 sitelinks): a namesake); Q140580733 Transmigration (undated and little known (0 sitelinks): a namesake); Q7834597 Transmigration (dated 1970, after 1917)
+        c03-p01: OUR [TRANSMIGRATION].
+  "Vassals" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p06: …ed. Colonies secede from the mother country. [Vassals] fall away from their suzerain; newly opened …
+  "Whilst" (1): no candidate fits: Q130219477 Whilst the Night Rejoices Profound and Still (dated 2012, after 1917)
+        c00-p06: …orthy place in Jewish and universal history. [Whilst] the author, Dr. Theodor Herzl, was, confesse…
+  "WORKMEN’S DWELLINGS" (1): Wikidata has no item of that name
+        c02-p79: [WORKMEN’S DWELLINGS].
+  "Zionist Movement" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p02: … writing The Jewish State and organizing the [Zionist Movement], Theodor Herzl made a distinct contribution …

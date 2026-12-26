@@ -1,0 +1,438 @@
+Hind Swaraj, or Indian Home Rule: the cast — 266 names the lake does not know, seen at least once (Wikidata: 0 requests, 2264 answers from the cache)
+  resolved 92 into 89 records: 82 auto (fed to the lake), 7 review (fed once a human flips them); 113 unresolved; 61 skipped by the overrides
+  threshold 0.75; 158 overrides; era 1757–1921, names bound to 1921 (1909 for a name only a note uses)
+
+Auto: fed to the lake: 82
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.80  Q8432      null                     civilization (80)                               civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.74  Q2573608   null                     Swaraj (18)                                     Swaraj — self-rule movement in India
+  0.88  Q11010     organisation 1801–       Parliament (15)                                 Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.90  Q46        place                    Europe (12)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.71  Q8463      null                     slavery (12)                                    slavery — system under which people are treated as property to be bought and sold, and are forced 
+  0.80  Q187336    person       1805–1872   Mazzini (11)                                    Giuseppe Mazzini — Italian nationalist activist, politician, journalist and philosopher
+  0.86  Q18125     polity       1301–       Manchester (10)                                 Manchester — city in Greater Manchester, England
+  0.76  Q80338     place                    Bengal (9)                                      Bengal — historical and geographical region in the east region of the Indian subcontinent
+  0.81  Q539       person       1807–1882   Garibaldi (7)                                   Giuseppe Garibaldi — Italian general, patriot and republican (1807–1882)
+  0.72  Q22082330  null                     tyranny (7)                                     tyranny — behavior of an absolute ruler who is unrestrained by law, or one who has usurped a legit
+  0.74  Q124490    null                     violence (7)                                    violence — destructive action characterized by lack of empathy and involving communication, manipu
+  0.68  Q313299    person       1866–1915   Professor Gokhale (6)                           Gopal Krishna Gokhale — Indian political leader and social reformer (1866–1915)
+  0.73  Q133182    null                     superstition (6)                                superstition — belief in irrational supernatural causality
+  0.71  Q7243      person       1828–1910   Tolstoy (6)                                     Leo Tolstoy — Russian author (1828–1910)
+  0.70  Q178498    null                     Ahimsa (4)                                      Ahimsa — nonviolence, one of the cardinal virtues of Hinduism, Buddhism and Jainism
+  0.49  Q854970    null                     Bhils (4) + Bhil                                Bhil — Indo-Aryan speaking ethnic group in West India
+  0.71  Q10240     person       1825–1917   Dadabhai (4) + Naoroji                          Dadabhai Naoroji — Indian politician leader, scholar and writer (1825–1917)
+  0.87  Q1156      polity       1507–       Bombay (3) + BOMBAY                             Mumbai — capital city in Maharashtra, India
+  0.56  Q7755      null                     constitution (3)                                constitution — set of fundamental principles or established precedents according to which a state 
+  0.59  Q168691    person       1820–1878   Emanuel (3) + Victor Emanuel                    Victor Emmanuel II of Italy — King of Sardinia (1849–1861) and King of Italy (1861–1878)
+  0.71  Q333519    person       1838–1923   Lord Morley (3)                                 John Morley — British statesman, writer and journalist (1838–1923)
+  0.60  Q280379    null                     Pindaris (3)                                    Pindari — Irregular militia attached to a regular army, they plundered and foraged in 17th- throug
+  0.50  Q2093226   null         1850–       Swadeshi (3)                                    Swadeshi movement — Movement started as part of Indian Independence movement
+  0.73  Q8020135   person       1838–1918   William Wedderburn (3)                          William Wedderburn — British politician
+  0.67  Q269266    person       1883–1909   Dhingra (2)                                     Madanlal Dhingra — Indian revolutionary (1883–1909)
+  0.55  Q3348870   person       1848–1909   Dutt (2)                                        Romesh Chunder Dutt — Historian, economist, writer, translator, civil servant, politician (1848-19
+  0.44  Q168247    null                     famines (2)                                     famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.78  Q84        place        47–         London (2)                                      London — capital and largest city of England and the United Kingdom
+  0.69  Q315989    person       1800–1859   Macaulay (2)                                    Thomas Babington Macaulay, 1st Baron Macaulay — British historian and politician (1800–1859)
+  0.49  Q4310063   person       1836–1900   Mulhall (2)                                     Michael George Mulhall — Irish writer, journalist, editor and statistician (1836-1900)
+  0.67  Q169132    place                    Punjab (2)                                      Punjab — geographic region divided between Pakistan and India
+  0.43  Q194279    null                     Satyagrah (2)                                   satyagraha — form of nonviolent resistance practised during British colonial rule in India
+  0.72  Q131149    person       1817–1862   Thoreau (2)                                     Henry David Thoreau — American essayist, poet, and philosopher (1817–1862)
+  0.62  Q1139658   organisation 1356–       Thugs (2)                                       Thugee — historical Indian gangs
+  0.62  Q2475416   null         1919–       Young India (2)                                 Young India — weekly paper or journal in English published by Mahatma Gandhi from 1919 to 1931
+  0.69  Q4723601   person       1834–1908   Alfred Webb (1)                                 Alfred Webb — British politician (1834-1908)
+  0.60  Q160278    person       1839–1937   American Rockfeller (1)                         John D. Rockefeller — American industrialist and philanthropist (1839–1937)
+  0.63  Q31895     null                     anarchy (1)                                     anarchy — society without a publicly enforced government or violently enforced political authority
+  0.63  Q186233    place                    Andamans (1)                                    Andaman Islands — archipelago in the Bay of Bengal
+  0.53  Q166714    person       1852–1928   Asquith (1)                                     H. H. Asquith — British politician; Prime Minister of the United Kingdom from 1908 to 1916 (1852–1
+  0.39  Q21464900  person       1859–1937   Blount (1)                                      Godfrey Blount
+  0.56  Q4841139   person       1844–1906   Buddrudin Tyebji (1)                            Badruddin Tyabji — prominent lawyer, Indian independence movement activist and politician
+  0.50  Q984217    person       1844–1929   Carpenter (1)                                   Edward Carpenter — English utopian socialist, poet and activist (1844–1929)
+  0.69  Q166092    person       1810–1861   Cavour (1)                                      Camillo Benso di Cavour — first Prime Minister of the Kingdom of Italy from March to June in 1861
+  0.49  Q476300    null                     competition (1)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.61  Q192068    null                     Eclecticism (1)                                 eclecticism — conceptual approach
+  0.60  Q157271    person       1772–1829   Frederick von Schlegel (1)                      Friedrich Schlegel — German poet, critic and scholar, editor
+  0.69  Q5089      place                    Ganges (1)                                      Ganges — major river in India
+  0.50  Q6901745   person       1844–1896   Ghose (1)                                       Monomohun Ghose — Barrister, social reformer
+  0.72  Q160852    person       1809–1898   Gladstone (1)                                   William Ewart Gladstone — British Liberal prime minister (1809–1898)
+  0.71  Q273030    place                    Hardwar (1)                                     Haridwar — city in India
+  0.57  Q3595622   null         1903–       Indian Opinion (1)                              Indian Opinion — weekly newspaper, first established and produced by Mohandas Gandhi ("Mahatma"), 
+  0.74  Q708769    person       1765–1848   J. A. Dubois (1)                                Jean-Antoine Dubois — French missionary
+  0.71  Q207799    place                    Juggernaut (1)                                  Puri — city in Odisha, India
+  0.56  Q982481    person       1842–1901   Justice Ranade (1)                              Mahadev Govind Ranade — Indian scholar, social reformer and author (1842-1901)
+  0.37  Q2361729   null                     Kamdhuk (1)                                     Kāmadhenu — Hindu cow goddess
+  0.79  Q143931    work         1893–       Kingdom of God is Within You (1)                The Kingdom of God Is Within You — philosophical treatise by Leo Tolstoy
+  0.80  Q428       work         631–        Koran (1)                                       Qur’an — foundational Islamic religious text
+  0.48  Q4657708   null         1908–       Letter to a Hindoo (1)                          A Letter to a Hindu — letter from Leo Tolstoy about the Indian independence movement in 1908
+  0.40  Q22688     null                     liberty of the press (1)                        freedom of the press — freedom of communication and expression through mediums including various e
+  0.75  Q3213710   work         1863–       Life Without Principle (1)                      Life Without Principle — 1863 essay by Henry David Thoreau
+  0.75  Q134982    person       1863–1945   Lloyd George (1)                                David Lloyd George — Prime Minister of the United Kingdom from 1916 to 1922
+  0.56  Q2639585   person       1863–1939   Maharaja of Gaekwar (1)                         Sayajirao Gaekwad III of Baroda — Monarch of Baroda (1863–1939)
+  0.55  Q9458      person       571–632     Mahomed (1)                                     Muhammad — Arabian political leader and the founder of Islam (c. 570–632)
+  0.49  Q1195523   person       1822–1888   Maine (1)                                       Henry James Sumner Maine — British jurist and historian (1822–1888)
+  0.59  Q60074     person       1823–1900   Max Muelier (1)                                 Friedrich Max Müller — German-born British philologist, orientalist and indologist (1823–1900)
+  0.81  Q472270    person       1849–1923   Max Nordau (1)                                  Max Nordau — Hungarian Zionist leader, physician, author, and social critic (1849–1923)
+  0.49  Q35277     null                     metaphysics (1)                                 metaphysics — branch of philosophy dealing with the nature, structure, components and fundamental 
+  0.35  Q7042072   null                     Niyog (1)                                       Niyoga — Tradition of conception by proxy fathers
+  0.51  Q2047143   null                     Partition of Bengal (1)                         Partition of Bengal (1905) — Partition of Bengal by Lord Curzon in 1905
+  0.61  Q545701    null         1815–1914   Pax Britannica (1)                              Pax Britannica — phrase
+  0.48  Q1644573   null                     pilgrimage (1)                                  pilgrimage — journey or search of moral or spiritual significance
+  0.59  Q244407    person       1825–1904   President Kruger (1)                            Paul Kruger — South African politician and President of the South African Republic (1825–1904)
+  0.69  Q653988    place                    Seringapatam (1)                                Srirangapatna — town
+  0.37  Q510547    null                     Shastras (1)                                    Shastra — scripture in Hinduism
+  0.47  Q742170    person       1861–1943   Sherard (1)                                     Robert Sherard — British writer (1861–1943)
+  0.51  Q1435144   place                    Shethubindu-Rameshwar (1)                       Rameswaram — Town in Ramanathapuram District
+  0.80  Q11378     person                   Shiva (1)                                       Shiva — Hindu deity
+  0.61  Q2992949   person       1761–1827   Thomas Munro (1)                                Sir Thomas Munro, 1st Baronet — Scottish soldier and colonial administrator
+  0.80  Q312976    person       1532–1623   Tulsidas (1)                                    Tulsidas — Hindu saint and poet (1532–1623), author of the Ramcharitmanas and Hanuman Chalisa
+  0.77  Q144132    work         1860–       Unto This Last (1)                              Unto This Last — Essay on economics by John Ruskin
+  0.55  Q4517325   work         1897–       What is Art (1)                                 What Is Art? — 1897 short story by Leo Tolstoy
+
+Review: not fed until a human flips them (overrides): 7
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.81  Q11268     organisation 1789–       Congress (16)                                   United States Congress — bicameral legislature of the United States
+        the name is one of its aliases; 1789–, in the era 1757–1921; 114 sitelinks; 16 mentions; next: Q10225 Indian National Congress; held: Q10225 Indian National Congress is close behind
+  0.74  Q46        place                    European (11)                                   Europe — terrestrial continent located in north-western Eurasia
+        the name is one word of its name; undated; 408 sitelinks; 11 mentions; no other candidate
+  0.71  Q10240     person       1825–1917   Grand Old Man (2)                               Dadabhai Naoroji — Indian politician leader, scholar and writer (1825–1917)
+        the name’s words are in its name; 1825–1917, in the era 1757–1921; 44 sitelinks; 2 mentions; next: Q8016845 William Peyton Hubbard
+  0.66  Q2639585   person       1863–1939   Maharaja (2)                                    Sayajirao Gaekwad III of Baroda — Monarch of Baroda (1863–1939)
+        the name is one word of its name; 1863–1939, in the era 1757–1921; 18 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 18 sites
+  0.46  Q102492878 organisation 1909–1913   National Independence (1)                       National Independence (Kossuth) Party — Hungarian party
+        the name’s words are in its name; 1909–1913, in the era 1757–1921; 0 sitelinks; 1 mention; next: Q115649265 National Independence Agrarian Party of 48; held: Q115649265 National Independence Agrarian Party of 48 is close behind
+  0.70  Q143931    work         1893–       Within You (1)                                  The Kingdom of God Is Within You — philosophical treatise by Leo Tolstoy
+        the name’s words are in its name; 1893, in the era; 24 sitelinks; 1 mention; no other candidate
+  0.66  Q3213710   work         1863–       Without Principle (1)                           Life Without Principle — 1863 essay by Henry David Thoreau
+        the name’s words are in its name; 1863, in the era; 4 sitelinks; 1 mention; no other candidate
+
+Book-only names: 39, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Mazzini": 'Q187336', // Giuseppe Mazzini (in the shelf)
+  "Professor Gokhale": 'Q313299', // Gopal Krishna Gokhale (in the shelf)
+  "Tolstoy": 'Q7243', // Leo Tolstoy (in the shelf)
+  "Dadabhai": 'Q10240', // Dadabhai Naoroji (in the shelf)
+  "Naoroji": 'Q10240', // Dadabhai Naoroji (in the shelf)
+  "Emanuel": 'Q168691', // Victor Emmanuel II of Italy (in the shelf)
+  "Victor Emanuel": 'Q168691', // Victor Emmanuel II of Italy (in the shelf)
+  "Lord Morley": 'Q333519', // John Morley (in the shelf)
+  "Swadeshi": 'Q2093226', // Swadeshi movement (in the shelf)
+  "Dhingra": 'Q269266', // Madanlal Dhingra (in the shelf)
+  "Dutt": 'Q3348870', // Romesh Chunder Dutt (in the shelf)
+  "Macaulay": 'Q315989', // Thomas Babington Macaulay, 1st Baron Macaulay (in the shelf)
+  "Mulhall": 'Q4310063', // Michael George Mulhall (in the shelf)
+  "Satyagrah": 'Q194279', // satyagraha (in the shelf)
+  "Thoreau": 'Q131149', // Henry David Thoreau (in the shelf)
+  "Thugs": 'Q1139658', // Thugee (in the shelf)
+  "American Rockfeller": 'Q160278', // John D. Rockefeller (in the shelf)
+  "Asquith": 'Q166714', // H. H. Asquith (in the shelf)
+  "Blount": 'Q21464900', // Godfrey Blount (in the shelf)
+  "Buddrudin Tyebji": 'Q4841139', // Badruddin Tyabji (in the shelf)
+  "Carpenter": 'Q984217', // Edward Carpenter (in the shelf)
+  "Frederick von Schlegel": 'Q157271', // Friedrich Schlegel (in the shelf)
+  "Ghose": 'Q6901745', // Monomohun Ghose (in the shelf)
+  "Justice Ranade": 'Q982481', // Mahadev Govind Ranade (in the shelf)
+  "Kamdhuk": 'Q2361729', // Kāmadhenu (in the shelf)
+  "Kingdom of God is Within You": 'Q143931', // The Kingdom of God Is Within You (in the shelf)
+  "Letter to a Hindoo": 'Q4657708', // A Letter to a Hindu (in the shelf)
+  "Lloyd George": 'Q134982', // David Lloyd George (in the shelf)
+  "Maharaja of Gaekwar": 'Q2639585', // Sayajirao Gaekwad III of Baroda (in the shelf)
+  "Mahomed": 'Q9458', // Muhammad (in the shelf)
+  "Maine": 'Q1195523', // Henry James Sumner Maine (in the shelf)
+  "Max Muelier": 'Q60074', // Friedrich Max Müller (in the shelf)
+  "Niyog": 'Q7042072', // Niyoga (in the shelf)
+  "Partition of Bengal": 'Q2047143', // Partition of Bengal (1905) (in the shelf)
+  "Shastras": 'Q510547', // Shastra (in the shelf)
+  "Sherard": 'Q742170', // Robert Sherard (in the shelf)
+  "Shethubindu-Rameshwar": 'Q1435144', // Rameswaram (in the shelf)
+  "What is Art": 'Q4517325', // What Is Art? (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "liberty of the press" (Q22688 freedom of the press): the idea, by the book’s words “liberty of the press” (ideas.mjs), 25 December 2026
+
+Skipped by the overrides: 61
+  "English" (134) → Q34640 English Channel: an adjective (25 December 2026)
+  "Indian" (32) → Q1415 Indiana: an adjective (25 December 2026)
+  "Home Rule" (30) → Q476840 Home Rule League: in the index already, linked by the book’s own decision (25 December 2026)
+  "God" (15) → Q302 Jesus Christ: a common word (25 December 2026)
+  "Formerly" (11) → Q3797799 Rockox Triptych: a common word (25 December 2026)
+  "Englishmen" (9) → Q106683343 Englishmen in the Alps: a common name of a people or of believers, linked by the book’s own decisions where the index has the religion (25 December 2026)
+  "Hindu" (8) → Q33296 Mughal Empire: an adjective (25 December 2026)
+  "British" (6) → Q1973 British Columbia: an adjective (25 December 2026)
+  "East" (3) → Q77 Uruguay: a common word (25 December 2026)
+  "Hindi" (3) → Q21316 Hindisheim: a language, which the index does not hold: fed here, its name would be linked in other books too (25 December 2026)
+  "Hume" (3) → Q455438 Allan Hume: Allan Octavian Hume; fed here, his surname would be linked in the books that mean David Hume (25 December 2026)
+  "Austrian" (2) → Q131964 Austrian Empire: an adjective (25 December 2026)
+  "GANDHI" (2) → Q1001 Mahatma Gandhi: the author’s own signature (25 December 2026)
+  "Lord Curzon" (2) → Q271878 George Curzon, 1st Marquess Curzon of Kedleston: the viceroy; fed here, his title would be linked in The Rising Tide of Color too (25 December 2026)
+  "Michael G" (2) → Q181885 Michael Glinka: a common word (25 December 2026)
+  "North" (2) → Q1454 North Carolina: a common word (25 December 2026)
+  "Professor" (2) → Q60074 Friedrich Max Müller: a common word (25 December 2026)
+  "South" (2) → Q258 South Africa: a common word (25 December 2026)
+  "Abbe J" (1) → Q925538 Abbé Jules: part of a longer name, linked whole (25 December 2026)
+  "Asiatic" (1) → Q51614 Anatolia: an adjective (25 December 2026)
+  "Astronomy" (1) → Q18889378 Astronomy: a common word (25 December 2026)
+  "Bahadur" (1) → Q234069 Mikoyan MiG-27: a common word (25 December 2026)
+  "Banker" (1) → Q5919988 Howard James Banker: a common word (25 December 2026)
+  "Bart" (1) → Q809193 Bart: a common word (25 December 2026)
+  "Bengalis" (1) → Q38684 Bay of Bengal: a common name of a people or of believers, linked by the book’s own decisions where the index has the religion (25 December 2026)
+  "Besides" (1) → Q19075784 Besides the Autumn poets sing: a common word (25 December 2026)
+  "Bhagavad-Gita" (1) → Q46802 Bhagavad Gita: fed here, its name would be linked in Politics as a Vocation too (25 December 2026)
+  "Bhang" (1) → Q15061692 Bhangarh Fort: a common word (25 December 2026)
+  "British Rule" (1) → Q2376315 British rule in Myanmar: a common word (25 December 2026)
+  "Canadian" (1) → Q624798 Canadian National Railway: an adjective (25 December 2026)
+  "Canadians" (1) → Q59590878 Canadians Passing in Front of the Arc de Triomphe, Paris: a common name of a people or of believers, linked by the book’s own decisions where the index has the religion (25 December 2026)
+  "Charybdis" (1) → Q192082 Charybdis: a figure of speech (25 December 2026)
+  "Christian" (1) → Q160422 Theo van Doesburg: an adjective (25 December 2026)
+  "English Parliament" (1) → Q1130737 Parliament of England: in the index already, linked by the book’s own decision (25 December 2026)
+  "Fakirs" (1) → Q47499668 Fakirs: a common name of a people or of believers, linked by the book’s own decisions where the index has the religion (25 December 2026)
+  "Hindoo" (1) → Q129286 British Raj: an adjective (25 December 2026)
+  "Hypocrisy" (1) → Q78072408 Hypocrisy: a common word (25 December 2026)
+  "Institutes" (1) → Q371558 Institutes of the Christian Religion: a common word (25 December 2026)
+  "Kingdom of God" (1) → Q143931 The Kingdom of God Is Within You: part of a longer name, linked whole (25 December 2026)
+  "Koran I" (1) → Q87969891 Imre Korán: a common word (25 December 2026)
+  "Missionary" (1) → Q1336967 Missionary Oblates of Mary Immaculate: a common word (25 December 2026)
+  "Now-a-days" (1) → Q124085646 Now-a-days: or, King's Daughters: a common word (25 December 2026)
+  "Parsee" (1) → Q32427034 Parsee Rustomjee: an adjective (25 December 2026)
+  "Peasants" (1) → Q3233957 Peasants: a common word (25 December 2026)
+  "Presidency" (1) → Q1772596 Madras Presidency: a common word (25 December 2026)
+  "Principalities" (1) → Q136802438 Waldeck-Pyrmont: a common word (25 December 2026)
+  "Proclamation" (1) → Q35784675 Proclamation of the Republic: a common word (25 December 2026)
+  "Providence" (1) → Q18383 Providence: a common word (25 December 2026)
+  "Rising" (1) → Q16845928 John Rising: a common word (25 December 2026)
+  "Romans" (1) → Q48203 Epistle to the Romans: a common name of a people or of believers, linked by the book’s own decisions where the index has the religion (25 December 2026)
+  "Routledge" (1) → Q1508259 Routledge: the publisher; fed here, it would be linked in the imprint lines of six other works (25 December 2026)
+  "Schlegel" (1) → Q157271 Friedrich Schlegel: part of a longer name, linked whole (25 December 2026)
+  "South-East" (1) → Q11708 Southeast Asia: a common word (25 December 2026)
+  "Taylor" (1) → Q988136 Taylor: the author of The Fallacy of Speed, for whom no item was found (25 December 2026)
+  "Vedic" (1) → Q215262 Vedic period: an adjective (25 December 2026)
+  "Vishnu" (1) → Q11380 Vishnu: fed here, the name would be linked in The Psychology of Revolution too (25 December 2026)
+  "West" (1) → Q134411 West Azerbaijan Province: a common word (25 December 2026)
+  "Westerners" (1) → Q10340129 Ocidentais: a common name of a people or of believers, linked by the book’s own decisions where the index has the religion (25 December 2026)
+  "White Slaves" (1) → Q140831670 White slaves market: part of a longer name, linked whole (25 December 2026)
+  "William" (1) → Q129987 William III of England: part of a longer name, linked whole (25 December 2026)
+  "Zoroastrian" (1) → Q135496057 Zoroastrian Theology: an adjective (25 December 2026)
+
+Unresolved: 113
+  "EDITOR" (91): no candidate fits: Q16766305 Atom (first dated 2014, after 1921)
+        c01-p02: [EDITOR]: You have well put the question, but the ans…
+  "Indians" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …r spirit pervades them even in South Africa. [Indians] seem to be eager after acquiring rights. Wil…
+  "Mahomedan" (12): no candidate fits: Q42190511 Mahomedan Power in India (undated and little known (0 sitelinks): a namesake)
+        c08-p02: …ous. Here I am not thinking of the Hindu and [Mahomedan] or the Zoroastrian religion, but of the reli…
+  "Englishman" (6): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c01-p16: … is true, but that does not prove that every [Englishman] is bad. We who seek justice will have to do …
+  "Gujarati" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p02: …free translation of the original which is in [Gujarati].
+  "Europeans" (3): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1921); Q110723730 Europeans Throughout The World (first dated 1984, after 1921)
+        c08-p04: …t us that we are a lazy people, and that the [Europeans] are industrious and enterprising. We have ac…
+  "Italian" (3): no candidate fits: Q38 Italy (first dated 1946, after 1921); Q214195 Italian National Institute of Statistics (first dated 1926, after 1921)
+        c15-p01: …view of Mazzini’s. Garibaldi gave, and every [Italian] took arms. Italy and Austria had the same ci…
+  "Maker" (3): no candidate fits: Q261506 Makerere University (first dated 1922, after 1921); Q117453594 Maker (first dated 1993, after 1921); Q55230438 Maker (dated 2004, after 1921)
+        c10-p01: …ed man with intellect that he might know his [Maker]. Man abused it, so that he might forget his …
+  "Moslem" (3): no candidate fits: Q100738314 Moslem Cheraghifard (undated and little known (0 sitelinks): a namesake); Q104108919 Moslem Shahverdi (undated and little known (0 sitelinks): a namesake); Q125217822 Moslem Rashidi (undated and little known (0 sitelinks): a namesake)
+        c10-p05: …tish occupation. The Hindus flourished under [Moslem] sovereigns and Moslems under the Hindu. Each…
+  "Welsh" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p12: …orts are being made to revive a knowledge of [Welsh] among Welshmen. The English Chancellor, Mr. …
+  "Economic History" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p02: …wound I had received. When I read Mr. Dutt’s [Economic History] of India I wept; and, as I think of it, agai…
+  "Everyone" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p20: …ashamed to take our quarrels to the English. [Everyone] can find out for himself that the Hindus can…
+  "Hindu-Mahomedan" (2): Wikidata has no item of that name
+        c11-p02: …enslaved India and they have accentuated the [Hindu-Mahomedan] dissensions, and have confirmed English auth…
+  "Indianised" (2): Wikidata has no item of that name
+        c14-p04: …ulsion of the English. If the English become [Indianised], we can accommodate them. If they wish to re…
+  "Prime Minister" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p06: …rliament is without a real master. Under the [Prime Minister], its movement is not steady, but it is buffe…
+  "Prime Ministers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p06: …t always that the Parliament shall do right. [Prime Ministers] are known to have made the Parliament do thi…
+  "Sanskrit" (2): no candidate fits: Q100406417 Sanskriti Sharma (undated and little known (0 sitelinks): a namesake); Q109426983 Sanskriti Goyal (first dated 2002, after 1921)
+        c18-p18: … to his own provincial language, if a Hindu, [Sanskrit]; if a Mahomedan, Arabic; if a Parsee, Persia…
+  "Satan" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p04: …hip of God by laying myself prostrate before [Satan]. If, therefore, anyone were to say: “I want …
+  "Wherein" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p06: …nt roads, so long as we reach the same goal? [Wherein] is the cause for quarrelling?
+  "Agent" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p29: Banker in India and India [Agent].
+  "Algebra" (1): no candidate fits: Q3955951 Álgebra de Baldor (dated 1941, after 1921)
+        c18-p05: …cation. I have learned Geography, Astronomy, [Algebra], Geometry, etc. What of that? In what way ha…
+  "Anglicised Indians" (1): Wikidata has no item of that name
+        c20-p13: …f the English nation, nor can we almost half [Anglicised Indians], be considered a good specimen of the real I…
+  "Assamese" (1): no candidate fits: Q6942006 music of Assam (undated and little known (5 sitelinks): a namesake); Q140172916 Jibonor Canvas (undated and little known (0 sitelinks): a namesake)
+        c08-p12: …hat, after all, the Bhils, the Pindaris, the [Assamese] and the Thugs are our own countrymen. To con…
+  "Attempts" (1): no candidate fits: Q100948753 Attempts on Her Life (dated 1997, after 1921)
+        c13-p08: …nt civilization. They remain in spite of it. [Attempts] have always been made, and will be made, to …
+  "Australians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p02: … not require much foresight to know that the [Australians] will share the same fate as their victims. “…
+  "Authorities" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p01: Some [Authorities].
+  "Beware" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p14: …res, the machinery, as it were, says to us: “[Beware] and avoid me. You will derive no benefit fro…
+  "Black Age" (1): no candidate fits: Q139875034 Black Age (undated and little known (0 sitelinks): a namesake)
+        c06-p08: … Satanic civilization. Hinduism calls it the [Black Age]. I cannot give you an adequate conception of…
+  "Bombay Government" (1): Wikidata has no item of that name
+        c00-p06: …t. It attracted some attention in India. The [Bombay Government] prohibited its circulation. I replied by pub…
+  "Brahmins" (1): no candidate fits: Q15156207 Brahmin dynasty of Sindh (undated and little known (11 sitelinks): a namesake)
+        c18-p20: … approached. The Mullas, the Dasturs and the [Brahmins] hold the key in their hands, but if they wil…
+  "Character-building" (1): no candidate fits: Q16385259 Character Building (undated and little known (1 sitelinks): a namesake)
+        c18-p09: …ulsory. Our ancient school system is enough. [Character-building] has the first place in it, and that is prima…
+  "Colonel Thomas Munro" (1): Wikidata has no item of that name
+        c21-p38: [Colonel Thomas Munro].
+  "Congress-period" (1): Wikidata has no item of that name
+        c03-p04: … is only now described as unrest. During the [Congress-period] it was labelled discontent; Mr. Hume always …
+  "Consumption" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p06: …clings to life even when he is about to die. [Consumption] does not produce apparent hurt—it even produ…
+  "Critics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p05: Reply to [Critics]
+  "Dasturs" (1): Wikidata has no item of that name
+        c18-p20: … will have to be approached. The Mullas, the [Dasturs] and the Brahmins hold the key in their hands…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p50: …xtracts from letter dated Seringapatam, 15th [December], 1820.
+  "Defence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p18: “[Defence] and Death of Socrates”—From Plato.
+  "Departure" (1): no candidate fits: Q17504491 DeParture (first dated 1995, after 1921)
+        c00-p03: …atyagrah—the law of love is the Law of life. [Departure] from it leads to disintegration. A firm adhe…
+  "Dictionary of Statistics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p37: —“[Dictionary of Statistics],” Michael G. Mulhall, F.R.S.S., Routledge an…
+  "Eminent Men" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p23: Testimonies by [Eminent Men].
+  "English Chancellor" (1): Wikidata has no item of that name
+        c18-p12: …ive a knowledge of Welsh among Welshmen. The [English Chancellor], Mr. Lloyd George, is taking a leading part …
+  "English Governors" (1): Wikidata has no item of that name
+        c01-p09: … of the nation done for it? He says that the [English Governors] will do justice, and that we should co-opera…
+  "English Judges" (1): Wikidata has no item of that name
+        c11-p08: …uld not rule. Supposing that there were only [English Judges], English Pleaders and English Police, they c…
+  "English Pleaders" (1): Wikidata has no item of that name
+        c11-p08: …pposing that there were only English Judges, [English Pleaders] and English Police, they could only rule ove…
+  "English Police" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p08: …re only English Judges, English Pleaders and [English Police], they could only rule over the English. The …
+  "English-knowing" (1): Wikidata has no item of that name
+        c18-p14: … the English for it or myself? It is we, the [English-knowing] men, that have enslaved India. The curse of …
+  "English-knowing Indians" (1): Wikidata has no item of that name
+        c18-p13: …n. Hypocrisy, tyranny, etc., have increased; [English-knowing Indians] have not hesitated to cheat and strike terro…
+  "Englistan" (1): Wikidata has no item of that name
+        c04-p12: …English, it will be called not Hindustan but [Englistan]. This is not the Swaraj that I want.
+  "European States" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-v36: …ion per 100,000 of inhabitants:      Several [European States]        100 to 230      England and Wales    …
+  "Europeanise" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p02: …oreover, to arm India on a large scale is to [Europeanise] it. Then her condition will be just as pitia…
+  "Everything" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p06: …have a variety of delicately dished up food. [Everything] will be done by machinery. Formerly, when pe…
+  "Evidently" (1): no candidate fits: Q5418362 Evidently Chickentown (undated and little known (2 sitelinks): a namesake)
+        c17-p19: EDITOR: [Evidently], in your opinion, India means its few prince…
+  "Fallacy of Speed" (1): Wikidata has no item of that name
+        c21-p11: “The [Fallacy of Speed]”—Taylor.
+  "First Step" (1): no candidate fits: Q19883564 First Step (undated and little known (0 sitelinks): a namesake); Q113012299 Noodles (undated and little known (0 sitelinks): a namesake); Q49239963 First Step (first dated 1943, after 1921)
+        c21-p06: “The [First Step]”—Tolstoy.
+  "Foreword" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p01: [Foreword]
+  "Founder of Systematic Eclecticism" (1): Wikidata has no item of that name
+        c21-p26: (1792—1867). [Founder of Systematic Eclecticism] in Philosophy.
+  "Friedrich Max Muelier" (1): Wikidata has no item of that name
+        c21-p32: [Friedrich Max Muelier], LL.D.
+  "God of the Hindu" (1): Wikidata has no item of that name
+        c10-p06: … the God of the Mahomedan different from the [God of the Hindu]? Religions are different roads converging to…
+  "God of the Mahomedan" (1): Wikidata has no item of that name
+        c10-p06: …s because they change their religion? Is the [God of the Mahomedan] different from the God of the Hindu? Religio…
+  "God-head" (1): no candidate fits: Q923762 Kristoffer Rygg (first dated 1976, after 1921); Q92961122 God Head maybe Vishnu (undated and little known (0 sitelinks): a namesake)
+        c10-p16: …capacity, but they usurp the function of the [God-head] and indulge in novel experiments. They write…
+  "Godhead" (1): no candidate fits: Q134586800 GodHeads (undated and little known (0 sitelinks): a namesake)
+        c20-p05: … is indispensable, is almost a denial of the [Godhead]. We cannot say that anybody or anything is i…
+  "Greeks" (1): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c21-p33: …rtured almost exclusively on the thoughts of [Greeks] and Romans, and of one Semetic race, the Jew…
+  "Indian Judges" (1): Wikidata has no item of that name
+        c11-p08: …he English. The English could not do without [Indian Judges] and Indian pleaders. How the pleaders were m…
+  "Indian Rockfeller" (1): Wikidata has no item of that name
+        c19-p05: …ich men. It would be folly to assume that an [Indian Rockfeller] would be better than the American Rockfeller…
+  "Italians" (1): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c15-p01: …een the result? If you believe that, because [Italians] rule Italy, the Italian nation is happy, you…
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1921); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c00-p11: M. K. GANDHI, Young India, 26th [January], 1921.
+  "Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p06: …h flag which is waving in Japan, and not the [Japanese]. The English have a treaty with Japan for th…
+  "Jiu-jitsu" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p16: …require the training of an army; it needs no [Jiu-jitsu]. Control over the mind is alone necessary, a…
+  "Joy" (1): no candidate fits: Q17484113 Joy (first dated 1996, after 1921); Q217557 Joyce Carol Oates (first dated 1938, after 1921); Q123849 Jane Seymour (first dated 1951, after 1921)
+        c21-p16: “A [Joy] for Ever”—Ruskin.
+  "Justice Buddrudin Tyebji" (1): Wikidata has no item of that name
+        c01-p06: … Even now, he is living in poverty. The late [Justice Buddrudin Tyebji] was also one of those who, through the Congr…
+  "Lastly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p14: [Lastly], if it be true that the Hindus believe in th…
+  "Man-made" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c17-p10: …, who fears only God, will fear no one else. [Man-made] laws are not necessarily binding on him. Eve…
+  "Manomohan Ghose" (1): Wikidata has no item of that name
+        c11-p03: … secured justice? For instance, the late Mr. [Manomohan Ghose] defended many a poor man free of charge. The…
+  "Meanwhile" (1): no candidate fits: Q103844506 Meanwhile (undated and little known (0 sitelinks): a namesake); Q16386946 Meanwhile (dated 1927, after 1921)
+        c16-p06: …t fear him, you are prepared to receive him. [Meanwhile], the robber pesters your neighbours. They co…
+  "Minister Cavour" (1): Wikidata has no item of that name
+        c15-p01: … from the Austrian yoke. The machinations of [Minister Cavour] disgrace that portion of the history of Ital…
+  "Mother of Parliaments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p02: …at plight. That which you consider to be the [Mother of Parliaments] is like a sterile woman and a prostitute. Bo…
+  "Mullas" (1): no candidate fits: Q6934160 Mullassery (undated and little known (5 sitelinks): a namesake); Q13114173 Mullassery Grama Panchayat (undated and little known (1 sitelinks): a namesake); Q18682276 Mullasjärvi (undated and little known (1 sitelinks): a namesake)
+        c18-p20: …elfish; they will have to be approached. The [Mullas], the Dasturs and the Brahmins hold the key i…
+  "Nagric" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p18: … with the option of writing it in Persian or [Nagric] characters. In order that the Hindus and the…
+  "New Crusade" (1): no candidate fits: Q17012294 New Crusaders (undated and little known (1 sitelinks): a namesake)
+        c21-p12: “A [New Crusade]”—Blount.
+  "Northerners" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p18: …me Mahomedans and Parsees, Sanskrit. Several [Northerners] and Westerners should learn Tamil. A univers…
+  "Observing" (1): no candidate fits: Q139829181 Observing Agriculture in Early Twentieth-Century Italy (undated and little known (0 sitelinks): a namesake); Q136209437 Observing Protest from a Place (dated 2015, after 1921)
+        c13-p04: … be happy. Millions will always remain poor. [Observing] all this, our ancestors dissuaded us from lu…
+  "Our Times" (1): no candidate fits: Q123591788 Our Times  from the cycle The Big World (undated and little known (0 sitelinks): a namesake)
+        c21-p05: “Slavery of [Our Times]”—Tolstoy.
+  "Paradoxes of Civilization" (1): Wikidata has no item of that name
+        c21-p19: “[Paradoxes of Civilization]”—Max Nordau.
+  "Parliamentary Swaraj" (1): Wikidata has no item of that name
+        c00-p08: … is undoubtedly devoted to the attainment of [Parliamentary Swaraj] in accordance with the wishes of the people …
+  "Parliaments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: …d if the English Parliament be the mother of [Parliaments], I certainly think that we should copy the E…
+  "Pecuniary" (1): no candidate fits: Q142902287 Q142902287 (dated 2018, after 1921)
+        c17-p27: …ssity for chastity, so is there for poverty. [Pecuniary] ambition and passive resistance cannot well …
+  "Petty" (1): no candidate fits: Q3377717 Petty Harbour–Maddox Cove (undated and little known (12 sitelinks): a namesake); Q24685676 Abigaile Johnson (first dated 1989, after 1921); Q55860949 Petty (undated and little known (0 sitelinks): a namesake)
+        c11-p05: …e that they are glad when men have disputes. [Petty] pleaders actually manufacture them. Their to…
+  "Pharaohs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p02: …reece shared the same fate, the might of the [Pharaohs] was broken, Japan has become westernised, of…
+  "Pindari" (1): no candidate fits: Q108166939 Pindari Khurd (undated and little known (3 sitelinks): a namesake)
+        c08-p12: …hils. It is, therefore, better to suffer the [Pindari] peril than that some one else should protect…
+  "Precisely" (1): no candidate fits: Q7239510 Precisely (undated and little known (1 sitelinks): a namesake); Q7662279 Precisely (first dated 1968, after 1921)
+        c19-p09: …ia do before these articles were introduced? [Precisely] the same should be done to-day. As long as w…
+  "Prison" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-v36: [Prison] population per 100,000 of inhabitants:      …
+  "Rishis" (1): no candidate fits: Q100311263 Rishis performing tapas (undated and little known (0 sitelinks): a namesake)
+        c13-p04: …overeigns of the earth to be inferior to the [Rishis] and the Fakirs. A nation with a constitution…
+  "Ruination" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p04: Machinery has begun to desolate Europe. [Ruination] is now knocking at the English gates. Machin…
+  "Satanic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p08: …aching of Mahomed this would be considered a [Satanic] civilization. Hinduism calls it the Black Ag…
+  "Satyagrah of South Africa" (1): Wikidata has no item of that name
+        c00-p06: …t and higher weapon for self-protection. The [Satyagrah of South Africa] was still an infant hardly two years old. Bu…
+  "Savon Mechanics" (1): Wikidata has no item of that name
+        c21-p46: Secretary, [Savon Mechanics]’ Institutes.
+  "Secretary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p46: [Secretary], Savon Mechanics’ Institutes.
+  "Semetic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p33: …he thoughts of Greeks and Romans, and of one [Semetic] race, the Jewish may draw that corrective wh…
+  "Seymour Keay" (1): Wikidata has no item of that name
+        c21-p28: J. [Seymour Keay], M. P.
+  "Shall We Escape" (1): Wikidata has no item of that name
+        c21-p07: “How [Shall We Escape]”—Tolstoy.
+  "South Africans" (1): no candidate fits: Q65069168 South Africans in France (undated and little known (2 sitelinks): a namesake)
+        c04-p10: …rnment similar to what the Canadians and the [South Africans] have, will it be good enough?
+  "Statistics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p35: [Statistics] (1899).
+  "Sylla" (1): no candidate fits: Q10375437 Sylla Chaves (first dated 1929, after 1921); Q100540075 Sylla Figueredo-da-Silva (undated and little known (0 sitelinks): a namesake)
+        c16-p06: …red hostilities against him. You are between [Sylla] and Charybdis. You are full of pity for the …
+  "Tamil" (1): no candidate fits: Q1445 Tamil Nadu (first dated 1950, after 1921)
+        c18-p18: …eral Northerners and Westerners should learn [Tamil]. A universal language for India should be Hi…
+  "Testimonies" (1): no candidate fits: Q20600504 Testimonies (dated 1952, after 1921); Q7254409 Pseudo-Gregory of Nyssa (undated and little known (1 sitelinks): a namesake); Q16745063 Testimonies 2001 (dated 2006, after 1921)
+        c21-p23: [Testimonies] by Eminent Men.
+  "Thirty-two" (1): no candidate fits: Q53346543 trigesimo-secundo (undated and little known (0 sitelinks): a namesake)
+        c21-p39: [Thirty-two] years’ service in India.
+  "Throne" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p04: … redress of grievances, we must approach the [Throne] and, if we get no redress, we must sit still…
+  "Un-British Rule" (1): Wikidata has no item of that name
+        c21-p20: “Poverty and [Un-British Rule] in India”—Naoroji.
+  "Upas" (1): no candidate fits: Q102343136 Upasana Kashyap (undated and little known (0 sitelinks): a namesake); Q104595970 Upasana Jarori (undated and little known (0 sitelinks): a namesake); Q114515486 Upasana Sridharan (undated and little known (0 sitelinks): a namesake)
+        c12-p02: …r has likened the whole modern system to the [Upas] tree. Its branches are represented by parasi…
+  "Welshmen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c18-p12: …ng made to revive a knowledge of Welsh among [Welshmen]. The English Chancellor, Mr. Lloyd George, i…
+  "Whenever" (1): no candidate fits: Q7993070 Whenever (undated and little known (1 sitelinks): a namesake)
+        c11-p04: …n, and there is something good in every man. [Whenever] instances of lawyers having done good can be…
+  "Whoever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p13: …n by Hindus when they cruelly ill-treat her? [Whoever] reasons with the Hindus when they mercilessl…

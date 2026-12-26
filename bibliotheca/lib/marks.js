@@ -54,13 +54,16 @@ export const CONTEXT_KINDS = ['sensitive', 'restricted'];
 /** What the context mark's popover says, line by line, from an index row (order step 5): the one sentence every such
     text has, whichever side it stands on; the author and year, with the position chips of (d) (positionLine); a class
     with its source, only where the record has describedAs; the legality line for kind "restricted" whose law check is
-    pending. No prose written for one text. Empty for a row with no context. */
+    pending. No prose is written for one text, but for a record with `facts` (since 25 December 2026, for the programme of
+    the National Socialist German Workers' Party): plain sentences of what the text is and what came of it, each with the
+    page it was read on, closed by the sentence that says who wrote them. Empty for a row with no context. */
 export function contextLines(row, { positionLine = '' } = {}) {
   const c = row?.context;
   if (!c) return [];
   const who = [row.author, row.year == null ? '' : (row.year < 0 ? `${-row.year} BC` : String(row.year))].filter(Boolean).join(', ');
   const second = [who, positionLine].filter(Boolean).join('. ');
   return [CONTEXT_SENTENCE, second ? `${second}.` : '', c.describedAs ? classedAs(c.describedAs.text, c.describedAs.source.name) : '',
+    ...(c.facts || []).map(f => `${f.text.replace(/\.$/, '')} (${f.source.name}).`), c.facts?.length ? writtenSentence({ from: 'the pages named' }) : '',
     c.kind === 'restricted' && c.lawChecked == null ? RESTRICTED_LINE : ''].filter(Boolean).map(s => s.replace(/\.\.$/, '.'));
 }
 /** What is wrong with a context record, as sentences (none: it is well formed). describedAs.text is a short class phrase,
@@ -68,7 +71,7 @@ export function contextLines(row, { positionLine = '' } = {}) {
 export function contextProblems(c) {
   const out = [];
   if (!c || typeof c !== 'object') return ['context is not an object'];
-  for (const k of Object.keys(c)) if (!['kind', 'decided', 'describedAs', 'lawChecked'].includes(k)) out.push(`context has the field "${k}"`);
+  for (const k of Object.keys(c)) if (!['kind', 'decided', 'describedAs', 'facts', 'lawChecked'].includes(k)) out.push(`context has the field "${k}"`);
   if (!CONTEXT_KINDS.includes(c.kind)) out.push(`context.kind "${c.kind}" is not one of ${CONTEXT_KINDS.join(', ')}`);
   if (typeof c.decided !== 'string' || !c.decided.trim()) out.push('context.decided names no ledger id');
   if (!(c.lawChecked === null || /^\d{4}-\d{2}-\d{2}$/.test(c.lawChecked ?? ''))) out.push('context.lawChecked is neither null nor an ISO date');
@@ -76,6 +79,10 @@ export function contextProblems(c) {
   if (d !== undefined) {
     if (!d?.text || /["“”‘’']/.test(d.text)) out.push('describedAs.text is missing or quoted');
     if (!d?.source?.name || !d.source.url || !d.source.read || !d.source.locator) out.push('describedAs.source needs a name, an address, the day it was read and a locator');
+  }
+  if (c.facts !== undefined) {
+    if (!Array.isArray(c.facts) || !c.facts.length) out.push('context.facts is no list of facts');
+    else for (const f of c.facts) if (!/\.$/.test(f?.text || '') || !f.source?.name || !/^https:\/\//.test(f.source.url || '') || !/^\d{4}-\d{2}-\d{2}$/.test(f.source.read || '')) out.push('a fact needs a sentence and its source: a name, an address and the day it was read');
   }
   return out;
 }

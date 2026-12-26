@@ -1,0 +1,56 @@
+Programme of the National Socialist German Workers’ Party (The 25 Points, 1920): the cast — 27 names the lake does not know, seen at least once (Wikidata: 0 requests, 247 answers from the cache)
+  resolved 8 into 8 records: 8 auto (fed to the lake), 0 review (fed once a human flips them); 11 unresolved; 8 skipped by the overrides
+  threshold 0.75; 28 overrides; era 1914–1928, names bound to 1928 (1920 for a name only a note uses)
+
+Auto: fed to the lake: 8
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.67  Q7320      polity       1920–1945   NSDAP (3)                                       Nazi Party — former far-right political party in Germany active between 1920 and 1945
+  0.63  Q171899    null                     freedom of religion (1)                         freedom of religion — human right to practice, or not, a religion without conflict from governing 
+  0.61  Q7325      null                     Jew (1)                                         Jewish people — ethnoreligious group and nation from the Levant
+  0.41  Q8736      null         1920–       peace treaties of Versailles (1)                Treaty of Versailles — most important of the peace treaties of the First World War which ended the
+  0.59  Q691253    null         1920–       positive Christianity (1)                       Positive Christianity — movement within Nazi Germany which mixed ideas of racial purity and Nazi i
+  0.74  Q162314    place                    Roman Law (1)                                   Roman law — legal system of ancient Rome and later the Roman and Byzantine Empire
+  0.62  Q156595    null                     self-determination (1)                          self-determination — principle in international law; the right of peoples to freely choose their s
+  0.24  Q192924    null         1919–       St. Germain (1)                                 Treaty of Saint-Germain-en-Laye — treaty signed on 10 September 1919
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "NSDAP": 'Q7320', // Nazi Party (in the shelf)
+  "peace treaties of Versailles": 'Q8736', // Treaty of Versailles (in the shelf)
+  "St. Germain": 'Q192924', // Treaty of Saint-Germain-en-Laye (in the shelf)
+
+Skipped by the overrides: 8
+  "German" (8) → Q7320 Nazi Party: the adjective, not the party (25 December 2026)
+  "August" (1) → Q84 London: a month (25 December 2026)
+  "Germain" (1) → Q275597 Germaine Dulac: part of “St. Germain”, a treaty (25 December 2026)
+  "Germanic" (1) → Q21200 Germanic languages: “the Germanic race”, the programme’s own claim, no language (25 December 2026)
+  "Jewish" (1) → Q666186 Jewish Telegraphic Agency: the shelf gives it the Jewish people; fed, it would leave the books that have the name from Wikidata (25 December 2026)
+  "Point" (1) → Q223920 Pointe-Noire: a common word (25 December 2026)
+  "St" (1) → Q656 Saint Petersburg: part of “St. Germain” (25 December 2026)
+  "Versailles" (1) → Q621 Versailles: part of “peace treaties of Versailles” (25 December 2026)
+
+Unresolved: 11
+  "Consequently" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: …erman blood, without consideration of creed. [Consequently] no Jew can be a member of the race.
+  "Therefore" (2): no candidate fits: Q137164858 Therefore, First Love Was Proven (undated and little known (4 sitelinks): a namesake); Q7782830 Therefore Repent! (undated and little known (1 sitelinks): a namesake); Q4051393 Therefore I Am / Vanna (dated 2006, after 1928)
+        c01-p07: …tration and law belongs only to the citizen. [Therefore] we demand that every public office, of any s…
+  "April" (1): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1928); Q2858967 April (first dated 1996, after 1928)
+        c01-p28: …owing explanation for this program on the 13 [April] 1928:
+  "Breaking" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p13: …ition of unearned (work and labour) incomes. [Breaking] of rent-slavery.
+  "Germans" (1): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p02: 1. We demand the unification of all [Germans] in the Greater Germany on the basis of the r…
+  "Jewish-materialistic" (1): Wikidata has no item of that name
+        c01-p26: …ally to any one denomination. It combats the [Jewish-materialistic] spirit within and around us, and is convince…
+  "Regarding" (1): no candidate fits: Q22100530 That Time I Got Reincarnated as a Slime (first dated 2014, after 1928); Q142686133 Regarding Muslims: From Slavery to Postapartheid. By Gabeba Baderoon. Johannesburg: Wits University Press, 2014. (dated 2016, after 1928)
+        c01-p30: [Regarding] the false interpretations of Point 17 of the…
+  "Schieber" (1): no candidate fits: Q36550092 Eugenio Schieber (undated and little known (0 sitelinks): a namesake)
+        c01-p20: …nterest. Common national criminals, usurers, [Schieber] and so forth are to be punished with death, …
+  "Staatsbuergerkunde" (1): Wikidata has no item of that name
+        c01-p22: …the State must be striven for by the school [[Staatsbuergerkunde]] as early as the beginning of understanding.…
+  "Unlimited" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p27: …tion of a strong central power in the Reich. [Unlimited] authority of the central parliament over the…
+  "Whoever" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: 5. [Whoever] has no citizenship is to be able to live in …

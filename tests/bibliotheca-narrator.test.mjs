@@ -147,7 +147,9 @@ describe('narrate: the units', () => {
     // to c09-v55), each a unit of its own: 27 in a minute (24 December 2026). Held the same way.
     // The Old Regime's notes and illustrations list the twelve bodies of a town's notables, one name a line (c400-p167
     // to p178, the Présidial to the Burghers), each a unit of its own: 21 in a minute (24 December 2026). Held the same way.
-    const KNOWN_OVER = { 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22, 'leviathan 9': 27, 'old-regime-and-the-revolution 400': 21 };
+    // Hind Swaraj's appendix I lists twenty books, one a line, each a unit of its own: 27 in a minute (25 December 2026). Held
+    // the same way. Sun Yat-sen's Chapter VII sets out his plan in numbered lines (c07-p08 to c07-p35): 21 in a minute (the same day).
+    const KNOWN_OVER = { 'hind-swaraj 21': 27, 'memoirs-of-a-chinese-revolutionary 7': 21, 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22, 'leviathan 9': 27, 'old-regime-and-the-revolution 400': 21 };
     for (const b of BOOKS) for (const c of b.chapters) {
       let worst = 0;
       const starts = [];
@@ -622,6 +624,13 @@ describe('Screens only: pictures and screens in turn', () => {
       'report-on-manufactures': 'no Kino film has its scenes yet',
       'geographical-pivot-of-history': 'no Kino film has its scenes yet',
       'balfour-declaration': 'no Kino film has its scenes yet',
+      'zimmermann-telegram': 'no Kino film has its scenes yet',
+      'national-socialist-program': 'no Kino film has its scenes yet',
+      'decree-of-peace': 'no Kino film has its scenes yet',
+      'comintern-theses-and-statutes': 'no Kino film has its scenes yet',
+      'hind-swaraj': 'no Kino film has its scenes yet',
+      'the-jewish-state': 'no Kino film has its scenes yet',
+      'memoirs-of-a-chinese-revolutionary': 'no Kino film has its scenes yet',
       'free-trade': 'no Kino film has its scenes yet',
       'j-accuse': 'no Kino film has its scenes yet',
       'junius-pamphlet': 'no Kino film has its scenes yet',

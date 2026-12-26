@@ -1,0 +1,998 @@
+Memoirs of a Chinese Revolutionary: A Programme of National Reconstruction for China: the cast — 551 names the lake does not know, seen at least once (Wikidata: 0 requests, 3477 answers from the cache)
+  resolved 309 into 283 records: 197 auto (fed to the lake), 86 review (fed once a human flips them); 232 unresolved; 10 skipped by the overrides
+  threshold 0.75; 205 overrides; era 1885–1921, names bound to 1927 (1927 for a name only a note uses)
+
+Auto: fed to the lake: 197
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.80  Q1368      null                     money (96)                                      money — object or record accepted as payment
+  0.78  Q8573      person       1866–1925   Sun-Yat-Sen (55)                                Sun Yat-sen — Chinese politician, physician, and revolutionary (1866–1925)
+  0.67  Q10931     null                     revolution (48)                                 revolution — fundamental change in power or organizational structures that takes place in a relati
+  0.74  Q210329    person       1859–1916   Yuan-Shih-Kai (41)                              Yuan Shikai — Chinese military and government official (1859–1916)
+  0.77  Q8432      null                     civilisation (40)                               civilization — organized cultural society that encounters many communities, on a scale of a nation
+  0.80  Q1063      null                     evolution (35)                                  evolution — change in heritable characteristics of biological populations over successive generati
+  0.76  Q46        place                    European (34)                                   Europe — terrestrial continent located in north-western Eurasia
+  0.53  Q190517    null         1911–1912   Chinese Revolution (29)                         Xinhai Revolution — revolution in China that overthrew the Qing dynasty and established the Republ
+  0.65  Q7755      null                     constitution (28)                               constitution — set of fundamental principles or established precedents according to which a state 
+  0.95  Q8686      place        751–        Shanghai (25)                                   Shanghai — provincial-level municipality in China
+  0.46  Q7260455   null                     Fivefold Constitution (21) + Constitution of F  Five-Power Constitution — constitution system by Sun Yat-sen
+  0.51  Q28411078  polity       1647–1911   Kwantung (19)                                   Guangdong — Province (1647-1911) of the Qing Empire, initially inclusive of modern Guangdong, Hain
+  0.90  Q950326    organisation 1905–1912   United League (17) + Revolutionary League       Tongmenghui — Chinese revolutionary group
+  0.77  Q484830    null                     barter (16)                                     barter — immediate and direct reciprocal exchange of goods or services without use of money
+  0.79  Q8078      null                     logic (14)                                      logic — study of correct reasoning
+  0.90  Q1490      place        1868–       Tokyo (14) + Tokio                              Tokyo — capital and largest city of Japan
+  0.43  Q1014420   null                     Wuchang (14)                                    Wuchang District — district of Wuhan in Hubei Province, China
+  0.67  Q11643900  person       1863–1901   Chen-Shi-Liang (13)                             Zheng Shiliang
+  0.62  Q869       polity       1768–       Siam (13)                                       Thailand — country in Southeast Asia
+  0.70  Q378462    person       1472–1529   Wang-Yuan-Ming (12)                             Wang Yangming — Chinese philosopher and general (1472–1529)
+  0.66  Q706842    person       1874–1916   Huang-Kai-Tsiang (11) + Huan-Kai-Tsiang, Huan-  Huang Xing — Chinese revolutionary (1874-1916)
+  0.73  Q12501     null         700 BC–     Great Wall (10) + Great Chinese Wall            Great Wall of China — series of fortifications built along the historical border of China
+  0.72  Q10953913  null                     luxury (8)                                      luxury — behavior, expenses or equipment that far exceed the average standard of living of a socie
+  0.76  Q10828323  polity       1884–1949   Annam (7)                                       French Annam — French protectorate encompassing the central region of Vietnam, 1883-1948
+  0.72  Q207449    null                     division of labour (7)                          division of labour — separation of tasks in any system (particularly the society) so that particip
+  0.63  Q5070365   person       1869–1934   Chen-Shao-Bo (6)                                Chan Siu-bak — Chinese revolutionary
+  0.65  Q715393    person       1878–1916   Chen-Yin-Shin (6)                               Chen Qimei — Chinese politician (1878-1916)
+  0.69  Q7333      person       1371–1433   Chien-Ho (6)                                    Zheng He — Chinese mariner, explorer, and diplomat
+  0.62  Q1035      person       1809–1882   Darwin (6)                                      Charles Darwin — English naturalist and biologist (1809–1882)
+  0.54  Q773009    null                     equality (6)                                    equality — principle of equal treatment of individuals in terms of rights and obligations, taking 
+  0.34  Q59173     place        1988–       Huchow (6)                                      Huizhou — prefecture-level city in Guangdong, China
+  0.44  Q213387    null         1762–       Hung-Men (6)                                    Tiandihui — Chinese secret society formed during the reign of Emperor Kangxi of Qing Dynasty
+  0.64  Q1060106   person       1868–1895   Lu-Ko-Tung (6)                                  Lu Haodong — Chinese revolutionary
+  0.50  Q79896     null                     three powers (6)                                separation of powers — division of government into branches such that legislative, executive, and 
+  0.85  Q7355      place                    Yellow River (6) + Hwangho                      Yellow River — major river in China
+  0.89  Q361       war          1914–1918   Great War (5)                                   World War I — 1914–1918 global conflict
+  0.72  Q709979    person       1879–1936   Hu-Han-Min (5) + Han-Min                        Hu Han-min — Chinese politician (1879-1936)
+  0.70  Q60        polity       1624–       New York (5)                                    New York City — most populous city in the United States
+  0.68  Q47433     null                     paper money (5)                                 banknote — form of physical currency made of paper or polymer
+  0.67  Q3510630   null                     struggle for existence (5)                      struggle for existence — concept
+  0.64  Q532587    person       1882–1913   Sun-Chiao-Jen (5) + Sun-Tun-Chu                 Song Jiaoren — Chinese revolutionary (1882-1913)
+  0.93  Q11746     place        1500–       Wuhan (5)                                       Wuhan — capital city of Hubei Province, China
+  0.63  Q1374268   organisation 1894–1905   Association for the Regeneration of China (4)   Revive China Society — political organization (est. 1894) with the goal of establishing prosperity
+  0.35  Q113169113 null                     Banking Consortium (4) + Banking Consortium of  China Consortium — 1900s–1920s foreign bank loan arrangements
+  0.56  Q476300    null                     competition (4)                                 competition — rivalry where multiple parties strive for a goal which cannot be shared
+  0.37  Q11064185  null                     districts of Lian (4)                           Lianzhou Fu — historical administrative division of China
+  0.93  Q1858      place        1010–       Hanoi (4)                                       Hanoi — capital of Vietnam
+  0.57  Q10310215  person       1866–1938   Huang-Min-Tang (4)                              Huang Mingtang
+  0.60  Q12147904  person       1863–1915   Jui-Chen (4)                                    Rui Cheng — Qing dynasty general from the Mongolian Borjigin clan (1864-1915)
+  0.59  Q10916025  person       1879–1900   Li-Kiang-Jo (4)                                 Shi Jianru — Chinese revolutionary
+  0.82  Q84        place        47–         London (4)                                      London — capital and largest city of England and the United Kingdom
+  0.71  Q43478     null                     natural selection (4)                           natural selection — differential survival and reproduction of individuals in nature due to differe
+  0.83  Q90        place        300 BC–     Paris (4)                                       Paris — capital and most populous city in France
+  0.55  Q17946     null                     public opinion (4)                              public opinion — aggregate of individual attitudes or beliefs held by the adult population
+  0.71  Q43109     null                     referendum (4)                                  referendum — direct and universal vote in which an entire electorate is invited to vote on a parti
+  0.69  Q31895     null                     anarchy (3)                                     anarchy — society without a publicly enforced government or violently enforced political authority
+  0.82  Q5684      polity       1894 BC–1   Babylon (3)                                     Babylon — capital city of Babylonia and an archaeological site in modern-day Iraq
+  0.55  Q3373848   person       1881–1911   Chao-Po-Siang (3) + Chao-Po-Tsiang              Zhao Sheng — Qing dynasty person CBDB = 84063
+  0.62  Q3270698   person       1885–1905   Cho-Chang (3)                                   Zou Rong — Chinese writer (1885–1905)
+  0.69  Q168247    null                     famine (3)                                      famine — widespread scarcity of food followed by regional malnutrition, starvation, epidemic, and 
+  0.51  Q5506864   person                   Fu-Kueh (3)                                     Fu Yue — Chinese government official
+  0.64  Q15892309  polity       1664–1911   Hunan (3)                                       Hunan — Province (1664-1911) of the Qing Empire, replaced by a nearly identical province of the sa
+  0.41  Q28411551  polity       1645–1911   Hupeh (3)                                       Hubei — Province (1645-1911) of the Qing Empire, replaced by a nearly identical province of the sa
+  0.61  Q15921507  polity       1649–1911   Kwangsi (3)                                     Guangxi — Province (1649-1911) of the Qing dynasty, missing Guangxi's present coastal strip
+  0.50  Q10888362  person       1885–       Ni-Yan-Tiang (3) + Ni-Yang-Chen, Ni-Yang-Tiang  Ni Yingdian
+  0.54  Q7247853   null                     productive labour (3)                           productive and unproductive labour — concepts used in classical political economy
+  0.57  Q847703    person       150 BC–80 BC San-Hen-Yang (3)                                Sang Hongyang — Economic official who served Emperor Wu of Han and his successor Emperor Zhao
+  0.68  Q156595    null                     self-determination (3)                          self-determination — principle in international law; the right of peoples to freely choose their s
+  0.66  Q721322    null                     survival of the fittest (3)                     survival of the fittest — phrase to describe the mechanism of natural selection
+  0.55  Q8279824   person       1846–       Ten-Yin-Nan (3)                                 Deng Yinnan
+  0.79  Q11736     place                    Tientsin (3)                                    Tianjin — municipality of China
+  0.49  Q11470631  person       1868–1900   Yamada (3)                                      Yoshimasa Yamada
+  0.82  Q11698     work         1787–       American Constitution (2)                       United States Constitution — supreme law of the United States of America since March 4th, 1789
+  0.67  Q152074    null                     bankruptcy (2)                                  bankruptcy — legal process through which people or other entities who cannot repay debts to credit
+  0.60  Q197344    person       1837–1909   Chang-Chi-Tung (2)                              Zhang Zhidong — Viceroy of Liangguang (1837-1909)
+  0.57  Q9965      person       1360–1424   Chen-Chu (2) + Tuien-Lo                         Yongle Emperor — emperor of Ming dynasty China from 1402 to 1424
+  0.69  Q22303     person       1883–1944   Ching-Wei (2)                                   Wang Jingwei — Chinese politician, leader of Wang Jingwei regime (1883-1944)
+  0.66  Q179352    null                     despotism (2)                                   despotism — form of government
+  0.80  Q27468     place                    Eastern Europe (2)                              Eastern Europe — eastern part of Europe
+  0.43  Q1443506   person       1859–1939   Goodenough (2)                                  Frank Johnson Goodnow — American historian (1859–1939)
+  0.32  Q1205133   null                     Hanyang (2)                                     Hanyang District — district in Hubei Province, China
+  0.53  Q8045136   person       400 BC–     How-Shien (2)                                   Xu Xing — philosopher of Ancient China
+  0.57  Q17790     person       1654–1722   Kan-Si (2) + Kiat-Hsi                           Kangxi Emperor — 3rd Emperor of the Qing dynasty (r. 1661–1722)
+  0.57  Q1119962   person       1851–1926   Kandeli (2)                                     James Cantlie — British doctor and medical administrator (1851-1926)
+  0.59  Q28409906  polity       1667–1912   Kansu (2)                                       Gansu — Province (1667?-1912) of the Qing Empire, initially part of Shaanxi and replaced by a near
+  0.58  Q1632838   war          1911–       Kwantung rising (2)                             Second Guangzhou Uprising — 1911 uprising in Guangzhou, China
+  0.60  Q708753    person       1877–1925   Lo-Chung-Kai (2)                                Liao Zhongkai — Chinese politician (1877-1925)
+  0.87  Q6101      person       1254–1324   Marco Polo (2)                                  Marco Polo — Venetian explorer and merchant who travelled through Asia (1254–1324)
+  0.58  Q711712    person       1871–1922   Miasaki (2)                                     Tōten Miyazaki — Japanese social activist (1871-1922)
+  0.67  Q43637     null                     monopoly (2)                                    monopoly — market structure with a single firm dominating the market
+  0.37  Q3381170   null         1905–       Pekin-Hankow (2)                                Beijing–Hankou railway — railway line in China
+  0.38  Q833889    null         1912–       Provisional Constitution (2)                    Provisional Constitution of the Republic of China — document intended as a temporary constitution
+  0.52  Q260998    null         1924–       San-Min-Chu (2) + Three Principles              Three Principles of the People — political philosophy developed by Sun Yat-sen
+  0.83  Q7192      person       259 BC–210 BC Shih-Huang-Ti (2)                               Qin Shi Huang — first emperor of Qin Dynasty
+  0.78  Q959814    organisation 1858–1997   Suez Canal Company (2)                          Suez Company — company (1858–1997)
+  0.59  Q4445093   null                     suffrage (2)                                    suffrage — right to take part in public elections
+  0.67  Q133182    null                     superstition (2)                                superstition — belief in irrational supernatural causality
+  0.82  Q38283     place        1889–       Yokohama (2)                                    Yokohama — designated city in Kanagawa Prefecture, Japan
+  0.79  Q64        polity       1244–       Berlin (1)                                      Berlin — federated state, capital and largest city of Germany
+  0.77  Q166       place                    Black Sea (1)                                   Black Sea — sea between Europe and Asia
+  0.77  Q2376315   polity       1824–1948   British Burma (1)                               British rule in Myanmar — 1824–1948 British colonial rule on Burma
+  0.70  Q239       place                    Brussels (1)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.47  Q509977    person       1844–1931   Burgess (1)                                     John Burgess — American political scientist (1844–1931)
+  0.53  Q8272845   person       1882–1947   Chai-Bo-Tsuan (1)                               Zhang Ji — Chinese revolutionary (1882-1945)
+  0.37  Q11067129  person       1877–1912   Chang-Chen (1)                                  Zhang Zhenwu
+  0.52  Q11069242  person       1875–1945   Chang-Ni-Isi (1)                                Zhang Mingqi — Qing Dynasty politician (1875-1945)
+  0.56  Q197162    person       1868–1936   Chang-Tai-Yang (1)                              Chang Ping-lin — Chinese linguist (1868-1936)
+  0.53  Q3575376   person       1877–1950   Chang-Tsin-Tsiang (1)                           Chang Jen-Chieh — Chinese political leader (1877–1950)
+  0.70  Q59227     place                    Chaochow (1)                                    Chaozhou — prefecture-level city in Guangdong, China
+  0.50  Q15903586  person       1888–1914   Chen-Cha-Chai (1)                               Shen Xiangyun
+  0.56  Q714677    person       1878–1933   Chen-Chiung-Min (1)                             Chen Chiung Ming — Chinese politician (1878-1933)
+  0.55  Q189512    person       1811–1872   Chen-Kuo-Fan (1)                                Zeng Guofan — Chinese politician and military commander (1811–1872)
+  0.46  Q2227338   place                    Chen-Nan-Kwang (1)                              Friendship Pass — a pass near the China-Vietnam border
+  0.53  Q19133     person       1711–1799   Chien-Lung (1)                                  Qianlong Emperor — emperor of the Qing Dynasty (1711–1799)
+  0.41  Q9961      person       1377–1402   Chien-Wen (1)                                   Jianwen Emperor — emperor of China from 1398 to 1402
+  0.53  Q8071179   person       1885–1920   Chu-Chi-Sin (1)                                 Zhu Zhixin — Republic of China person CBDB = 74103
+  0.49  Q15903085  person       1875–       Chu-Cho-Wen (1)                                 Zhu Zhuowen — Chinese revolutionary (1875-1935)
+  0.19  Q993582    null         3000 BC–    Deluge (1)                                      Great Flood — major flood in ancient Chinese legends during the reign of Emperor Yao
+  0.55  Q366744    person       1822–1863   Egyptian Viceroy (1)                            Sa'id of Egypt — Wāli of Egypt (1822–1863)
+  0.37  Q340846    null                     Eight Diagrams (1)                              eight trigrams — set of eight trigrams used in the I Ching and Taoist cosmology
+  0.58  Q320404    organisation 1900–1901   Eight foreign Powers (1)                        Eight-Nation Alliance — multinational military coalition that invaded northern China
+  0.78  Q215669    organisation 1914–1918   Entente (1)                                     Allies of the First World War — opposing side to the Central Powers in World War I
+  0.82  Q209169    person       1805–1894   Ferdinand de Lesseps (1)                        Ferdinand de Lesseps — French diplomat and entrepreneur, developer of the Suez Canal (1805–1894)
+  0.64  Q37739     null                     feudalism (1)                                   feudalism — combination of legal and military customs and form of government in medieval Europe
+  0.76  Q242115    polity       907–960     five dynasties (1)                              Five Dynasties and Ten Kingdoms Period — period of Chinese history (907–979)
+  0.51  Q1377760   work                     Four Books (1)                                  Four Books and Five Classics — books of Confucianism
+  0.26  Q236972    null         2900 BC–    Fu-Shi (1)                                      Fuxi — culture hero in Chinese legend and mythology, credited with creating humanity and the inven
+  0.59  Q12680     person       1857–1932   Governor of Annam (1)                           Paul Doumer — French statesman (1857–1932)
+  0.41  Q627784    person       2297 BC–2197 BC Great Yu (1)                                    Yu the Great — Xia Dynasty king and founder
+  0.69  Q4970      place                    Hangchow (1)                                    Hangzhou — capital of Zhejiang Province, China
+  0.55  Q20984277  null                     Hanoi Exhibition (1)                            Hanoi exhibition — 1902 world's fair in French Indochina
+  0.52  Q10310235  person       1884–1933   Hi-Yin-Shan (1)                                 Hu Ying
+  0.50  Q216941    place                    Hsikiang (1)                                    Xi River — river in Guangdong, China
+  0.54  Q1395874   person       1873–1907   Hsu-Si-Lin (1)                                  Xu Xilin — Chinese revolutionary (1873–1907)
+  0.49  Q11176332  person       1883–1948   Huang-Fu-Chen (1)                               Fusheng Huang
+  0.52  Q11146570  person       1835–1904   Hun-Tsuan-Fu (1)                                Hong Chunkui
+  0.42  Q29201     person       2717 BC–2597 BC Hwangti (1)                                     Yellow Emperor — Legendary Chinese ruler, one of the Five Emperors, later worshipped as a god
+  0.62  Q182139    null                     Isthmus of Panama (1)                           Isthmus of Panama — narrow landstrip in Panama
+  0.50  Q72515     person       1852–1906   Kodama (1)                                      Kodama Gentarō — Japanese general (1852-1906)
+  0.58  Q201294    place                    Koko-nor (1)                                    Qinghai Lake — lake in Qinghai, China
+  0.53  Q5752      person       1842–1921   Kropotkin (1)                                   Peter Kropotkin — Russian revolutionary socialist and philosopher (1842–1921)
+  0.49  Q10944425  person       447–        Kung-Chi-Kuei (1)                               Kong Zhigui
+  0.53  Q9574619   place        1912–1950   Kwantung Province (1)                           Kuangtung — former province (1912-1950) of the Republic of China, replaced by a nearly identical p
+  0.51  Q11097521  person       1859–1937   Li-Shen-To (1)                                  Shengduo Li — Qing dynasty politician
+  0.55  Q511775    person       1881–1973   Li-Shi-Chen (1)                                 Li Shizeng — Chinese educator, esperantist and politician (1881-1973)
+  0.51  Q11097671  person       1873–1943   Li-Tsi-Tang (1)                                 Li Ki-tong — Hong Kong businessman
+  0.57  Q716136    person       1864–1928   Li-Yuan-Hung (1)                                Li Yuanhong — Chinese general and politician (1864-1928)
+  0.49  Q10899828  person       1876–1953   Lu-Chen-Yui (1)                                 Liu Chengyu
+  0.53  Q11181471  person       1868–1925   Lu-Tsi-Kwang (1)                                Long Jiguang — Republic of China person CBDB = 65170
+  0.55  Q709146    person       1859–1928   Lu-Yin-Tin (1)                                  Lu Rongting — Chinese warlord (1859-1928)
+  0.53  Q5333      person       1797–1875   Lyell (1)                                       Charles Lyell — British geologist (1797–1875)
+  0.57  Q233340    person       1552–1610   Matthew Ricci (1)                               Matteo Ricci — Italian Catholic missionary (1552–1610)
+  0.39  Q11129043  null         1905–1910   Min-Pao (1)                                     Min Bao — Chinese newspaper
+  0.55  Q1151702   person       250 BC–210 BC Mong-Tieng (1)                                  Meng Tian — Chinese inventor and military general from the state of Qin during the Warring State
+  0.67  Q11720     place                    Mukden (1)                                      Shenyang — prefecture-level and sub-provincial city in Liaoning, China
+  0.78  Q16666     place        495 BC–     Nankin (1)                                      Nanjing — capital city of Jiangsu Province, China, former capital of the Republic of China and Chi
+  0.54  Q838169    place                    Nanyang (1)                                     Nanyang — Chinese name for the region of Southeast Asia, literally meaning Southern Ocean
+  0.64  Q243141    person       1838–1922   Okuma (1)                                       Ōkuma Shigenobu — Japanese politician (1838-1922)
+  0.57  Q909566    place                    Outer Mongolia (1)                              Outer Mongolia — historical region of the Qing dynasty, now mostly Mongolia
+  0.33  Q10883162  null                     Pekin-Kalgan (1)                                Beijing-Zhangjiakou Railway — railroad line in China opened in 1909, now part of Beijing–Baotou Ra
+  0.30  Q10883146  null                     Pekin-Mukden (1)                                Peking-Mukden Railway — railway line in Republic of China
+  0.36  Q601733    null         1911–       Republic of Five Nationalities (1)              Five Races Under One Union — Political principle of the Republic of China
+  0.74  Q7270      polity                   Republican Government (1)                       republic — form of government where the head of state is elected
+  0.75  Q15934988  work         1903–       Revolutionary Army (1)                          The Revolutionary Army — by Zou Rong
+  0.51  Q213576    place                    River Hwai (1)                                  Huai River — major river in Northern China
+  0.78  Q483034    work         1719–       Robinson Crusoe (1)                             Robinson Crusoe — 1719 novel by Daniel Defoe
+  0.78  Q62        polity       1776–       San Francisco (1)                               San Francisco — city and county in California, United States
+  0.58  Q2752928   null         1913–       second revolution (1)                           Second Revolution — 1913 revolt of southern provinces
+  0.31  Q13569481  null                     seventy-two heroes (1)                          72 Martyrs of Yellow Flower Mound — revolutionists died in the 1911 Guangzhou uprising
+  0.58  Q128938    polity       1600 BC–1046 BC Shan dynasty (1)                                Shang dynasty — the first ancient Chinese dynasty to leave historical records (1600-1046 BC); 
+  0.56  Q313336    person                   Shien-Lung (1)                                  Shennong — legendary Chinese culture hero and god
+  0.55  Q702789    person       1828–1905   Soezima (1)                                     Soejima Taneomi — Japanese diplomat (1828-1905)
+  0.38  Q6276525   person       1847–1910   Sonei (1)                                       Toshitora Sone — Japanese teacher (1847-1910)
+  0.75  Q514727    work         1748–       Spirit of Laws (1)                              The Spirit of the Laws — 1748 treatise on political theory first published anonymously by Charles-
+  0.55  Q711071    person       1867–1931   Sun-Bao-Tsi (1)                                 Sun Baoqi — Qing dynasty Republic of China politician (1867-1931)
+  0.52  Q12025216  person       1885–1969   Sun-Bi-Chen (1)                                 Xiong Bingkun — Chinese politician
+  0.49  Q15934519  person       1887–1910   Sun-Yaen-Tsi (1)                                Xiong Chengji — Qing dynasty person CBDB = 91247
+  0.55  Q702111    person       1863–1918   Sun-Yueh-Lo (1)                                 Charlie Soong — Methodist Episcopal missionary, late Qing revolutionary, businessman (1863-1918)
+  0.51  Q11632265  person       1860–1920   Tan-Shi-Bin (1)                                 Tan Renfeng — Republic of China person CBDB = 91170
+  0.52  Q11978605  organisation             Tientsin-Pukow (1)                              Tianjin–Pukou Railway — railway line in People's Republic of China
+  0.57  Q672556    work         1901–       Treaty of 1900 (1)                              Boxer Protocol — Diplomatic protocol, final agreement between China and eleven countries on compen
+  0.49  Q11075095  person       1878–       Tsi-Yuan-Chen (1)                               Ji yi hui
+  0.58  Q465324    person       1875–1907   Tsu-Tsin (1)                                    Qiu Jin — Chinese revolutionary, feminist, and writer (1875-1907)
+  0.53  Q8272820   person       1876–1951   Tsui-Tsiao-Shen (1)                             Chu Cheng — Chinese politician (1876–1951)
+  0.57  Q706172    person       1865–1936   Tuan-Dsi-Jui (1)                                Duan Qirui — Chinese warlord and politician (1865-1936)
+  0.61  Q319891    null                     Universal Suffrage (1)                          universal suffrage — political concept, the right to vote for all adult citizens
+  0.58  Q706183    war          1884–1885   war with France (1)                             Sino-French War — limited conflict (1881–1885) between France and China
+  0.80  Q233562    work         1776–       Wealth of Nations (1)                           The Wealth of Nations — 1776 work on economics by Adam Smith
+  0.76  Q27496     place                    Western Europe (1)                              Western Europe — western part of the European continent
+  0.67  Q7225      person       156 BC–87 BC Wu-Ti (1)                                       Emperor Wu of Han — seventh emperor of the Han dynasty of China (157 BC–87 BC)
+  0.42  Q369159    person       1300 BC–1192 BC Wu-Ting (1)                                     Wu Ding — King of Shang dynasty, ancient China
+  0.55  Q5949052   person       1865–1953   Wu-Wei-Hoi (1)                                  Ching-heng Wu — Chinese scholar (1865-1953)
+  0.57  Q339291    war          1911–1911   Wuhan rising (1)                                Wuchang Uprising — armed rebellion in 10 October 1911 against the Qing dynasty that marked the sta
+  0.53  Q8053065   person       1868–1934   Yang-Ho-Lin (1)                                 Yeung Hok-ling — Chinese revolutionary
+  0.53  Q11119215  person       1861–1901   Yang-Tsui-Yun (1)                               Yeung Ku-wan — Chinese revolutionary
+  0.53  Q8979011   person       1866–1936   Yu-Shao-Chi (1)                                 Yau Lit — Republic of China politician
+  0.58  Q20062836  polity       1659–1911   Yunnan (1)                                      Yunnan — Province (1659-1911) of the Qing Empire, replaced by nearly identical provinces of the sa
+
+Review: not fed until a human flips them (overrides): 86
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.72  Q865       polity       1912–       Chinese (301)                                   Taiwan — country in East Asia
+        the name is one word of its name; 1912–, in the era 1885–1921; 317 sitelinks; 301 mentions; next: Q8733 Qing dynasty; held: Q8733 Qing dynasty is close behind; the book's longer names give "Chinese" to Q190517 Xinhai Revolution (Chinese Revolution) and Q12501 Great Wall of China (Great Chinese Wall) and Q64513615 Chinese Emperor (Hsi-yu t'u) (Chinese Emperor)
+  0.85  Q46        place                    Europe (32)                                     Europe — terrestrial continent located in north-western Eurasia
+        the name is its label; undated; 408 sitelinks; 32 mentions; next: Q27468 Eastern Europe; held: the book's longer names give "Europe" to Q27468 Eastern Europe (Eastern Europe) and Q27496 Western Europe (Western Europe)
+  0.68  Q8676      war          1861–1865   American (31) + Civil War                       American Civil War — 1861–1865 civil war in the United States between the North and the South over
+        the name is one word of its name; 1865–1865, before the era; 170 sitelinks; 30 mentions; next: Q11698 United States Constitution; held: Q11698 United States Constitution is close behind; also as Civil War (1)
+  0.80  Q189022    organisation 1907–       Imperial (17)                                   Imperial College London — public research university located in London, United Kingdom
+        the name is one of its aliases; 1907–, in the era 1885–1921; 65 sitelinks; 17 mentions; next: Q34266 Russian Empire; held: Q34266 Russian Empire is close behind
+  0.71  Q188712    polity       1868–1947   Japanese (16) + Imperialist                     Empire of Japan — empire in the Asia-Pacific region from 1868 to 1947
+        the name is one word of its name; 1868–1947, in the era 1885–1921; 97 sitelinks; 15 mentions; next: Q909452 Imperial House of Japan; also as Imperialist (1)
+  0.61  Q16666     place        495 BC–     Nanking (13)                                    Nanjing — capital city of Jiangsu Province, China, former capital of the Republic of China and Chi
+        only the start of its name matches; 495 BC–, in the era 1885–1921; 144 sitelinks; 13 mentions; next: Q683580 Nanjing University; held: only the start of its name matches; Q683580 Nanjing University is close behind
+  0.53  Q141817    polity                   Americans (9)                                   German Americans — ethnic group; Americans of German birth or descent
+        the name is one word of its name; undated; 31 sitelinks; 9 mentions; next: Q19128351 Americans; held: Q19128351 Americans is close behind; a one-word name for an item known to 31 sites
+  0.69  Q15906489  organisation 1635–       Manchus (9)                                     Manchus of Eight Banners — referring to the original Eight Banners after the creation of Mongols a
+        the name is one word of its name; 1635–, in the era 1885–1921; 2 sitelinks; 9 mentions; no other candidate; held: a one-word name for an item known to 2 sites
+  0.49  Q60493439  work         1632–       Tartars (9)                                     Tartars Hunting in a Mountain Landscape — painting by unknown artist (2015.504)
+        the name is one word of its name; 1632, before the era; 0 sitelinks; 9 mentions; next: Q78848212 Tartars Playing Polo; held: Q78848212 Tartars Playing Polo is close behind; a one-word name for an item known to 0 sites
+  0.56  Q34640     place                    English (8)                                     English Channel — arm of the Atlantic Ocean that separates southern England from northern France
+        the name is one word of its name; undated; 130 sitelinks; 8 mentions; next: Q2017605 English; held: Q2017605 English is close behind
+  0.67  Q1973      place        1871–       British (7)                                     British Columbia — province of Canada
+        the name is one word of its name; 1871–, in the era 1885–1921; 177 sitelinks; 7 mentions; next: Q6373 British Museum; held: Q6373 British Museum is close behind
+  0.66  Q1693      place                    German (7) + North Sea                          North Sea — marginal sea of the Atlantic Ocean
+        the name is its label; undated; 195 sitelinks; 1 mention; next: Q1247 Caribbean Sea; also as North Sea (1)
+  0.63  Q11972414  organisation 1872–       Governor-General (7)                            Governor General's Foot Guards — infantry regiment of the Canadian Armed Forces Reserve
+        only the start of its name matches; 1872–, in the era 1885–1921; 6 sitelinks; 7 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 6 sites
+  0.68  Q15903794  organisation 1620–       Mongols (6)                                     Mongols of Eight Banners — In 1620s, Mongol tribes were conquered by the Jurchens and organized in
+        the name is one word of its name; 1620–, in the era 1885–1921; 4 sitelinks; 6 mentions; no other candidate; held: a one-word name for an item known to 4 sites
+  0.77  Q648716    organisation 1848–       National Assembly (6)                           National Assembly — parliament of Hungary
+        the name is its label; 1848–, in the era 1885–1921; 45 sitelinks; 6 mentions; next: Q920222 National Assembly of Serbia; held: Q920222 National Assembly of Serbia is close behind
+  0.65  Q8733      war          1636–1912   Manchu (5) + Ching, Tartar                      Qing dynasty — Manchu-led dynasty of China (1644–1912)
+        the name is one word of its name; 1636–1636, before the era; 155 sitelinks; 3 mentions; next: Q81126 Manchuria; also as Ching (1), Tartar (1)
+  0.68  Q10924897  polity       1294–       Szechuan (5)                                    Sichuan — Province of the Yuan Empire, replaced by a largely identical province of the same name u
+        the name is one of its aliases; 1294–, in the era 1885–1921; 5 sitelinks; 5 mentions; next: Q28408618 Sichuan; held: a one-word name for an item known to 5 sites
+  0.48  Q16077684  person       1561–1609   Wang-Heng (5)                                   Wang Heng — politician
+        the name is one word of its name; 1561–1609, before the era; 1 sitelinks; 5 mentions; next: Q45695860 Wang Heng; held: Q45695860 Wang Heng is close behind; a one-word name for an item known to 1 sites
+  0.64  Q877619    polity       1799–1804   French Consul (4)                               French Consulate — former government of France
+        only the start of its name matches; 1799–1804, before the era; 50 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.66  Q209169    person       1805–1894   Lesseps (4)                                     Ferdinand de Lesseps — French diplomat and entrepreneur, developer of the Suez Canal (1805–1894)
+        only the start of its name matches; 1805–1894, in the era 1885–1921; 61 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.55  Q45691196  person       1828–1903   Pinli (4)                                       Shen Baojing — Qing dynasty person CBDB = 64635
+        only the start of its name matches; 1828–1903, in the era 1885–1921; 0 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches; a one-word name for an item known to 0 sites
+  0.65  Q11068382  person       1875–1937   Chang-Hu (3)                                    Chang Hu
+        the name is one word of its name; 1875–1937, in the era 1885–1921; 4 sitelinks; 3 mentions; no other candidate; held: a one-word name for an item known to 4 sites
+  0.64  Q80900     person       1892–1973   Chen (3) + Emperor Chen-Chu                     Pearl S. Buck — Chinese women Nobel Prize winner, author, teacher, missionary (1892–1973)
+        the name is one word of its name; 1892–1973, in the era 1885–1921; 144 sitelinks; 2 mentions; next: Q313336 Shennong; also as Emperor Chen-Chu (1)
+  0.61  Q45576795  person       –1505       Fanchen (3)                                     Wan Chen — Ming dynasty person CBDB = 67863
+        the name is one of its aliases; 1435–1505, before the era; 1 sitelinks; 3 mentions; next: Q45708817 Sun Zhen; held: a one-word name for an item known to 1 sites
+  0.72  Q3918      organisation             University (3)                                  university — an institution of tertiary education and research which awards academic degrees in se
+        the name is its label; undated; 210 sitelinks; 3 mentions; next: Q34433 University of Oxford
+  0.69  Q43194     place                    Yunan (3) + Province of Yunnan                  Yunnan — province of China
+        the name is one of its aliases; undated; 140 sitelinks; 1 mention; next: Q9574038 Yunnan; held: its name "Yunnan" is the book's for Q20062836 Yunnan; also as Province of Yunnan (1)
+  0.66  Q68744     polity                   Amoy (2)                                        Xiamen — prefecture-level city in Fujian, China
+        the name is one of its aliases; undated; 85 sitelinks; 2 mentions; next: Q1153539 Xiamen University
+  0.51  Q750       polity       1825–       Bo (2)                                          Bolivia — sovereign state in South America
+        only the start of its name matches; 1825–, in the era 1885–1921; 314 sitelinks; 2 mentions; next: Q2841 Bogotá; held: only the start of its name matches; Q2841 Bogotá is close behind
+  0.43  Q107138978 work         1603–       Consuls (2)                                     Consuls de l'année 1603 - Charles Galleri - Musée des Beaux-Arts de Narbonne — painting by Charles
+        the name is one word of its name; 1603, before the era; 1 sitelinks; 2 mentions; next: Q107156742 Consuls de l'année 1607 - David Varin - Musée des Beaux-Arts de Narbonne; held: Q107156742 Consuls de l'année 1607 - David Varin - Musée des Beaux-Arts de Narbonne is close behind; a one-word name for an item known to 1 sites
+  0.62  Q115148    polity       1683–       Dutch (2)                                       Dutchess County — county in New York, United States
+        only the start of its name matches; 1683–, in the era 1885–1921; 55 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.73  Q7192      person       259 BC–210 BC Emperor Shih-Huang-Ti (2)                       Qin Shi Huang — first emperor of Qin Dynasty
+        the name without its title is its name; 259 BC–210 BC, before the era; 200 sitelinks; 2 mentions; no other candidate
+  0.71  Q7225      person       156 BC–87 BC Emperor Wu-Ti (2) + Liu                         Emperor Wu of Han — seventh emperor of the Han dynasty of China (157 BC–87 BC)
+        the name is one of its aliases; 156 BC–87 BC, before the era; 72 sitelinks; 1 mention; next: Q736726 Wu; also as Liu (1)
+  0.65  Q41705     place                    Fukien (2)                                      Fujian — province of the People's Republic of China, covering the mountainous coast opposite Taiwa
+        the name is one of its aliases; undated; 135 sitelinks; 2 mentions; next: Q63698 Fuchien
+  0.71  Q16963     place                    Kiangsu (2)                                     Jiangsu — province of China
+        the name is one of its aliases; undated; 133 sitelinks; 2 mentions; next: Q9573865 Kiangsu
+  0.69  Q55643     place                    Oceania (2)                                     Oceania — geographic region comprising Australasia, Melanesia, Micronesia, and Polynesia
+        the name is its label; undated; 284 sitelinks; 2 mentions; next: Q30971 French Polynesia
+  0.63  Q928       polity       1565–       Philippine (2)                                  Philippines — archipelagic country in Southeast Asia
+        the name is one word of its name; 1565–, in the era 1885–1921; 335 sitelinks; 2 mentions; next: Q947858 Philippine
+  0.54  Q1365987   place                    Premier (2)                                     Prémierfait — commune in Aube, France
+        only the start of its name matches; undated; 41 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.60  Q124329836 work         1925–       So-and-so (2)                                   So and So — first book by Felisberto Hernández, published in 1925
+        the name is one word of its name; 1925, in the era; 1 sitelinks; 2 mentions; no other candidate; held: a one-word name for an item known to 1 sites
+  0.60  Q19170352  work         1830–       Spaniards (2)                                   Ispantsy — play by Mikhail Lermontov
+        the name is one of its aliases; 1857, before the era; 2 sitelinks; 2 mentions; next: Q66107741 Spaniards; held: a one-word name for an item known to 2 sites
+  0.52  Q1265243   work         600–        Tsien (2)                                       Thousand Character Classic — Chinese poem consisting of 1000 characters, each used only once, arra
+        the name is one word of its name; 600, before the era; 34 sitelinks; 2 mentions; next: Q502371 West Lake; held: Q502371 West Lake is close behind; a one-word name for an item known to 34 sites
+  0.72  Q40956     place                    Anhwei (1)                                      Anhui — province of China
+        the name is one of its aliases; undated; 134 sitelinks; 1 mention; no other candidate
+  0.60  Q51614     place                    Asiatic (1)                                     Anatolia — peninsula in Western Asia
+        the name is one word of its name; undated; 146 sitelinks; 1 mention; no other candidate
+  0.53  Q131964    polity       1804–1867   Austrian (1)                                    Austrian Empire — Central European multinational empire from 1804 to 1867
+        the name is one word of its name; 1804–1867, before the era; 105 sitelinks; 1 mention; next: Q41358 Styria; held: Q41358 Styria is close behind; "Austria" tags Q28513 in the book now
+  0.70  Q141494030 work         1904–       Autumn (1)                                      Autumn
+        the name is its label; 1904, in the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.38  Q810196    place                    Basing (1)                                      Basingstoke — town in Hampshire, England
+        only the start of its name matches; undated; 47 sitelinks; 1 mention; next: Q4867508 Basing House; held: only the start of its name matches; Q4867508 Basing House is close behind
+  0.44  Q2314907   polity       319–351     Chao-Po (1)                                     Later Zhao — northern Chinese dynasty of the Sixteen Kingdoms (319–351)
+        only the start of its name matches; 319–351, before the era; 30 sitelinks; 1 mention; next: Q1385871 Ponhea Yat; held: only the start of its name matches; a one-word name for an item known to 30 sites
+  0.63  Q16967     place                    Chekiang (1)                                    Zhejiang — province of China
+        the name is one of its aliases; undated; 127 sitelinks; 1 mention; next: Q197543 Zhejiang University
+  0.59  Q64513615  work         1275–       Chinese Emperor (1)                             Chinese Emperor (Hsi-yu t'u) — painting by Zhang Yu
+        the name’s words are in its name; 1275, before the era; 0 sitelinks; 1 mention; no other candidate
+  0.45  Q30340     place                    Chow (1)                                        Zhengzhou — capital of Henan province, China
+        the name is one word of its name; undated; 139 sitelinks; 1 mention; next: Q4970 Hangzhou; held: Q4970 Hangzhou is close behind
+  0.56  Q160422    person       1883–1931   Christian (1)                                   Theo van Doesburg — Dutch architect, painter, draughtsman and writer (1883–1931)
+        the name is one word of its name; 1883–1931, in the era 1885–1921; 60 sitelinks; 1 mention; next: Q76349 Christian Gottfried Daniel Nees von Esenbeck
+  0.50  Q5115130   person       1892–1977   Chu-Gui (1)                                     Chu Guiting — Chinese martial artist (1892-1977)
+        only the start of its name matches; 1892–1977, in the era 1885–1921; 2 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 2 sites
+  0.55  Q68695     place        260–        Chuan-Chi (1)                                   Quanzhou — prefecture-level city in Fujian, China
+        only the start of its name matches; 260–, in the era 1885–1921; 66 sitelinks; 1 mention; next: Q3496685 Chuan-Chih Hsiung; held: only the start of its name matches
+  0.53  Q893008    person       887–941     Emperor Chien-Wen (1)                           Qian Yuanguan — Chinese king of Wuyue
+        only the start of its name matches; 887–941, before the era; 13 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.65  Q9129      organisation             Greek (1)                                       Greek — Indo-European language
+        the name is its label; undated; 266 sitelinks; 1 mention; next: Q41 Greece; held: Q41 Greece is close behind
+  0.43  Q15875874  person       908–960     Han-Tong (1)                                    Han Tong — Later Zhou general
+        the name is one word of its name; 908–960, before the era; 4 sitelinks; 1 mention; next: Q16098856 Han Tong-suk; held: Q16098856 Han Tong-suk is close behind; a one-word name for an item known to 4 sites
+  0.63  Q9574863   place        1912–1949   Honan (1)                                       Honan — province of the Republic of China
+        the name is its label; 1912–1949, in the era 1885–1921; 4 sitelinks; 1 mention; next: Q19855977 Henan; held: a one-word name for an item known to 4 sites
+  0.51  Q28        polity       1000–       Hung (1)                                        Hungary — country in Central Europe
+        only the start of its name matches; 1000–, in the era 1885–1921; 358 sitelinks; 1 mention; next: Q19133 Qianlong Emperor; held: only the start of its name matches
+  0.72  Q909452    organisation 660 BC–     Imperial House (1)                              Imperial House of Japan — members of the extended family of the reigning Emperor of Japan
+        the name’s words are in its name; 660 BC–, in the era 1885–1921; 42 sitelinks; 1 mention; no other candidate
+  0.48  Q1415      polity       1816–       Indian (1)                                      Indiana — state of the United States of America
+        only the start of its name matches; 1816–, in the era 1885–1921; 228 sitelinks; 1 mention; next: Q6346 Indianapolis; held: only the start of its name matches; Q6346 Indianapolis is close behind
+  0.64  Q214195    organisation 1926–       Italian (1)                                     Italian National Institute of Statistics — Italy's principal government institution in charge of s
+        the name is one word of its name; 1926–, before the era; 63 sitelinks; 1 mention; no other candidate
+  0.66  Q57052     place                    Kiangsi (1)                                     Jiangxi — province of central China, located around the Gan River south of the Yangtze
+        the name is one of its aliases; undated; 120 sitelinks; 1 mention; next: Q3497063 Kiangsi
+  0.47  Q15175     place                    Kwan (1)                                        Guangdong — province of China
+        the name is one word of its name; undated; 138 sitelinks; 1 mention; next: Q16572 Guangzhou; held: Q16572 Guangzhou is close behind; "Canton" tags Q16572 in the book now
+  0.48  Q9333      person       604 BC–500 BC Lao (1)                                         Laozi — 6th-century BC semi-legendary Chinese philosopher, founder of Taoism
+        only the start of its name matches; 604 BC–500 BC, before the era; 218 sitelinks; 1 mention; next: Q315167 Lao She; held: only the start of its name matches; Q315167 Lao She is close behind
+  0.61  Q485664    person       1661–1720   Li-Tun (1)                                      Sukjong of Joseon — 19th King of Joseon Dynasty in Korean history
+        the name is one word of its name; 1661–1720, before the era; 35 sitelinks; 1 mention; next: Q30945083 Li Tun; held: a one-word name for an item known to 35 sites
+  0.42  Q1023908   polity                   Lianshan (1)                                    Lianshan Zhuang and Yao Autonomous County — autonomous county
+        the name is one word of its name; undated; 22 sitelinks; 1 mention; next: Q61057344 Lianshan; held: Q61057344 Lianshan is close behind; a one-word name for an item known to 22 sites
+  0.51  Q45610017  person       1483–1539   Linshan (1)                                     Yang Bingyi — Ming dynasty person CBDB = 131793
+        the name is one of its aliases; 1483–1539, before the era; 1 sitelinks; 1 mention; next: Q45657957 Li Liang; held: Q45657957 Li Liang is close behind; a one-word name for an item known to 1 sites
+  0.57  Q529       person       1822–1895   Louis (1)                                       Louis Pasteur — French chemist and microbiologist (1822–1895)
+        the name is one word of its name; 1822–1895, in the era 1885–1921; 216 sitelinks; 1 mention; next: Q1588 Louisiana; held: Q1588 Louisiana is close behind
+  0.40  Q1085265   place        1487–       Lungan (1)                                      Lungani — village in Iași County, Romania
+        only the start of its name matches; 1487–, in the era 1885–1921; 11 sitelinks; 1 mention; next: Q5069547 Lungani; held: only the start of its name matches; Q5069547 Lungani is close behind; a one-word name for an item known to 11 sites
+  0.52  Q7333      person       1371–1433   Ma (1)                                          Zheng He — Chinese mariner, explorer, and diplomat
+        the name is one word of its name; 1371–1433, before the era; 154 sitelinks; 1 mention; next: Q771 Massachusetts; held: Q771 Massachusetts is close behind
+  0.58  Q2569076   place                    March (1)                                       March — market town and civil parish in Fenland district, Cambridgeshire, England
+        the name is its label; undated; 26 sitelinks; 1 mention; next: Q1279 Marche; held: Q1279 Marche is close behind; a one-word name for an item known to 26 sites
+  0.57  Q711       polity       1911–       Mongol (1)                                      Mongolia — country in East Asia
+        the name is one word of its name; 1911–, in the era 1885–1921; 323 sitelinks; 1 mention; next: Q12557 Mongol Empire; held: Q12557 Mongol Empire is close behind
+  0.68  Q116476883 person       1787–1861   October (1)                                     October — enslaved boy on Unity Valley Pen, Jamaica, manumitted and removed to Philadelphia in 179
+        the name is its label; 1787–1861, before the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.58  Q77        polity       1825–       Oriental (1)                                    Uruguay — sovereign state in South America
+        the name is one word of its name; 1825–, in the era 1885–1921; 325 sitelinks; 1 mention; next: Q1239 Indian Ocean
+  0.30  Q111635598 work         1854–       Party I (1)                                     Party in the open — painting by Carl Spitzweg (Happel, Karl) (1808-1885)
+        only the start of its name matches; 1854, before the era; 0 sitelinks; 1 mention; next: Q28060886 party in a park; held: only the start of its name matches; Q28060886 party in a park is close behind
+  0.53  Q43296     place                    San Francisco I (1)                             Wake Island — coral atoll in the North Pacific Ocean administered by the US and also claimed by th
+        only the start of its name matches; undated; 108 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.61  Q62        polity       1776–       San-Francisco (1)                               San Francisco — city and county in California, United States
+        the name is one word of its name; 1776–, in the era 1885–1921; 240 sitelinks; 1 mention; next: Q43296 Wake Island; held: the book's longer names give "San-Francisco" to Q62 San Francisco (San Francisco) and Q43296 Wake Island (San Francisco I)
+  0.48  Q10897853  person       1203–1259   Shenchuan (1)                                   Liu Qi — Yuan dynasty person CBDB = 28855
+        only the start of its name matches; 1203–1259, before the era; 2 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 2 sites
+  0.68  Q47974     place                    Shensi (1)                                      Shaanxi — province of Northwest China with its capital Xi'an, the ancient homeland of the Zhou and
+        the name is one of its aliases; undated; 125 sitelinks; 1 mention; next: Q9575643 Shensi
+  0.70  Q104212343 work         1888–       Socialists (1)                                  Socialists — painting by Christian Krohg
+        the name is its label; 1888, in the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.57  Q656       place        1703–       St (1)                                          Saint Petersburg — federal city and former capital of Russia
+        the name is one word of its name; 1703–, in the era 1885–1921; 273 sitelinks; 1 mention; next: Q1754 Stockholm; held: Q1754 Stockholm is close behind
+  0.49  Q1187144   polity                   Tengchow (1)                                    Dengzhou — county-level city in Henan, China
+        only the start of its name matches; undated; 26 sitelinks; 1 mention; no other candidate; held: only the start of its name matches; a one-word name for an item known to 26 sites
+  0.60  Q47842     person       1835–1908   Tse-Hsi (1)                                     Empress Dowager Cixi — Chinese empress (1835–1908)
+        only the start of its name matches; 1835–1908, in the era 1885–1921; 102 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.70  Q2269699   place        1912–       White River (1)                                 White River — city and seat of Mellette County, South Dakota, United States
+        the name is its label; 1912–, in the era 1885–1921; 34 sitelinks; 1 mention; next: Q1813795 White River
+  0.68  Q50914432  work         1850–       Woosung (1)                                     Woosung — painting by Chinese School, 19th century
+        the name is its label; 1850, before the era; 0 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 0 sites
+  0.49  Q37995     polity       1035–       Yang (1)                                        Yangon — former capital of Myanmar (Burma) and the current capital of Yangon Region
+        only the start of its name matches; 1035–, in the era 1885–1921; 152 sitelinks; 1 mention; next: Q11720 Shenyang; held: only the start of its name matches; Q11720 Shenyang is close behind
+  0.49  Q302       person       7 BC–30     Yes (1)                                         Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+        only the start of its name matches; 7 BC–30, before the era; 348 sitelinks; 1 mention; next: Q35581 Hokkaidō; held: only the start of its name matches
+
+Book-only names: 139, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Sun-Yat-Sen": 'Q8573', // Sun Yat-sen (in the shelf)
+  "Yuan-Shih-Kai": 'Q210329', // Yuan Shikai (in the shelf)
+  "European": 'Q46', // Europe (in the shelf)
+  "Chinese Revolution": 'Q190517', // Xinhai Revolution (in the shelf)
+  "Fivefold Constitution": 'Q7260455', // Five-Power Constitution (in the shelf)
+  "Constitution of Five Forms": 'Q7260455', // Five-Power Constitution (in the shelf)
+  "Constitution of Five Grades": 'Q7260455', // Five-Power Constitution (in the shelf)
+  "Kwantung": 'Q28411078', // Guangdong (in the shelf)
+  "Revolutionary League": 'Q950326', // Tongmenghui (in the shelf)
+  "Wuchang": 'Q1014420', // Wuchang District (in the shelf)
+  "Chen-Shi-Liang": 'Q11643900', // Zheng Shiliang (in the shelf)
+  "Siam": 'Q869', // Thailand (in the shelf)
+  "Wang-Yuan-Ming": 'Q378462', // Wang Yangming (in the shelf)
+  "Huang-Kai-Tsiang": 'Q706842', // Huang Xing (in the shelf)
+  "Huan-Kai-Tsiang": 'Q706842', // Huang Xing (in the shelf)
+  "Huan-Ki-Tsiang": 'Q706842', // Huang Xing (in the shelf)
+  "Huang-Tsiang": 'Q706842', // Huang Xing (in the shelf)
+  "Great Chinese Wall": 'Q12501', // Great Wall of China (in the shelf)
+  "Chen-Shao-Bo": 'Q5070365', // Chan Siu-bak (in the shelf)
+  "Chen-Yin-Shin": 'Q715393', // Chen Qimei (in the shelf)
+  "Chien-Ho": 'Q7333', // Zheng He (in the shelf)
+  "Darwin": 'Q1035', // Charles Darwin (in the shelf)
+  "Huchow": 'Q59173', // Huizhou (in the shelf)
+  "Hung-Men": 'Q213387', // Tiandihui (in the shelf)
+  "Lu-Ko-Tung": 'Q1060106', // Lu Haodong (in the shelf)
+  "Hwangho": 'Q7355', // Yellow River (in the shelf)
+  "Hu-Han-Min": 'Q709979', // Hu Han-min (in the shelf)
+  "Han-Min": 'Q709979', // Hu Han-min (in the shelf)
+  "New York": 'Q60', // New York City (in the shelf)
+  "Sun-Chiao-Jen": 'Q532587', // Song Jiaoren (in the shelf)
+  "Sun-Tun-Chu": 'Q532587', // Song Jiaoren (in the shelf)
+  "Association for the Regeneration of China": 'Q1374268', // Revive China Society (in the shelf)
+  "Banking Consortium": 'Q113169113', // China Consortium (in the shelf)
+  "Banking Consortium of the Four Powers": 'Q113169113', // China Consortium (in the shelf)
+  "districts of Lian": 'Q11064185', // Lianzhou Fu (in the shelf)
+  "Huang-Min-Tang": 'Q10310215', // Huang Mingtang (in the shelf)
+  "Jui-Chen": 'Q12147904', // Rui Cheng (in the shelf)
+  "Li-Kiang-Jo": 'Q10916025', // Shi Jianru (in the shelf)
+  "Chao-Po-Siang": 'Q3373848', // Zhao Sheng (in the shelf)
+  "Chao-Po-Tsiang": 'Q3373848', // Zhao Sheng (in the shelf)
+  "Cho-Chang": 'Q3270698', // Zou Rong (in the shelf)
+  "Fu-Kueh": 'Q5506864', // Fu Yue (in the shelf)
+  "Hupeh": 'Q28411551', // Hubei (in the shelf)
+  "Ni-Yan-Tiang": 'Q10888362', // Ni Yingdian (in the shelf)
+  "Ni-Yang-Chen": 'Q10888362', // Ni Yingdian (in the shelf)
+  "Ni-Yang-Tiang": 'Q10888362', // Ni Yingdian (in the shelf)
+  "San-Hen-Yang": 'Q847703', // Sang Hongyang (in the shelf)
+  "Ten-Yin-Nan": 'Q8279824', // Deng Yinnan (in the shelf)
+  "Yamada": 'Q11470631', // Yoshimasa Yamada (in the shelf)
+  "Chang-Chi-Tung": 'Q197344', // Zhang Zhidong (in the shelf)
+  "Chen-Chu": 'Q9965', // Yongle Emperor (in the shelf)
+  "Tuien-Lo": 'Q9965', // Yongle Emperor (in the shelf)
+  "Ching-Wei": 'Q22303', // Wang Jingwei (in the shelf)
+  "Goodenough": 'Q1443506', // Frank Johnson Goodnow (in the shelf)
+  "Hanyang": 'Q1205133', // Hanyang District (in the shelf)
+  "How-Shien": 'Q8045136', // Xu Xing (in the shelf)
+  "Kan-Si": 'Q17790', // Kangxi Emperor (in the shelf)
+  "Kiat-Hsi": 'Q17790', // Kangxi Emperor (in the shelf)
+  "Kandeli": 'Q1119962', // James Cantlie (in the shelf)
+  "Kwantung rising": 'Q1632838', // Second Guangzhou Uprising (in the shelf)
+  "Lo-Chung-Kai": 'Q708753', // Liao Zhongkai (in the shelf)
+  "Miasaki": 'Q711712', // Tōten Miyazaki (in the shelf)
+  "Pekin-Hankow": 'Q3381170', // Beijing–Hankou railway (in the shelf)
+  "Provisional Constitution": 'Q833889', // Provisional Constitution of the Republic of China (in the shelf)
+  "San-Min-Chu": 'Q260998', // Three Principles of the People (in the shelf)
+  "Three Principles": 'Q260998', // Three Principles of the People (in the shelf)
+  "Burgess": 'Q509977', // John Burgess (in the shelf)
+  "Chai-Bo-Tsuan": 'Q8272845', // Zhang Ji (in the shelf)
+  "Chang-Chen": 'Q11067129', // Zhang Zhenwu (in the shelf)
+  "Chang-Ni-Isi": 'Q11069242', // Zhang Mingqi (in the shelf)
+  "Chang-Tai-Yang": 'Q197162', // Chang Ping-lin (in the shelf)
+  "Chang-Tsin-Tsiang": 'Q3575376', // Chang Jen-Chieh (in the shelf)
+  "Chen-Cha-Chai": 'Q15903586', // Shen Xiangyun (in the shelf)
+  "Chen-Chiung-Min": 'Q714677', // Chen Chiung Ming (in the shelf)
+  "Chen-Kuo-Fan": 'Q189512', // Zeng Guofan (in the shelf)
+  "Chen-Nan-Kwang": 'Q2227338', // Friendship Pass (in the shelf)
+  "Chien-Lung": 'Q19133', // Qianlong Emperor (in the shelf)
+  "Chien-Wen": 'Q9961', // Jianwen Emperor (in the shelf)
+  "Chu-Chi-Sin": 'Q8071179', // Zhu Zhixin (in the shelf)
+  "Chu-Cho-Wen": 'Q15903085', // Zhu Zhuowen (in the shelf)
+  "Deluge": 'Q993582', // Great Flood (in the shelf)
+  "Egyptian Viceroy": 'Q366744', // Sa'id of Egypt (in the shelf)
+  "Eight Diagrams": 'Q340846', // eight trigrams (in the shelf)
+  "Eight foreign Powers": 'Q320404', // Eight-Nation Alliance (in the shelf)
+  "Four Books": 'Q1377760', // Four Books and Five Classics (in the shelf)
+  "Fu-Shi": 'Q236972', // Fuxi (in the shelf)
+  "Governor of Annam": 'Q12680', // Paul Doumer (in the shelf)
+  "Great Yu": 'Q627784', // Yu the Great (in the shelf)
+  "Hi-Yin-Shan": 'Q10310235', // Hu Ying (in the shelf)
+  "Hsikiang": 'Q216941', // Xi River (in the shelf)
+  "Hsu-Si-Lin": 'Q1395874', // Xu Xilin (in the shelf)
+  "Huang-Fu-Chen": 'Q11176332', // Fusheng Huang (in the shelf)
+  "Hun-Tsuan-Fu": 'Q11146570', // Hong Chunkui (in the shelf)
+  "Hwangti": 'Q29201', // Yellow Emperor (in the shelf)
+  "Kodama": 'Q72515', // Kodama Gentarō (in the shelf)
+  "Koko-nor": 'Q201294', // Qinghai Lake (in the shelf)
+  "Kropotkin": 'Q5752', // Peter Kropotkin (in the shelf)
+  "Kung-Chi-Kuei": 'Q10944425', // Kong Zhigui (in the shelf)
+  "Kwantung Province": 'Q9574619', // Kuangtung (in the shelf)
+  "Li-Shen-To": 'Q11097521', // Shengduo Li (in the shelf)
+  "Li-Shi-Chen": 'Q511775', // Li Shizeng (in the shelf)
+  "Li-Tsi-Tang": 'Q11097671', // Li Ki-tong (in the shelf)
+  "Li-Yuan-Hung": 'Q716136', // Li Yuanhong (in the shelf)
+  "Lu-Chen-Yui": 'Q10899828', // Liu Chengyu (in the shelf)
+  "Lu-Tsi-Kwang": 'Q11181471', // Long Jiguang (in the shelf)
+  "Lu-Yin-Tin": 'Q709146', // Lu Rongting (in the shelf)
+  "Lyell": 'Q5333', // Charles Lyell (in the shelf)
+  "Matthew Ricci": 'Q233340', // Matteo Ricci (in the shelf)
+  "Min-Pao": 'Q11129043', // Min Bao (in the shelf)
+  "Mong-Tieng": 'Q1151702', // Meng Tian (in the shelf)
+  "Okuma": 'Q243141', // Ōkuma Shigenobu (in the shelf)
+  "Pekin-Kalgan": 'Q10883162', // Beijing-Zhangjiakou Railway (in the shelf)
+  "Pekin-Mukden": 'Q10883146', // Peking-Mukden Railway (in the shelf)
+  "Republic of Five Nationalities": 'Q601733', // Five Races Under One Union (in the shelf)
+  "River Hwai": 'Q213576', // Huai River (in the shelf)
+  "seventy-two heroes": 'Q13569481', // 72 Martyrs of Yellow Flower Mound (in the shelf)
+  "Shan dynasty": 'Q128938', // Shang dynasty (in the shelf)
+  "Shien-Lung": 'Q313336', // Shennong (in the shelf)
+  "Soezima": 'Q702789', // Soejima Taneomi (in the shelf)
+  "Sonei": 'Q6276525', // Toshitora Sone (in the shelf)
+  "Sun-Bao-Tsi": 'Q711071', // Sun Baoqi (in the shelf)
+  "Sun-Bi-Chen": 'Q12025216', // Xiong Bingkun (in the shelf)
+  "Sun-Yaen-Tsi": 'Q15934519', // Xiong Chengji (in the shelf)
+  "Sun-Yueh-Lo": 'Q702111', // Charlie Soong (in the shelf)
+  "Tan-Shi-Bin": 'Q11632265', // Tan Renfeng (in the shelf)
+  "Tientsin-Pukow": 'Q11978605', // Tianjin–Pukou Railway (in the shelf)
+  "Treaty of 1900": 'Q672556', // Boxer Protocol (in the shelf)
+  "Tsi-Yuan-Chen": 'Q11075095', // Ji yi hui (in the shelf)
+  "Tsu-Tsin": 'Q465324', // Qiu Jin (in the shelf)
+  "Tsui-Tsiao-Shen": 'Q8272820', // Chu Cheng (in the shelf)
+  "Tuan-Dsi-Jui": 'Q706172', // Duan Qirui (in the shelf)
+  "war with France": 'Q706183', // Sino-French War (in the shelf)
+  "Wu-Ting": 'Q369159', // Wu Ding (in the shelf)
+  "Wu-Wei-Hoi": 'Q5949052', // Ching-heng Wu (in the shelf)
+  "Wuhan rising": 'Q339291', // Wuchang Uprising (in the shelf)
+  "Yang-Ho-Lin": 'Q8053065', // Yeung Hok-ling (in the shelf)
+  "Yang-Tsui-Yun": 'Q11119215', // Yeung Ku-wan (in the shelf)
+  "Yu-Shao-Chi": 'Q8979011', // Yau Lit (in the shelf)
+  None proposed for 1, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "productive labour" (Q7247853 productive and unproductive labour): the idea, by the book’s words “productive labour”, “unproductive labour” (ideas.mjs), 25 December 2026
+
+Skipped by the overrides: 10
+  "President" (23) → Q34296 Woodrow Wilson: a common word or an office, not the item the run found (25 December 2026)
+  "French" (20) → Q30971 French Polynesia: a common word or an office, not the item the run found (25 December 2026)
+  "Chambers" (7) → Q455155 William Chambers: a common word or an office, not the item the run found (25 December 2026)
+  "Imperial Government" (5) → Q117269410 Imperial Railway Board: a common word or an office, not the item the run found (25 December 2026)
+  "Chinese Government" (4) → Q936190 government of the People's Republic of China: a common word or an office, not the item the run found (25 December 2026)
+  "Japanese Government" (4) → Q1190574 Government of Japan: a common word or an office, not the item the run found (25 December 2026)
+  "German Government" (3) → Q159493 politics of Germany: a common word or an office, not the item the run found (25 December 2026)
+  "Allies" (1) → Q215669 Allies of the First World War: the shelf gives it the Allies of 1914; fed, it would leave the books that have the name from Wikidata (25 December 2026)
+  "American University" (1) → Q168000 American University: a common word or an office, not the item the run found (25 December 2026)
+  "National League" (1) → Q858082 National League: the Tongmenghui by its name at Tokyo, which the shelf decides (25 December 2026)
+
+Unresolved: 232
+  "Hence" (17): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c00-p03: …he Party which was preparing the Revolution. [Hence] the attempt at reconstruction was not succes…
+  "Europeans" (10): no candidate fits: Q1276239 Europeans United for Democracy (first dated 2005, after 1927); Q110723730 Europeans Throughout The World (first dated 1984, after 1927)
+        c01-p52: …ese are the best form of vegetable dish, but [Europeans] do not even know that they can be used as fo…
+  "Consortium" (5): no candidate fits: Q1127581 Consortium of European Research Libraries (first dated 1992, after 1927); Q5163385 Consortium of European Taxonomic Facilities (first dated 1996, after 1927); Q101483295 Consortium of Social Science Associations (first dated 1981, after 1927)
+        c05-p18: … people did not recognise the loan. When the [Consortium] received this declaration from Sun-Yat-Sen, …
+  "Tibetans" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p97: …f the last Manchu dynasty, when the Mongols, [Tibetans] and Manchus were trying to seize China and w…
+  "Association" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p04: …t name myself as one of the founders of the “[Association] for the Regeneration of China.” This at the …
+  "Chin-Kuo-Liang" (4): Wikidata has no item of that name
+        c01-p113: …nasty, said: ‘Just as, about 2000 years ago, [Chin-Kuo-Liang] was loyal and honest to the end towards the …
+  "Hokow" (4): no candidate fits: Q32222615 Hokowhitu Stream (undated and little known (1 sitelinks): a namesake); Q136754901 Q136754901 (undated and little known (0 sitelinks): a namesake)
+        c08-p52: … same time I ordered Huang-Min-Tang to seize [Hokow], for the purpose of advancing further into t…
+  "Kuo-Jen-Chang" (4): Wikidata has no item of that name
+        c08-p48: … 4000 of its troops, under the leadership of [Kuo-Jen-Chang] and Chao-Po-Siang to restore order. I ordere…
+  "British Government" (3): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c02-p25: … began to try his hardest to acquire for the [British Government] the shares in the Suez Canal Company, which …
+  "Clearing" (3): no candidate fits: Q50385382 Clearing (undated and little known (0 sitelinks): a namesake); Q20539112 Clearing (first dated 1986, after 1927); Q59519680 Clearing (first dated 1942, after 1927)
+        c07-p18: (i) [Clearing] and deepening the bed of the river Yangtse, …
+  "Englishman" (3): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c04-p22: …en travelling through London, I met a famous [Englishman] who had travelled through China high and low…
+  "Filipinos" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p29: …ts basis. Twenty years have gone by, and the [Filipinos], once a semi-savage people, have become a cu…
+  "French Government" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p44: …ld do nothing. Some time later, however, the [French Government] was changed, and the new Cabinet took quite …
+  "Germans" (3): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c01-p84: …without food supplies. The panic amongst the [Germans] was general. The population suffered many ha…
+  "Perhaps" (3): no candidate fits: Q105476518 Perhaps the Stars (dated 2021, after 1927)
+        c03-p01: …,” must lose their hold over the human mind. [Perhaps] many of my readers think that these proofs c…
+  "Shi-Wan-Dashan" (3): Wikidata has no item of that name
+        c08-p50: … view of its weakness, decided to retreat to [Shi-Wan-Dashan], which was done. This was our fifth defeat.
+  "Utopia" (3): no candidate fits: Q21042749 Utopia (undated and little known (1 sitelinks): a namesake); Q745835 Utopia (dated 2003, after 1927)
+        c00-p14: … of knowledge, began to look on my plan as a [Utopia] and empty words, and renounced responsibilit…
+  "Yangtai" (3): no candidate fits: Q15911249 Mount Yangtai (undated and little known (7 sitelinks): a namesake); Q112567186 Yangtai Mountain (undated and little known (2 sitelinks): a namesake); Q79331996 Yangtai Guan (undated and little known (0 sitelinks): a namesake)
+        c05-p19: …eet, by orders of Yuan-Shih-Kai, set out for [Yangtai], in the province of Shantung, Sun-Yat-Sen wa…
+  "Chamber of Inspection" (2): Wikidata has no item of that name
+        c04-p06: …take place only upon their indictment by the [Chamber of Inspection] and Control before the National Assembly, wh…
+  "Chihli" (2): no candidate fits: Q57066044 Chih-Lin Wei (undated and little known (0 sitelinks): a namesake); Q108201026 Chihlimbarul de Buzău (first dated 1995, after 1927)
+        c02-p21: …ossed the provinces of Kiangsu, Shantung and [Chihli]. It was crossed by the Yangtze-kiang, the Ye…
+  "Chunhua" (2): no candidate fits: Q1089609 Chunhua County (undated and little known (16 sitelinks): a namesake); Q5116409 Chunhua (undated and little known (2 sitelinks): a namesake); Q107585066 Chunhua (undated and little known (0 sitelinks): a namesake)
+        c09-p15: …le nation with such a name, for example, as “[Chunhua]” (China—in the widest application of the nam…
+  "Civil Service" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p07: …d in China the method of examination for the [Civil Service]. But the old Chinese method was useless duri…
+  "Consular" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p67: …ion in China, and therefore a meeting of the [Consular] body was summoned to discuss the question of…
+  "European War" (2): no candidate fits: Q139709646 European Warfare in a Global Context, 1660-1815 (undated and little known (0 sitelinks): a namesake); Q139734721 European Warfare, 1660-1815 (undated and little known (0 sitelinks): a namesake)
+        c09-p12: Since the end of the great [European War], the world position has sharply changed: the…
+  "Foreign Affairs" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p23: … power, and Okuma was appointed Minister for [Foreign Affairs]. I was introduced to him and to other Japane…
+  "French Embassy" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p44: …ts, immediately opened negotiations with the [French Embassy] on this question. The French Embassy, not be…
+  "French Revolutions" (2): no candidate fits: Q141424092 French Revolutions (undated and little known (1 sitelinks): a namesake)
+        c04-p15: …ese. The most gigantic were the American and [French Revolutions]. America has not altered the system of gover…
+  "Great Powers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p04: …ose power has flourished, as for example the [Great Powers], first acquired their strength, and only the…
+  "Hanoi I" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p38: … for this. When the Exhibition was opened at [Hanoi I] went there, but when I arrived in Annam I le…
+  "Hu-Yi-Chen" (2): Wikidata has no item of that name
+        c08-p43: …Kwangsi to investigate the position, ordered [Hu-Yi-Chen] to travel with some officers to the province…
+  "Japanese Popular Party" (2): Wikidata has no item of that name
+        c08-p23: … I was met at Yokohama by two leaders of the [Japanese Popular Party]. Later on we met in Tokio like old friends, …
+  "Legislative Chamber" (2): no candidate fits: Q10262893 Legislative Chamber of Federal District (undated and little known (2 sitelinks): a namesake)
+        c04-p06: …d will also elect deputies to constitute the [Legislative Chamber]: the other three Chambers will be appointed …
+  "Lu-Tsia-Yun" (2): Wikidata has no item of that name
+        c08-p43: …o the rank of battalion commander. At Wuhan, [Lu-Tsia-Yun] carried on negotiations. Together with some …
+  "Manillans" (2): Wikidata has no item of that name
+        c01-p110: …ies, they began to call these Spaniards also [Manillans]. Later still, when they learned that the so-…
+  "Pacific Oceans" (2): Wikidata has no item of that name
+        c02-p26: …ty of communication between the Atlantic and [Pacific Oceans]. Very soon application forms for shares bega…
+  "Provisional President" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p82: …assembled in the city of Nanking, elected me [Provisional President] of China. In 1912 I assumed office, and orde…
+  "Revolution I" (2): no candidate fits: Q139776531 Revolution in Bavaria, 1918-1919 (undated and little known (0 sitelinks): a namesake)
+        c04-p12: … of Yuan-Shih-Kai. Before the victory of the [Revolution I] suffered ten defeats, but my revolutionary s…
+  "Sinyang" (2): no candidate fits: Q715730 Sinyang County (undated and little known (15 sitelinks): a namesake); Q21059070 SinYang wang (undated and little known (2 sitelinks): a namesake); Q12604434 Sinyang Cultural Foundation (first dated 1998, after 1927)
+        c08-p31: …ommand, he attacked the Imperial soldiers at [Sinyang] and Shenchuan and disarmed them, and then at…
+  "Summing" (2): no candidate fits: Q7637734 Summing the Approach (dated 1999, after 1927)
+        c01-p87: [Summing] up the foregoing, i.e. the process of digest…
+  "Tungsin" (2): Wikidata has no item of that name
+        c08-p49: …eize the whole maritime area from Fanchen to [Tungsin]. Tungsin is extremely suitable for the organ…
+  "Wherein" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p19: …ublic immediately after the Revolution. Why? [Wherein] lie the reasons for this? The fact is that t…
+  "Yang-Chen" (2): no candidate fits: Q101476908 Yang Chen (undated and little known (0 sitelinks): a namesake); Q102141389 Yang Chen (undated and little known (0 sitelinks): a namesake); Q102212773 Yang Chen (undated and little known (0 sitelinks): a namesake)
+        c08-p12: …committee was in Hong Kong and our branch at [Yang-Chen]. There worked at that time in the committee …
+  "A Programme of National Reconstruction" (1): Wikidata has no item of that name
+        c00-p16: …f writing a book about it under the title of [A Programme of National Reconstruction] for China, in the hope that my teaching woul…
+  "A Short Sketch of Chinese Grammar" (1): Wikidata has no item of that name
+        c01-p113: …Chinese writings. In a recent work entitled, [A Short Sketch of Chinese Grammar], the third chapter contains the following pa…
+  "Accompanied" (1): no candidate fits: Q19882653 Accompanied Contrast (first dated 1935, after 1927)
+        c08-p78: [Accompanied] by comrade Chu-Cho-Wen, I continued my long …
+  "Administrative Chamber" (1): Wikidata has no item of that name
+        c04-p06: … elect by ballot a President to organise the [Administrative Chamber], and will also elect deputies to constitute …
+  "Admiral Tsin-Kui-Guan" (1): Wikidata has no item of that name
+        c08-p12: … people were arrested, among them the Canton [Admiral Tsin-Kui-Guan].
+  "Agriculturists" (1): no candidate fits: Q133407647 Agriculturists Association of Bangladesh (undated and little known (1 sitelinks): a namesake); Q96476110 Agriculturists' Loans Act, 1884 (undated and little known (0 sitelinks): a namesake)
+        c01-p14: …s invented with the object of perfecting it. [Agriculturists] began to devote themselves exclusively to ti…
+  "Altantic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p27: …And from that time communication between the [Altantic] and Pacific Oceans became an actual fact.
+  "American Government" (1): no candidate fits: Q4743917 American Government (dated 2012, after 1927)
+        c06-p26: …eration.” I met with great sympathy from the [American Government], and I trust that the other Governments also…
+  "American President" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p37: …warfare as well as war by force of arms. The [American President], Wilson, has proposed the formation of a Lea…
+  "Annam I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p38: …at Hanoi I went there, but when I arrived in [Annam I] learned that the Governor had resigned and l…
+  "Bean Milk Society" (1): Wikidata has no item of that name
+        c02-p37: …use of vegetarian food. He also founded the “[Bean Milk Society].” Of course, the Chinese have been eating be…
+  "Beside the Fivefold Constitution" (1): Wikidata has no item of that name
+        c10-p41: … is the machinery for governing the country. [Beside the Fivefold Constitution], a very important part is the direct right o…
+  "Board of the Powers" (1): Wikidata has no item of that name
+        c07-p40: …llowing three essential steps. First, that a [Board of the Powers] supplying capital be organised by agreement,…
+  "British Prime Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p25: Thereupon the [British Prime Minister], Disraeli, began to try his hardest to acqui…
+  "Brother Huan-Kai-Tsiang" (1): Wikidata has no item of that name
+        c05-p02: [Brother Huan-Kai-Tsiang]!
+  "Chamber of Examinations" (1): Wikidata has no item of that name
+        c04-p06: …ill be established through the medium of the [Chamber of Examinations].
+  "Chancellor" (1): no candidate fits: Q102282904 Chancellor (undated and little known (0 sitelinks): a namesake)
+        c01-p113: …, Mr. F. I. How, in his sketch of Wang-Heng, [Chancellor] during the Chin dynasty, said: ‘Just as, abo…
+  "Chang-Tah" (1): no candidate fits: Q65873329 Chang Tahai (undated and little known (0 sitelinks): a namesake)
+        c03-p16: …e book about Europe Hsus-Shu-Chi, written by [Chang-Tah].
+  "Chief Committee" (1): Wikidata has no item of that name
+        c08-p58: …ang and Hu-Han-Min organised at Hong Kong a “[Chief Committee] for Southern Affairs,” and, together with co…
+  "Chief Secretary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p38: … resigned and left for home, instructing his [Chief Secretary] to receive me well. During my stay at Hanoi …
+  "Chien-Chen" (1): no candidate fits: Q100647931 Chien-Cheng Chen (undated and little known (0 sitelinks): a namesake); Q102314285 Chien Chen (undated and little known (0 sitelinks): a namesake); Q59684508 Chien-Chen Lai (undated and little known (0 sitelinks): a namesake)
+        c01-p52: … dishes of daily use, such, for example, as “[Chien-Chen],” bean jelly and kidney beans, these are the…
+  "Chinese Constitution" (1): no candidate fits: Q5100424 Chinese Constitutional Reform Association (first dated 2005, after 1927)
+        c03-p21: …tionalism, democracy, the foundations of the [Chinese Constitution]), China will rapidly become a strong and mig…
+  "Chinese Emperor Fu-Shi" (1): Wikidata has no item of that name
+        c01-p90: …eptionally fine and full of value. Since the [Chinese Emperor Fu-Shi] wrote his “Eight Diagrams” in the most ancie…
+  "Chinese Emperors" (1): no candidate fits: Q5100761 Chinese emperors family tree (undated and little known (4 sitelinks): a namesake); Q5100764 Chinese emperors family tree (undated and little known (2 sitelinks): a namesake); Q5100765 Chinese emperors family tree (undated and little known (2 sitelinks): a namesake)
+        c10-p15: …ct this at all with the idea of liberty. The [Chinese Emperors] only demanded that the people should pay tax…
+  "Chinese Faculty of Law" (1): Wikidata has no item of that name
+        c10-p09: …a Chinese student who had passed through the [Chinese Faculty of Law]. He wished to supplement his knowledge in th…
+  "Chinese Grammar" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p106: …oment of the appearance of the book entitled [Chinese Grammar], China for the first time became possessed o…
+  "Chinese Great Wall" (1): Wikidata has no item of that name
+        c02-p20: …Thus from all the above it is clear that our [Chinese Great Wall] and the great European battlefields may serv…
+  "Chinese National State" (1): Wikidata has no item of that name
+        c09-p25: …o form one Chinese people in eastern Asia, a [Chinese National State].
+  "Chinese Revolutionary Army" (1): Wikidata has no item of that name
+        c08-p31: … and the entry of Japanese officers into the [Chinese Revolutionary Army]. This disarranged my whole plan. I sent Yama…
+  "Choe-Kung" (1): Wikidata has no item of that name
+        c02-p29: … but others assert that it was discovered by [Choe-Kung], a duke and prime minister at the beginning …
+  "Chow-Guns" (1): Wikidata has no item of that name
+        c04-p33: In ancient times a certain [Chow-Guns], prepared and politically trained his youthf…
+  "Chuan-Hang Railway" (1): Wikidata has no item of that name
+        c08-p79: …of a hundred millions on the security of the [Chuan-Hang Railway], and then a further loan of a hundred millio…
+  "Clearing the Hsikiang" (1): Wikidata has no item of that name
+        c07-p20: (iii) [Clearing the Hsikiang].
+  "Clearing the Hwaiho" (1): Wikidata has no item of that name
+        c07-p21: (iv) [Clearing the Hwaiho].
+  "Colonel Li-Yuan-Hung" (1): Wikidata has no item of that name
+        c08-p69: …r members of the “United League” then forced [Colonel Li-Yuan-Hung] to assume the Governor-Generalship of the Hu…
+  "Comrades Huang-Kai-Tsiang" (1): Wikidata has no item of that name
+        c08-p51: …sian and Lian, I personally took the lead of [Comrades Huang-Kai-Tsiang], Hu-Han-Min, some French officers and 100 ot…
+  "Consul" (1): no candidate fits: Q372690 consulate general (undated and little known (10 sitelinks): a namesake)
+        c08-p68: Seeing that the [Consul] was not acting according to the Agreement, a…
+  "Corresponding" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p41: …articles of luxury bring benefit to mankind. [Corresponding] with the evolution of the three stages of ec…
+  "December" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p19: Shanghai, [December] 30, the 7th Year of the Republic (1918).
+  "Director of the Wei-Hai-Wei Arsenal" (1): Wikidata has no item of that name
+        c08-p79: …gn Secretary, and therefore I instructed the [Director of the Wei-Hai-Wei Arsenal] to enter into negotiations with the British …
+  "Earliest" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p71: …y. Very rapidly we seized fifteen provinces. [Earliest] of all Shanghai went over to us, immediately…
+  "Eastern Power" (1): no candidate fits: Q141137010 Eastern Power Corporation (first dated 1999, after 1927)
+        c05-p14: …then the forces of our Party, as Japan is an [Eastern Power] and a neighbour, and friendly relations with…
+  "Egyptian Khedives" (1): Wikidata has no item of that name
+        c02-p25: …e Suez Canal Company, which were held by the [Egyptian Khedives]. Later on he even added Egypt to the British…
+  "Eight-tenths" (1): Wikidata has no item of that name
+        c01-p64: … requirement of cells is fuel and materials. [Eight-tenths] of what we eat are consumed as fuel, while t…
+  "Electing" (1): no candidate fits: Q139735714 Electing to Fight (undated and little known (0 sitelinks): a namesake)
+        c04-p05: … principles established by the Constitution. [Electing] its county authorities and thus becoming a t…
+  "Emperor Hwangti" (1): Wikidata has no item of that name
+        c02-p29: …ans say that the compass was invented by the [Emperor Hwangti] (a legendary monarch, in 2698 B.C.), but oth…
+  "Emperor Shien-Lung" (1): Wikidata has no item of that name
+        c01-p23: … the market-place at midday,” i.e. after the [Emperor Shien-Lung]. The use of money was known at the time of t…
+  "Emperor Wu-Ting of the Shan" (1): Wikidata has no item of that name
+        c00-p06: …ew was first expressed by Fu-Kueh, under the [Emperor Wu-Ting of the Shan] dynasty, two thousand years ago. Since that …
+  "Emperor Yao-Huang" (1): no candidate fits: Q63306886 Huang Yao (first dated 1994, after 1927); Q102329487 Yao Huang (undated and little known (0 sitelinks): a namesake); Q103329432 Yao Huang (undated and little known (0 sitelinks): a namesake)
+        c01-p55: …guese Matthew Ricci. During the reign of our [Emperor Yao-Huang], of the Ching dynasty, he travelled through …
+  "English Medical School" (1): Wikidata has no item of that name
+        c08-p07: …r in the school at Canton, I learned that an [English Medical School] with a wider programme than that of the Cant…
+  "Erection" (1): no candidate fits: Q3974494 Erections, Ejaculations, Exhibitions, and General Tales of Ordinary Madness (dated 1972, after 1927)
+        c07-p30: 5. [Erection] of iron and steel works on the largest scale…
+  "Europe Hsus-Shu-Chi" (1): Wikidata has no item of that name
+        c03-p16: …e Chinese twenty years ago by the book about [Europe Hsus-Shu-Chi], written by Chang-Tah.
+  "Europe I" (1): no candidate fits: Q20890830 Europe I (first dated 1956, after 1927); Q113356398 ice hockey in Europe (undated and little known (1 sitelinks): a namesake); Q41094135 Europe in Winter (dated 2016, after 1927)
+        c08-p22: …epresentatives of the Opposition parties. In [Europe I] understood that, although the foremost Europ…
+  "Europeans of the Chinese" (1): Wikidata has no item of that name
+        c02-p38: …. This was the beginning of the imitation by [Europeans of the Chinese] method of manufacturing porcelain.
+  "Executive Committee" (1): no candidate fits: Q3544493 Executive Committee Range (undated and little known (17 sitelinks): a namesake); Q5419803 Executive Committee (undated and little known (2 sitelinks): a namesake)
+        c09-p01: …ered on March 6th, 1921, at a meeting of the [Executive Committee] of the Kuomintang at Canton.
+  "Exhibition" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p38: …I could not find the time for this. When the [Exhibition] was opened at Hanoi I went there, but when I…
+  "First Proof" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: (a) [First Proof]. Labour and Money
+  "First Year" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p82: …dar, and the declaration of that year as the [First Year] of the Chinese Republic.
+  "Five Power" (1): no candidate fits: Q7988404 Western Union (first dated 1948, after 1927)
+        c05-p17: …Kai did not wish to reckon with the law. The [Five Power] loan was ratified without the sanction of Pa…
+  "Foreign Secretary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p79: … that the settlement of this depended on the [Foreign Secretary], and therefore I instructed the Director of …
+  "Forestry" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p34: 9. [Forestry] work in central and northern China.
+  "Fortunately" (1): no candidate fits: Q17635420 Fortunately, the Milk (dated 2013, after 1927)
+        c07-p05: …or the foreign countries trading with China. [Fortunately], the natural wealth of China is very great, …
+  "French Opposition" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p80: …age through Paris met representatives of the [French Opposition] parties. I received expressions of sympathy …
+  "Frenchman" (1): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c02-p38: … most perfect of its kind. In 1540 a certain [Frenchman], B., saw Chinese porcelain in an aristocrati…
+  "Frenchmen" (1): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c02-p24: Only in the ’50’s of last century did some [Frenchmen] again take it up, and discover that the prev…
+  "Fu-Fu-Ma" (1): Wikidata has no item of that name
+        c08-p39: …ing through Japan I was met by Lo-Chung-Kai, [Fu-Fu-Ma] and others, who expressed their full sympath…
+  "Golden Age of Chinese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p11: …n the modern Western countries. This was the [Golden Age of Chinese] civilisation. As the civilisation of the per…
+  "Government of Yuan-Shih-Kai" (1): Wikidata has no item of that name
+        c01-n34: [2] The [Government of Yuan-Shih-Kai] (1912–1916).
+  "Governor Chang-Ni-Isi" (1): Wikidata has no item of that name
+        c08-p78: …n attack on Canton, and I sent a telegram to [Governor Chang-Ni-Isi] proposing that he should surrender the city,…
+  "Governor-General of Singapore" (1): Wikidata has no item of that name
+        c08-p54: …r own wishes had been sent to Singapore. The [Governor-General of Singapore] replied that he did not recognise Chinese wh…
+  "Governor-General of the Hupeh" (1): Wikidata has no item of that name
+        c08-p65: … state of mind was so revolutionary that the [Governor-General of the Hupeh] and Kwantung provinces ordered the most revo…
+  "Governor-Generalship of the Hupeh" (1): Wikidata has no item of that name
+        c08-p69: …en forced Colonel Li-Yuan-Hung to assume the [Governor-Generalship of the Hupeh] province, and only then was order gradually …
+  "Great Power" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p24: …e space of fifty years. In order to become a [Great Power], Japan took only fifty years in place of the…
+  "Greeks" (1): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c10-p27: …n will and ideas can do. Formerly there were [Greeks] who were capable of marching hundreds of mil…
+  "Han-Chi-Gan" (1): Wikidata has no item of that name
+        c08-p59: …ity of the province, and had already reached [Han-Chi-Gan], but there met the Government troops, and by…
+  "Hangchow-Tientsin" (1): Wikidata has no item of that name
+        c07-p12: (i) [Hangchow-Tientsin].
+  "Haun-Yun-Shan" (1): Wikidata has no item of that name
+        c08-p12: …in the committee Ten-Yin-Nan, Yang-Tsui-Yun, [Haun-Yun-Shan], Chen-Shao-Bo and others, while in the branc…
+  "Hence Chinese" (1): Wikidata has no item of that name
+        c01-p98: …oved, and so were their finish and elegance. [Hence Chinese] is the strangest and most awkward language i…
+  "Here I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p27: (3) Socialism—[Here I] have my plan.
+  "Hokow the French Government" (1): Wikidata has no item of that name
+        c08-p54: …o land. During the revolutionary fighting at [Hokow the French Government] had observed neutrality, but in effect it ha…
+  "Hua-Lun-Chen" (1): Wikidata has no item of that name
+        c08-p38: … my stay at Hanoi I made the acquaintance of [Hua-Lun-Chen], Wang-Tsei-Ting, Wa-Bi-Yang and other comrad…
+  "Huan-Kan" (1): no candidate fits: Q59863260 Huan Kang (undated and little known (0 sitelinks): a namesake)
+        c08-p48: …a revolt at Chaochow: however, the troops of [Huan-Kan] were defeated there. This was our third defe…
+  "Huang-Tsin-Nan of Annam" (1): Wikidata has no item of that name
+        c08-p56: …he most generous subscribers, I will mention [Huang-Tsin-Nan of Annam], who gave us all his savings, amounting to s…
+  "Image" (1): no candidate fits: Q913301 Image Comics (first dated 1992, after 1927)
+        c07-p04: …licate the restoration of post-war industry. [Image]: a new commerce, created by the war and amou…
+  "Imperial Embassy" (1): Wikidata has no item of that name
+        c08-p21: …ondon I almost fell into the clutches of the [Imperial Embassy], but I was saved from peril by my teacher Ka…
+  "Imperial Manchu House" (1): Wikidata has no item of that name
+        c08-p79: …s, with a view to stopping all loans for the [Imperial Manchu House]. The position was that the Consortium had al…
+  "Imperial Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p35: …led from the University at the demand of the [Imperial Minister] in Tokyo. Other students, such as Tsi-Yuan-C…
+  "Indian Oceans" (1): Wikidata has no item of that name
+        c02-p23: …tened communication between the Atlantic and [Indian Oceans]. From the most ancient times the intention t…
+  "International Development" (1): no candidate fits: Q827525 International Development Association (first dated 1960, after 1927); Q868017 International Development Research Centre (first dated 1970, after 1927)
+        c09-p36: Last year I published a book entitled: The [International Development] of China. In this book I discussed the quest…
+  "International Society" (1): no candidate fits: Q190193 International Society for Krishna Consciousness (first dated 1966, after 1927); Q5479605 Liberty International (first dated 1969, after 1927); Q6053313 International Society for Applied Ethology (undated and little known (1 sitelinks): a namesake)
+        c02-p37: …id great attention to beans. He founded the “[International Society] for the Preparation of Bean Milk,” and affir…
+  "Irrigation" (1): no candidate fits: Q100354204 Irrigation (undated and little known (0 sitelinks): a namesake); Q100354403 IRRIGATION (undated and little known (0 sitelinks): a namesake)
+        c07-p33: 8. [Irrigation] work in Mongolia and Chinese Turkestan.
+  "January" (1): no candidate fits: Q223786 January Jones (first dated 1978, after 1927); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c04-p47: [January] 12, 8th Year of the Chinese Republic.
+  "Japanese Doctor of Laws" (1): Wikidata has no item of that name
+        c10-p10: …Nanking, my professor in jurisprudence was a [Japanese Doctor of Laws]; I discussed very many questions with him. A…
+  "Japanese Opposition" (1): Wikidata has no item of that name
+        c08-p23: …met Soezima and other representatives of the [Japanese Opposition].
+  "Japanese Sugawora" (1): Wikidata has no item of that name
+        c08-p13: …uation. I was introduced at that time to the [Japanese Sugawora], and later we made the acquaintance of Sonei…
+  "Kiang Liang" (1): Wikidata has no item of that name
+        c08-p38: …sers, and took a great part in the affair at [Kiang Liang]. At the end of the Hanoi Exhibition, I again…
+  "Kiangchow" (1): Wikidata has no item of that name
+        c08-p50: …t the arms still did not arrive, withdrew to [Kiangchow], hoping that the troops of Kuo-Jen-Chang wou…
+  "Kiao-Yi-Chai" (1): Wikidata has no item of that name
+        c08-p43: …gate the local position, and finally ordered [Kiao-Yi-Chai] to travel with some officers to Nankin and W…
+  "Lastly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p06: …omes from the sphere of domestic sanitation. [Lastly], the architect must know how the drawing-roo…
+  "Letter" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p01: ([Letter] from Chen-Yin-Shin to Huan-Kai-Tsiang)
+  "Li-Cho-Fong" (1): Wikidata has no item of that name
+        c08-p56: …also mention several rich merchants of Annam—[Li-Cho-Fong], Tseng-Hsi-Chow and Ma-Pei-Chen—who subscrib…
+  "Li-Chung-Sha" (1): Wikidata has no item of that name
+        c08-p43: …o organise an office at Tientsin, instructed [Li-Chung-Sha] with some officers to leave for Kwantung and…
+  "Liaoyang-Shanghai-kwan" (1): Wikidata has no item of that name
+        c07-p15: (i) [Liaoyang-Shanghai-kwan].
+  "London I" (1): no candidate fits: Q2065666 University of the Arts London (first dated 1986, after 1927)
+        c08-p21: …erial Government. Therefore on my arrival in [London I] almost fell into the clutches of the Imperia…
+  "London Press" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p22: …out by the above-mentioned Englishman in the [London Press].
+  "Lu-Tao-Yi" (1): Wikidata has no item of that name
+        c08-p47: …preparation. We lost the battle at Pinli and [Lu-Tao-Yi], Nin-Tiao-Yi, Yuan-Hun-Yin and other comrade…
+  "Luckily" (1): no candidate fits: Q113668916 Luckily the Account Representative Knew CPR (undated and little known (0 sitelinks): a namesake); Q132086483 Q132086483 (first dated 2001, after 1927)
+        c01-p60: …so new discoveries in the sphere of hygiene. [Luckily], in respect of eating and drinking, we have …
+  "Ma-Fu-Yi" (1): Wikidata has no item of that name
+        c08-p39: …un-Tsuan-Fu at Canton and Huan-Ki-Tsiang and [Ma-Fu-Yi] in the province of Hunan. The revolutionary …
+  "Ma-Pei-Chen" (1): Wikidata has no item of that name
+        c08-p56: …nts of Annam—Li-Cho-Fong, Tseng-Hsi-Chow and [Ma-Pei-Chen]—who subscribed some tens of thousands of dol…
+  "Meanwhile Yuan-Shih-Kai" (1): Wikidata has no item of that name
+        c05-p14: …Sen with being too careless of his prestige. [Meanwhile Yuan-Shih-Kai] through his supporters, sent to Tokyo, Sun-B…
+  "Medical School I" (1): no candidate fits: Q17108317 Medical school in Uganda (undated and little known (3 sitelinks): a namesake); Q6806600 medical school in the United States (undated and little known (2 sitelinks): a namesake); Q12122228 Medical School in Hlukhiv (first dated 1932, after 1927)
+        c08-p07: Ten years passed like one day. In the Canton [Medical School I] made friends with Chen-Shi-Liang; who had a …
+  "Method of Resistance" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p73: …entitled On the Maintenance of Health by the [Method of Resistance], in which he recommends a method of nourishm…
+  "Min-Tan" (1): no candidate fits: Q3108327 Min Tanaka (first dated 1945, after 1927); Q97348944 Tan Min (undated and little known (1 sitelinks): a namesake); Q102300629 Min Tan (undated and little known (0 sitelinks): a namesake)
+        c08-p48: …ur third defeat. Then followed the revolt of [Min-Tan] at Huchow, but this also suffered defeat. Th…
+  "Minister of Justice" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p38: …ty. Judicial authority. Executive authority ([Minister of Justice]. Minister of Finance. Minister for Interior.…
+  "More Proofs" (1): Wikidata has no item of that name
+        c02-p01: (Seven [More Proofs])
+  "Motherland" (1): no candidate fits: Q488511 Motherland Party (first dated 1983, after 1927)
+        c08-p34: … a terrible peril continued to hang over our [Motherland]. All intelligent Chinese began to understand…
+  "Nanking Government" (1): Wikidata has no item of that name
+        c04-p09: … I suggested that after the formation of the [Nanking Government] an armistice should be proposed and a Peace …
+  "Nanking Peace Conference" (1): Wikidata has no item of that name
+        c05-p08: … Sun-Yat-Sen. This is first. Then, after the [Nanking Peace Conference], when Yuan-Shih-Kai was to be elected Presid…
+  "New Year" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p35: …ound revolutionary questions. At a students’ [New Year]’s Day meeting Lu-Chen-Yui made a big speech …
+  "Nin-Tiao-Yi" (1): Wikidata has no item of that name
+        c08-p47: …. We lost the battle at Pinli and Lu-Tao-Yi, [Nin-Tiao-Yi], Yuan-Hun-Yin and other comrades were captur…
+  "Northern Mountains" (1): no candidate fits: Q142361592 Northern Mountains (undated and little known (0 sitelinks): a namesake)
+        c01-p113: …ty.’ Mr. Kung-Chi-Kuei, in his Appeal to the [Northern Mountains], writes: ‘There is emptiness behind the sple…
+  "Numerically" (1): no candidate fits: Q110141865 Numerically Generated Tangent Stiffness Matrices For Geometrically Non-linear Structures (first dated 2013, after 1927)
+        c09-p13: …ppeared. And here lies the root of the evil. [Numerically], these nationalities stand as follows: there…
+  "Old Chinese System of Government" (1): Wikidata has no item of that name
+        c10-p20: The [Old Chinese System of Government].
+  "On the Maintenance of Health" (1): Wikidata has no item of that name
+        c01-p73: …ly excellent. He has written a book entitled [On the Maintenance of Health] by the Method of Resistance, in which he rec…
+  "Panama Canals" (1): Wikidata has no item of that name
+        c02-p23: … world. The most remarkable are the Suez and [Panama Canals]. The Suez Canal is at the end of the Mediter…
+  "Peace Conference of South" (1): Wikidata has no item of that name
+        c08-p80: …rture from France I arrived at Shanghai. The [Peace Conference of South] and North was taking place at this time, but…
+  "Perhaps the Chinese" (1): Wikidata has no item of that name
+        c00-p16: …was the same as the psychology of our Party. [Perhaps the Chinese] still hold the opinion that actions are diff…
+  "Portuguese Matthew Ricci" (1): Wikidata has no item of that name
+        c01-p55: … travelled in our interior provinces was the [Portuguese Matthew Ricci]. During the reign of our Emperor Yao-Huang, …
+  "Power of Examination" (1): Wikidata has no item of that name
+        c10-p23: Judicial Power. Administrative Power ([Power of Examination]). Legislative Power (Power of Punishment).
+  "Power of Punishment" (1): Wikidata has no item of that name
+        c10-p23: …r (Power of Examination). Legislative Power ([Power of Punishment]).
+  "Preparation of Bean Milk" (1): Wikidata has no item of that name
+        c02-p37: …e founded the “International Society for the [Preparation of Bean Milk],” and affirmed that bean milk can entirely r…
+  "Problem of Human Diet" (1): Wikidata has no item of that name
+        c01-p50: (b) Second Proof. The [Problem of Human Diet]
+  "Province of Szechuan" (1): Wikidata has no item of that name
+        c08-p61: …comrade with several thousand dollars to the [Province of Szechuan], to help the comrades there and prevent thei…
+  "Provisional Constitution of the Republic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p21: …f my provisional constitution to confirm the [Provisional Constitution of the Republic], considering that the goal might be approach…
+  "Provisional Provincial Assembly" (1): Wikidata has no item of that name
+        c10-p42: …e to you about the general principles of our [Provisional Provincial Assembly]; I trust that the members of that Assembly w…
+  "Provisional Senate" (1): no candidate fits: Q10872324 Provisional Senate (undated and little known (3 sitelinks): a namesake); Q85794814 Provisional Senate of East Indonesia (undated and little known (1 sitelinks): a namesake)
+        c05-p07: …ian loan met with strong opposition from the [Provisional Senate], while the population, considering it disast…
+  "Public Prosecutor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p18: … in immediately drawing the attention of the [Public Prosecutor] to the cases which had been hushed up, and s…
+  "Red" (1): no candidate fits: Q148 People's Republic of China (first dated 1949, after 1927)
+        c02-p23: …ion that the difference in level between the [Red] and Mediterranean Seas comes to 29 feet, and…
+  "Red Seas" (1): no candidate fits: Q7305012 Red Seas Under Red Skies (dated 2007, after 1927)
+        c02-p25: …er the passage between the Mediterranean and [Red Seas] and maintain communication by sea with India…
+  "Republic Sun-Yat-Sen" (1): Wikidata has no item of that name
+        c08-p77: …ers of Sun-Yat-Sen, and that in the proposed [Republic Sun-Yat-Sen] would be the President. After this I had to …
+  "Republic the Americans" (1): Wikidata has no item of that name
+        c04-p16: …character, and therefore when founding their [Republic the Americans] succeeded in avoiding all perils. Napoleon I…
+  "Republican System" (1): Wikidata has no item of that name
+        c10-p08: …he result is the existence of the so-called “[Republican System]” in China, which has not only not applied th…
+  "Revolution the French" (1): Wikidata has no item of that name
+        c04-p19: …us and cultured people. Moreover, before the [Revolution the French] people passed through a hundred years’ propa…
+  "Scaly" (1): no candidate fits: Q117425833 Schalij (undated and little known (0 sitelinks): a namesake)
+        c01-p63: … in the air are aeroplanes created by cells. [Scaly] fish in the water are submarines created by …
+  "Second Proof" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p50: (b) [Second Proof]. The Problem of Human Diet
+  "September" (1): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1927); Q150812 1939 Invasion of Poland (first dated 1939, after 1927)
+        c08-p13: The day of [September] 9, 1895, I consider to be the day of my firs…
+  "Shaho" (1): no candidate fits: Q1477600 Shaho (undated and little known (8 sitelinks): a namesake); Q11139608 Shahousuomanzu Town (undated and little known (1 sitelinks): a namesake); Q7461851 Shahoji II (first dated 1948, after 1927)
+        c08-p59: …s and assumed leadership of the revolt. From [Shaho] they moved on the chief city of the province…
+  "Shops" (1): no candidate fits: Q20881083 Shops (undated and little known (0 sitelinks): a namesake); Q16720840 Shopshinsky (undated and little known (1 sitelinks): a namesake)
+        c07-p06: …g steam-rollers for building roads in China. [Shops] which produced tanks can now make rolling pl…
+  "Similarly" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p29: …hey may be called the inventors and seekers. [Similarly], in the building up of a country it is easy …
+  "Sinchow" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p53: After my arrival in [Sinchow]—in about a month—Huang-Min-Tang with his 100…
+  "Sinkiang" (1): no candidate fits: Q34800 Xinjiang (first dated 1955, after 1927)
+        c07-p35: 10. The colonisation of Manchuria, Mongolia, [Sinkiang], Koko-nor and Tibet.
+  "Sinkiang-Yangtse" (1): Wikidata has no item of that name
+        c07-p13: (ii) [Sinkiang-Yangtse].
+  "Southern Affairs" (1): Wikidata has no item of that name
+        c08-p58: …rganised at Hong Kong a “Chief Committee for [Southern Affairs],” and, together with comrades Chao-Po-Tsiang…
+  "Spaniards Manillans" (1): Wikidata has no item of that name
+        c01-p110: …, the Chinese who visited Manilla called the [Spaniards Manillans]. Later on, when they visited the United Stat…
+  "Specialists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p06: [Specialists] on questions of money-circulation talk of mo…
+  "State Machine" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p35: The [State Machine].
+  "Suan-E" (1): no candidate fits: Q88214672 Suan Ee Ong (undated and little known (0 sitelinks): a namesake)
+        c08-p49: …and co-ordinate their activity. We also sent [Suan-E]—and Chuan-Chi to buy arms in Japan. Moreover…
+  "Sun-Yat-Sen Party" (1): Wikidata has no item of that name
+        c08-p67: …and declared that the revolutionaries of the [Sun-Yat-Sen Party] were by no means making a senseless mutiny, …
+  "Sunyang" (1): no candidate fits: Q27319032 Sunyangjae (undated and little known (1 sitelinks): a namesake); Q91847130 Sunyang Fu (undated and little known (0 sitelinks): a namesake); Q92148454 Sunyang Ying (undated and little known (0 sitelinks): a namesake)
+        c09-p37: …ted the Pekin-Kalgan line, which now reaches [Sunyang]. In brief, we can easily incur debt to forei…
+  "Tai-tsing Government" (1): Wikidata has no item of that name
+        c00-p04: …en more savage and rapacious than the former [Tai-tsing Government]. This was the direct cause of the further in…
+  "Tai-Tsings" (1): Wikidata has no item of that name
+        c08-p17: …Seeing the impossibility of overthrowing the [Tai-Tsings], they seized then on the idea of nationalism…
+  "Tan-I-Kai" (1): Wikidata has no item of that name
+        c05-p05: Even before 1911, comrades Sun-Chiao-Jen and [Tan-I-Kai], during their stay in Shanghai, declared tha…
+  "Tanshui-Yunhu" (1): Wikidata has no item of that name
+        c08-p31: …and disarmed them, and then attacked Lungan, [Tanshui-Yunhu], and other points. Everywhere he was success…
+  "Taoistic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p34: … electricity. The forerunner of chemistry is [Taoistic] alchemy. In ancient times people sought for …
+  "Ten-Teh-Chang" (1): Wikidata has no item of that name
+        c08-p10: …, of whom only two brothers, Ten-Yin-Nan and [Ten-Teh-Chang], agreed to make considerable sacrifices for …
+  "Third Proof" (1): Wikidata has no item of that name
+        c01-p88: (c) [Third Proof]. The Writing of Chinese
+  "Thirdly" (1): Wikidata has no item of that name
+        c05-p10: [Thirdly], the organisation of a republican government…
+  "Tsa-Tsi-Min" (1): Wikidata has no item of that name
+        c08-p69: …while the Shanghai comrades had not arrived. [Tsa-Tsi-Min], Chang-Chen and other members of the “United…
+  "Tsao-Tsi-Min" (1): Wikidata has no item of that name
+        c08-p66: …-Bi-Chen first went into action, followed by [Tsao-Tsi-Min] and others. At the head of their detachments…
+  "Tseng-Hsi-Chow" (1): Wikidata has no item of that name
+        c08-p56: …several rich merchants of Annam—Li-Cho-Fong, [Tseng-Hsi-Chow] and Ma-Pei-Chen—who subscribed some tens of …
+  "Tsui-Chen" (1): Wikidata has no item of that name
+        c08-p72: … State of Columbia. The telegram stated that [Tsui-Chen] had arrived at Hong Kong and reported that m…
+  "Tuchun" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p11: …post as President: do you not see how much a [Tuchun] lays by in a single year, or how much a divi…
+  "Tuchunate" (1): Wikidata has no item of that name
+        c05-p20: … a matter of great difficulty to abolish the [Tuchunate] (the office of provincial governor institute…
+  "Utopian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p28: … its significance without labelling my ideas [Utopian] and impracticable. China has been for thousa…
+  "Wa-Bi-Yang" (1): Wikidata has no item of that name
+        c08-p38: …cquaintance of Hua-Lun-Chen, Wang-Tsei-Ting, [Wa-Bi-Yang] and other comrades: all of them later became…
+  "Wang-Tsei-Ting" (1): Wikidata has no item of that name
+        c08-p38: …noi I made the acquaintance of Hua-Lun-Chen, [Wang-Tsei-Ting], Wa-Bi-Yang and other comrades: all of them …
+  "Well-developed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p32: … not so high in the past as they are to-day. [Well-developed] means of communication and developing indust…
+  "Western Press" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p22: …e Revolution broke out in Wuchang, the whole [Western Press] wrote that my plan for the establishment of …
+  "Whenever I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p15: [Whenever I] have spoken about revolution, I have never c…
+  "Woen-Lo-Ching-Tai" (1): Wikidata has no item of that name
+        c02-p39: …e artistic porcelain produced in the time of [Woen-Lo-Ching-Tai], of the Ming dynasty, and of Kiat-Hsi and Ch…
+  "Writing of Chinese" (1): Wikidata has no item of that name
+        c01-p88: (c) Third Proof. The [Writing of Chinese]
+  "Yang Chen" (1): no candidate fits: Q101476908 Yang Chen (undated and little known (0 sitelinks): a namesake); Q102141389 Yang Chen (undated and little known (0 sitelinks): a namesake); Q102212773 Yang Chen (undated and little known (0 sitelinks): a namesake)
+        c08-p09: …I fixed my attention on two places, Amoy and [Yang Chen], nominally for practice, but in reality to b…
+  "Yang-Tsu-Ya" (1): Wikidata has no item of that name
+        c08-p29: …bility at Huchow on Chen-Shi-Liang, and sent [Yang-Tsu-Ya], Yun-Li-Tsi, Chen-Shao-Bo and others to Hong…
+  "Year of the Republic" (1): Wikidata has no item of that name
+        c00-p19: Shanghai, December 30, the 7th [Year of the Republic] (1918).
+  "Yen-Okh" (1): Wikidata has no item of that name
+        c01-p53: … quite unknown to Western countries—such as “[Yen-Okh]” (swallows’ nests) and “Yu-Chih” (fins)—are …
+  "Yokohama I" (1): no candidate fits: Q30927891 Yokohama International Tennis Community (undated and little known (1 sitelinks): a namesake)
+        c08-p60: …ith the object of returning to China. But in [Yokohama I] was recognised by spies and could not remain…
+  "Yu-Chih" (1): no candidate fits: Q104142928 Yu-Chih Tai (undated and little known (0 sitelinks): a namesake); Q104476423 Yu-Chih Tzeng (undated and little known (0 sitelinks): a namesake); Q117811917 Yu-Chih Lo (undated and little known (0 sitelinks): a namesake)
+        c01-p53: …ies—such as “Yen-Okh” (swallows’ nests) and “[Yu-Chih]” (fins)—are considered the most delightful f…
+  "Yuan-Hsiung" (1): no candidate fits: Q58377342 Yuan-Hsiung Tsai (undated and little known (0 sitelinks): a namesake)
+        c01-p115: …y write can inspire heaven and earth, as Mr. [Yuan-Hsiung] once said. But for several thousands of year…
+  "Yuan-Hun-Yin" (1): Wikidata has no item of that name
+        c08-p47: … battle at Pinli and Lu-Tao-Yi, Nin-Tiao-Yi, [Yuan-Hun-Yin] and other comrades were captured by the Impe…
+  "Yun-Li-Tsi" (1): Wikidata has no item of that name
+        c08-p29: …how on Chen-Shi-Liang, and sent Yang-Tsu-Ya, [Yun-Li-Tsi], Chen-Shao-Bo and others to Hong Kong to hel…

@@ -1,0 +1,111 @@
+{
+ "slug": "hind-swaraj",
+ "built": "2026-12-25",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "first-congress-bombay-1885",
+   "place": "front",
+   "file": "File:First meeting session of the Indian National Congress in Bombay, 1885.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:First_meeting_session_of_the_Indian_National_Congress_in_Bombay,_1885.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/First_meeting_session_of_the_Indian_National_Congress_in_Bombay%2C_1885.jpg/500px-First_meeting_session_of_the_Indian_National_Congress_in_Bombay%2C_1885.jpg",
+   "width": 500,
+   "height": 328,
+   "title": "First meeting session of the Indian National Congress in Bombay, 1885",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1885",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 59338,
+   "read": "2026-12-25",
+   "alt": "Rows of delegates on the steps and balcony of a building in Bombay at the first Indian National Congress in 1885",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     60,
+     1.04
+    ],
+    "to": [
+     65,
+     50,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "naoroji-1889",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Dadabhai Naoroji 1889.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dadabhai_Naoroji_1889.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Dadabhai_Naoroji_1889.jpg/500px-Dadabhai_Naoroji_1889.jpg",
+   "width": 500,
+   "height": 638,
+   "title": "Dadabhai Naoroji, (Woodburytype)",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1889",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 51090,
+   "read": "2026-12-25",
+   "alt": "Dadabhai Naoroji, white-bearded, in spectacles and a tall dark Parsi hat, in a portrait printed in 1889",
+   "motion": {
+    "kind": "still"
+   }
+  },
+  {
+   "id": "bombay-victoria-station-1895",
+   "place": {
+    "chapters": [
+     9,
+     9
+    ]
+   },
+   "file": "File:Bombay - Victoria Station LCCN2004707349.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bombay_-_Victoria_Station_LCCN2004707349.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bombay_-_Victoria_Station_LCCN2004707349.jpg/500px-Bombay_-_Victoria_Station_LCCN2004707349.jpg",
+   "width": 500,
+   "height": 396,
+   "title": "Bombay - Victoria Station LCCN2004707349",
+   "author": "William Henry Jackson",
+   "date": "1895",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "William Henry Jackson",
+     "year": 1942,
+     "source": "https://www.wikidata.org/wiki/Q1971889"
+    }
+   ],
+   "bytes": 44530,
+   "read": "2026-12-25",
+   "alt": "The domed Victoria railway station at Bombay in 1895, a horse tram, a bullock cart and people on foot before it, photographed by William Henry Jackson",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     35,
+     45,
+     1.08
+    ],
+    "to": [
+     60,
+     55,
+     1.18
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

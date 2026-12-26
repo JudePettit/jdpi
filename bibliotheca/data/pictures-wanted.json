@@ -1323,6 +1323,87 @@
           "motion": { "kind": "pan", "from": [50, 20, 1.04], "to": [50, 60, 1.12], "seconds": 24 } }
       ]
     },
+    "zimmermann-telegram": {
+      "pictures": [
+        { "id": "berryman-telegram-1917", "place": "front", "file": "File:Cartoon for a Telegram.jpg", "basis": "pd-art",
+          "alt": "Clifford K. Berryman’s cartoon of 4 March 1917: two hands, an eagle on the cuff of one, cut a map of the American Southwest with a knife; “For Mexico” is written across Arizona, New Mexico and Texas, “For Japan (?)” on California and “For Myself” on the land above them",
+          "died": [{ "name": "Clifford K. Berryman", "year": 1949, "source": "https://www.wikidata.org/wiki/Q5132985" }],
+          "motion": { "kind": "pan", "from": [70, 35, 1.04], "to": [35, 60, 1.14], "seconds": 24 } },
+        { "id": "kirby-exploding-1917", "place": { "chapters": [1, 1] }, "file": "File:Exploding in his Hands.jpg", "basis": "pd-art",
+          "alt": "“Exploding in his hands”, Rollin Kirby’s cartoon in the New York World, March 1917: a bomb marked “Zimmermann note” goes off in the hands of the German Emperor, whose spiked helmet flies away behind him",
+          "died": [{ "name": "Rollin Kirby", "year": 1952, "source": "https://www.wikidata.org/wiki/Q3440493" }],
+          "motion": { "kind": "pan", "from": [40, 20, 1.04], "to": [50, 50, 1.12], "seconds": 24 } }
+      ]
+    },
+    "national-socialist-program": {
+      "pictures": [
+        { "id": "hofbraeuhaus-munich-1890s", "place": "front", "file": "File:Hofbräuhaus, Munich, Bavaria, Germany, ca. 1900 (2858346387).jpg", "basis": "cc",
+          "alt": "The Hofbräuhaus in Munich, the beer hall where the programme was read out on 24 February 1920, in a colour print of the 1890s: a long building with stepped gables and a corner bay, carts and carriages along its arcade",
+          "motion": { "kind": "still" } }
+      ]
+    },
+    "decree-of-peace": {
+      "pictures": [
+        { "id": "smolny-gates-steinberg", "place": "front", "file": "File:At the gates of Smolny Institute 1.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "Armed workers and soldiers at the gates of the Smolny Institute in Petrograd, where the congress met, photographed by Yakov Steinberg in November 1917",
+          "died": [{ "name": "Yakov Vladimirovich Steinberg", "year": 1942, "source": "https://www.wikidata.org/wiki/Q25846552" }],
+          "motion": { "kind": "pan", "from": [32, 50, 1.04], "to": [66, 50, 1.12], "seconds": 26 } },
+        { "id": "smolny-entrance-novitsky", "place": { "chapters": [1, 1] }, "file": "File:The entrance to the Smolny October 1917.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "Guards and a gun at the entrance of the Smolny in October 1917, photographed by Pyotr Novitsky",
+          "died": [{ "name": "Pyotr Novitsky", "year": 1942, "source": "https://www.wikidata.org/wiki/Q30101297" }],
+          "motion": { "kind": "pan", "from": [36, 50, 1.04], "to": [62, 46, 1.12], "seconds": 24 } }
+      ]
+    },
+    "comintern-theses-and-statutes": {
+      "pictures": [
+        { "id": "second-congress-brodsky", "place": "front", "file": "File:Второй конгресс Коминтерна.jpg", "basis": "pd-art", "titleFrom": "description",
+          "alt": "A crowded hall with red banners and white columns as Lenin speaks to the second congress of the Communist International, painted by Isaak Brodsky in 1924",
+          "died": [{ "name": "Isaak Brodsky", "year": 1939, "source": "https://www.wikidata.org/wiki/Q443199" }],
+          "motion": { "kind": "pan", "from": [30, 55, 1.04], "to": [70, 50, 1.14], "seconds": 28 } },
+        { "id": "third-international-poster-moor", "place": { "chapters": [1, 1] }, "file": "File:1920. Да здравствует III Интернационал! Привет, товарищи!.jpg", "basis": "pd-art",
+          "alt": "A smith at his anvil waves before the Kremlin over greetings in five languages, a poster of 1920 for the Third International by Dmitry Moor",
+          "died": [{ "name": "Dmitry Moor", "year": 1946, "source": "https://www.wikidata.org/wiki/Q504262" }] },
+        { "id": "palace-square-bulla", "place": { "chapters": [5, 5] }, "file": "File:LeninPlazaDvortsovayaPetrogradoSegundoCongresoComintern19200719.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "Lenin speaks to a crowd in Palace Square, Petrograd, on 19 July 1920, at the founding of a monument to Karl Liebknecht and Rosa Luxemburg, photographed by Viktor Bulla",
+          "died": [{ "name": "Viktor Bulla", "year": 1938, "source": "https://www.wikidata.org/wiki/Q2570003" }],
+          "motion": { "kind": "pan", "from": [30, 45, 1.04], "to": [62, 55, 1.12], "seconds": 26 } }
+      ]
+    },
+    "hind-swaraj": {
+      "pictures": [
+        { "id": "first-congress-bombay-1885", "place": "front", "file": "File:First meeting session of the Indian National Congress in Bombay, 1885.jpg", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "Rows of delegates on the steps and balcony of a building in Bombay at the first Indian National Congress in 1885",
+          "motion": { "kind": "pan", "from": [35, 60, 1.04], "to": [65, 50, 1.14], "seconds": 26 } },
+        { "id": "naoroji-1889", "place": { "chapters": [1, 1] }, "file": "File:Dadabhai Naoroji 1889.jpg", "basis": "pd-art", "unknownAuthor": true, "titleFrom": "description",
+          "alt": "Dadabhai Naoroji, white-bearded, in spectacles and a tall dark Parsi hat, in a portrait printed in 1889" },
+        { "id": "bombay-victoria-station-1895", "place": { "chapters": [9, 9] }, "file": "File:Bombay - Victoria Station LCCN2004707349.jpg", "basis": "pd-old",
+          "alt": "The domed Victoria railway station at Bombay in 1895, a horse tram, a bullock cart and people on foot before it, photographed by William Henry Jackson",
+          "died": [{ "name": "William Henry Jackson", "year": 1942, "source": "https://www.wikidata.org/wiki/Q1971889" }],
+          "motion": { "kind": "pan", "from": [35, 45, 1.08], "to": [60, 55, 1.18], "seconds": 26 } }
+      ]
+    },
+    "the-jewish-state": {
+      "pictures": [
+        { "id": "herzl-pietzner-1897", "place": "front", "file": "File:Theodor Herzl.jpg", "basis": "pd-old",
+          "alt": "Theodor Herzl with folded arms and a full dark beard, photographed by Carl Pietzner in 1897",
+          "died": [{ "name": "Carl Pietzner", "year": 1927, "source": "https://www.wikidata.org/wiki/Q18507986" }] },
+        { "id": "herzl-basel-lilien", "place": { "chapters": [0, 0] }, "file": "File:Herzl-balcony.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "Theodor Herzl leans on a hotel balcony above the Rhine at Basel and looks towards the bridge, photographed by E. M. Lilien",
+          "died": [{ "name": "E.M. Lilien", "year": 1925, "source": "https://www.wikidata.org/wiki/Q1273537" }],
+          "motion": { "kind": "pan", "from": [60, 35, 1.04], "to": [40, 55, 1.14], "seconds": 26 } }
+      ]
+    },
+    "memoirs-of-a-chinese-revolutionary": {
+      "pictures": [
+        { "id": "sun-four-friends-hong-kong", "place": "front", "file": "File:Si Da Kou.jpg", "basis": "pd-art", "unknownAuthor": true, "titleFrom": "description",
+          "alt": "Sun Yat-sen, second from the left, sits with three friends of his student days in Hong Kong before a painted screen, a fifth young man standing behind them",
+          "motion": { "kind": "pan", "from": [35, 45, 1.04], "to": [65, 45, 1.14], "seconds": 26 } },
+        { "id": "great-wall-ponting-1907", "place": { "chapters": [2, 2] }, "file": "File:Greatwall large.jpg", "basis": "pd-old", "titleFrom": "description",
+          "alt": "The Great Wall of China runs from a square watchtower over bare hills, with three men resting on the parapet, photographed by Herbert Ponting in 1907",
+          "died": [{ "name": "Herbert Ponting", "year": 1935, "source": "https://www.wikidata.org/wiki/Q127805" }],
+          "motion": { "kind": "pan", "from": [40, 65, 1.04], "to": [55, 35, 1.14], "seconds": 28 } }
+      ]
+    },
     "free-trade": {
       "pictures": [
         { "id": "free-trade-title-1888", "place": "front", "file": "File:Karl Marx - Free Trade - tr. Florence Kelley (1888).djvu", "leaf": 5, "basis": "pd-art", "titleFrom": "description",

@@ -118,6 +118,9 @@ const GIBBON = {
   // Tagging decisions shared by the six volumes (see the Prince's for the form); each volume adds its own, for the
   // words whose meaning moves with the centuries the volume covers (Rome, Germany, Mahomet, Athens).
   decisions: {
+    // Pindar comes to the index through Thoreau (Wikidata: influenced by), whom Hind Swaraj's cast now feeds, so the volumes name
+    // him themselves and keep the links they had (25 December 2026).
+    Pindar: 'Q134929',
     // Come to the lake by a relation of another book's entity (16 December 2026: Heine's, Manzoni's) and not read here.
     'Lord Byron': null, 'Walter Scott': null, Agrigentum: null,
     ...untag(...LATER_STATES, 'Spain', 'Mexico', 'Brazil', 'Canada', 'Romania'),
@@ -743,7 +746,8 @@ export const EU_GOV_RULE = 'the comparison of terms: a work whose country of ori
   + 'none (17 U.S.C. § 105)';
 const PRODUCT_NAME = 'Vitruvian Manager';
 const longDay = d => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-/** The basis in words of a work of the United States Government, made from its record and the law above. */
+/** The basis in words of a work of the United States Government, made from its record and the law above (`also`: what the
+    record says besides, for a translation the government made: the rights in the foreign original and in its other makers' part). */
 export function usGovernmentBasis(entry) {
   const g = entry.rights.usGovernment, L = US_GOVERNMENT_LAW, [s105, s101] = L.us;
   return `${g.made} prepared this text as ${g.office}, as part of ${g.duties}: ${g.page} says so (“${g.words}”, read ${longDay(g.read)}). `
@@ -756,7 +760,7 @@ export function usGovernmentBasis(entry) {
     + `the United Kingdom “the duration of copyright is that to which the work is entitled in the country of origin” (${L.uk.cite}). `
     + `Whether a work that has no copyright at home therefore has no term in Ireland, the EU and the UK is a reading of those rules, not a decision of `
     + `a court read for this record; ${PRODUCT_NAME}’s owner has accepted works of the United States Government on that reading. The text is the `
-    + `government’s own, of ${entry.published}, and carries no later editor’s words.`;
+    + `government’s own, of ${entry.published}, and carries no later editor’s words.${g.also ? ` ${g.also}` : ''}`;
 }
 /** The fourth route's reasons, or a throw (see above): the record of who made the work, in what office and on what page,
     the law as read, the basis made from them, and no other route's marks. */
@@ -10816,6 +10820,9 @@ export const SHELF = [
       notes: 'end', verse: false, tables: 'rows',
     },
     decisions: {
+      // Left as it was when Sun Yat-sen's Memoirs brought the Great Wall in (25 December 2026), so that this book's terms stand;
+      // it is the Wall that is meant, and the line can go when the book is next tagged.
+      'Great Wall of China': null,
       // Words that are not the thing the lake has: the ordinary senses, the ships, the surnames of junior officers and of
       // private men, the regiments named for Russian towns, and the figures of speech.
       ...untag(...LATER_STATES, 'paper', 'glasses', 'secession', 'Republic', 'comparative advantage', 'command of the Sea', 'nucleus',
@@ -10992,6 +10999,9 @@ export const SHELF = [
       notes: 'bracket',
     },
     decisions: {
+      // Left as it was when Sun Yat-sen's Memoirs brought the Great Wall in (25 December 2026), so that this book's terms stand;
+      // it is the Wall that is meant, and the line can go when the book is next tagged.
+      'Great Wall': null,
       // Words that are not the thing the lake has: the ordinary senses, the ships, the namesakes and the figures of speech.
       ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
       ...untag('paper', 'States', 'Congress', 'Hamilton', 'Bulgaria', 'Georgia', 'Republic', 'Turkish', 'Roman Empire', 'Latin', 'Persian',
@@ -14967,6 +14977,659 @@ export const SHELF = [
     },
   },
   {
+    // The telegram in the English of its decode, whole, as the copy in the State Department's files has it: one sheet
+    // headed "Telegram received. From 2nd from London # 5747." On Books with the other words of governments, after the
+    // Balfour Declaration of the same year (step 8, 25 December 2026).
+    slug: 'zimmermann-telegram',
+    title: 'The Zimmermann Telegram (January 1917)',
+    // Its author: Wikidata Q57910, Arthur Zimmermann ("German diplomat (1864–1940)", read through the cast's client, 25
+    // December 2026); the sheet ends "Signed, ZIMMERMANN."
+    author: { name: 'Arthur Zimmermann', qid: 'Q57910', born: 1864, died: 1940 },
+    // Nobody signs the English: the sheet names the sender alone, and English Wikisource's header gives "translator =
+    // unknown" (Zimmermann Telegram, revision 13705696, read 25 December 2026).
+    translator: null,
+    // The work: Wikidata Q154091, Zimmermann telegram ("1917 World War I telegram from Germany to Mexico proposing an
+    // alliance", read the same way, the same day).
+    work: { qid: 'Q154091', written: 1917, published: 1917 },
+    era: [1917, 1917],
+    web: {
+      site: 'nara', url: 'https://www.archives.gov/milestone-documents/zimmermann-telegram', read: '2026-12-25',
+      source: 'National Archives', id: 'Milestone Documents: Zimmermann Telegram (1917)',
+      // The context is the page's own account, in other words (read 25 December 2026).
+      licence: 'The decoded text as the National Archives transcribes it on its Milestone Documents page (Decimal File, 1910–1929, 862.20212/69, '
+        + 'General Records of the Department of State, Record Group 59), read against a photograph of the sheet, which has “a proposal of alliance” '
+        + 'where the transcript has “a proposal or alliance”, and the heading “Telegram received”, which the transcript leaves out. What it is, by the '
+        + 'page’s account: a telegram in code from the German Foreign Secretary to the German Minister in Mexico, which British cryptographers '
+        + 'deciphered in January 1917; Britain gave it to President Wilson on 24 February, the American press printed the news of it on 1 March, and '
+        + 'Congress declared war on Germany on 6 April. The page’s own introduction is left out. The text is in the public domain.',
+    },
+    published: 1917,
+    edition: 'the decoded English text in the files of the Department of State, “Telegram received. From 2nd from London # 5747” (Decimal File 862.20212/69, Record Group 59, National Archives)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Arthur Zimmermann, who sent the telegram as Germany’s Foreign Secretary, died in 1940 (Wikidata Q57910, date of death 6 June 1940; '
+        + 'Wikisource, Author:Arthur Zimmermann, gives 1940; both read 25 December 2026), so his term in Ireland and the UK (life plus 70 years) '
+        + 'ended on 31 December 2010. The English of the decode is unsigned: the sheet in the files of the Department of State names no '
+        + 'translator, and Wikisource gives the translator as unknown; a work of unknown authorship is protected for 70 years from its '
+        + 'publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)), so its term, from '
+        + '1917, ended on 31 December 1987. It was published in 1917 (the National Archives: “news of the telegram was published widely in the '
+        + 'American press on March 1”), and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-25',
+    },
+    // No position: the site's course does not name Zimmermann or the telegram (fe/learning, searched 25 December 2026), and
+    // no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter, the sheet as it stands: its heading, the message, the signature. The image read is the sheet's
+    // photograph on Wikimedia Commons (File:Zimmermann-telegramm-offen.jpg, "National Archives", "decrypted and
+    // translated"), since the image the National Archives' page shows is the other record, the coded message as Western
+    // Union sent it (862.20212/82A), and its catalogue needs scripts this reader does not run. The sheet has "invite"
+    // written by hand over a typed word struck out; the transcript has "invite" too.
+    layout: {
+      opens: /^TELEGRAM RECEIVED/,
+      drop: [/^\(_?Decoded message text of the Zimmermann Telegram_?\)$/],
+      fix: [['FROM 2nd from London', 'TELEGRAM RECEIVED.\n\nFROM 2nd from London'], ['a proposal or alliance', 'a proposal of alliance']],
+      sections: [{ heading: /^TELEGRAM RECEIVED/, n: 1, title: 'The Zimmermann Telegram', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 25 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      President: 'Q313122', ZIMMERMANN: 'Q57910',
+      // "England" is the United Kingdom, the state Germany would compel "to make peace"; Arizona the state, whose bare name the
+      // Master Index gives its university.
+      England: 'Q174193', Arizona: 'Q816', 'New Mexico': 'Q1522', 'unrestricted submarine warfare': 'Q1119089',
+    },
+  },
+  {
+    // The programme of the party that became the Nazi Party, as the prosecution at Nuremberg put it in evidence (Document
+    // 1708-PS). Carried as a historical source and for nothing else, with the context mark and a note of what it is and what
+    // came of it. In no course, film or reading list (step 8, 25 December 2026).
+    slug: 'national-socialist-program',
+    title: 'Programme of the National Socialist German Workers’ Party (The 25 Points, 1920)',
+    // Its maker is the party, a body: the document names no drafter. Who wrote it is in rights.usGovernment.also.
+    author: { name: 'The National Socialist German Workers’ Party', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q217334, National Socialist Program ("the party program of the National Socialist German Workers'
+    // Party", published 24 February 1920; read through the cast's client, 25 December 2026).
+    work: { qid: 'Q217334', written: 1920, published: 1920 },
+    era: [1914, 1928],
+    scan: {
+      id: 'naziconspiracyag04unit', typed: 'national-socialist-program.txt', read: '2026-12-25',
+      from: /1\.\s+We\s+demand\s+the\s+unification/, to: /PARTIAL\s+TRANSLATION\s+OF\s+DOCUMENT\s+1709-PS/, agree: 0.97,
+      pages: '215-218',
+      licence: 'Internet Archive scan naziconspiracyag04unit (Boston Public Library’s copy of volume IV), printed pages 208 to 211. The OCR was read '
+        + 'against the page images, and its slips put right. The wording is the translation’s own, its awkward sentences included (Avalon’s copy of '
+        + 'the document, avalon.law.yale.edu/imt/1708-ps.asp, has the same words). What the Yearbook of 1941 says before the 25 points is left '
+        + 'out. The translation is a work of the United States Government and in the public domain.',
+    },
+    published: 1946,
+    edition: 'Document 1708-PS, translation, in Nazi Conspiracy and Aggression, volume IV (Washington: United States Government Printing Office, 1946), pages 208 to 211, from the National Socialistic Yearbook 1941',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The fourth route, a work of the United States Government: the volume's title page names the "Office of United States Chief
+      // of Counsel For Prosecution of Axis Criminality" and the Government Printing Office. The guide's sentence names the
+      // British staff too, so `also` reckons the Crown's part; and it reckons the German original.
+      usGovernment: {
+        made: 'The staff of the Office of the United States Chief of Counsel for the Prosecution of Axis Criminality (OUSCCPAC)',
+        office: 'the United States prosecution before the International Military Tribunal at Nuremberg',
+        duties: 'their duties in preparing the documentary evidence for the trial',
+        page: 'https://www.archives.gov/research/guide-fed-records/groups/238.html',
+        words: 'Record copy of the OUSCCPAC publication, Nazi Conspiracy and Aggression, 11 vols. (Washington, DC: U.S. Government Printing Office, 1946-48), containing English-language translations of the documentary evidence prepared by both OUSCCPAC and the British prosecution staff',
+        read: '2026-12-25',
+        also: 'Had the British prosecution staff made this translation, it would be a work of the Crown published in 1946, whose copyright lasted fifty years from the end of '
+          + 'that year (Copyright, Designs and Patents Act 1988, Schedule 1, paragraph 41, and the Copyright Act 1956, section 39), so to the end of 1996. '
+          + 'The German original is free as well. The programme was made public on 24 February 1920 and Hitler’s explanation of point 17 on 13 April 1928, '
+          + 'and every work published before 1931 is in the public domain in the United States. Those whom English Wikipedia names as its makers (National '
+          + 'Socialist Program, revision 1382639460) all died more than 70 years ago: Dietrich Eckart in 1923, Gottfried Feder in 1941, Anton Drexler in 1942, '
+          + 'Adolf Hitler and Rudolf Jung in 1945 (Wikidata Q60259, Q60126, Q76989 and Q352, and English Wikipedia’s articles on Eckart, Feder, Drexler '
+          + 'and Jung, all read 25 December 2026), so the last of their terms in Ireland and the UK ended on 31 December 2015. The Yearbook’s own '
+          + 'introduction of 1941 is not carried; its editor, Robert Ley, died in 1945 too (Wikidata Q58645).',
+      },
+      checked: '2026-12-25',
+    },
+    // The context mark (BI-32; the brief of 25 December 2026): the class in the words of the United States Holocaust Memorial
+    // Museum's article, and the facts, each from the page named beside it.
+    // Two wordings brought closer to the Museum's page at the landing (26 December 2026): the class phrase now gives all four
+    // things its sentence names (it had two of them), and the sentence on September 1935 says what the page says, that the
+    // Reich Citizenship Law made point 4 law.
+    context: {
+      kind: 'sensitive', decided: 'BI-32',
+      describedAs: { text: 'a program that combined ultranationalism, extreme antisemitism, critiques of capitalism and social policies',
+        source: { name: 'the United States Holocaust Memorial Museum', url: 'https://encyclopedia.ushmm.org/content/en/article/nazi-party-platform', read: '2026-12-26', locator: 'Nazi Party Platform, second paragraph' } },
+      facts: [
+        { text: 'This is the programme of the Nazi Party, a far-right, racist and antisemitic party led by Adolf Hitler.',
+          source: { name: 'Holocaust Encyclopedia, The Nazi Party', url: 'https://encyclopedia.ushmm.org/content/en/article/the-nazi-party-1', read: '2026-12-25' } },
+        { text: 'Hitler, who helped to write it, presented it at a meeting in the Hofbräuhaus, a beer hall in Munich, on 24 February 1920. Point 4 denies German citizenship to Jews on grounds of race; points 5, 6 and 7 shut them out of its privileges; points 7 and 8 demand that foreigners, meaning Jews here, be driven out; and points 10, 11, 12, 16 and 18 use old slanders against Jews without naming them.',
+          source: { name: 'Holocaust Encyclopedia, Nazi Party Platform', url: 'https://encyclopedia.ushmm.org/content/en/article/nazi-party-platform', read: '2026-12-25' } },
+        { text: 'In power from 1933, the party made these demands law: Jews were removed from government jobs in April 1933 and from newspapers in October 1933, and the Reich Citizenship Law of September 1935 made point 4 law. It annexed Austria and the Sudetenland in 1938 and invaded Poland in 1939 and the Soviet Union in 1941.',
+          source: { name: 'Holocaust Encyclopedia, Nazi Party Platform', url: 'https://encyclopedia.ushmm.org/content/en/article/nazi-party-platform', read: '2026-12-26' } },
+        { text: 'The Nazi German regime, with its allies and collaborators, murdered six million European Jews in the Holocaust, and persecuted and murdered millions of other victims.',
+          source: { name: 'Holocaust Encyclopedia, Introduction to the Holocaust', url: 'https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust', read: '2026-12-25' } },
+        { text: 'After Germany’s surrender in 1945 the Allies banned the party and declared it a criminal organization; it is banned in Germany to this day.',
+          source: { name: 'Holocaust Encyclopedia, The Nazi Party', url: 'https://encyclopedia.ushmm.org/content/en/article/the-nazi-party-1', read: '2026-12-25' } },
+      ],
+      lawChecked: null,
+    },
+    // No position on the work itself: the site's course names Hitler and Nazism in its unit on the far right (fe/learning/
+    // politics.md, "Fascism and Nazism"), not this programme. The context note says what the Museum calls the party.
+    positionNone: 'applies-none',
+    // One chapter: the heading the document prints over the programme, the 25 points, and the explanation of 1928.
+    layout: {
+      opens: /^The program of the NSDAP$/,
+      sections: [{ heading: /^The program of the NSDAP$/, n: 1, title: 'The program of the NSDAP', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 25 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      NSDAP: 'Q7320',
+      // the state of the time: Germany and "the Reich" are the Weimar Republic in the 25 points of 1920; "Greater Germany" (point 1)
+      // is a claim and no state, so it stays plain
+      Germany: 'Q41304', Reich: 'Q41304', Jewish: 'Q7325', 'Greater Germany': null,
+      'peace treaties of Versailles': 'Q8736', 'St. Germain': 'Q192924', 'positive Christianity': 'Q691253', 'Roman Law': 'Q162314',
+    },
+  },
+  {
+    // The first act of the Soviet government: the Decree on Peace, whole, in the English of Russian-American Relations
+    // (New York, 1920), its document 25. On Books with the other acts of state (step 8, 25 December 2026).
+    slug: 'decree-of-peace',
+    title: 'Decree of Peace (November 1917)',
+    // Its author: Lenin drafted it (Wikidata Q1183741, "1917 document written by Lenin"; English Wikipedia, Decree on Peace,
+    // revision 1376636048, "written by Vladimir Lenin"; both read 25 December 2026); the Congress adopted it.
+    author: { name: 'Vladimir Lenin', qid: 'Q1394', born: 1870, died: 1924 },
+    // The translation is unsigned. The book gives its source as Izvestia, and its preface counts such documents as "Original
+    // translations from various Russian official and unofficial newspapers", without a word of who made them; its two
+    // compilers and the three who directed them are not said to have translated anything (preface, contents and title page
+    // read in the scan's layer, 25 December 2026).
+    translator: null,
+    work: { qid: 'Q1183741', written: 1917, published: 1917 },
+    era: [1917, 1917],
+    scan: {
+      id: 'cu31924028409690', typed: 'decree-of-peace.txt', read: '2026-12-25',
+      from: /ADOPTED\s+\S+\s+AT\s+A\s+MEETING/, to: /Soviet\s+Government's\s+First\s+Note\s+to\s+Allied\s+Ambassadors,\s+November\s+22,\s+1917\.\^/, agree: 0.97,
+      pages: '72-75',
+      // What it is: English Wikipedia's article, in other words (revision 1376636048).
+      licence: 'Internet Archive scan cu31924028409690 (Cornell University Library’s copy of Russian-American Relations), printed pages 41 to 44. The OCR was '
+        + 'read against the four page images and compared word by word with two other scans of the book (russianamericanr00fore and '
+        + 'russianamerican00pettgoog). What it is: the decree Lenin wrote and the Second All-Russian Congress of Soviets passed on 8 November 1917 (26 October in '
+        + 'the calendar Russia then used), the day after the October Revolution. The compilers’ own words, their number for the document and '
+        + 'their line naming Izvestia of 9 November 1917 as its source are left out. The text is in the public domain.',
+    },
+    published: 1920,
+    edition: 'the unsigned English translation in C. K. Cumming and Walter W. Pettit (compilers), Russian-American Relations, March, 1917–March, 1920: Documents and Papers (New York: Harcourt, Brace and Howe, 1920), document 25',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Vladimir Lenin, who wrote the decree, died in 1924 (Wikidata Q1394, date of death 21 January 1924; Wikisource, Author:Vladimir Ilyich Lenin, '
+        + 'revision 15677555, marks his works so; both read 25 December 2026), so his term in Ireland and the UK (life plus 70 years) ended '
+        + 'on 31 December 1994. The English translation is unsigned: Russian-American Relations (New York, 1920) names no translator for it, and its '
+        + 'preface counts it among “original translations” from Russian newspapers without saying whose; a work of unknown authorship is protected for 70 years from its '
+        + 'publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)), so the translation’s '
+        + 'term, from 1920, ended on 31 December 1990. The compilers’ words are not carried. The book was published in 1920, and every work '
+        + 'published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-25',
+    },
+    // No position: the site's course teaches Lenin in its unit on the far left by What Is to Be Done? and The State and
+    // Revolution (fe/learning/politics.md) and does not name the decree, an act of a congress.
+    positionNone: 'applies-none',
+    // One chapter: the heading, the line under it that says who adopted it and when, and the decree.
+    layout: {
+      opens: /^Decree of Peace$/,
+      sections: [{ heading: /^Decree of Peace$/, n: 1, title: 'Decree of Peace', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    // Tagging decisions (read 25 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      'All-Russian Convention of Soviets of Workers’, Soldiers’, and Peasants’ Deputies': 'Q4041050', 'Workers’ and Peasants’ Government': 'Q4426244',
+      'Soviet of Workers’, Soldiers’, and Peasants’ Deputies': 'Q211201', 'revolution of the 24th and 25th of October': 'Q42976',
+      'overthrow of the Tsar’s monarchy': 'Q101534', 'Government of land-owners and capitalists': 'Q239543', 'present war': 'Q361',
+      'secret treaties': 'Q1498487', 'Chartist movement': 'Q193974', 'exclusive law in Germany': 'Q693331',
+      // the states of November 1917, as Ten Days That Shook the World has them: England the United Kingdom, Germany the German
+      // Empire, France the Third Republic; Russia the country. "State" and "States" are common words, "the Government" too.
+      'Provisional Workers’ and Peasants’ Government': 'Q4426244', Germany: 'Q43287', France: 'Q70802', England: 'Q174193', ...untag('States', 'State', 'Government'),
+    },
+  },
+  {
+    // The Communist International's own statement of what it was: the pamphlet its publishing office brought out in Moscow after
+    // the Second Congress, whole, its Conditions of Admission (the 21 conditions) as its third chapter. On Books with the other
+    // acts of bodies and states (step 8, 25 December 2026).
+    slug: 'comintern-theses-and-statutes',
+    title: 'Theses and Statutes of the Third (Communist) International (1920), with the Twenty-One Conditions',
+    // Its author is the Congress, a body: the pamphlet names no drafter and signs none of its texts.
+    author: { name: 'The Second Congress of the Communist International', qid: null, born: null, died: null, role: 'body' },
+    // The English is the publishing office's own; the pamphlet names no translator (title page, contents and errata slip read).
+    translator: null,
+    // The work: the pamphlet has no item of its own on Wikidata that this entry could find; one of its nine texts has
+    // (Q2468823, Twenty-one Conditions), and is linked where the text stands.
+    work: { qid: null, written: 1920, published: 1920 },
+    // The years it speaks of in its own words: from the First International of 1864 to the congress of 1920.
+    era: [1864, 1920],
+    scan: {
+      id: 'cia-readingroom-document-cia-rdp78-03362a001700080001-2', layer: 'cia-rdp78-03362a001700080001-2_djvu.txt',
+      typed: 'comintern-theses-and-statutes.txt', read: '2026-12-25',
+      from: /STATUTES\s+OF\s+THE\s+COMMUNIST/, agree: 0.91,
+      pages: '4-86',
+      // What it is: English Wikipedia's articles, in other words (revisions 1383688528 and 1366899644).
+      licence: 'Internet Archive scan cia-readingroom-document-cia-rdp78-03362a001700080001-2, a copy from the CIA’s online Reading Room, printed pages 3 to 85. The OCR is '
+        + 'poor, so every page was read against its image, and the whole was compared word by word with two later reprints of the same English, in Blueprint for World Conquest '
+        + '(1946) and The Communist Conspiracy (US House of Representatives, 1956). The numbers of all 21 conditions were checked on the images. The CIA’s release stamps, which '
+        + 'stand on every page, are left out, and so are the cover, the title page and the contents. The errata slip bound into the copy has been followed: its two corrections '
+        + 'on trade unions (pages 57 and 60) are made in the text, and its final wording of clause 17 of the Fundamental Tasks stands as a note under the clause. Plain one-letter misprints are put right; places the '
+        + 'printer garbled are left as printed (in clause 16 of the Fundamental Tasks two lines are out of place; in the supplementary theses on the colonies a word is '
+        + 'printed as six question marks, where the later reprints have “markets”). What it is: the decisions of the congress held in Petrograd and Moscow from 19 July to '
+        + '7 August 1920 (the title page says 17 July), which settled what a party had to accept to join the Communist International. The text is in the public domain.',
+    },
+    published: 1920,
+    edition: 'Theses and Statutes of the Third (Communist) International, Adopted by the Second Congress, July 17th–August 7th, 1920 (Moscow: Publishing Office of the Communist International, 1920; reprinted by the United Communist Party of America)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: a congress's texts that name no author (officialTerms). Each rule read on the page it names.
+      official: [
+        { where: 'United Kingdom', ended: 1990, read: '2026-12-25', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'the pamphlet names no author and no translator, a work of unknown authorship: 70 years from the end of the calendar year in which it was first made '
+            + 'available to the public (Copyright, Designs and Patents Act 1988, s.12(3)), so at the end of 1990' },
+        { where: 'Ireland', ended: 1990, read: '2026-12-25', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'a work of unknown authorship: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)), so at the end of 1990' },
+      ],
+      basis: 'The texts are the decisions of a congress and the pamphlet names no author and no translator, so no life measures their term. A work of unknown authorship is protected for 70 '
+        + 'years from its publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)): published in Moscow in 1920, its term ended on '
+        + '31 December 1990. Those whom English Wikipedia names as bringing drafts to the congress died more than 70 years ago as well: Lenin in 1924, Grigory Zinoviev in 1936 and M. N. Roy, who '
+        + 'wrote the supplementary theses on the colonies, on 25 January 1954 (2nd World Congress of the Communist International, revision 1383688528; M. N. Roy, revision 1386873478; Grigory '
+        + 'Zinoviev, revision 1393248312; all read 25 December 2026). It was published in 1920, and every work published before 1931 is in the public domain in the United States. The stamp '
+        + '“CPYRGHT” on the scanned pages is the CIA’s mark on the papers it released, and claims nothing.',
+      checked: '2026-12-25',
+    },
+    // No position: the acts of a congress, no single author's argument; the site's course (fe/learning/politics.md) does not name
+    // the Communist International or its conditions.
+    positionNone: 'applies-none',
+    // Nine chapters, as the pamphlet's contents list them, each under its own printed heading. The headings inside a chapter
+    // ("I. THE NEW EPOCH …", "A.) THESES.") stay in the text. Three notes: two of the pamphlet's own (pages 79 and 82) and the slip's clause 17.
+    layout: {
+      opens: /^STATUTES OF THE COMMUNIST INTERNATIONAL\.$/,
+      sections: [
+        { heading: /^STATUTES OF THE COMMUNIST INTERNATIONAL\.$/, n: 1, title: 'Statutes of the Communist International' },
+        { heading: /^THE FUNDAMENTAL TASKS OF THE COMMUNIST INTERNATIONAL\.$/, n: 2, title: 'The Fundamental Tasks of the Communist International' },
+        { heading: /^CONDITIONS OF ADMISSION TO THE COMMUNIST INTERNATIONAL\.$/, n: 3, title: 'Conditions of Admission to the Communist International' },
+        { heading: /^THE ROLE OF THE COMMUNIST PARTY IN THE PROLETARIAN REVOLUTION\.$/, n: 4, title: 'The Role of the Communist Party in the Proletarian Revolution' },
+        { heading: /^THE COMMUNIST PARTY AND PARLIAMENTARISM\.$/, n: 5, title: 'The Communist Party and Parliamentarism' },
+        { heading: /^THE TRADE UNION MOVEMENT, FACTORY COMMITTEES, AND THE THIRD INTERNATIONAL\.$/, n: 6, title: 'The Trade Union Movement, Factory Committees, and the Third International' },
+        { heading: /^WHEN AND UNDER WHAT CONDITIONS SOVIETS OF WORKERS[’'] DEPUTIES SHOULD BE FORMED\.$/, n: 7, title: 'When and Under What Conditions Soviets of Workers’ Deputies Should Be Formed' },
+        { heading: /^THESES ON THE NATIONAL AND COLONIAL QUESTIONS\.$/, n: 8, title: 'Theses on the National and Colonial Questions' },
+        { heading: /^THESIS ON THE AGRARIAN QUESTION\.$/, n: 9, title: 'Thesis on the Agrarian Question' },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'bracket', verse: false,
+    },
+    // Tagging decisions (read 25 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      Turati: 'Q733392', Longuet: 'Q465386', Gompers: 'Q282657', Jouhaux: 'Q155415', Thomas: 'Q338294', Modigliani: 'Q3770496', Macdonald: 'Q166646',
+      Hillquit: 'Q6913738', Haeglund: 'Q196860', Legien: 'Q70585', Hilferding: 'Q57848', Scheidemann: 'Q70581', 'Shop Steward Committees': 'Q47004377',
+      'Communist Labor Party of Germany': 'Q617603', 'Third Congress of Soviets': 'Q4041034', 'Hands-off Russia': 'Q5647579', Bucharest: 'Q165755',
+      // “the Communist Party” is the party of the theses in any country; “Congress”, “Republic”, “paper” and “nucleus” are common
+      // words here (the Indian Congress, Plato’s dialogue, the material and the atom’s have them in the index)
+      ...untag('Communist Party', 'Congress', 'Republic', 'paper', 'nucleus', 'Social Democrats', 'Socialist Party', 'Labor Party', 'Co', 'Republic of Russia'),
+      // the states of the summer of 1920: Germany the Weimar Republic, England the United Kingdom, Austria the First Republic, Poland
+      // the Second; the monarchies where the sentence is about them (the war years, Liebknecht in the Reichstag, the census of 1907)
+      Germany: 'Q41304', England: 'Q174193', France: 'Q70802', Italy: 'Q172579', Austria: 'Q518101', Poland: 'Q207272', China: 'Q13426199', India: 'Q129286',
+      ...at('Germany', 'Q43287', 'c05-p22', 'c06-p01', 'c07-p04#1'), ...at('Austria', 'Q28513', 'c06-p01', 'c07-p04'), ...at('Austria', null, 'c09-n10#1', 'c09-n10#2'),
+      Lettland: 'Q211', Bologne: 'Q1891',
+      // America is the United States of the I. W. W. and of Gompers; beside Europe it is the continent
+      America: 'Q30', ...at('America', 'Q828', 'c01-p30', 'c03-p16', 'c04-p26', 'c08-p22'),
+      'I. W. W': 'Q1046722',
+      // Soviet Russia by its names of 1920
+      'Socialist Federated Soviet Republic of Russia': 'Q2305208', 'Socialist Federal Soviet Republic of Russia': 'Q2305208', 'Russian Soviet Republic': 'Q2305208', 'Russian Socialist Federated Soviet Republic': 'Q2305208', 'Socialist Federated Soviet Republic': 'Q2305208',
+      'Petrograd Soviet of Workers’ Deputies': 'Q2907485',
+      // the congress's headings in capitals are left whole, so no half of a phrase stands alone; so too the unions c03-p23 names
+      ...at('PROLETARIAT', null, 'c02-p05', 'c02-p13', 'c05-p11'), ...at('PARLIAMENTARISM', null, 'c05-p01'), ...at('Labor Unions', null, 'c03-p23'),
+      'Soviet Russia': 'Q2305208', Soviets: 'Q211201', ...at('Petrograd Soviet', 'Q2249009', 'c05-p29'), ...at('Petrograd Soviet', 'Q2907485', 'c07-p01#2'),
+      // the parties by the names the pamphlet gives them
+      'French Socialist Party': 'Q1332068', 'American Socialist Party': 'Q1353232', 'Independent Labor Party of England': 'Q1507913', ...at('Labor Party', 'Q9630', 'c02-p51'),
+      'German Communist Labor Party': 'Q617603', 'Socialist Revolutionaries': 'Q217009',
+      // the First International; from c01-p17 on “the new International Association of Workers” is the Communist International itself
+      'International Association of Workers': 'Q183725', ...at('International Association of Workers', 'Q163931', 'c01-p17', 'c01-p19', 'c01-p20'),
+      // the Turin weekly in both its names
+      ...at('New Order', 'Q3818120', 'c02-p52', 'c02-n54'),
+      // the city where it is the city; “the Amsterdam International” is the federation of trade unions
+      ...at('Amsterdam', null, 'c03-p23#1'), 'Amsterdam “International”': 'Q5359634',
+      // treaties, revolutions and assemblies
+      ...at('Versailles', 'Q8736', 'c02-p10', 'c08-p04'), 'Brest Litovsk': 'Q122371', 'Saint-Germain': 'Q192924',
+      'Imperial Duma': 'Q1649453', 'Constituent Assembly': 'Q1468062', ...at('Constituent Assembly', null, 'c07-p11#1', 'c07-p11#2'),
+      'proletarian revolution in Russia': 'Q42976', 'coup d’état of October 25 and November 7, 1917': 'Q42976', 'February revolution of 1917': 'Q101534', 'revolution in 1905': 'Q184928',
+      Hohenzollerns: 'Q83969', Hapsburgs: 'Q65968', Zionists: 'Q42388', 'revolutionary Syndicalists': 'Q2353993',
+      'Republic of Bashkiria': 'Q809806', 'Tartar Republic': 'Q1140829',
+      Jewish: null,
+    },
+  },
+  {
+    // Gandhi's dialogue on self-rule, in the English he published himself: the fifth edition (Madras, 1922), Project
+    // Gutenberg eBook #40461. On Books (step 8, 25 December 2026).
+    slug: 'hind-swaraj',
+    title: 'Hind Swaraj, or Indian Home Rule',
+    author: { name: 'Mahatma Gandhi', qid: 'Q1001', born: 1869, died: 1948 },
+    // The edition names no translator. Gandhi calls it "a free translation of the original which is in Gujarati" (Foreword)
+    // and says "I replied by publishing its translation" (Reply to Critics): his own words in print, whoever made them English.
+    translator: null,
+    work: { qid: 'Q4996905', written: 1909, published: 1909 },
+    // The years it speaks of in its own words: from the Mughal kings and the first English traders in India to 1921, the date
+    // of the Reply to Critics; what it argues from is the India of its own time, from the Congress (1885) on.
+    era: [1757, 1921],
+    gutenberg: 40461,
+    published: 1922,
+    edition: 'Indian Home Rule, fifth edition, reprinted with a new foreword by the author (Madras: Ganesh & Co., 1922)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Mahatma Gandhi died on 30 January 1948 (Wikidata Q1001; English Wikipedia, revision 1391562654; both read 25 December 2026), so the UK and Irish term (life plus 70 '
+        + 'years) ended on 31 December 2018. The edition names no translator: Gandhi’s Foreword calls it “a free translation of the original which is in Gujarati”, which he had '
+        + 'published himself. Were it the work of an unnamed hand, its term would have run 70 years from publication (Directive 2006/116/EC, article 1(3); CDPA s.12(3); Copyright and '
+        + 'Related Rights Act 2000, s.24(2)) and ended by 31 December 1992. The Note by C. Rajagopalachari, dated 6 June 1919, is left out: he died in 1972 and his words are still in '
+        + 'copyright here. So are the publisher’s lists of other books. The testimonies in the Appendices quote writers of the nineteenth century. Published in 1922, and every '
+        + 'work published before 1931 is in the public domain in the United States. The Project Gutenberg licence allows the text to be used freely once its header, footer and '
+        + 'licence are removed (gutenberg.org/policy/license.html). The text was compared word by word with Wikisource’s validated copy of the same edition, and where the two differ '
+        + 'in sense the page images were read: they bear out the Gutenberg text.',
+      checked: '2026-12-25',
+    },
+    // The context mark (BI-32; the brief of 25 December 2026): the class in English Wikipedia's words, and what was done with the book.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'a repudiation of European civilization', source: { name: 'English Wikipedia, Hind Swaraj or Indian Home Rule', url: 'https://en.wikipedia.org/wiki/Hind_Swaraj_or_Indian_Home_Rule', read: '2026-12-25', locator: 'the lead (Gandhi repudiates European civilization; the book banned in 1910 as seditious; revision 1388169902)' } },
+      facts: [
+        { text: 'The British government in India banned the book in 1910 as a seditious text.',
+          source: { name: 'English Wikipedia, Hind Swaraj or Indian Home Rule', url: 'https://en.wikipedia.org/wiki/Hind_Swaraj_or_Indian_Home_Rule', read: '2026-12-25' } },
+        { text: 'It condemns railways, lawyers and doctors, and writes of Hindus and Muslims in the words of its day. Gandhi wrote in January 1921 that he withdrew nothing in it but one word, and that he did not think India ripe for the self-rule it describes.',
+          source: { name: 'the book itself, Reply to Critics (Project Gutenberg eBook #40461)', url: 'https://www.gutenberg.org/ebooks/40461', read: '2026-12-25' } },
+      ],
+    },
+    // No position: the site's course (fe/learning/politics.md) does not name Gandhi or this book, and no source read for this
+    // entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The Foreword and the Reply to Critics share the piece before chapter 1 (`front`); then twenty chapters, each titled in the
+    // block after its number (chapters IX to XII head themselves "The Condition of India (Continued)" and then their own subject: the
+    // two lines are made one); then the Appendices. The title pages, the publisher's lists, Rajagopalachari's Note and the contents go.
+    layout: {
+      start: /^FOREWORD$/,
+      fix: [
+        // the brace of the Foreword's signature, set in type across two lines
+        ['BOMBAY,           }\n_28th May, 1919_. } M. K. GANDHI.', 'BOMBAY,\n_28th May, 1919_.\nM. K. GANDHI.'],
+        ['HIND SWARAJ\n\nOR\n\nTHE INDIAN HOME RULE\n\n_Reply to Critics_', 'REPLY TO CRITICS'],
+        ...['RAILWAYS', 'THE HINDUS AND THE MAHOMEDANS', 'LAWYERS', 'DOCTORS'].map(t => [`THE CONDITION OF INDIA (_Continued_)\n\n${t}\n`, `THE CONDITION OF INDIA: ${t}\n`]),
+        ['APPENDICES:\n\nSome Authorities.\n\nTestimonies by Eminent Men.\n', ''],
+      ],
+      skip: [{ from: /^CONTENTS$/, to: /^CHAPTER I$/ }],
+      end: /^THE MODERN PRINTING WORKS, MOUNT ROAD, MADRAS\.$/,
+      front: { title: 'Foreword and Reply to Critics', pieces: [{ heading: /^FOREWORD$/, title: 'Foreword' }, { heading: /^REPLY TO CRITICS$/, title: 'Reply to Critics' }] },
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, title: 'next', count: 20 },
+      sections: [{ heading: /^APPENDICES\.$/, n: 21, title: 'Appendices', after: true }],
+      drop: [/^\*(\s+\*)+$/, /^ +\*(\s+\*)+$/],
+      verse: false, tables: 'rows',
+    },
+    // Tagging decisions (read 25 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      Mazzini: 'Q187336', Tolstoy: 'Q7243', Naoroji: 'Q10240', Dadabhai: 'Q10240', 'Professor Gokhale': 'Q313299', 'Lord Morley': 'Q333519', Dutt: 'Q3348870',
+      Emanuel: 'Q168691', 'Victor Emanuel': 'Q168691', Macaulay: 'Q315989', Asquith: 'Q166714', Thoreau: 'Q131149', Mulhall: 'Q4310063', Ghose: 'Q6901745',
+      Sherard: 'Q742170', Carpenter: 'Q984217', Blount: 'Q21464900', Maine: 'Q1195523', Mahomed: 'Q9458', Thugs: 'Q1139658', 'Buddrudin Tyebji': 'Q4841139',
+      Dhingra: 'Q269266', 'Justice Ranade': 'Q982481', 'Maharaja of Gaekwar': 'Q2639585', 'Max Muelier': 'Q60074', 'Frederick von Schlegel': 'Q157271',
+      'American Rockfeller': 'Q160278', 'Partition of Bengal': 'Q2047143', Swadeshi: 'Q2093226', Satyagrah: 'Q194279', Shastras: 'Q510547',
+      Kamdhuk: 'Q2361729', 'Shethubindu-Rameshwar': 'Q1435144', Niyog: 'Q7042072', 'Kingdom of God is Within You': 'Q143931', 'What is Art': 'Q4517325',
+      'Letter to a Hindoo': 'Q4657708',
+      // the India of 1909 is the British Raj, as in the shelf's other books of those years; the India of the ancestors is the land,
+      // the subcontinent (rule j: never the present-day state)
+      India: 'Q129286', Hindustan: 'Q129286', ...at('India', 'Q60140', 'c09-p14#1', 'c09-p14#2', 'c09-p14#3', 'c13-p02#1', 'c13-p02#2', 'c13-p02#3', 'c13-p02#4', 'c13-p02#5', 'c13-p04', 'c21-p27', 'c21-p31#2', 'c21-p33'), ...at('Hindustan', 'Q60140', 'c21-p42'),
+      // “Home Rule” is the book's English for Swaraj; in the title it is the book itself
+      'Home Rule': 'Q2573608', 'Indian Home Rule': null, 'Hind Swaraj': null,
+      // the states of 1909, and of the Italian war of 1859
+      England: 'Q174193', ...at('England', 'Q21', 'c18-p12#1', 'c21-v36'), Italy: 'Q172579', Austria: 'Q131964', Germany: 'Q43287', ...at('Germany', null, 'c21-p42'), Russia: 'Q34266', Transvaal: 'Q550374', Australia: 'Q408',
+      Greece: 'Q11772', Rome: 'Q1747689', Mysore: 'Q266923', Madras: 'Q1352', 'Cape Comorin': 'Q946721',
+      'English Parliament': 'Q11010', 'Company Bahadur': 'Q83164', 'Company': 'Q83164',
+      // the believers by their religions, as On Liberty has them
+      Hindus: 'Q9089', Mahomedans: 'Q432', Moslems: 'Q432', Christians: 'Q5043', Parsees: 'Q200263', Mahomedanism: 'Q432', Islamism: 'Q432',
+      Huxley: 'Q184366', Spencer: 'Q144535', Mill: 'Q50020', Carlyle: 'Q151403', Balfour: 'Q19008', Chamberlain: 'Q315999',
+      // the weekly where Gandhi signs from it; at c01-p05 “Young India” is the young people of India
+      ...at('Young India', null, 'c01-p05'),
+      // “constitution” there is a people's or a man's character
+      ...at('constitution', null, 'c13-p04', 'c17-p14'),
+      ...untag('Independence', 'Frederick', 'States', 'Geography', 'Geometry', 'Persian', 'Arabic'),
+      'Lloyd George': 'Q134982',
+      Jewish: null,
+      // whole names, so no half stands alone
+      'Colonel Thomas Munro': 'Q2992949', 'Manomohan Ghose': 'Q6901745', 'Minister Cavour': 'Q166092', Surat: 'Q4629', 'National Congress': 'Q10225',
+      ...untag('Friedrich', 'Founder of Systematic', 'Paradoxes', 'Parliamentary'),
+    },
+  },
+  {
+    // Herzl's pamphlet that opened the Zionist movement, in the English of Sylvie d'Avigdor as Jacob De Haas revised it: the third
+    // edition (New York, 1917), read from Cornell's scan. On Books (step 8, 25 December 2026).
+    slug: 'the-jewish-state',
+    title: 'The Jewish State: An Attempt at a Modern Solution of the Jewish Question',
+    author: { name: 'Theodor Herzl', qid: 'Q44003', born: 1860, died: 1904 },
+    // The title page spells her name Sylvia; Wikidata and Wikisource give Sylvie (Q15929708).
+    translator: { name: 'Sylvie d’Avigdor', died: 1954 },
+    editors: [{ name: 'Jacob De Haas', died: 1937, role: 'the revision of the translation, the prefaces of 1904 and 1917, and the notes that open with his name' }],
+    work: { qid: 'Q1141090', written: 1896, published: 1896 },
+    // The years it speaks of in its own words: from the emancipation of the Jews a hundred years before to 1917, De Haas's last preface.
+    era: [1791, 1917],
+    scan: {
+      id: 'cu31924028579781', typed: 'the-jewish-state.txt', read: '2026-12-25',
+      from: /PREFACE TO THE EDITION OF 1917/, agree: 0.98,
+      pages: '6-59',
+      licence: 'Internet Archive scan cu31924028579781, Cornell University’s copy of the third edition, printed pages iii to x and 1 to 44. The OCR was compared word by word with that of another copy of the same '
+        + 'printing (scan ajewishstateana00aviggoog), and every place where the two differ, and every page the other copy lacks, was read against the page image. The title page, the contents, a repeat of the title over the 1917 '
+        + 'preface and the page headings are left out. The editor’s footnotes are marked as his, “Note by the editor, Jacob De Haas”; the print signs none of them, and the one that only gives a year (1895) '
+        + 'is left as it stands. The printer’s slips are kept (“even it it should”, “wonderous”). The text is in the public domain.',
+    },
+    published: 1917,
+    edition: 'A Jewish State: An Attempt at a Modern Solution of the Jewish Question, revised from the English translation of Miss Sylvia d’Avigdor, with special preface and notes by Jacob De Haas, third edition (New York: Federation of American Zionists, 1917)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Theodor Herzl died on 3 July 1904 (Wikidata Q44003; English Wikipedia, revision 1388663233), so the UK and Irish term (life plus 70 years) in his German ended on 31 December 1974. The translator, '
+        + 'Sylvie d’Avigdor, died in 1954 (Wikidata Q15929708; Wikisource, Author:Sylvie d’Avigdor, revision 15193671), so the term in her English ended on 31 December 2024. The editor, Jacob De Haas, whose '
+        + 'revision, prefaces and notes these are, died on 21 March 1937 (Wikidata Q1677683; English Wikipedia, revision 1377671947), so his ended on 31 December 2007. All six pages were read on 25 December 2026. '
+        + 'The edition was published in New York in 1917, and every work published before 1931 is in the public domain in the United States. The 1946 edition, revised again and with later matter still in copyright, was not used.',
+      checked: '2026-12-25',
+    },
+    // The context mark (BI-32; the brief of 25 December 2026): the class in English Wikipedia's words, and what was done with the book.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'one of the most important texts of modern Zionism', source: { name: 'English Wikipedia, Der Judenstaat', url: 'https://en.wikipedia.org/wiki/Der_Judenstaat', read: '2026-12-25', locator: 'the lead (revision 1391405690)' } },
+      facts: [
+        // Three sentences reworded at the landing (26 December 2026) so that each says only what its named source says: the
+        // article has "the best way to avoid antisemitism in Europe", not that it would not end; that the book does not speak
+        // of the Arabs of Palestine is read in the book itself, not in the article; and the 1930s sentence is Michael Stein's
+        // point, as the article reports it (its section Outcome).
+        { text: 'It argues that the best way to avoid antisemitism in Europe is to create an independent Jewish state, and proposes two regions for it, Argentina and Palestine. The Zionist movement culminated in the creation of the State of Israel in 1948.',
+          source: { name: 'English Wikipedia, Der Judenstaat', url: 'https://en.wikipedia.org/wiki/Der_Judenstaat', read: '2026-12-26' } },
+        { text: 'The book does not speak of the Arabs of Palestine: the word Arab does not occur in it. Of Palestine and Argentina alike it says that a gradual infiltration of Jews is bound to end in disaster, because it goes on until the native population feels itself threatened.',
+          source: { name: 'the book itself (Internet Archive scan cu31924028579781)', url: 'https://archive.org/details/cu31924028579781', read: '2026-12-26' } },
+        { text: 'In the 1930s the influx of Jews into Mandatory Palestine made the native Arab population feel threatened and led to the Arab revolt of 1936 to 1939, a point the article takes from Michael Stein.',
+          source: { name: 'English Wikipedia, Der Judenstaat', url: 'https://en.wikipedia.org/wiki/Der_Judenstaat', read: '2026-12-26' } },
+        { text: 'Herzl writes of races, peoples and Jews in the words of 1896, and repeats some charges against Jews in order to answer them.',
+          source: { name: 'the book itself (Internet Archive scan cu31924028579781)', url: 'https://archive.org/details/cu31924028579781', read: '2026-12-25' } },
+      ],
+    },
+    // No position: the site's course (fe/learning/politics.md) does not name Herzl or this book, and no source read for this
+    // entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The three prefaces share the piece before chapter 1; then the five parts under the book's own headings. "The Jewish Question"
+    // runs on from Herzl's first part into his second, the Jewish Company, without a heading (the sections from "Outlines."
+    // on are the Company's), as the page headings of this printing do. The headings inside a part stay in the text.
+    layout: {
+      opens: /^PREFACE TO THE EDITION OF 1917$/,
+      front: { title: 'Prefaces', pieces: [
+        { heading: /^PREFACE TO THE EDITION OF 1917$/, title: 'Preface to the Edition of 1917, by Jacob De Haas' },
+        { heading: /^EDITOR[’']S PREFACE TO THE EDITION OF 1904$/, title: 'Editor’s Preface to the Edition of 1904, by Jacob De Haas' },
+        { heading: /^AUTHOR[’']S PREFACE$/, title: 'Author’s Preface' },
+      ] },
+      sections: [
+        { heading: /^INTRODUCTION$/, n: 1, title: 'Introduction' },
+        { heading: /^THE JEWISH QUESTION$/, n: 2, title: 'The Jewish Question' },
+        { heading: /^LOCAL GROUPS$/, n: 3, title: 'Local Groups' },
+        { heading: /^SOCIETY OF JEWS AND JEWISH STATE$/, n: 4, title: 'Society of Jews and Jewish State' },
+        { heading: /^CONCLUSION$/, n: 5, title: 'Conclusion' },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'bracket', verse: false,
+    },
+    // Tagging decisions (read 25 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      Ahlwardt: 'Q72042', Akiba: 'Q310821', Jehudah: 'Q299200', Plehve: 'Q351927', Witte: 'Q155329', 'Baron de Hirsch': 'Q45214', Rousseau: 'Q6527',
+      Bismarck: 'Q8442', Darwin: 'Q1035', 'El Arisch': 'Q238452', 'East London': 'Q739700', Pope: 'Q43739', 'Major Evans Gordon': 'Q8008681',
+      'Star-Son of Bethar': 'Q273117', 'John of Giskala': 'Q943070', 'Dr. P. Nathan': 'Q2061437', 'Maxim guns': 'Q282352', 'holy Coat': 'Q706670',
+      Longchamps: 'Q1542489', 'Sultan of Turkey': 'Q134817', 'King of Italy': 'Q150642', 'aim of Zionism': 'Q14748650',
+      // the states of 1896, and the peoples by the religion or the people the index has
+      Jews: 'Q7325', Jew: 'Q7325', Israel: 'Q7325', Judaism: 'Q9268', Christians: 'Q5043', Christian: null, Catholic: null,
+      Turkey: 'Q12560', Germany: 'Q43287', Austria: 'Q28513', Russia: 'Q34266', Roumania: 'Q203493', France: 'Q70802', ...at('France', null, 'c02-p136'), England: 'Q174193', Belgium: 'Q31', Switzerland: 'Q39',
+      Hessen: 'Q20135', Transvaal: 'Q550374', 'South Africa': null, Romans: 'Q1747689', Palestine: 'Q23792', 'Promised Land': 'Q23792', Italy: null,
+      // America is the New World at c02-p14 and c03-p68, the United States elsewhere
+      America: 'Q30', ...at('America', 'Q828', 'c02-p14'),
+      // Egypt: the country of 1896 with its English hotels; then the Egypt of the Exodus, and Mizraim is its Hebrew name
+      ...at('Egypt', 'Q127861', 'c03-p68'), ...at('Egypt', 'Q11768', 'c03-p69'), Mizraim: 'Q11768',
+      // the canal, and the company that broke in 1889
+      ...at('Suez', 'Q899', 'c02-p72'), ...at('Panama', 'Q766534', 'c02-p72'),
+      'Theodor Herzl': 'Q44003', Bethar: null, 'New York': 'Q60', 'middle ages': 'Q12554', Christendom: 'Q641707',
+      'law of nations': 'Q4394526', Moses: 'Q9077',
+      'Anti-Semitism': 'Q22649', 'Anti-Semitic': 'Q22649', 'anti-Semitic': 'Q22649', 'Anti-Semites': 'Q22649', sovereignty: 'Q42008', theocracy: 'Q44405', democracy: 'Q7174',
+      Herzl: 'Q44003', Jerusalem: 'Q1218', 'negotiorum gestio': 'Q1416315', pampas: 'Q184382', Socialists: 'Q7272', Freethinkers: 'Q210115', 'international law': 'Q4394526',
+      // the congress the preface speaks of is the first one, called for Munich and held at Basel
+      Congress: 'Q2470656', ...at('enlightenment', 'Q12539', 'c01-p05#1', 'c01-p05#2'),
+      ...untag('Republic', 'paper', 'States', 'Liberals', 'nucleus', 'sphere of influence', 'balance of power'),
+      philanthropy: 'Q185733', Huguenots: 'Q101935', ...at('Eastern question', 'Q735165', 'c00-p42'),
+      Jewish: null,
+      'London Jewish Chronicle': 'Q886181',
+    },
+  },
+  {
+    // Sun Yat-sen's account of China's revolution and of how it should be rebuilt, in the unsigned English published in 1927, read from
+    // the one open scan of it. On Books (step 8, 25 December 2026).
+    slug: 'memoirs-of-a-chinese-revolutionary',
+    title: 'Memoirs of a Chinese Revolutionary: A Programme of National Reconstruction for China',
+    author: { name: 'Sun Yat-sen', qid: 'Q8573', born: 1866, died: 1925 },
+    // The title page names no translator and no editor, nor do the preliminaries; the Library of Congress's record of the London
+    // edition (LCCN 28011331, as Open Library OL6714362M carries it), the Internet Archive's record, and the pages on Sun at English
+    // Wikipedia and Wikisource name none either (all read 25 December 2026). The pages do not say whether Sun wrote it in English.
+    translator: null,
+    work: { qid: null, written: 1918, published: 1927 },
+    // The years its story runs through in his own words: from the defeat by France in 1885 to the speech of 6 March 1921.
+    era: [1885, 1921],
+    scan: {
+      id: 'memoirsofchinese00snya', typed: 'memoirs-of-a-chinese-revolutionary.txt', read: '2026-12-25',
+      from: /THE\s+CAUSES\s+OF\s+CHINA'S\s+STAGNATION\s+FOR\s+thirty-one/, to: /Form\s+47\s+951/, agree: 0.98,
+      pages: '5-254',
+      licence: 'Internet Archive scan memoirsofchinese00snya, the State Library of Pennsylvania’s copy, printed pages 5 to 12 and 15 to 254. It is the American issue: David McKay Company, Philadelphia, printed in Great '
+        + 'Britain at The Mayflower Press, Plymouth, with no year on it. The archive has no second open scan to compare it with, so every line with a figure, every word seldom or never met on this shelf and every '
+        + 'place where the reading looked wrong was read against the page image. The three diagrams of Appendix II are set out as lines of text, since their boxes and braces cannot be shown. The title page, the contents and the page '
+        + 'headings are left out. The printer’s slips are kept (“weath”, “knoweldge”, “the Altantic”, “in the even of delay”), and so is the book’s own spelling of Chinese names. The text is in the public domain.',
+    },
+    published: 1927,
+    edition: 'Memoirs of a Chinese Revolutionary: A Programme of National Reconstruction for China, by Sun-Yat-Sen (London: Hutchinson & Co., 1927), in the American issue of the same printing (Philadelphia: David McKay Company, no year)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'Sun Yat-sen died on 12 March 1925 (Wikidata Q8573; English Wikipedia, revision 1392338404; Wikisource, Author:Sun Yat-sen, revision 16015067), so the UK and Irish term in his work (life plus 70 years) ended on '
+        + '31 December 1995. The English text is unsigned: neither the book nor any catalogue record read names a translator, and a work of unknown authorship is protected for 70 years from its publication (Directive 2006/116/EC, article 1(3); '
+        + 'CDPA s.12(3); Copyright and Related Rights Act 2000, s.24(2)). The year of publication, 1927, is that of the Library of Congress’s record of the London edition (LCCN 28011331, read at Open Library, OL6714362M) and of the Internet Archive’s '
+        + 'record of this copy, so that term ended on 31 December 1997 (all read on 25 December 2026); and every work published before 1931 is in the public domain in the United States.',
+      checked: '2026-12-25',
+    },
+    // No position: the site's courses do not name Sun or this book (fe/learning, searched 25 December 2026), and no source read for this
+    // entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The preface, the eight chapters and the two appendices, each under the book's own title. The three "proofs" of chapter I and
+    // the subheadings of Appendix I stay in the text.
+    layout: {
+      opens: /^PREFACE$/,
+      sections: [
+        { heading: /^PREFACE$/, n: 0, title: 'Preface: The causes of China’s stagnation' },
+        { heading: /^APPENDIX I$/, n: 9, title: 'Appendix I: “San-Min-Chu” (the Three Principles)', after: true },
+        { heading: /^APPENDIX II$/, n: 10, title: 'Appendix II: “The Fivefold Constitution”', after: true },
+      ],
+      drop: [/^THE CAUSES OF CHINA[’']S STAGNATION$/, /^[“"]SAN-MIN-CHU[”"] \(THE THREE PRINCIPLES\)$/, /^[“"]THE FIVEFOLD CONSTITUTION[”"]$/],
+      chapter: { heading: /^CHAPTER ([IVX]+)$/, numbering: 'roman', title: 'next', count: 8 },
+      notes: 'bracket', verse: false, lower: ['regeneration'],
+    },
+    // Tagging decisions (read 25 December 2026).
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // the names the book gives in its own form (the cast’s overrides keep them out of the lake)
+      'Sun-Yat-Sen': 'Q8573', 'Yuan-Shih-Kai': 'Q210329', 'Chinese Revolution': 'Q190517', Wuchang: 'Q1014420', Siam: 'Q869', Darwin: 'Q1035',
+      'New York': 'Q60', Huchow: 'Q59173', 'Kiat-Hsi': 'Q17790', 'Kan-Si': 'Q17790', 'Chien-Lung': 'Q19133', 'Republic of Five Nationalities': 'Q601733',
+      Goodenough: 'Q1443506', 'Revolutionary League': 'Q950326', 'Huang-Kai-Tsiang': 'Q706842', 'Huan-Kai-Tsiang': 'Q706842', 'Huan-Ki-Tsiang': 'Q706842',
+      'Huang-Tsiang': 'Q706842', 'Hu-Han-Min': 'Q709979', 'Han-Min': 'Q709979', 'Ching-Wei': 'Q22303', 'Li-Yuan-Hung': 'Q716136',
+      'Chen-Shi-Liang': 'Q11643900', 'Chen-Shao-Bo': 'Q5070365', 'Yu-Shao-Chi': 'Q8979011', 'Yang-Ho-Lin': 'Q8053065', 'Lu-Ko-Tung': 'Q1060106',
+      'Ten-Yin-Nan': 'Q8279824', 'Yang-Tsui-Yun': 'Q11119215', 'Li-Kiang-Jo': 'Q10916025', 'Sun-Yueh-Lo': 'Q702111', 'Chen-Yin-Shin': 'Q715393',
+      'Sun-Chiao-Jen': 'Q532587', 'Sun-Tun-Chu': 'Q532587', 'Tan-Shi-Bin': 'Q11632265', 'Tsui-Tsiao-Shen': 'Q8272820', 'Lo-Chung-Kai': 'Q708753',
+      'Li-Tsi-Tang': 'Q11097671', 'Hun-Tsuan-Fu': 'Q11146570', 'Chu-Chi-Sin': 'Q8071179', 'Chen-Chiung-Min': 'Q714677', 'Ni-Yang-Chen': 'Q10888362',
+      'Ni-Yan-Tiang': 'Q10888362', 'Ni-Yang-Tiang': 'Q10888362', 'Huang-Min-Tang': 'Q10310215', 'Chao-Po-Siang': 'Q3373848', 'Chao-Po-Tsiang': 'Q3373848',
+      'Huang-Fu-Chen': 'Q11176332', 'Chang-Tsin-Tsiang': 'Q3575376', 'Sun-Bi-Chen': 'Q12025216', 'Chang-Chen': 'Q11067129', 'Hi-Yin-Shan': 'Q10310235',
+      'Hsu-Si-Lin': 'Q1395874', 'Sun-Yaen-Tsi': 'Q15934519', 'Tsu-Tsin': 'Q465324', 'Chang-Tai-Yang': 'Q197162', 'Wu-Wei-Hoi': 'Q5949052',
+      'Cho-Chang': 'Q3270698', 'Lu-Chen-Yui': 'Q10899828', 'Tsi-Yuan-Chen': 'Q11075095', 'Chen-Cha-Chai': 'Q15903586', 'Chai-Bo-Tsuan': 'Q8272845',
+      'Chu-Cho-Wen': 'Q15903085', 'Li-Shi-Chen': 'Q511775', 'Chang-Chi-Tung': 'Q197344', 'Jui-Chen': 'Q12147904', 'Chang-Ni-Isi': 'Q11069242',
+      'Lu-Tsi-Kwang': 'Q11181471', 'Lu-Yin-Tin': 'Q709146', 'Tuan-Dsi-Jui': 'Q706172', 'Sun-Bao-Tsi': 'Q711071', 'Li-Shen-To': 'Q11097521',
+      'Chen-Kuo-Fan': 'Q189512', Kandeli: 'Q1119962', Miasaki: 'Q711712', Sonei: 'Q6276525', Yamada: 'Q11470631', Kodama: 'Q72515', Soezima: 'Q702789',
+      Okuma: 'Q243141', 'Governor of Annam': 'Q12680', Burgess: 'Q509977', Kropotkin: 'Q5752', Lyell: 'Q5333', 'Matthew Ricci': 'Q233340',
+      'Egyptian Viceroy': 'Q366744', 'Fu-Shi': 'Q236972', 'Eight Diagrams': 'Q340846', 'Shien-Lung': 'Q313336', Hwangti: 'Q29201', 'Great Yu': 'Q627784',
+      Deluge: 'Q993582', 'Shan dynasty': 'Q128938', 'Wu-Ting': 'Q369159', 'Fu-Kueh': 'Q5506864', 'How-Shien': 'Q8045136', 'Mong-Tieng': 'Q1151702',
+      'Great Chinese Wall': 'Q12501', 'San-Hen-Yang': 'Q847703', 'Chien-Ho': 'Q7333', 'Chen-Chu': 'Q9965', 'Tuien-Lo': 'Q9965', 'Chien-Wen': 'Q9961',
+      'Wang-Yuan-Ming': 'Q378462', 'Four Books': 'Q1377760', 'Kung-Chi-Kuei': 'Q10944425', 'Association for the Regeneration of China': 'Q1374268',
+      'Hung-Men': 'Q213387', 'Min-Pao': 'Q11129043', 'Fivefold Constitution': 'Q7260455', 'Constitution of Five Forms': 'Q7260455',
+      'Constitution of Five Grades': 'Q7260455', 'Three Principles': 'Q260998', 'San-Min-Chu': 'Q260998', 'Provisional Constitution': 'Q833889',
+      'Banking Consortium': 'Q113169113', 'Banking Consortium of the Four Powers': 'Q113169113', 'war with France': 'Q706183', 'Kwantung rising': 'Q1632838',
+      'seventy-two heroes': 'Q13569481', 'Wuhan rising': 'Q339291', 'Treaty of 1900': 'Q672556', 'Eight foreign Powers': 'Q320404', Hupeh: 'Q28411551',
+      Kwantung: 'Q28411078', 'Kwantung Province': 'Q9574619', Hanyang: 'Q1205133', 'districts of Lian': 'Q11064185', 'Koko-nor': 'Q201294', Hwangho: 'Q7355',
+      'River Hwai': 'Q213576', Hsikiang: 'Q216941', 'Chen-Nan-Kwang': 'Q2227338', 'Pekin-Kalgan': 'Q10883162', 'Pekin-Mukden': 'Q10883146',
+      'Pekin-Hankow': 'Q3381170', 'Tientsin-Pukow': 'Q11978605',
+      // the dynasties, by the translator's spellings: Chow is Zhou; Chien is Qin, and so is the Ching that built the wall
+      // (c02-p14, c02-p15) and the Tsing beside the Tang (c10-p13); every other Ching or Tsing is the Manchu house
+      'Chow dynasty': 'Q35216', 'Chien dynasty': 'Q7183', 'Chien dynasties': 'Q7183', 'Han dynasty': 'Q7209', 'Ming dynasty': 'Q9903', Ming: 'Q9903',
+      'Manchu dynasty': 'Q8733', 'Tai-Tsing dynasty': 'Q8733', 'Tsing dynasty': 'Q8733', Tsing: 'Q8733', 'Ching dynasty': 'Q8733',
+      ...at('Ching dynasty', 'Q7183', 'c02-p14#1', 'c02-p14#2', 'c02-p15'), ...at('Tsing', 'Q7183', 'c10-p13'),
+      ...at('Tang', 'Q9683', 'c10-p13'), ...at('Tan', 'Q9683', 'c01-p42'),
+      // the states of the text's day
+       Japan: 'Q188712', Russia: 'Q34266', Germany: 'Q43287', France: 'Q70802', England: 'Q174193', 'Great Britain': 'Q174193', Britain: 'Q174193', America: 'Q30', 'New World': 'Q828',
+      ...at('France', null, 'c01-p55', 'c04-p16#1', 'c04-p16#2', 'c04-p16#3', 'c04-p19#1', 'c04-p19#2', 'c04-p19#3'), ...at('England', 'Q161885', 'c04-p17'), ...at('Great Britain', 'Q161885', 'c03-p23#1', 'c03-p23#2', 'c10-p05'), ...at('Britain', 'Q161885', 'c04-p17'),
+      Egypt: 'Q127861', ...at('Egypt', 'Q11768', 'c01-p91', 'c01-p95', 'c02-p38'), Italy: null, Austria: 'Q28513', Rome: 'Q1747689', India: null,
+      'Chinese Republic': 'Q13426199', Republic: null, Kuomintang: 'Q31113', Formosa: 'Q22502', Turkestan: 'Q1315785',
+      Canton: 'Q16572', Yangchen: 'Q16572', Nankin: 'Q16666', Nanking: 'Q16666', Pekin: 'Q956', Tientsin: 'Q11736', Hankow: 'Q1208250', Manilla: 'Q1461', 'San-Francisco': 'Q62',
+      // Hupeh and Kwantung are the provinces of the Tsing where Sun tells of the years before 1911, and Kwantung that of the Republic after it
+      ...at('Hupeh', null, 'c01-p96'), ...at('Hunan', null, 'c01-p96'),
+      ...at('Kwantung', 'Q9574619', 'c05-p18', 'c05-p20#1', 'c05-p20#2', 'c09-p04', 'c09-p40#1', 'c09-p40#2', 'c09-p40#3', 'c09-p41'),
+      // Suez is the canal of the plan of 1859; the neck of land and the old plans have no entry
+      Suez: null, Washington: 'Q23', Lincoln: 'Q91', Wilson: 'Q34296', Bonaparte: 'Q517', Disraeli: 'Q82006', Proudhon: 'Q5749', Laplace: 'Q44481', Pasteur: 'Q529', Spinoza: 'Q35802', Confucius: 'Q4604', Clemenceau: 'Q171730',
+      'Spirit of Laws': 'Q514727', 'The Spirit of Laws': 'Q514727', Montesquieu: 'Q15975',
+      // the war of 1914, and the peace of 1919; the other "Peace Conference" is that of North and South in China
+      'Great War': 'Q361', 'European War': 'Q361', 'world war': 'Q361', 'Imperialist war': 'Q361',
+      'Peace Conference': null, ...at('Peace Conference at Versailles', 'Q199820', 'c09-p42'),
+      'Boxer Rebellion': 'Q150229', 'Boxer movement': 'Q150229', Boxers: 'Q150229', 'Great English Revolution': 'Q5378358',
+      'Revolution of 1911': 'Q190517', 'Chinese revolution': 'Q190517', Consortium: 'Q113169113',
+      // Lian is the old prefecture of Lianzhou in the south, not the Liang of the Five Dynasties
+      Lian: null, 'three principles': 'Q260998', ...at('Lian', 'Q11064185', 'c08-p49', 'c08-p51', 'c08-p52'), Tsian: null,
+      // one word for two things, or a name no item is certain for
+      ...untag('Tan', 'Tang', 'Columbia', 'State of Columbia', 'Our Party', 'North', 'South', 'West', 'East', 'Press', 'Star', 'Golden Age', 'Sun-Wu', 'Mencius', 'Meng-Sin', 'Lao-tze', 'Versailles', 'Taiwan', 'Court', 'Senate', 'Cabinet', 'Presidency', 'English Constitution', 'Yellow', 'State', 'Party', 'League', 'Union', 'Congress', 'Parliament', 'Stone Age', 'North Star', 'Chin', 'paper'),
+      ...at('League of Nations', 'Q38130', 'c07-p37', 'c07-p39'),
+      // the seas, rivers, canals and lands by the names the index has them under
+      'Suez Canal Company': 'Q959814', 'de Lesseps': 'Q209169', 'Progress and Poverty': 'Q2896920', 'Suez Canal': 'Q899', 'Panama Canal': 'Q7350', 'Grand Canal': 'Q31347', 'Mediterranean Sea': 'Q4918', Mediterranean: 'Q4918', 'Red Sea': 'Q23406', 'Baltic Sea': 'Q545', Asia: 'Q48', Atlantic: 'Q97', 'Far East': 'Q42225',
+      Tibet: 'Q17252', Manchuria: 'Q81126', Peru: 'Q419', 'Indo-China': 'Q185682', 'French Indo-China': 'Q185682', 'Genghis-Khan': 'Q720', Shantung: 'Q43407', Shansi: 'Q46913',
+      Yangtse: 'Q5413', 'Yangtze-kiang': 'Q5413', 'Yangtze River': 'Q5413',
+      // Mongolia under Russian influence is Outer Mongolia; elsewhere the word means the whole Mongol country, for which the index has only
+      // the state of today. The Philippines and Singapore of the time have items of their own whose names other books' words would follow, so
+      // they stay plain (where c08-p10 has the Philippines, English Wikipedia, Revive China Society, revision 1371966922, has Honolulu: the print is kept)
+      ...at('Mongolia', 'Q909566', 'c09-p13'), ...untag('Mongolia', 'Philippines', 'Philippine Islands', 'Philippine islands', 'Singapore'),
+      ...at('Referendum', null, 'c10-p40'),
+      ...at('Indo-China', null, 'c01-p90'), 'five dynasties': 'Q242115', 'second revolution': 'Q2752928',
+      // the League under the name it had at Tokyo; the army of 1900 is not the book; the book Liberty is not the idea
+      ...at('National League', 'Q950326', 'c09-p05'), ...at('Revolutionary Army', null, 'c08-p31'), ...at('Liberty', null, 'c10-p06', 'c10-p25'),
+      European: 'Q46', Russian: null, Allies: 'Q215669', 'productive labour': 'Q7247853',
+      // whole names, so no half stands alone; a book of travels and a subscriber of Annam have no item found
+      'Brother Huan-Kai-Tsiang': 'Q706842', ...untag('Colonel', 'Governor-Generalship', 'Hsus-Shu-Chi', 'Huang-Tsin-Nan', 'Portuguese', 'Beside', 'Meanwhile'),
+    },
+  },
+  {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
     // types them from a scan of that edition.
@@ -18285,6 +18948,14 @@ const DEATH_SOURCES = {
   'L. S. Amery': 'Wikisource, Author:Leopold Charles Maurice Stennett Amery, gives 1873–1955; English Wikipedia, Leo Amery, gives 16 September 1955; both read 20 December 2026',
   'D. G. Hogarth': 'Wikisource, Author:David George Hogarth, gives 1862–1927, read 20 December 2026',
   'Arthur James Balfour': 'Wikisource, Author:Arthur James Balfour, gives 1848–1930, read 20 December 2026',
+  'Theodor Herzl': `${wdLater('Q44003', 1904, '25 December 2026')} (3 July 1904); English Wikipedia, Theodor Herzl, revision 1388663233, gives 3 July 1904, read the same day`,
+  'Sylvie d’Avigdor': `${wdLater('Q15929708', 1954, '25 December 2026')}; Wikisource, Author:Sylvie d’Avigdor, revision 15193671, gives 1954, read the same day`,
+  'Jacob De Haas': `${wdLater('Q1677683', 1937, '25 December 2026')} (21 March 1937); English Wikipedia, Jacob de Haas, revision 1377671947, gives 21 March 1937, read the same day`,
+  'Sun Yat-sen': `${wdLater('Q8573', 1925, '25 December 2026')} (12 March 1925); English Wikipedia, Sun Yat-sen, revision 1392338404, gives 12 March 1925, read the same day`,
+  'Mahatma Gandhi': `${wdLater('Q1001', 1948, '25 December 2026')} (30 January 1948); English Wikipedia, Mahatma Gandhi, revision 1391562654, gives 30 January 1948, read the same day`,
+  'Vladimir Lenin': `${wdLater('Q1394', 1924, '25 December 2026')} (21 January 1924); Wikisource, Author:Vladimir Ilyich Lenin, gives public domain by a death in 1924, read the same day`,
+  // Step 8, Batch 8 (25 December 2026).
+  'Arthur Zimmermann': `${wdLater('Q57910', 1940, '25 December 2026')} (6 June 1940); Wikisource, Author:Arthur Zimmermann, gives 1864–1940, read the same day`,
   // Step 8, the D3 order's third batch (23 December 2026): the speech of Urban II at Clermont in Munro's English.
   'Pope Urban II': 'English Wikipedia, Pope Urban II, gives c. 1035 – 29 July 1099; Wikidata Q30578, date of death (P570) 1099; both read 23 December 2026',
   'Fulcher of Chartres': 'Wikidata Q5630, date of death (P570) 1127; English Wikipedia, Fulcher of Chartres, gives “c. 1059 – after 1128”; both read 23 December 2026',

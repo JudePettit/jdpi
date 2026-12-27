@@ -1,32 +1,32 @@
 {
-  "generated": "2026-12-26T15:49:04.266Z",
+  "generated": "2026-12-27T16:27:17.491Z",
   "ok": false,
-  "problems": 11,
+  "problems": 9,
   "failing": [
     {
       "name": "Scientific Briefing",
       "what": "science/briefing/data/stories.json",
-      "detail": "32 h old, limit 15 h (briefings-refresh.yml)"
+      "detail": "2 days old, limit 15 h (briefings-refresh.yml)"
     },
     {
       "name": "Realtime Calendar",
       "what": "calendar/data/2020s.json",
-      "detail": "7 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "8 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Month by Month",
       "what": "monthly/data/marks.json",
-      "detail": "7 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "8 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Scientific, Economics and Digital Briefings refresh",
       "what": "briefings-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-26 07:49 UTC: https://github.com/JudePettit/jdpi/actions/runs/51917785433"
+      "detail": "last scheduled run failure on 2026-12-27 07:48 UTC: https://github.com/JudePettit/jdpi/actions/runs/52077232924"
     },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-26 11:46 UTC: https://github.com/JudePettit/jdpi/actions/runs/51943157061"
+      "detail": "last scheduled run failure on 2026-12-27 11:53 UTC: https://github.com/JudePettit/jdpi/actions/runs/52104529535"
     },
     {
       "name": "Investor Impersonator refresh",
@@ -47,17 +47,7 @@
       "name": "National Analysis refresh",
       "what": "national-refresh.yml",
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
-    },
-    {
-      "name": "Economics Briefing on the site",
-      "what": "live econ/briefing/data/stories.json",
-      "detail": "the site serves a copy 7 h older than the repository"
-    },
-    {
-      "name": "Digital Briefing on the site",
-      "what": "live digital/briefing/data/stories.json",
-      "detail": "the site serves a copy 7 h older than the repository"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/51970601171"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/52137515524"
 }

@@ -1,0 +1,1107 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-27",
+ "input": "2026-12-27-ddb31ef76b4b",
+ "generated": "2026-12-27T15:27:22.939Z",
+ "updated": "2026-12-27T15:27:22.939Z",
+ "window": {
+  "from": "2026-12-26T13:00:35.004Z",
+  "to": "2026-12-27T13:00:35.004Z"
+ },
+ "storeGenerated": "2026-12-27T13:00:35.004Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 9,
+   "lead": "s1-7",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Iraq Militia Warns Residents Near U.S. Embassy To Move Away, Security Tightened In Baghdad",
+     "url": "https://www.huffpost.com/entry/iraq-militia-us-embassy-baghdad_n_6b2fbd56e4b08783e2775c04",
+     "published": "2026-12-26T13:17:49.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+     "published": "2026-12-26T18:51:15.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+     "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+     "published": "2026-12-26T14:58:04.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Iraq vows 'iron fist' response as militia threatens US embassy",
+     "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-26T15:45:00.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
+     "published": "2026-12-26T17:40:22.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave",
+     "url": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/",
+     "published": "2026-12-27T05:35:33.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Iraq Puts Baghdad Forces on Highest Alert After Iran-Backed Militia Threatens U.S. Embassy",
+     "url": "https://amgreatness.com/2026/12/27/iraq-puts-baghdad-forces-on-highest-alert-after-iran-backed-militia-threatens-u-s-embassy/",
+     "published": "2026-12-27T10:24:39.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Iran-Backed Kataib Hezbollah Warns Residents to Clear Away From the U.S. Embassy in Baghdad as Iraq Puts Its Forces on Highest Alert",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-iran-backed-kataib-hezbollah-warns-residents-clear/",
+     "published": "2026-12-26T20:20:32.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Iraqi Counter-Terror Forces Scramble To Protect US Embassy After 'Resistance' Militia Threatens It",
+     "url": "https://www.zerohedge.com/geopolitical/iraqi-counter-terror-forces-scramble-protect-us-embassy-after-resistance-militia",
+     "published": "2026-12-26T16:00:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s1-1",
+       "s1-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s1-3",
+       "s1-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s1-5",
+       "s1-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s1-7",
+       "s1-8",
+       "s1-9"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 6,
+   "lead": "s2-2",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "US Warship Sighted Off Cuban Coast as Trump Threatens Invasion",
+     "url": "https://truthout.org/articles/us-warship-sighted-off-cuban-coast-as-trump-threatens-invasion/",
+     "published": "2026-12-26T18:00:07.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US warship spotted off Cuba coast sparks military strike fears",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+     "published": "2026-12-26T17:36:44.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "published": "2026-12-26T21:04:40.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Cubans spot US Navy warship off coast over Christmas",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
+     "published": "2026-12-26T14:31:25.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Warships, Military Flights and Airspace Closures Raise Fears of U.S. Invasion of Cuba",
+     "url": "https://amgreatness.com/2026/12/27/warships-military-flights-and-airspace-closures-raise-fears-of-u-s-invasion-of-cuba/",
+     "published": "2026-12-27T10:24:24.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones?",
+     "url": "https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones",
+     "published": "2026-12-27T00:55:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s2-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s2-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s2-5",
+       "s2-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 5,
+   "lead": "s3-2",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
+     "url": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18",
+     "published": "2026-12-26T15:38:41.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/",
+     "published": "2026-12-26T16:16:53.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+     "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+     "published": "2026-12-26T16:58:49.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+     "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+     "published": "2026-12-26T21:11:33.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia restarts strikes across Ukraine",
+     "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+     "published": "2026-12-26T14:18:37.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "url": "https://www.washingtontimes.com/news/2026/dec/26/russia-hits-kyiv-missiles-christmas-truce-ends-killing-1/",
+     "published": "2026-12-26T14:16:58.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Russia launches deadly missile attack on Ukraine hours after Christmas ceasefire ends",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObk44R1VrczZVOW9oWUNEQ05kd1lDeENNRVB2Y3R6YWNoZjZWNWhpYnU1bWJSS0QxN0JJRm4zYWpwSVNyclN4Y3ZXWEN0enZWSVFucnFMaFR5T2FnbWo2b2pITGxfOVFBQi1CV2J6OUNRbm85TF9XSVpET1pTXzVXa003ckpDV0hhcjlRNlhZYTdOampRaHU0ZXZmaXIxbFI1VkZUeGdCdG9oN3BiZ3FGNmNwNzRKc0U?oc=5",
+     "published": "2026-12-26T20:08:23.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s3-2",
+       "s3-3",
+       "s3-4",
+       "s3-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s3-7"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "lead": "s4-1",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Pro-Netanyahu Protesters Clash With Israeli Police, Set Fires",
+     "url": "https://www.huffpost.com/entry/israel-netanyahu-protest-fires_n_6b3025ade4b03813b7a7043a",
+     "published": "2026-12-26T20:42:45.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+     "published": "2026-12-27T09:13:58.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Dozens injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/26/right-wing-protests-netanyahu-eisenkot/3181798334645/",
+     "published": "2026-12-27T01:37:38.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T08:44:00.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Pro-Netanyahu supporters clash with police, set fires",
+     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+     "published": "2026-12-27T09:51:51.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "lead": "s5-1",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+     "url": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932",
+     "published": "2026-12-27T02:49:47.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US raises pressure on Cuba amid signs of possible military action",
+     "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+     "published": "2026-12-27T03:34:16.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "At least 31 police officers injured as anti-government protests continue in Israel",
+     "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+     "published": "2026-12-27T09:39:34.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+     "url": "https://www.washingtontimes.com/news/2026/dec/26/israeli-leader-warns-immediate-threat-anti-government-protest/",
+     "published": "2026-12-26T19:36:08.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s5-2",
+       "s5-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s5-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israel Targets Senior Hezbollah Leader in Lebanon",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+     "published": "2026-12-26T22:26:50.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T10:53:00.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+     "published": "2026-12-27T07:00:36.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s6-2",
+       "s6-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+     "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+     "published": "2026-12-26T21:15:35.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Hezbollah confirms death of chief of staff in Israeli strike",
+     "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+     "published": "2026-12-27T09:31:58.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+     "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T06:17:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s7-2",
+       "s7-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "lead": "s8-2",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Waltz says Cuba’s regime is ‘losing its footing, it’s shaky’",
+     "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+     "published": "2026-12-26T16:14:11.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+     "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+     "published": "2026-12-26T15:25:28.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+     "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
+     "published": "2026-12-27T00:36:16.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s8-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s8-2",
+       "s8-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-3",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-26T19:00:00.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "39 dead after back-to-back stampedes for Christmas food",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/26/nigeria-2-stampedes-39-dead/8981798306699/",
+     "published": "2026-12-26T17:44:35.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://www.washingtontimes.com/news/2026/dec/26/20-women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "published": "2026-12-26T15:51:29.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s9-1",
+       "s9-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s9-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-1",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "published": "2026-12-26T13:09:31.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Boko Haram attacks kill 56 in Chad",
+     "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+     "published": "2026-12-26T16:56:53.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+     "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+     "published": "2026-12-26T15:26:54.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s10-1",
+       "s10-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

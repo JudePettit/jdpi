@@ -1,0 +1,754 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-27",
+ "id": "2026-12-27-ddb31ef76b4b",
+ "generated": "2026-12-27T15:27:22.939Z",
+ "window": {
+  "from": "2026-12-26T13:00:35.004Z",
+  "to": "2026-12-27T13:00:35.004Z"
+ },
+ "storeGenerated": "2026-12-27T13:00:35.004Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 9,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 2,
+    "right": 2,
+    "far_right": 3
+   },
+   "written5": true,
+   "lead": "s1-7",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Iraq Militia Warns Residents Near U.S. Embassy To Move Away, Security Tightened In Baghdad",
+     "url": "https://www.huffpost.com/entry/iraq-militia-us-embassy-baghdad_n_6b2fbd56e4b08783e2775c04",
+     "published": "2026-12-26T13:17:49.000Z",
+     "summary": "Iraq’s heavily armed Kataib Hezbollah militia on Saturday warned people living near the US embassy in Baghdad to move away"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+     "published": "2026-12-26T18:51:15.000Z",
+     "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country."
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+     "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+     "published": "2026-12-26T14:58:04.000Z",
+     "summary": "Iraq’s interior ministry issued a heavy security force response in the country’s capital city after an Iran-backed militia threatened the U.S. Embassy in Baghdad on Saturday. Interior Minister Yasser al-Maliki directed the ministry’s securi"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Iraq vows 'iron fist' response as militia threatens US embassy",
+     "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-26T15:45:00.000Z",
+     "summary": "Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia."
+    },
+    {
+     "id": "s1-5",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
+     "published": "2026-12-26T17:40:22.000Z",
+     "summary": "Iraq ordered a major security deployment across Baghdad on Saturday after the Iran-backed militia Kataib Hezbollah threatened the U.S. Embassy. Interior Minister Yasser al-Maliki directed security forces to deploy in large numbers throughou"
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Iraq puts forces on highest alert after Kataib Hezbollah warns residents near US Embassy to leave",
+     "url": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/",
+     "published": "2026-12-27T05:35:33.000Z",
+     "summary": "The Iran-backed militia Kataib Hezbollah threatened business partners of Prime Minister Ali al-Zaidi."
+    },
+    {
+     "id": "s1-7",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Iraq Puts Baghdad Forces on Highest Alert After Iran-Backed Militia Threatens U.S. Embassy",
+     "url": "https://amgreatness.com/2026/12/27/iraq-puts-baghdad-forces-on-highest-alert-after-iran-backed-militia-threatens-u-s-embassy/",
+     "published": "2026-12-27T10:24:39.000Z",
+     "summary": "Kataib Hezbollah told residents near the embassy to stay at least 250 meters away starting at 6 p.m. Saturday. Source"
+    },
+    {
+     "id": "s1-8",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: Iran-Backed Kataib Hezbollah Warns Residents to Clear Away From the U.S. Embassy in Baghdad as Iraq Puts Its Forces on Highest Alert",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-iran-backed-kataib-hezbollah-warns-residents-clear/",
+     "published": "2026-12-26T20:20:32.000Z",
+     "summary": "Baghdad went on edge Saturday after an Iran-backed Iraqi militia warned civilians to clear out from around the American Embassy. The post BREAKING: Iran-Backed Kataib Hezbollah Warns Residents to Clear Away From the U.S. Embassy in Baghdad"
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Iraqi Counter-Terror Forces Scramble To Protect US Embassy After 'Resistance' Militia Threatens It",
+     "url": "https://www.zerohedge.com/geopolitical/iraqi-counter-terror-forces-scramble-protect-us-embassy-after-resistance-militia",
+     "published": "2026-12-26T16:00:00.000Z",
+     "summary": "Iraqi Counter-Terror Forces Scramble To Protect US Embassy After 'Resistance' Militia Threatens It Iran-backed militia are threatening the US Embassy in Baghdad, with tensions soaring in the Iraqi capital on Saturday, following weeks of eff"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 6,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s2-2",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "US Warship Sighted Off Cuban Coast as Trump Threatens Invasion",
+     "url": "https://truthout.org/articles/us-warship-sighted-off-cuban-coast-as-trump-threatens-invasion/",
+     "published": "2026-12-26T18:00:07.000Z",
+     "summary": "The military buildup comes after a months-long escalation of the illegal US blockade on the island."
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "US warship spotted off Cuba coast sparks military strike fears",
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+     "published": "2026-12-26T17:36:44.000Z",
+     "summary": "Tensions have escalated for months since Washington cut off fuel supplies to Cuba"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "published": "2026-12-26T21:04:40.000Z",
+     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options."
+    },
+    {
+     "id": "s2-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Cubans spot US Navy warship off coast over Christmas",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
+     "published": "2026-12-26T14:31:25.000Z",
+     "summary": "A United States Navy warship was spotted off the northern coast of Cuba over Christmas, raising questions about Washington’s intentions toward the communist-run island as President Donald Trump considers whether to use military force agains"
+    },
+    {
+     "id": "s2-5",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Warships, Military Flights and Airspace Closures Raise Fears of U.S. Invasion of Cuba",
+     "url": "https://amgreatness.com/2026/12/27/warships-military-flights-and-airspace-closures-raise-fears-of-u-s-invasion-of-cuba/",
+     "published": "2026-12-27T10:24:24.000Z",
+     "summary": "President Trump said on Christmas Eve he would decide whether to invade within a \"period of time.\" Source"
+    },
+    {
+     "id": "s2-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones?",
+     "url": "https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones",
+     "published": "2026-12-27T00:55:00.000Z",
+     "summary": "As US Warship Sails Close To Cuba, Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones? A few noteworthy developments have emerged on the Cuba front over the past 24 hours amid mounting speculation over potential US military int"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s3-2",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
+     "url": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18",
+     "published": "2026-12-26T15:38:41.000Z",
+     "summary": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities."
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/26/ukraine-4-dead-russia-attacks-christmas-truce/1901798301391/",
+     "published": "2026-12-26T16:16:53.000Z",
+     "summary": "Russian bombs hit Kyiv Saturday soon after the Christmas cease-fire ended, focusing particularly on infrastructure like heat, water and electricity."
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+     "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+     "published": "2026-12-26T16:58:49.000Z",
+     "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vi"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+     "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+     "published": "2026-12-26T21:11:33.000Z",
+     "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia restarts strikes across Ukraine",
+     "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+     "published": "2026-12-26T14:18:37.000Z",
+     "summary": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital. The"
+    },
+    {
+     "id": "s3-6",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "url": "https://www.washingtontimes.com/news/2026/dec/26/russia-hits-kyiv-missiles-christmas-truce-ends-killing-1/",
+     "published": "2026-12-26T14:16:58.000Z",
+     "summary": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said."
+    },
+    {
+     "id": "s3-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Russia launches deadly missile attack on Ukraine hours after Christmas ceasefire ends",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObk44R1VrczZVOW9oWUNEQ05kd1lDeENNRVB2Y3R6YWNoZjZWNWhpYnU1bWJSS0QxN0JJRm4zYWpwSVNyclN4Y3ZXWEN0enZWSVFucnFMaFR5T2FnbWo2b2pITGxfOVFBQi1CV2J6OUNRbm85TF9XSVpET1pTXzVXa003ckpDV0hhcjlRNlhZYTdOampRaHU0ZXZmaXIxbFI1VkZUeGdCdG9oN3BiZ3FGNmNwNzRKc0U?oc=5",
+     "published": "2026-12-26T20:08:23.000Z",
+     "summary": "Russia launches deadly missile attack on Ukraine hours after Christmas ceasefire ends One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s4-1",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Pro-Netanyahu Protesters Clash With Israeli Police, Set Fires",
+     "url": "https://www.huffpost.com/entry/israel-netanyahu-protest-fires_n_6b3025ade4b03813b7a7043a",
+     "published": "2026-12-26T20:42:45.000Z",
+     "summary": "Netanyahu called on demonstrators to protest against Israel’s new government, before protesters clashed with police and blocked a main highway in Tel Aviv on Saturday."
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+     "published": "2026-12-27T09:13:58.000Z",
+     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Dozens injured as pro-Netanyahu protesters clash with Israeli police",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/26/right-wing-protests-netanyahu-eisenkot/3181798334645/",
+     "published": "2026-12-27T01:37:38.000Z",
+     "summary": "Dozens of people were injured after thousands of supporters of former Israeli Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T08:44:00.000Z",
+     "summary": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies."
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Pro-Netanyahu supporters clash with police, set fires",
+     "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+     "published": "2026-12-27T09:51:51.000Z",
+     "summary": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netan"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s5-1",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+     "url": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932",
+     "published": "2026-12-27T02:49:47.000Z",
+     "summary": "Thousands of Israelis have gathered for the latest anti-government protests, with some clashing with police and blocking Tel Aviv's main highway."
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US raises pressure on Cuba amid signs of possible military action",
+     "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+     "published": "2026-12-27T03:34:16.000Z",
+     "summary": "The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible military action against the island nation in the coming days. Over a dozen U.S. Air Force tankers fl"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "At least 31 police officers injured as anti-government protests continue in Israel",
+     "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+     "published": "2026-12-27T09:39:34.000Z",
+     "summary": "New Israeli Prime Minister Gadi Eisenkot said it was a \"duty of our leadership to draw a clear line between legitimate and appropriate protest and dangerous and false incitement.\""
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+     "url": "https://www.washingtontimes.com/news/2026/dec/26/israeli-leader-warns-immediate-threat-anti-government-protest/",
+     "published": "2026-12-26T19:36:08.000Z",
+     "summary": "Israel's new prime minister warned against \"dangerous incitement\" and said several people had been arrested for threatening elected officials and \"plotting murder,\" as thousands of people gathered for the latest protests Saturday night."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s6-2",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israel Targets Senior Hezbollah Leader in Lebanon",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+     "published": "2026-12-26T22:26:50.000Z",
+     "summary": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment."
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T10:53:00.000Z",
+     "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+     "published": "2026-12-27T07:00:36.000Z",
+     "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut and that a funeral would take place at 2:30 pm local time."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+     "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+     "published": "2026-12-26T21:15:35.000Z",
+     "summary": "The Israeli military said it has “struck and eliminated” Hezbollah’s chief of staff in the Mount Lebanon area near Beirut, the closest Israeli attack to the Lebanese capital in several months."
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Hezbollah confirms death of chief of staff in Israeli strike",
+     "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+     "published": "2026-12-27T09:31:58.000Z",
+     "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+     "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T06:17:00.000Z",
+     "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 2,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s8-2",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Waltz says Cuba’s regime is ‘losing its footing, it’s shaky’",
+     "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+     "published": "2026-12-26T16:14:11.000Z",
+     "summary": "U.S. Ambassador to the United Nations Mike Waltz criticized Cuba on Saturday amid escalating threats from the Trump administration to launch a military intervention in the country. “The regime is losing its footing, it’s shaky,” Waltz said"
+    },
+    {
+     "id": "s8-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+     "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+     "published": "2026-12-26T15:25:28.000Z",
+     "summary": "Mike Waltz claims the Cuban regime is \"shaky\" and more isolated than ever, as a U.S. Navy warship was spotted off Cuba on Christmas Eve amid tensions."
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+     "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
+     "published": "2026-12-27T00:36:16.000Z",
+     "summary": "‘The regime is losing its footing’"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s9-3",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-26T19:00:00.000Z",
+     "summary": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar."
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "39 dead after back-to-back stampedes for Christmas food",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/26/nigeria-2-stampedes-39-dead/8981798306699/",
+     "published": "2026-12-26T17:44:35.000Z",
+     "summary": "Two unrelated stampedes for Christmas food giveaways ended in the deaths of 39 people in Nigeria."
+    },
+    {
+     "id": "s9-3",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "20 women killed in second Nigeria stampede during Christmas food distribution",
+     "url": "https://www.washingtontimes.com/news/2026/dec/26/20-women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "published": "2026-12-26T15:51:29.000Z",
+     "summary": "At least 20 women have been killed in a new stampede in the northeastern Nigerian state of Bauchi, the state governor and police said on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "published": "2026-12-26T13:09:31.000Z",
+     "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Boko Haram attacks kill 56 in Chad",
+     "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+     "published": "2026-12-26T16:56:53.000Z",
+     "summary": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups opera"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+     "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+     "published": "2026-12-26T15:26:54.000Z",
+     "summary": "At least 56 Chadian soldiers were killed and 145 others wounded in a five-hour gun battle with Boko Haram militants near the country’s border with Niger, in one of the deadliest attacks against Chad’s military in recent years. Gen. Chanane"
+    }
+   ]
+  }
+ ]
+}

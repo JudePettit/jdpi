@@ -1,0 +1,1552 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-28",
+ "input": "2026-12-28-4680f14cc3d6",
+ "generated": "2026-12-28T19:13:57.369Z",
+ "updated": "2026-12-28T19:13:57.369Z",
+ "window": {
+  "from": "2026-12-27T16:19:57.739Z",
+  "to": "2026-12-28T16:19:57.739Z"
+ },
+ "storeGenerated": "2026-12-28T16:19:57.739Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 12,
+   "lead": "s1-5",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Here's what to know about the US military strikes on Cuba",
+     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-marco-rubio-raul-castro-nicolas-maduro-port-b3109083.html",
+     "published": "2026-12-28T11:30:42.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "What to Know About the U.S. Military Strikes on Cuba",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+     "published": "2026-12-28T15:37:59.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Miami’s Little Havana erupts in celebrations after US strikes Cuba",
+     "url": "https://www.independent.co.uk/news/world/americas/little-havana-celebration-us-cuba-strike-trump-b3109137.html",
+     "published": "2026-12-28T16:00:14.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "left",
+     "outlet": "Vox",
+     "outletId": "vox",
+     "caution": false,
+     "access": "paid",
+     "headline": "What we know about the US attack on Cuba",
+     "url": "https://www.vox.com/politics/515804/us-attack-cuba-trump-congress",
+     "published": "2026-12-28T16:15:00.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says US military launched strike on Cuba",
+     "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-28T07:36:00.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+     "published": "2026-12-28T16:03:18.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Here's what to know about the US military strikes on Cuba",
+     "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
+     "published": "2026-12-28T13:51:24.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
+     "url": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
+     "published": "2026-12-28T14:54:08.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "US strikes Cuba: Military response would be 'suicide' for regime",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+     "published": "2026-12-28T15:22:10.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+     "published": "2026-12-28T09:03:20.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Why has the US launched an attack on Cuba?",
+     "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+     "published": "2026-12-28T14:19:07.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "BREAKING: U.S. Attacks Cuba With ‘Precision Strike’",
+     "url": "https://www.theamericanconservative.com/breaking-u-s-attacks-cuba-with-precision-strike/",
+     "published": "2026-12-28T13:32:40.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: President Trump Announces US Military Has Launched Precision Strike Against Cuba",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-trump-announces-us-military-has-launched-precision/",
+     "published": "2026-12-28T07:13:39.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Announces Precision U.S. Missile Strike on Cuba",
+     "url": "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
+     "published": "2026-12-28T08:29:23.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 3,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3",
+       "s1-4"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10",
+       "s1-11"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s1-12"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s1-13",
+       "s1-14"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 12,
+   "lead": "s2-11",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Trump says he won’t sign but won’t veto new restrictions on chip exports to China",
+     "url": "https://morningstaronline.co.uk/article/trump-he-wont-sign-wont-veto-new-restrictions-chip-exports-china",
+     "published": "2026-12-28T11:16:48.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will not sign chip export bill because it’s ‘not necessary’",
+     "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+     "published": "2026-12-27T22:55:46.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+     "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+     "published": "2026-12-28T00:24:00.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump reverses course, says he will not sign chip export bill",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+     "published": "2026-12-27T21:49:17.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-28T04:52:00.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "published": "2026-12-28T08:29:23.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump refuses to sign chip export controls but lets them become law",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+     "published": "2026-12-28T05:39:33.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will let export control bill become law without his signature",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "published": "2026-12-28T14:21:13.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
+     "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+     "published": "2026-12-27T20:14:41.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump to allow export-control bill to become law without his signature",
+     "url": "https://www.upi.com/Top_News/US/2026/12/27/artificial-intelligence-microchips-china/8291798417474/",
+     "published": "2026-12-28T00:42:44.000Z"
+    },
+    {
+     "id": "s2-11",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump says he won't sign chips export control bill but it can become law without him",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+     "published": "2026-12-27T21:56:45.000Z"
+    },
+    {
+     "id": "s2-12",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "NEW: President Trump Says He Is Not Signing the AI Chips Export Bill",
+     "url": "https://www.thegatewaypundit.com/2026/12/president-trump-says-he-is-not-signing-ai/",
+     "published": "2026-12-27T23:00:52.000Z"
+    },
+    {
+     "id": "s2-13",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Morning Greatness: Trump Says He’ll Let Chip Export Bill ‘Move Forward’ but Won’t Sign It",
+     "url": "https://amgreatness.com/2026/12/28/morning-greatness-trump-says-hell-let-chip-export-bill-move-forward-but-wont-sign-it/",
+     "published": "2026-12-28T08:43:30.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s2-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 8,
+      "headlines": [
+       "s2-2",
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6",
+       "s2-7",
+       "s2-8",
+       "s2-9",
+       "s2-10"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-11"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s2-12",
+       "s2-13"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 11,
+   "lead": "s3-7",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will ban money transfers between U.S. and Somalia",
+     "url": "https://www.upi.com/Top_News/US/2026/12/27/somalia-minnesota-donald-trump-money-transfer/1371798423069/",
+     "published": "2026-12-28T02:08:32.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+     "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+     "published": "2026-12-27T21:17:24.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+     "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+     "published": "2026-12-27T21:11:21.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump wants to stop Americans from sending money to Somalia",
+     "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+     "published": "2026-12-27T20:35:09.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+     "url": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+     "published": "2026-12-27T17:53:39.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump moves to ban US money transfers to Somalia via executive order",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4845073/trump-ban-us-money-transfers-somalia-executive-order/",
+     "published": "2026-12-27T19:20:06.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump plans ban on money transfers from U.S. to Somalia",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdjVTZ2JfWHN4SWVRR3YwZDB3U2ZfbmRKaEVKbGR5NWtRcERlVWI4S1JJbUU2TlJmWDVvUXlvaGFwZG9tSGc0WnB0bTlCZ1hOem1xZjdZT3ZDcnN3bThlekotcG9BOEM2NVFpdVR1SDhkTkJtdC1hTmgtQ3hVdFNSQUJqRGtwM1JuSDRlN3JR?oc=5",
+     "published": "2026-12-28T00:48:29.000Z"
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Moves to Ban Money Transfers From U.S. to Somalia, Citing ‘Scammers’",
+     "url": "https://amgreatness.com/2026/12/28/trump-moves-to-ban-money-transfers-from-u-s-to-somalia-citing-scammers/",
+     "published": "2026-12-28T08:00:11.000Z"
+    },
+    {
+     "id": "s3-9",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: President Trump GOES OFF on Somali “Scammers” – Announces Plans to Ban Money Transfers to Somalia",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-president-trump-goes-somali-scammers-announces-plans/",
+     "published": "2026-12-27T18:00:48.000Z"
+    },
+    {
+     "id": "s3-10",
+     "side": "far_right",
+     "outlet": "PJ Media",
+     "outletId": "pjmedia",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Bans Money Transfers to Somalia",
+     "url": "https://pjmedia.com/catherinesalgado/2026/12/27/trump-bans-money-transfers-to-somalia-now-defund-un-somali-forces-n4960828",
+     "published": "2026-12-27T18:45:27.000Z"
+    },
+    {
+     "id": "s3-11",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump to Ban Remittances from U.S. to Somalia",
+     "url": "https://www.breitbart.com/politics/2026/12/27/trump-to-ban-remittances-from-u-s-to-somalia/",
+     "published": "2026-12-27T20:34:52.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s3-1",
+       "s3-2",
+       "s3-3",
+       "s3-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s3-5",
+       "s3-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 5,
+      "headlines": [
+       "s3-7",
+       "s3-8",
+       "s3-9",
+       "s3-10",
+       "s3-11"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 7,
+   "lead": "s4-3",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Bangladesh won’t let me in but I will try again next month, says ousted PM Hasina",
+     "url": "https://morningstaronline.co.uk/article/bangladesh-wont-let-me-i-try-again-next-month-ousted-hasina",
+     "published": "2026-12-28T12:44:30.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+     "published": "2026-12-28T13:12:47.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+     "published": "2026-12-28T10:58:53.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+     "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-28T02:53:00.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Bangladesh denies entry to exiled former Prime Minister Sheikh Hasina",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/India-Bangladesh-sheikh-hasina-denied-entry/9841798458605/",
+     "published": "2026-12-28T13:45:28.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+     "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+     "published": "2026-12-28T09:49:20.000Z"
+    },
+    {
+     "id": "s4-7",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+     "published": "2026-12-28T06:25:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s4-3",
+       "s4-4",
+       "s4-5",
+       "s4-6",
+       "s4-7"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 6,
+   "lead": "s5-1",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Six hospitalized following targeted shooting at California Sikh temple",
+     "url": "https://www.upi.com/Top_News/US/2026/12/28/California-Sikh-temple-shooting/3201798440231/",
+     "published": "2026-12-28T07:24:08.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "6 hospitalized, 1 arrested after shooting at Sikh temple in California, sheriff’s office says",
+     "url": "https://thehill.com/homenews/6303501-6-hospitalized-1-arrested-after-shooting-at-sikh-temple-in-california-sheriffs-office-says/",
+     "published": "2026-12-28T16:05:08.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Six injured in California Sikh temple shooting police say was a ‘targeted incident’",
+     "url": "https://www.washingtonexaminer.com/news/crime/4845397/six-injured-california-sikh-temple-shooting-targeted-incident-one-suspect-arrested/",
+     "published": "2026-12-28T16:10:55.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Mass shooting injures 6 at Sikh temple in California",
+     "url": "https://www.washingtontimes.com/news/2026/dec/28/mass-shooting-injures-6-sikh-temple-california/",
+     "published": "2026-12-28T11:43:01.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Shooting at Sikh Temple in California leaves multiple people injured, suspect in custody",
+     "url": "https://www.dailymail.com/news/article-16396953/Shooting-Sikh-Temple-California-suspect-custody.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-28T05:38:23.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "DEVELOPING: At Least 7 Injured in Shooting at Sikh Temple in California, 1 Suspect Arrested",
+     "url": "https://www.thegatewaypundit.com/2026/12/developing-multiple-shot-sikh-temple-california/",
+     "published": "2026-12-28T04:10:52.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s5-1",
+       "s5-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 3,
+      "headlines": [
+       "s5-3",
+       "s5-4",
+       "s5-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 6,
+   "lead": "s6-3",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+     "published": "2026-12-27T21:06:46.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Cameroon detains rap concert organisers after 21 killed in crowd crush",
+     "url": "https://www.independent.co.uk/news/world/africa/cameroon-tiakola-concert-deaths-sadi-b3109067.html",
+     "published": "2026-12-28T11:02:00.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Cameroon: Many killed in Tiakola concert crush",
+     "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T17:10:00.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "21 die in crush at Tiakola concert in Cameroon",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/27/cameroon-concert-crush/1711798392113/",
+     "published": "2026-12-27T18:40:55.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+     "published": "2026-12-28T01:13:42.000Z"
+    },
+    {
+     "id": "s6-6",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "At least 21 people are crushed to death at French rapper's show in Cameroon",
+     "url": "https://www.dailymail.com/news/article-16395837/21-people-crushed-death-French-rappers-Cameroon.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-27T20:33:07.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s6-1",
+       "s6-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s6-3",
+       "s6-4",
+       "s6-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s6-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 6,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+     "published": "2026-12-27T20:41:01.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia's student movement declares victory in presidential election",
+     "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T20:31:00.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+     "published": "2026-12-27T21:08:48.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory",
+     "published": "2026-12-27T21:02:54.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+     "published": "2026-12-28T09:47:14.000Z"
+    },
+    {
+     "id": "s7-6",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Student List candidate Radomir Saicic wins Serbian presidential election",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/Serbia-presidential-election-victory-for-student-led-candidate/2011798465791/",
+     "published": "2026-12-28T15:48:12.000Z"
+    },
+    {
+     "id": "s7-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Serbia election: Who is Radomir Saicic, the declared winner?",
+     "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
+     "published": "2026-12-28T15:06:04.000Z"
+    },
+    {
+     "id": "s7-8",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Inside the student movement reshaping Serbia",
+     "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+     "published": "2026-12-27T19:06:15.000Z"
+    },
+    {
+     "id": "s7-9",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Student movement declares victory of candidate Radomir Saicic in Serbia's presidential elections",
+     "url": "https://www.dailymail.com/news/article-16396399/Serbia-presidential-elections-protest-movements-candidate.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-27T21:29:17.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s7-1",
+       "s7-2",
+       "s7-3",
+       "s7-4",
+       "s7-5",
+       "s7-6",
+       "s7-7",
+       "s7-8"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-9"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 6,
+   "lead": "s8-1",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
+     "url": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
+     "published": "2026-12-28T08:27:31.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+     "published": "2026-12-28T03:37:58.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore charges Megaspeed in Nvidia chip investigation",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/singapore-Megaspeed-charged/1301798433389/",
+     "published": "2026-12-28T06:19:56.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "published": "2026-12-28T04:04:59.000Z"
+    },
+    {
+     "id": "s8-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEJORE5NaU43Qk5OaEROd3FCcHdnWmZGUHdiNDdsNUJpODZ1ejEwdkF6QzZjQWRod0pWRHUxb2doUGUwdDRiTzF5Rm90OHNCQTJwb1pwdzQ0S25iT2lOc2FIbGJaMXJBdW1SN2l2OG9Cc1RyaDdqZjlHOHIxRWVab01MTnRic1QxalZBQXFKS002TmM5TGtvRElFNWlQaUxtVjBRMTZPUQ?oc=5",
+     "published": "2026-12-28T05:45:00.000Z"
+    },
+    {
+     "id": "s8-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Megacharged, For Real: Singapore Ties Megaspeed To $162 Million In Nvidia Servers, And The Trail Looks Familiar",
+     "url": "https://www.zerohedge.com/technology/megacharged-real-singapore-ties-megaspeed-162-million-nvidia-servers-and-trail-looks",
+     "published": "2026-12-28T14:30:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s8-1",
+       "s8-2",
+       "s8-3",
+       "s8-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s8-5",
+       "s8-6"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 5,
+   "lead": "s9-2",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Hezbollah holds funeral for top military commander killed in Israeli strike",
+     "url": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html",
+     "published": "2026-12-27T22:16:28.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+     "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+     "published": "2026-12-27T21:11:00.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+     "published": "2026-12-27T16:40:24.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Israeli airstrike kills top Hezbollah military commander as Eisenkot government takes over",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/israeli-airstrike-kills-top-hezbollah-military-commander-eisenkot/",
+     "published": "2026-12-27T17:01:26.000Z"
+    },
+    {
+     "id": "s9-5",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran War Day 303: IDF Kills Top Hezbollah Commander",
+     "url": "https://www.theamericanconservative.com/iran-war-day-303-idf-kills-top-hezbollah-commander/",
+     "published": "2026-12-27T17:45:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s9-2",
+       "s9-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s9-4",
+       "s9-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 5,
+   "lead": "s10-4",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine’s FP-7: The homegrown ballistic missile that gives Kyiv much-needed boost",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-fp-7-homemade-ballistic-missile-russia-strike-b3109038.html",
+     "published": "2026-12-28T09:46:30.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+     "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+     "published": "2026-12-27T18:07:13.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: Kyiv strikes missile factory inside Russia amid warning of ‘another massive attack’",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
+     "published": "2026-12-28T15:54:53.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine uses own ballistic missiles in Russia strike, Zelensky says",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/27/ukraine-russia-zelensky-ballistic-missile/6401798397319/",
+     "published": "2026-12-27T20:14:08.000Z"
+    },
+    {
+     "id": "s10-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+     "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-27T17:38:00.000Z"
+    },
+    {
+     "id": "s10-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+     "published": "2026-12-28T14:56:56.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s10-1",
+       "s10-2",
+       "s10-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s10-4",
+       "s10-5",
+       "s10-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

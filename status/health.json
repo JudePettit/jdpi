@@ -1,32 +1,37 @@
 {
-  "generated": "2026-12-27T16:27:17.491Z",
+  "generated": "2026-12-28T20:14:34.193Z",
   "ok": false,
-  "problems": 9,
+  "problems": 10,
   "failing": [
     {
       "name": "Scientific Briefing",
       "what": "science/briefing/data/stories.json",
-      "detail": "2 days old, limit 15 h (briefings-refresh.yml)"
+      "detail": "4 days old, limit 15 h (briefings-refresh.yml)"
     },
     {
       "name": "Realtime Calendar",
       "what": "calendar/data/2020s.json",
-      "detail": "8 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "9 days old, limit 2 days (calendar-refresh.yml)"
+    },
+    {
+      "name": "Integration Hub catalogue",
+      "what": "integration/catalog.json",
+      "detail": "2 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Month by Month",
       "what": "monthly/data/marks.json",
-      "detail": "8 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "9 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Scientific, Economics and Digital Briefings refresh",
       "what": "briefings-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-27 07:48 UTC: https://github.com/JudePettit/jdpi/actions/runs/52077232924"
+      "detail": "last scheduled run failure on 2026-12-28 08:52 UTC: https://github.com/JudePettit/jdpi/actions/runs/52260481522"
     },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-27 11:53 UTC: https://github.com/JudePettit/jdpi/actions/runs/52104529535"
+      "detail": "last scheduled run failure on 2026-12-28 14:32 UTC: https://github.com/JudePettit/jdpi/actions/runs/52316050687"
     },
     {
       "name": "Investor Impersonator refresh",
@@ -49,5 +54,5 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/52137515524"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/52376710598"
 }

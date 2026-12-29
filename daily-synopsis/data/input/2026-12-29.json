@@ -1,0 +1,1006 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-29",
+ "id": "2026-12-29-39e083863374",
+ "generated": "2026-12-29T03:03:19.967Z",
+ "window": {
+  "from": "2026-12-28T01:46:06.980Z",
+  "to": "2026-12-29T01:46:06.980Z"
+ },
+ "storeGenerated": "2026-12-29T01:46:06.980Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 10,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 3,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s1-2",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump sparks MAGA revolt after launching ‘precision’ strike on Cuba: ‘Threat to absolutely no one’",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-strike-reaction-maga-b3109126.html",
+     "published": "2026-12-28T14:20:53.000Z",
+     "summary": "‘Can we not start a new war please, some of us are still trying to stop the last one,’ wrote Sen. Rand Paul"
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+     "published": "2026-12-28T16:03:18.000Z",
+     "summary": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves."
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+     "published": "2026-12-28T09:03:20.000Z",
+     "summary": "U.S. fighter jets destroyed four facilities in Cuba suspected of housing attack drones, President Trump said in a Truth Social post early Monday morning. Why it matters: The strikes mark a significant — but so far limited — escalation in th"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says US military launched strike on Cuba",
+     "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-28T07:36:00.000Z",
+     "summary": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates."
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Why has the US launched an attack on Cuba?",
+     "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+     "published": "2026-12-28T14:19:07.000Z",
+     "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "BREAKING: U.S. Attacks Cuba With ‘Precision Strike’",
+     "url": "https://www.theamericanconservative.com/breaking-u-s-attacks-cuba-with-precision-strike/",
+     "published": "2026-12-28T13:32:40.000Z",
+     "summary": "“We are locked and loaded and ready to go!” President Donald Trump wrote on social media. The post BREAKING: U.S. Attacks Cuba With ‘Precision Strike’ appeared first on The American Conservative."
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump faces MAGA revolt after US president ordered 'precision strike' on Cuba and threatens 'more powerful and severe attack' as Iran war continues",
+     "url": "https://www.dailymail.com/news/article-16397225/Trump-faces-MAGA-revolt-US-president-ordered-precision-strike-Cuba-threatens-powerful-severe-attack-Iran-war-continues.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-28T14:00:29.000Z",
+     "summary": "Mr Trump announced today that US bombers had struck at least four sites around Havana in the early hours and threatened a 'much more powerful and severe attack' if Cuba retaliated."
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Australian government updates travel advice for Cuba after Trump declared 'precision strike'",
+     "url": "https://www.dailymail.com/news/article-16397603/australia-cuba-america-strike-travel.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-28T14:16:21.000Z",
+     "summary": "SmartTraveller said Australians already in Cuba should leave and those who have booked trips should postpone them."
+    },
+    {
+     "id": "s1-9",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Schumer signals new Congress will hold Trump’s feet to the fire over Cuba ‘precision strike’",
+     "url": "https://www.washingtonexaminer.com/news/world/4845400/chuck-schumer-new-congress-trump-cuba-strike/",
+     "published": "2026-12-28T14:52:27.000Z",
+     "summary": "Senate Minority Leader Chuck Schumer (D-NY) on Monday condemned President Donald Trump’s overnight strike on Cuban military facilities, warning the White House that the incoming Democratic-controlled Congress will look to bar further milita"
+    },
+    {
+     "id": "s1-10",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Cubans pick through ruins of drone warehouse obliterated in 'precision strike' by US stealth jets as Trump refuses to rule out regime change and faces condemnation from world leaders",
+     "url": "https://www.dailymail.com/news/article-16397563/Cubans-pick-ruins-drone-warehouse-obliterated-precision-strike-US-stealth-jets-Trump-refuses-rule-regime-change-faces-condemnation-world-leaders.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-28T16:09:55.000Z",
+     "summary": "Photographs from the Casablanca area of the Cuban capital showed the devastation left by an overnight assault in which American forces fired in 32 laser-guided missiles."
+    },
+    {
+     "id": "s1-11",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Defense Secretary Pete Hegseth shares photos of Cuba's air and sea attack drones after Trump blitzed communist nation with '32 precision bombs'",
+     "url": "https://www.dailymail.com/news/article-16397627/Pete-Hegseth-drones-attack-Cuba-communist-Trump.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-28T19:29:58.000Z",
+     "summary": "Hegseth rolled out a number of images showing a number of rudimentary drones being assembled which had caused the early morning attack on Havana."
+    },
+    {
+     "id": "s1-12",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "BREAKING: President Trump Announces US Military Has Launched Precision Strike Against Cuba",
+     "url": "https://www.thegatewaypundit.com/2026/12/breaking-trump-announces-us-military-has-launched-precision/",
+     "published": "2026-12-28T07:13:39.000Z",
+     "summary": "President Trump very early Monday morning announced that the US launched a military strike against Cuba. The post BREAKING: President Trump Announces US Military Has Launched Precision Strike Against Cuba appeared first on The Gateway Pundi"
+    },
+    {
+     "id": "s1-13",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Announces Precision U.S. Missile Strike on Cuba",
+     "url": "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
+     "published": "2026-12-28T08:29:23.000Z",
+     "summary": "President Donald Trump said Monday the U.S. had successfully launched precision strikes to “eliminate\" Communist Cuba's burgeoning drone and missile program. The post Trump Announces Precision U.S. Missile Strike on Cuba appeared first on B"
+    },
+    {
+     "id": "s1-14",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Spox Crushes Bimbo Kamala Harris After She Condemns President Trump’s Precision Strikes on Drone Warehouse Units in Havana",
+     "url": "https://www.thegatewaypundit.com/2026/12/trump-spox-crushes-bimbo-kamala-harris-after-she/",
+     "published": "2026-12-28T23:00:04.000Z",
+     "summary": "We sure dodged a bullet. The post Trump Spox Crushes Bimbo Kamala Harris After She Condemns President Trump’s Precision Strikes on Drone Warehouse Units in Havana appeared first on The Gateway Pundit."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 5,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s2-3",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Bangladesh won’t let me in but I will try again next month, says ousted PM Hasina",
+     "url": "https://morningstaronline.co.uk/article/bangladesh-wont-let-me-i-try-again-next-month-ousted-hasina",
+     "published": "2026-12-28T12:44:30.000Z",
+     "summary": "FORMER Bangladeshi prime minister Sheikh Hasina said today she had not been allowed to return to her country, and would try again next month. Clashes over Ms Hasina’s declared return have seen protesters shot dead by police and rioters torc"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+     "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+     "published": "2026-12-28T13:12:47.000Z",
+     "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland."
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+     "published": "2026-12-28T10:58:53.000Z",
+     "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+     "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-28T02:53:00.000Z",
+     "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Bangladesh denies entry to exiled former Prime Minister Sheikh Hasina",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/India-Bangladesh-sheikh-hasina-denied-entry/9841798458605/",
+     "published": "2026-12-28T13:45:28.000Z",
+     "summary": "Exiled former Prime Minister Sheikh Hasina failed to make good on her pledge to return home after being turned back at the India-Bangladesh border."
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+     "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+     "published": "2026-12-28T09:49:20.000Z",
+     "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border c"
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+     "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+     "published": "2026-12-28T06:25:00.000Z",
+     "summary": "Bangladesh's ousted prime minister Sheikh Hasina has failed to return home, where she faces the death penalty, after trying to enter from India."
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+     "published": "2026-12-29T00:02:30.000Z",
+     "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 7,
+   "sides": {
+    "far_left": 1,
+    "left": 0,
+    "centre": 5,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s3-8",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Trump says he won’t sign but won’t veto new restrictions on chip exports to China",
+     "url": "https://morningstaronline.co.uk/article/trump-he-wont-sign-wont-veto-new-restrictions-chip-exports-china",
+     "published": "2026-12-28T11:16:48.000Z",
+     "summary": "DONALD TRUMP said on Sunday he would refuse to sign the Export Controls Modernisation Act, which is intended to stop China importing advanced computer chips. However, he said he would not veto the Act, so it will become law anyway. Mr Trump"
+    },
+    {
+     "id": "s3-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "published": "2026-12-28T08:29:23.000Z",
+     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump refuses to sign chip export controls but lets them become law",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+     "published": "2026-12-28T05:39:33.000Z",
+     "summary": "Trump had indicated as recently as Thursday that he would sign it, and has not explained why he changed his mind."
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-28T04:52:00.000Z",
+     "summary": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security."
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says he will let export control bill become law without his signature",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+     "published": "2026-12-28T14:21:13.000Z",
+     "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law."
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs major veteran benefits bill into law",
+     "url": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/",
+     "published": "2026-12-28T17:49:02.000Z",
+     "summary": "President Trump on Monday signed a major veterans benefits package into law, extending benefits and compensation for veterans, families and caregivers. The Major Richard Star Take Care of America’s Veterans Act, a bill that received biparti"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Watch live: Trump signs bipartisan veterans bill",
+     "url": "https://thehill.com/homenews/administration/6304329-trump-veterans-benefits-bill-signing/",
+     "published": "2026-12-28T16:16:08.000Z",
+     "summary": "President Trump on Monday will sign a veteran benefits bill that received bipartisan support. The Major Richard Star Take Care of America’s Veterans Act is designed to extend benefits and compensation for veterans, families and caregivers."
+    },
+    {
+     "id": "s3-8",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Morning Greatness: Trump Says He’ll Let Chip Export Bill ‘Move Forward’ but Won’t Sign It",
+     "url": "https://amgreatness.com/2026/12/28/morning-greatness-trump-says-hell-let-chip-export-bill-move-forward-but-wont-sign-it/",
+     "published": "2026-12-28T08:43:30.000Z",
+     "summary": "The WH is concerned the bill may prompt China to attack Taiwan, where most of the world's advanced AI chips are made. Source"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 7,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 4,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s4-5",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "published": "2026-12-28T14:33:25.000Z",
+     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump calls Federal Reserve ‘most dangerous enemy’ of United States",
+     "url": "https://www.upi.com/Top_News/US/2026/12/28/trump-calls-federal-reserve-greatest-threat-to-america/1791798483169/",
+     "published": "2026-12-28T18:57:38.000Z",
+     "summary": "On the eve of the United States launching military strikes on Cuba, President Donald Trump called the Federal Reserve the greatest threat to America."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
+     "url": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
+     "published": "2026-12-28T09:23:18.000Z",
+     "summary": "US President Donald Trump said on Sunday that the Federal Reserve was the country's \"most dangerous enemy,\" once again urging the US central bank to lower interest rates."
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says Fed a bigger enemy to US than China, Russia",
+     "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+     "published": "2026-12-28T17:42:39.000Z",
+     "summary": "President Trump on Sunday again blasted the Federal Reserve for raising interest rates, calling the central bank a greater enemy to the U.S. than China or Russia. “We should pay the lowest Interest Rates in the World because almost all of t"
+    },
+    {
+     "id": "s4-5",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump calls the Fed America’s ‘biggest and most dangerous enemy’ over China and Russia as he demands lower rates",
+     "url": "https://nypost.com/2026/12/28/business/trump-calls-fed-americas-biggest-and-most-dangerous-enemy-over-china-and-russia-as-he-demands-lower-rates/",
+     "published": "2026-12-28T15:39:01.000Z",
+     "summary": "Trump demanded that the central bank slash borrowing costs to the lowest levels in the world."
+    },
+    {
+     "id": "s4-6",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump: Fed. Reserve is nation’s ‘biggest and most dangerous enemy’",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWZieXgxVXNXLWppdHlSZTdPeGMtOHNUMG1tOHRUOUIyZW1SdENvQkR4MnVqMV9WY2R1cG84MHZtZDBBSGJ5UnprQlNvMHRITndFV3ZfY2tOWl9GNUtibko0eHJoSTgxZzA4ZE4zU0o5Wk9keFJaSG42bmZQRmNMUHVJaWozOW9PMFJZck9NOTZURGFuUEx3?oc=5",
+     "published": "2026-12-28T22:28:31.000Z",
+     "summary": "Trump: Fed. Reserve is nation’s ‘biggest and most dangerous enemy’ One America News Network"
+    },
+    {
+     "id": "s4-7",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Names America's \"Most Dangerous Enemy\", And He Picked The Man Who Runs It",
+     "url": "https://www.zerohedge.com/political/trump-names-americas-most-dangerous-enemy-and-he-picked-man-who-runs-it",
+     "published": "2026-12-28T13:45:00.000Z",
+     "summary": "Trump Names America's \"Most Dangerous Enemy\", And He Picked The Man Who Runs It President Trump on Sunday called the Federal Reserve \"our Country's biggest and most dangerous enemy,\" ranking it ahead of China and Russia because it keeps rai"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 1,
+    "right": 2,
+    "far_right": 3
+   },
+   "written5": false,
+   "lead": "s5-2",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Khanna calls for Democrats to impeach Trump after Cuba strikes",
+     "url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/",
+     "published": "2026-12-28T16:50:32.000Z",
+     "summary": "Rep. Ro Khanna (D-Calif.) on Monday said Democrats should make impeaching President Trump their first order of business when they regain control of Congress next month. “The first thing Democrats must do after being sworn in on January 3 is"
+    },
+    {
+     "id": "s5-2",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+     "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+     "published": "2026-12-28T15:37:54.000Z",
+     "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3."
+    },
+    {
+     "id": "s5-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Ro Khanna calls for Trump impeachment over Cuba strikes",
+     "url": "https://www.washingtonexaminer.com/news/house/4845434/ro-khanna-calls-trump-impeachment-cuba-strikes/",
+     "published": "2026-12-28T15:16:36.000Z",
+     "summary": "Rep. Ro Khanna (D-CA), a possible 2028 presidential contender, is calling for President Donald Trump to be impeached following U.S. strikes against military facilities in Cuba. “The first thing Democrats must do after being sworn in on Janu"
+    },
+    {
+     "id": "s5-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Here We Go… Ro Khanna Calls for Trump’s Impeachment Over Cuba Strike in Unhinged Video",
+     "url": "https://www.thegatewaypundit.com/2026/12/here-we-go-ro-khanna-calls-trumps-impeachment/",
+     "published": "2026-12-29T01:00:11.000Z",
+     "summary": "Democratic Rep. The post Here We Go… Ro Khanna Calls for Trump’s Impeachment Over Cuba Strike in Unhinged Video appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Ro Khanna Calls for Trump to Be Impeached Over Cuba Strike",
+     "url": "https://thenationalpulse.com/2026/12/28/ro-khanna-calls-for-trump-to-be-impeached-over-cuba-strike/",
+     "published": "2026-12-28T18:32:57.000Z",
+     "summary": "Representative Ro Khanna (D-CA) has called on Congress to impeach President Donald J. Trump following the administration’s decision to strike Havana, Cuba. Khanna Pushes Impeachment. Khanna’s call for impeachment follows the Trump administr"
+    },
+    {
+     "id": "s5-6",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Ro Khanna Says Democrats Must Impeach Trump as First Order of Business",
+     "url": "https://www.breitbart.com/politics/2026/12/28/ro-khanna-says-democrats-must-impeach-trump-as-first-order-of-business/",
+     "published": "2026-12-28T17:35:57.000Z",
+     "summary": "Democrats must impeach President Donald Trump as their first order of business, Rep. Ro Khanna (D-CA) said on Monday, despite Democrats previously claiming that they would be laser focused on affordability — the top issue for the American p"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 3,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s6-6",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Six hospitalized following targeted shooting at California Sikh temple",
+     "url": "https://www.upi.com/Top_News/US/2026/12/28/California-Sikh-temple-shooting/3201798440231/",
+     "published": "2026-12-28T07:24:08.000Z",
+     "summary": "Six people were hospitalized following a mass shooting at a California Sikh temple, according to authorities, who said a suspect has been detained."
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "6 hospitalized, 1 arrested after shooting at Sikh temple in California, sheriff’s office says",
+     "url": "https://thehill.com/homenews/6303501-6-hospitalized-1-arrested-after-shooting-at-sikh-temple-in-california-sheriffs-office-says/",
+     "published": "2026-12-28T16:05:08.000Z",
+     "summary": "Hundreds of people were at the temple when the shooting occurred, according to the San Joaquin County Sheriff's Office."
+    },
+    {
+     "id": "s6-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Six injured in California Sikh temple shooting police say was a ‘targeted incident’",
+     "url": "https://www.washingtonexaminer.com/news/crime/4845397/six-injured-california-sikh-temple-shooting-targeted-incident-one-suspect-arrested/",
+     "published": "2026-12-28T16:10:55.000Z",
+     "summary": "Six people were injured and one suspect is in custody following a Sunday shooting at a California Sikh temple, which local authorities described as a “targeted incident.” San Joaquin County Sheriff confirmed the arrest of one suspect and co"
+    },
+    {
+     "id": "s6-4",
+     "side": "right",
+     "outlet": "The Washington Times",
+     "outletId": "washingtontimes",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Mass shooting injures 6 at Sikh temple in California",
+     "url": "https://www.washingtontimes.com/news/2026/dec/28/mass-shooting-injures-6-sikh-temple-california/",
+     "published": "2026-12-28T11:43:01.000Z",
+     "summary": "A gunman wounded six people Sunday evening after opening fire on worshippers at a Sikh temple in California's Central Valley, police said."
+    },
+    {
+     "id": "s6-5",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Shooting at Sikh Temple in California leaves multiple people injured, suspect in custody",
+     "url": "https://www.dailymail.com/news/article-16396953/Shooting-Sikh-Temple-California-suspect-custody.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-28T05:38:23.000Z",
+     "summary": "Six people were hospitalized following a shooting at a Sikh temple in Lathrop, California, on Sunday. One suspect has been arrested."
+    },
+    {
+     "id": "s6-6",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "DEVELOPING: At Least 7 Injured in Shooting at Sikh Temple in California, 1 Suspect Arrested",
+     "url": "https://www.thegatewaypundit.com/2026/12/developing-multiple-shot-sikh-temple-california/",
+     "published": "2026-12-28T04:10:52.000Z",
+     "summary": "At least seven have been injured in a shooting at a Sikh Temple on Sunday evening in French Camp, California. The shooting at Gurdwara Sri Guru Hargobind Sahib was reported by KCRA. The post DEVELOPING: At Least 7 Injured in Shooting at Sik"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 6,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 4,
+    "right": 0,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore brings criminal charges against Megaspeed over alleged illegal transfers of Nvidia chips",
+     "url": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid",
+     "published": "2026-12-28T08:27:31.000Z",
+     "summary": "Megaspeed International, at the centre of a US investigation involving Nvidia, was charged on Monday in Singapore over the alleged illegal transfer of high-value servers containing Nvidia AI chips."
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+     "published": "2026-12-28T03:37:58.000Z",
+     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore charges Megaspeed in Nvidia chip investigation",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/singapore-Megaspeed-charged/1301798433389/",
+     "published": "2026-12-28T06:19:56.000Z",
+     "summary": "Singaporean authorities charged Megaspeed with conspiring to illegally transfer nearly $162 million worth of servers containing Nvidia chips."
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "published": "2026-12-28T04:04:59.000Z",
+     "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime."
+    },
+    {
+     "id": "s7-5",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEJORE5NaU43Qk5OaEROd3FCcHdnWmZGUHdiNDdsNUJpODZ1ejEwdkF6QzZjQWRod0pWRHUxb2doUGUwdDRiTzF5Rm90OHNCQTJwb1pwdzQ0S25iT2lOc2FIbGJaMXJBdW1SN2l2OG9Cc1RyaDdqZjlHOHIxRWVab01MTnRic1QxalZBQXFKS002TmM5TGtvRElFNWlQaUxtVjBRMTZPUQ?oc=5",
+     "published": "2026-12-28T05:45:00.000Z",
+     "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips One America News Network"
+    },
+    {
+     "id": "s7-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Megacharged, For Real: Singapore Ties Megaspeed To $162 Million In Nvidia Servers, And The Trail Looks Familiar",
+     "url": "https://www.zerohedge.com/technology/megacharged-real-singapore-ties-megaspeed-162-million-nvidia-servers-and-trail-looks",
+     "published": "2026-12-28T14:30:00.000Z",
+     "summary": "Megacharged, For Real: Singapore Ties Megaspeed To $162 Million In Nvidia Servers, And The Trail Looks Familiar Last Thursday, we said that Monday's court hearing in Singapore should fill in the two blanks in the case against Megaspeed: wha"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "sides": {
+    "far_left": 1,
+    "left": 2,
+    "centre": 1,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s8-2",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "far_left",
+     "outlet": "Truthout",
+     "outletId": "truthout",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump Says US Attacked Because Cuba Might Do “Something” at “Some Point”",
+     "url": "https://truthout.org/articles/trump-says-us-attacked-because-cuba-might-do-something-at-some-point/",
+     "published": "2026-12-28T22:03:26.000Z",
+     "summary": "“We had a very strong indication that — based upon fact — that something would have happened at some point,” Trump said."
+    },
+    {
+     "id": "s8-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Why has Trump attacked Cuba and what happens next?",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-strikes-us-cuba-port-havana-b3109037.html",
+     "published": "2026-12-28T14:39:19.000Z",
+     "summary": "Trump says that the US could launch further strikes if Cuba responds to the attack"
+    },
+    {
+     "id": "s8-3",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump Can’t Get His Story Straight on What Happens Next in Cuba",
+     "url": "https://newrepublic.com/post/219374/trump-cant-get-story-straight-what-happens-next-cuba",
+     "published": "2026-12-28T15:12:47.000Z",
+     "summary": "President Trump announced his illegal bombing of Cuba early on Monday morning, calling it a “precision strike” that eliminated Havana’s “offensive drone and missile program.” It doesn’t sound like he knows what to do next. “In this case, th"
+    },
+    {
+     "id": "s8-4",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "The 5 scenarios for what happens next after Trump strikes Cuba",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-strikes-havana-drones-what-next-b3109128.html",
+     "published": "2026-12-28T15:05:12.000Z",
+     "summary": "Cuba’s president says the country’s armed forces are ‘fully combat-ready and prepared to repel any aggression’"
+    },
+    {
+     "id": "s8-5",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Why the United States attacked Cuba after months of pressure",
+     "url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure",
+     "published": "2026-12-28T14:39:11.000Z",
+     "summary": "Trump has ramped up sanctions and repeatedly raised the possibility of military action against Cuba since returning to the White House in January 2025."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 0,
+    "right": 1,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s9-2",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+     "published": "2026-12-28T16:07:57.000Z",
+     "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law."
+    },
+    {
+     "id": "s9-2",
+     "side": "right",
+     "outlet": "The Daily Wire",
+     "outletId": "dailywire",
+     "caution": true,
+     "access": "free",
+     "headline": "World Leaders Divided Over U.S. Military Action In Cuba",
+     "url": "https://www.dailywire.com/news/world-leaders-divided-over-u-s-strike-on-cuba",
+     "published": "2026-12-28T10:10:58.000Z",
+     "summary": "Early Monday morning, the United States launched a precision military strike on Cuba to “eliminate its offensive drone and missile program.” The strike left world leaders mostly critical, with some applauding the United States for confronti"
+    },
+    {
+     "id": "s9-3",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "World leaders split over Trump's Cuba strike: 'The time has come for Cuba to be free again!'",
+     "url": "https://www.theblaze.com/news/world-leaders-split-trump-cuba",
+     "published": "2026-12-28T17:45:00.000Z",
+     "summary": "World leaders are divided over the U.S. strike on Cuba, with two of President Donald Trump's closest allies in Latin America fiercely defending it. The U.S. military hit a naval shipyard in Havana early Monday that Trump said was used to bu"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 1,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s10-3",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump warns ‘we’re not finished’ after US strikes on Cuba",
+     "url": "https://www.independent.co.uk/news/world/americas/trump-cuba-attack-us-havana-b3109198.html",
+     "published": "2026-12-28T18:17:44.000Z",
+     "summary": "President threatens ‘devastating, overwhelming attack’ if Havana retaliates"
+    },
+    {
+     "id": "s10-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+     "published": "2026-12-28T22:42:55.000Z",
+     "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons."
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "5 takeaways on Cuba strikes as Trump says ‘we’re not finished’",
+     "url": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
+     "published": "2026-12-28T17:32:05.000Z",
+     "summary": "President Trump said Monday that Cuba presented a national security threat to the U.S. as he explained his rationale for authorizing U.S. strikes on a military facility and naval shipyard in the communist country. The president said the U.S"
+    },
+    {
+     "id": "s10-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Live updates: Trump says ‘we’re not finished’ in Cuba, Rubio leading talks with Havana",
+     "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/",
+     "published": "2026-12-28T15:35:00.000Z",
+     "summary": "The U.S. military struck Cuba overnight following months of tensions between the two countries. President Trump, who announced the strike on a military facility and naval shipyard in the Port of Havana, held a news conference from his Mar-a"
+    }
+   ]
+  }
+ ]
+}

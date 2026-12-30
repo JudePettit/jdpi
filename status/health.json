@@ -1,37 +1,27 @@
 {
-  "generated": "2026-12-29T17:28:12.045Z",
+  "generated": "2026-12-30T17:12:50.924Z",
   "ok": false,
-  "problems": 9,
+  "problems": 7,
   "failing": [
-    {
-      "name": "Scientific Briefing",
-      "what": "science/briefing/data/stories.json",
-      "detail": "4 days old, limit 15 h (briefings-refresh.yml)"
-    },
     {
       "name": "Realtime Calendar",
       "what": "calendar/data/2020s.json",
-      "detail": "10 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "11 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Integration Hub catalogue",
       "what": "integration/catalog.json",
-      "detail": "3 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "4 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Month by Month",
       "what": "monthly/data/marks.json",
-      "detail": "10 days old, limit 2 days (calendar-refresh.yml)"
-    },
-    {
-      "name": "Scientific, Economics and Digital Briefings refresh",
-      "what": "briefings-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-29 08:50 UTC: https://github.com/JudePettit/jdpi/actions/runs/52485287423"
+      "detail": "11 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-29 13:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/52533146178"
+      "detail": "last scheduled run failure on 2026-12-30 12:56 UTC: https://github.com/JudePettit/jdpi/actions/runs/52754567372"
     },
     {
       "name": "War Focus refresh",
@@ -49,5 +39,5 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/52574881799"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/52799752432"
 }

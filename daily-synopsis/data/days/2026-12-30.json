@@ -1,0 +1,1213 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-30",
+ "input": "2026-12-30-da4c871e7d0c",
+ "generated": "2026-12-30T16:17:30.662Z",
+ "updated": "2026-12-30T16:17:30.662Z",
+ "window": {
+  "from": "2026-12-29T14:03:43.756Z",
+  "to": "2026-12-30T14:03:43.756Z"
+ },
+ "storeGenerated": "2026-12-30T14:03:43.756Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 8,
+   "lead": "s1-4",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Judge revokes citizenship of former U.S. diplomat who spied for Cuba",
+     "url": "https://www.upi.com/Top_News/US/2026/12/29/latam-former-diplomat-visa-revoked-syping-Cuba/7991798601382/",
+     "published": "2026-12-30T04:46:11.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US revokes citizenship of former ambassador charged with spying for Cuba: DOJ",
+     "url": "https://thehill.com/homenews/administration/6306406-former-diplomat-cuban-spy-loses-citizenship/",
+     "published": "2026-12-29T19:51:54.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Clinton-Era Diplomat Who Spied For Cuba Stripped Of Citizenship",
+     "url": "https://dailycaller.com/2026/12/29/clinton-era-diplomat-cuban-spy-citizenship-doj-victor-manuel-rocha",
+     "published": "2026-12-29T16:02:21.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Former U.S. Ambassador Who Spied for Cuba Stripped of American Citizenship",
+     "url": "https://www.breitbart.com/latin-america/2026/12/29/former-u-s-ambassador-spied-cuba-stripped-american-citizenship/",
+     "published": "2026-12-29T15:30:55.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Former U.S. Ambassador Who Spied for Cuba Stripped of American Citizenship",
+     "url": "https://thenationalpulse.com/2026/12/29/former-u-s-ambassador-who-spied-for-cuba-stripped-of-american-citizenship/",
+     "published": "2026-12-29T16:15:25.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Fmr U.S. ambassador who spied for Cuba stripped of American citizenship",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEYxUlhGSjhIRk5YY0Q0SHlMdXZ3amtOVVFsSkJveXU3d2lrUlFKOF84aTFGTlRIa3VtV1N3TWR6UW51bFp0T2c4VEwzMmFramFibk5SOUhiZWhWTTh0Z1NBYzR1VHluRnNlU0RrNDV3MThOaVpJaXRIZDFoU1llUFVOWms1d2NqaENLWnRPRmVQMFlHRFJqSGV6MF9maV9RaFNz?oc=5",
+     "published": "2026-12-30T01:33:37.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Court Strips Citizenship From Former U.S. Ambassador Who Spied for Cuba",
+     "url": "https://amgreatness.com/2026/12/30/court-strips-citizenship-from-former-u-s-ambassador-who-spied-for-cuba/",
+     "published": "2026-12-30T08:00:54.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Spy for communist Cuba who was a US ambassador stripped of American citizenship, DOJ says",
+     "url": "https://www.theblaze.com/news/communist-cuba-spy-us-citizenship",
+     "published": "2026-12-29T15:35:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s1-1",
+       "s1-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s1-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 5,
+      "headlines": [
+       "s1-4",
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "lead": "s2-1",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Google says hacker stole code behind two of its Gemini AI models",
+     "url": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
+     "published": "2026-12-30T07:38:15.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Hacker copied code for two Gemini AI models, Google says",
+     "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+     "published": "2026-12-30T08:16:15.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Google's Gemini AI code stolen by unknown hacker",
+     "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-30T10:06:00.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "published": "2026-12-29T21:08:46.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Hackers steal code from Google Gemini in cloud testing environment",
+     "url": "https://www.upi.com/Top_News/US/2026/12/29/hackers-steal-code-google-gemini/5991798568833/",
+     "published": "2026-12-29T18:43:02.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+     "published": "2026-12-30T10:47:35.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "REPORT: FBI Investigating Hacking Theft Of Proprietary Code From Google’s Gemini AI",
+     "url": "https://dailycaller.com/2026/12/29/hacker-google-employee-credentials-steal-gemini-ai-code",
+     "published": "2026-12-29T22:40:35.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s2-1",
+       "s2-2",
+       "s2-3",
+       "s2-4",
+       "s2-5",
+       "s2-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-7"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 5,
+   "lead": "s3-3",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Two F-16 fighter jets collide in crash on Arizona runway causing flight delays",
+     "url": "https://www.independent.co.uk/news/world/americas/national-guard-f16-fighter-jets-arizona-airport-b3109823.html",
+     "published": "2026-12-29T22:10:51.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Two Taiwanese F-16 jets catch fire after collision at Arizona airport",
+     "url": "https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html",
+     "published": "2026-12-30T08:47:54.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-30T01:00:00.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Two F-16 fighter jets erupt in flames after collision on tarmac at Arizona airport",
+     "url": "https://www.dailymail.com/news/article-16400667/Two-F-16-fighter-jets-erupt-flames-collision-tarmac-Arizona-airport.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-30T10:53:18.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Two F-16 Fighter Jets Collide on Taxiway at Tucson Airport and Catch Fire (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/two-f-16-fighter-jets-collide-taxiway-tucson/",
+     "published": "2026-12-30T00:40:25.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Two F-16 Fighter Jets Collide on Tarmac at Air National Guard Base",
+     "url": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/",
+     "published": "2026-12-29T23:44:25.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1",
+       "s3-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s3-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s3-5",
+       "s3-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "lead": "s4-4",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Putin threatened Europe when Russian missile crossed into Finland, says UK",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html",
+     "published": "2026-12-29T16:32:27.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+     "published": "2026-12-29T19:39:46.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: Putin threatened Europe with missile crossing into Finland, says UK",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html",
+     "published": "2026-12-29T14:14:27.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+     "published": "2026-12-29T16:44:33.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Putin admits Russian missile ‘regrettably’ violated Finnish airspace",
+     "url": "https://thehill.com/policy/international/6305440-vladimir-putin-russia-missile-finland/",
+     "published": "2026-12-29T14:05:08.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Finland Taps Dutch Tech For Air Defense Radar After Russian Missile Breach",
+     "url": "https://www.zerohedge.com/geopolitical/finland-taps-dutch-tech-air-defense-radar-after-russian-missile-breach",
+     "published": "2026-12-30T06:15:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s4-1",
+       "s4-2",
+       "s4-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "lead": "s5-2",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "published": "2026-12-30T13:02:18.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian barrage hits Ukraine hours before New Year truce",
+     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+     "published": "2026-12-30T11:37:23.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian strikes on Ukraine kill 1, injure 5 ahead of New Year's truce",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/30/Ukraine-deadly-Russia-strikes-knock-out-power/8651798622485/",
+     "published": "2026-12-30T11:47:45.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+     "published": "2026-12-30T00:59:52.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia attacks Kyiv ahead of New Year ceasefire",
+     "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-30T03:36:00.000Z"
+    },
+    {
+     "id": "s5-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+     "published": "2026-12-30T13:14:06.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s5-2",
+       "s5-3",
+       "s5-4",
+       "s5-5",
+       "s5-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "lead": "s6-3",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia, Ukraine to release 1,400 prisoners of war in exchange",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/ukraine-russia-prisoner-swap-POW/9991798570384/",
+     "published": "2026-12-29T19:12:57.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump announces ‘final’ prisoner exchange between Ukraine, Russia",
+     "url": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
+     "published": "2026-12-29T16:14:35.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Says Russia, Ukraine Will Swap 1,400 More Prisoners Before New Year",
+     "url": "https://amgreatness.com/2026/12/30/trump-says-russia-ukraine-will-swap-1400-more-prisoners-before-new-year/",
+     "published": "2026-12-30T08:00:56.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve",
+     "url": "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/",
+     "published": "2026-12-29T18:31:17.000Z"
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "‘HOME in time for the New Year’: Trump announces major prisoner exchange amid Russia-Ukraine war",
+     "url": "https://www.theblaze.com/news/home-in-time-for-the-new-year-trump-announces-major-prisoner-exchange-amid-russia-ukraine-war",
+     "published": "2026-12-29T16:45:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s6-1",
+       "s6-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s6-3",
+       "s6-4",
+       "s6-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
+     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
+     "published": "2026-12-30T07:13:00.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S.-born boy, 11, becomes Buddhist leader in Mongolia",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/mongolia-boy-becomes-bogd-buddhist-leader-in-mongolia/2911798585074/",
+     "published": "2026-12-29T23:14:31.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-29T14:14:00.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+     "published": "2026-12-29T17:54:00.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader",
+     "url": "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
+     "published": "2026-12-29T20:54:58.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s7-1",
+       "s7-2",
+       "s7-3",
+       "s7-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s7-5"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "lead": "s8-4",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The Intercept",
+     "outletId": "intercept",
+     "caution": false,
+     "access": "signup",
+     "headline": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
+     "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
+     "published": "2026-12-29T23:29:28.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump and Truth Social ‘likely’ violating Constitution by selling early access to his posts, judge rules",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-constitution-judge-b3109787.html",
+     "published": "2026-12-29T22:13:54.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+     "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+     "published": "2026-12-29T23:05:16.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+     "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+     "published": "2026-12-30T05:42:09.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s8-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "lead": "s9-2",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Pope Leo welcomes new Chow Chow puppy at The Vatican for Christmas",
+     "url": "https://www.independent.co.uk/news/world/europe/pope-leo-new-puppy-dog-b3109562.html",
+     "published": "2026-12-29T14:09:47.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Vatican welcomes Max the chow chow puppy gifted to pope",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/vatican-dog-pope/6861798561331/",
+     "published": "2026-12-29T17:25:52.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Pope Leo XIV welcomes new puppy to papal household",
+     "url": "https://thehill.com/blogs/in-the-know/6305328-pope-leo-xiv-new-puppy-max/",
+     "published": "2026-12-29T14:25:22.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Holy Chow! The Pope's New Roommate Is Breaking The Vatican's Rules",
+     "url": "https://www.zerohedge.com/geopolitical/holy-chow-popes-new-roommate-breaking-vaticans-rules",
+     "published": "2026-12-29T20:10:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s9-2",
+       "s9-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s9-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "lead": "s10-1",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+     "published": "2026-12-29T15:57:08.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "published": "2026-12-29T21:53:43.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Altman, Musk, Zuckerberg to appear before House panel",
+     "url": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
+     "published": "2026-12-29T16:05:53.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SI execs, including Musk and Zuckerberg, set to face Congress in Feb. 2027",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2lIZ0U2ZHhjZ3dzMFFEdTBkWUhmdlpEeVQxRlBwVUVqajI2cXBIMzhicUZXeGR4VFNGTUtDSk5HaVAtT3M0YURHUHNYRVBvbkFncHZzVEtOUTFvNTYzbjRmYm5jVThZNTVOSjlWN3ZJRFB1dzQ0QnJrT2FlME5GdlBOaGd0RURLeVJFdHdRd3E2UVpnbDN5NEJ2M1NPWEFNUElhbA?oc=5",
+     "published": "2026-12-29T19:54:53.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s10-1",
+       "s10-2",
+       "s10-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s10-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

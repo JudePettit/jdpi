@@ -1,0 +1,862 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2026-12-30",
+ "id": "2026-12-30-da4c871e7d0c",
+ "generated": "2026-12-30T16:17:30.662Z",
+ "window": {
+  "from": "2026-12-29T14:03:43.756Z",
+  "to": "2026-12-30T14:03:43.756Z"
+ },
+ "storeGenerated": "2026-12-30T14:03:43.756Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 8,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 1,
+    "far_right": 5
+   },
+   "written5": false,
+   "lead": "s1-4",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Judge revokes citizenship of former U.S. diplomat who spied for Cuba",
+     "url": "https://www.upi.com/Top_News/US/2026/12/29/latam-former-diplomat-visa-revoked-syping-Cuba/7991798601382/",
+     "published": "2026-12-30T04:46:11.000Z",
+     "summary": "A federal judge has granted the Justice Department's request to revoke the citizenship of a former U.S. diplomat who spent decades spying for Cuba."
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "US revokes citizenship of former ambassador charged with spying for Cuba: DOJ",
+     "url": "https://thehill.com/homenews/administration/6306406-former-diplomat-cuban-spy-loses-citizenship/",
+     "published": "2026-12-29T19:51:54.000Z",
+     "summary": "A former diplomat who admitted to spying for the Cuban government has officially been stripped of U.S. citizenship, the Department of Justice (DOJ) confirmed Tuesday. A federal judge on Dec. 23 granted the Trump administration’s request to"
+    },
+    {
+     "id": "s1-3",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Clinton-Era Diplomat Who Spied For Cuba Stripped Of Citizenship",
+     "url": "https://dailycaller.com/2026/12/29/clinton-era-diplomat-cuban-spy-citizenship-doj-victor-manuel-rocha",
+     "published": "2026-12-29T16:02:21.000Z",
+     "summary": "‘Spent decades betraying our country’"
+    },
+    {
+     "id": "s1-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Former U.S. Ambassador Who Spied for Cuba Stripped of American Citizenship",
+     "url": "https://www.breitbart.com/latin-america/2026/12/29/former-u-s-ambassador-spied-cuba-stripped-american-citizenship/",
+     "published": "2026-12-29T15:30:55.000Z",
+     "summary": "The Department of Justice (DOJ) secured a federal court judgment Monday revoking the naturalization of Victor Manuel Rocha, a former senior American government official who began secretly working for Cuban intelligence in 1973, before becom"
+    },
+    {
+     "id": "s1-5",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Former U.S. Ambassador Who Spied for Cuba Stripped of American Citizenship",
+     "url": "https://thenationalpulse.com/2026/12/29/former-u-s-ambassador-who-spied-for-cuba-stripped-of-american-citizenship/",
+     "published": "2026-12-29T16:15:25.000Z",
+     "summary": "A federal court has revoked the American citizenship of former U.S. Ambassador Victor Manuel Rocha, who secretly worked for communist Cuba while rising through the ranks of the U.S. government. U.S. District Judge Kathleen Williams signed a"
+    },
+    {
+     "id": "s1-6",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Fmr U.S. ambassador who spied for Cuba stripped of American citizenship",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEYxUlhGSjhIRk5YY0Q0SHlMdXZ3amtOVVFsSkJveXU3d2lrUlFKOF84aTFGTlRIa3VtV1N3TWR6UW51bFp0T2c4VEwzMmFramFibk5SOUhiZWhWTTh0Z1NBYzR1VHluRnNlU0RrNDV3MThOaVpJaXRIZDFoU1llUFVOWms1d2NqaENLWnRPRmVQMFlHRFJqSGV6MF9maV9RaFNz?oc=5",
+     "published": "2026-12-30T01:33:37.000Z",
+     "summary": "Fmr U.S. ambassador who spied for Cuba stripped of American citizenship One America News Network"
+    },
+    {
+     "id": "s1-7",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Court Strips Citizenship From Former U.S. Ambassador Who Spied for Cuba",
+     "url": "https://amgreatness.com/2026/12/30/court-strips-citizenship-from-former-u-s-ambassador-who-spied-for-cuba/",
+     "published": "2026-12-30T08:00:54.000Z",
+     "summary": "Victor Manuel Rocha, 76, is serving 15 years in federal prison after admitting he worked as a covert Cuban agent. Source"
+    },
+    {
+     "id": "s1-8",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Spy for communist Cuba who was a US ambassador stripped of American citizenship, DOJ says",
+     "url": "https://www.theblaze.com/news/communist-cuba-spy-us-citizenship",
+     "published": "2026-12-29T15:35:00.000Z",
+     "summary": "The U.S. Department of Justice on Monday secured the revocation of the American citizenship of a Colombian man who was a U.S. ambassador and senior government official — and secretly was a Cuban spy for decades, the Justice Department said"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 7,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 6,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s2-1",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Google says hacker stole code behind two of its Gemini AI models",
+     "url": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
+     "published": "2026-12-30T07:38:15.000Z",
+     "summary": "Google said on Tuesday that a hacker had stolen code from two of its AI models, marking the first time a major AI developer has confirmed the theft of its proprietary code by an outsider."
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Hacker copied code for two Gemini AI models, Google says",
+     "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+     "published": "2026-12-30T08:16:15.000Z",
+     "summary": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have gr"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Google's Gemini AI code stolen by unknown hacker",
+     "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-30T10:06:00.000Z",
+     "summary": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack."
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "published": "2026-12-29T21:08:46.000Z",
+     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Hackers steal code from Google Gemini in cloud testing environment",
+     "url": "https://www.upi.com/Top_News/US/2026/12/29/hackers-steal-code-google-gemini/5991798568833/",
+     "published": "2026-12-29T18:43:02.000Z",
+     "summary": "Google announced Tuesday that it \"experienced a cyber intrusion\" last week in which a hacker stole code from versions of Google's Gemini AI models."
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+     "published": "2026-12-30T10:47:35.000Z",
+     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+    },
+    {
+     "id": "s2-7",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "REPORT: FBI Investigating Hacking Theft Of Proprietary Code From Google’s Gemini AI",
+     "url": "https://dailycaller.com/2026/12/29/hacker-google-employee-credentials-steal-gemini-ai-code",
+     "published": "2026-12-29T22:40:35.000Z",
+     "summary": "‘No signs of model tampering’"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 2
+   },
+   "written5": true,
+   "lead": "s3-3",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Two F-16 fighter jets collide in crash on Arizona runway causing flight delays",
+     "url": "https://www.independent.co.uk/news/world/americas/national-guard-f16-fighter-jets-arizona-airport-b3109823.html",
+     "published": "2026-12-29T22:10:51.000Z",
+     "summary": "Following the disruption, Southwest Airlines cautioned that flights serving Tucson International Airport could face delays or cancellations"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Two Taiwanese F-16 jets catch fire after collision at Arizona airport",
+     "url": "https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html",
+     "published": "2026-12-30T08:47:54.000Z",
+     "summary": "Tucson Airport Authority says its emergency crews responded after fires broke out on both aircraft"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-30T01:00:00.000Z",
+     "summary": "The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises. Both pilots escaped without apparent injuries."
+    },
+    {
+     "id": "s3-4",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Two F-16 fighter jets erupt in flames after collision on tarmac at Arizona airport",
+     "url": "https://www.dailymail.com/news/article-16400667/Two-F-16-fighter-jets-erupt-flames-collision-tarmac-Arizona-airport.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-30T10:53:18.000Z",
+     "summary": "The jets were taxiing at Tucson International Airport shortly before 1pm local time when an air traffic controller instructed the leading jet to stop to make way for another plane."
+    },
+    {
+     "id": "s3-5",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Two F-16 Fighter Jets Collide on Taxiway at Tucson Airport and Catch Fire (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/two-f-16-fighter-jets-collide-taxiway-tucson/",
+     "published": "2026-12-30T00:40:25.000Z",
+     "summary": "Two F-16 fighter jets collided at Tucson International Airport in Arizona on Tuesday. The post Two F-16 Fighter Jets Collide on Taxiway at Tucson Airport and Catch Fire (VIDEO) appeared first on The Gateway Pundit."
+    },
+    {
+     "id": "s3-6",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Two F-16 Fighter Jets Collide on Tarmac at Air National Guard Base",
+     "url": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/",
+     "published": "2026-12-29T23:44:25.000Z",
+     "summary": "Two F-16 fighter jets collided while taxiing on the tarmac at an Air National Guard base in Arizona on Tuesday. The post Two F-16 Fighter Jets Collide on Tarmac at Air National Guard Base appeared first on Breitbart."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s4-4",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Putin threatened Europe when Russian missile crossed into Finland, says UK",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html",
+     "published": "2026-12-29T16:32:27.000Z",
+     "summary": "Concerns about regional security have come to a head as Ukraine and Russia prepare for another fragile ceasefire"
+    },
+    {
+     "id": "s4-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+     "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+     "published": "2026-12-29T19:39:46.000Z",
+     "summary": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge."
+    },
+    {
+     "id": "s4-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine-Russia war latest: Putin threatened Europe with missile crossing into Finland, says UK",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html",
+     "published": "2026-12-29T14:14:27.000Z",
+     "summary": "The incident is ‘dangerous and unacceptable,’ stresses Downing Street"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+     "published": "2026-12-29T16:44:33.000Z",
+     "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Putin admits Russian missile ‘regrettably’ violated Finnish airspace",
+     "url": "https://thehill.com/policy/international/6305440-vladimir-putin-russia-missile-finland/",
+     "published": "2026-12-29T14:05:08.000Z",
+     "summary": "Russian President Vladimir Putin admitted Monday that a missile from his country entered Finnish airspace before it was shot down, calling the deviation an “unintentional incident.” Putin acknowledged the error while speaking to reporters a"
+    },
+    {
+     "id": "s4-6",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Finland Taps Dutch Tech For Air Defense Radar After Russian Missile Breach",
+     "url": "https://www.zerohedge.com/geopolitical/finland-taps-dutch-tech-air-defense-radar-after-russian-missile-breach",
+     "published": "2026-12-30T06:15:00.000Z",
+     "summary": "Finland Taps Dutch Tech For Air Defense Radar After Russian Missile Breach Finland is rapidly seeking to boost its air defenses after last week's dangerous close-call involving an errant Russian cruise missile which breached its airspace. W"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s5-2",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+     "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+     "published": "2026-12-30T13:02:18.000Z",
+     "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity."
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian barrage hits Ukraine hours before New Year truce",
+     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+     "published": "2026-12-30T11:37:23.000Z",
+     "summary": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and injured several others, including a 14-year-old girl. Ukrainia"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian strikes on Ukraine kill 1, injure 5 ahead of New Year's truce",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/30/Ukraine-deadly-Russia-strikes-knock-out-power/8651798622485/",
+     "published": "2026-12-30T11:47:45.000Z",
+     "summary": "Deadly strikes took out the power in 10 Ukraine regions, including total blackouts in Kharkiv and Kryvyi Rih, trapping hundreds of miners underground."
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+     "published": "2026-12-30T00:59:52.000Z",
+     "summary": "Ukrainian President Volodymyr Zelensky said Wednesday that Russia had launched more than 50 missiles and around 350 drones, battering Ukrainian infrastructure hours before a 48-hour New Year ceasefire was due to begin. An attack in Zelensky"
+    },
+    {
+     "id": "s5-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia attacks Kyiv ahead of New Year ceasefire",
+     "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-30T03:36:00.000Z",
+     "summary": "Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil."
+    },
+    {
+     "id": "s5-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+     "published": "2026-12-30T13:14:06.000Z",
+     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 0,
+    "far_right": 3
+   },
+   "written5": false,
+   "lead": "s6-3",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia, Ukraine to release 1,400 prisoners of war in exchange",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/ukraine-russia-prisoner-swap-POW/9991798570384/",
+     "published": "2026-12-29T19:12:57.000Z",
+     "summary": "Russia and Ukraine are expected to swap 1,400 prisoners of war over the next two days in one of the largest prisoner exchanges since the invasion."
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump announces ‘final’ prisoner exchange between Ukraine, Russia",
+     "url": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
+     "published": "2026-12-29T16:14:35.000Z",
+     "summary": "President Trump on Tuesday declared the “final” in a series of prisoner exchanges between Ukraine and Russia will happen before the year’s end, with 1,400 prisoners of war swapped between the warring countries as part of an agreement overse"
+    },
+    {
+     "id": "s6-3",
+     "side": "far_right",
+     "outlet": "American Greatness",
+     "outletId": "amgreatness",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Says Russia, Ukraine Will Swap 1,400 More Prisoners Before New Year",
+     "url": "https://amgreatness.com/2026/12/30/trump-says-russia-ukraine-will-swap-1400-more-prisoners-before-new-year/",
+     "published": "2026-12-30T08:00:56.000Z",
+     "summary": "The exchanges in Belarus on Dec. 30 and 31 will finish a U.S.-brokered deal that already freed 2,004 prisoners this month. Source"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve",
+     "url": "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/",
+     "published": "2026-12-29T18:31:17.000Z",
+     "summary": "President Donald Trump says that Russia and Ukraine are set to swap 1,400 more prisoners on Wednesday and Thursday as a scheduled ceasefire is set to commence on New Year's Eve. The post Russia, Ukraine to Swap 1,400 Prisoners This Week wit"
+    },
+    {
+     "id": "s6-5",
+     "side": "far_right",
+     "outlet": "TheBlaze",
+     "outletId": "blaze",
+     "caution": true,
+     "access": "unknown",
+     "headline": "‘HOME in time for the New Year’: Trump announces major prisoner exchange amid Russia-Ukraine war",
+     "url": "https://www.theblaze.com/news/home-in-time-for-the-new-year-trump-announces-major-prisoner-exchange-amid-russia-ukraine-war",
+     "published": "2026-12-29T16:45:00.000Z",
+     "summary": "With all eyes on Cuba, President Donald Trump on Tuesday morning announced what he called the largest prisoner exchange of the Russia-Ukraine war — and it is to occur just before the New Year. The president's team in Abu Dhabi, assisted by"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 4,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
+     "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
+     "published": "2026-12-30T07:13:00.000Z",
+     "summary": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia."
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "U.S.-born boy, 11, becomes Buddhist leader in Mongolia",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/mongolia-boy-becomes-bogd-buddhist-leader-in-mongolia/2911798585074/",
+     "published": "2026-12-29T23:14:31.000Z",
+     "summary": "An 11-year-old boy born in the United States is now the top Buddhist leader in Mongolia following his enthronement ceremony Tuesday."
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-29T14:14:00.000Z",
+     "summary": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China."
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+     "published": "2026-12-29T17:54:00.000Z",
+     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+    },
+    {
+     "id": "s7-5",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader",
+     "url": "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
+     "published": "2026-12-29T20:54:58.000Z",
+     "summary": "Mongolia held a ceremony Tuesday to anoint an 11-year-old boy as the leader of Mongolian Tibetan Buddhism, angering China. The post China Furious After Mongolia Anoints 11-Year-Old American Boy Buddhist Leader appeared first on Breitbart."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 1,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s8-4",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The Intercept",
+     "outletId": "intercept",
+     "caution": false,
+     "access": "signup",
+     "headline": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
+     "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
+     "published": "2026-12-29T23:29:28.000Z",
+     "summary": "In response to a lawsuit brought by The Intercept, a federal judge said Truth Social likely violated the First and Fifth amendments. The post Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds appeared first on The"
+    },
+    {
+     "id": "s8-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump and Truth Social ‘likely’ violating Constitution by selling early access to his posts, judge rules",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-constitution-judge-b3109787.html",
+     "published": "2026-12-29T22:13:54.000Z",
+     "summary": "The president, Dan Scavino and Natalie Harp are likely infringing on First Amendment by denying equal access to government information, judge says"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+     "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
+     "published": "2026-12-29T23:05:16.000Z",
+     "summary": "A federal judge ruled Tuesday that President Trump’s paid service offering early access to market-moving posts on his social platform Truth Social likely violates First and Fifth Amendment rights. Judge J. Paul Oetken, in a written ruling,"
+    },
+    {
+     "id": "s8-4",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+     "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+     "published": "2026-12-30T05:42:09.000Z",
+     "summary": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s9-2",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Pope Leo welcomes new Chow Chow puppy at The Vatican for Christmas",
+     "url": "https://www.independent.co.uk/news/world/europe/pope-leo-new-puppy-dog-b3109562.html",
+     "published": "2026-12-29T14:09:47.000Z",
+     "summary": "The dog comes with a series of symbolic connections to the first American pope"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Vatican welcomes Max the chow chow puppy gifted to pope",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/vatican-dog-pope/6861798561331/",
+     "published": "2026-12-29T17:25:52.000Z",
+     "summary": "The Vatican has welcomed has welcomed a new resident -- a chow chow puppy named Max who was gifted to Pope Leo XIV by an anonymous donor."
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Pope Leo XIV welcomes new puppy to papal household",
+     "url": "https://thehill.com/blogs/in-the-know/6305328-pope-leo-xiv-new-puppy-max/",
+     "published": "2026-12-29T14:25:22.000Z",
+     "summary": "Pope Leo XIV received a white chow chow puppy earlier this year, according to Vatican News."
+    },
+    {
+     "id": "s9-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Holy Chow! The Pope's New Roommate Is Breaking The Vatican's Rules",
+     "url": "https://www.zerohedge.com/geopolitical/holy-chow-popes-new-roommate-breaking-vaticans-rules",
+     "published": "2026-12-29T20:10:00.000Z",
+     "summary": "Holy Chow! The Pope's New Roommate Is Breaking The Vatican's Rules Pope Leo XIV has a puppy, a fluffy white chow chow named Max, living with him in the Apostolic Palace. Pets aren't supposed to be allowed there. The Vatican press office sai"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": false,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+     "published": "2026-12-29T15:57:08.000Z",
+     "summary": "Tech CEOs Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI in February, incoming chair Frank Pallone (D-N.J.) announced. Why it matters: It is sure to be"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "published": "2026-12-29T21:53:43.000Z",
+     "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February."
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Altman, Musk, Zuckerberg to appear before House panel",
+     "url": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
+     "published": "2026-12-29T16:05:53.000Z",
+     "summary": "A group of leading AI CEOs will testify before the House Energy and Commerce Committee in the new year, the panel announced Tuesday. Anthropic’s Dario Amodei, OpenAI’s Sam Altman, Meta’s Mark Zuckerberg, SpaceX’s Elon Musk and Google’s Sund"
+    },
+    {
+     "id": "s10-4",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "SI execs, including Musk and Zuckerberg, set to face Congress in Feb. 2027",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX2lIZ0U2ZHhjZ3dzMFFEdTBkWUhmdlpEeVQxRlBwVUVqajI2cXBIMzhicUZXeGR4VFNGTUtDSk5HaVAtT3M0YURHUHNYRVBvbkFncHZzVEtOUTFvNTYzbjRmYm5jVThZNTVOSjlWN3ZJRFB1dzQ0QnJrT2FlME5GdlBOaGd0RURLeVJFdHdRd3E2UVpnbDN5NEJ2M1NPWEFNUElhbA?oc=5",
+     "published": "2026-12-29T19:54:53.000Z",
+     "summary": "SI execs, including Musk and Zuckerberg, set to face Congress in Feb. 2027 One America News Network"
+    }
+   ]
+  }
+ ]
+}

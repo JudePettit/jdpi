@@ -1,0 +1,1276 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2026-12-31",
+ "input": "2026-12-31-5db20fe0a28c",
+ "generated": "2026-12-31T16:31:20.395Z",
+ "updated": "2026-12-31T16:31:20.395Z",
+ "window": {
+  "from": "2026-12-30T14:19:04.477Z",
+  "to": "2026-12-31T14:19:04.477Z"
+ },
+ "storeGenerated": "2026-12-31T14:19:04.477Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 10,
+   "lead": "s1-3",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Russia and Ukraine exchange 350 prisoners of war",
+     "url": "https://morningstaronline.co.uk/article/russia-ukraine-exchange-350-prisoners-war",
+     "published": "2026-12-30T16:57:04.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire",
+     "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-prisoners-of-war-ceasefire-b3110212.html",
+     "published": "2026-12-30T18:18:12.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "New Year ceasefire between Russia and Ukraine takes effect",
+     "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+     "published": "2026-12-31T02:02:00.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+     "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+     "published": "2026-12-30T14:36:44.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia, Ukraine exchange 350 POWs each in latest swap",
+     "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-31T12:27:00.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "published": "2026-12-30T21:03:27.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+     "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
+     "published": "2026-12-31T11:53:18.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia, Ukraine swap 350 POWs each in US-brokered exchange",
+     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+     "published": "2026-12-31T10:25:08.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+     "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+     "published": "2026-12-30T21:47:42.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Live: Ukraine says Russia struck Kharkiv during New Year ceasefire, killing child",
+     "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+     "published": "2026-12-31T06:31:38.000Z"
+    },
+    {
+     "id": "s1-11",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine POW exchange underway in Belarus",
+     "url": "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-30T14:22:00.000Z"
+    },
+    {
+     "id": "s1-12",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+     "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+     "published": "2026-12-30T17:30:37.000Z"
+    },
+    {
+     "id": "s1-13",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Putin vows 'Russia shall prevail' in Ukraine in defiant New Year message, offering no hope of peace",
+     "url": "https://www.dailymail.com/news/article-16404057/Putin-vows-Russia-prevail-Ukraine-New-Year-message.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-31T14:04:43.000Z"
+    },
+    {
+     "id": "s1-14",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Russia's 'Doomsday Radio' Sent Cryptic Message Hours Before Massive Strike On Ukraine",
+     "url": "https://www.zerohedge.com/geopolitical/russias-doomsday-radio-sent-cryptic-message-hours-massive-strike-ukraine",
+     "published": "2026-12-31T07:45:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s1-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s1-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s1-3",
+       "s1-4",
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8",
+       "s1-9",
+       "s1-10",
+       "s1-11"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s1-12",
+       "s1-13"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s1-14"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 8,
+   "lead": "s2-1",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Rose Parade postponed as powerful storm slams Southern California",
+     "url": "https://thehill.com/homenews/state-watch/6309125-rose-parade-postponed-as-powerful-storm-slams-southern-california/",
+     "published": "2026-12-31T10:59:14.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "California storm forces historic Rose Parade postponement",
+     "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-31T06:20:00.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Rose Parade postponed for first time due to weather",
+     "url": "https://www.upi.com/Top_News/US/2026/12/30/Rose-Parade-postponed/3321798682229/",
+     "published": "2026-12-31T02:29:09.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+     "published": "2026-12-30T18:09:22.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Blizzard and flood chaos in California as famous Rose Parade delayed amid nightmare storm",
+     "url": "https://www.dailymail.com/news/article-16403335/blizzard-flood-chaos-california-rose-parade.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-31T13:53:13.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Rose Parade Postponed as Powerful Storm Descends on California",
+     "url": "https://www.breitbart.com/politics/2026/12/30/rose-parade-postponed-as-powerful-storm-descends-on-california/",
+     "published": "2026-12-31T01:35:12.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "JUST IN: New Year’s Day Rose Parade Postponed for the First Time as Powerful El Niño Storm Barrels Toward California",
+     "url": "https://www.thegatewaypundit.com/2026/12/just-rose-parade-postponed-first-time-ever-due/",
+     "published": "2026-12-31T01:00:30.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "138th Rose Parade postponed due to powerful SoCal storm",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWtoaFIwTzVtV3RZdzF1MVU0RWtadWJRWkdXaHZMTVZNLTd5N1ZvaXdtNmI5aDhjd3N1SHVXWWkwX1R0el9EM25FSjJ4VkxOVG1pRHJFMWdHZ25LYi1yN1JoNVFlVlY1aklIMzdxOGRoT0pGdjN3OFZVTDhmQ3RoY1FqR1lQb3B5TkhWUG1Ldw?oc=5",
+     "published": "2026-12-31T02:08:39.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s2-1",
+       "s2-2",
+       "s2-3",
+       "s2-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s2-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 3,
+      "headlines": [
+       "s2-6",
+       "s2-7",
+       "s2-8"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 7,
+   "lead": "s3-3",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Tour Bus Crash in Turkey Kills at Least 23",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+     "published": "2026-12-31T13:00:22.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "At least 23 people die after bus rolls off icy road in Turkey",
+     "url": "https://www.independent.co.uk/news/world/middle-east/turkey-bus-accident-erzurum-deaths-latest-b3110485.html",
+     "published": "2026-12-31T07:04:54.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Tour bus crashes in eastern Turkey, killing 23 and injuring 26",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/31/turkey-fatal-tour-bus-crash/9171798701395/",
+     "published": "2026-12-31T07:47:54.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+     "published": "2026-12-31T11:08:35.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+     "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-31T08:31:00.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+     "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
+     "published": "2026-12-31T07:02:15.000Z"
+    },
+    {
+     "id": "s3-7",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Bus crash on highway in northeast Turkey kills 23 people",
+     "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+     "published": "2026-12-31T13:54:58.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s3-1",
+       "s3-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 5,
+      "headlines": [
+       "s3-3",
+       "s3-4",
+       "s3-5",
+       "s3-6",
+       "s3-7"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 6,
+   "lead": "s4-2",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "published": "2026-12-31T13:36:41.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "India news: Scores feared dead after avalanche buries Kashmir village",
+     "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-31T09:38:00.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+     "published": "2026-12-31T13:29:33.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Avalanche in Indian Kashmir kills at least 28, deputy chief minister says",
+     "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+     "published": "2026-12-31T08:37:20.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Avalanche kills at least 60 in remote area of Indian-administered Kashmir",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/31/india-kashmir-deadly-avalanche/5641798717931/",
+     "published": "2026-12-31T13:42:35.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "More than 60 people killed as avalanche buries village in Indian Kashmir",
+     "url": "https://www.dailymail.com/news/article-16403729/More-60-people-killed-avalanche-buries-village-Indian-Kashmir.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-31T11:34:32.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s4-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 4,
+   "lead": "s5-1",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump signs legislation banning Chinese cars from US until at least 2042",
+     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-cars-ban-congress-b3110471.html",
+     "published": "2026-12-31T11:10:48.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-west-palm-beach-bernie-moreno-iran-b3110668.html",
+     "published": "2026-12-31T13:08:18.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US: Trump signs bill banning Chinese cars until 2042",
+     "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-31T08:22:00.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs legislation to ban Chinese cars from US market",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+     "published": "2026-12-31T07:20:23.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Signs Bill Banning Chinese Car Sales from U.S. Until at Least 2042",
+     "url": "https://www.breitbart.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-from-u-s-until-at-least-2042/",
+     "published": "2026-12-31T11:28:34.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s5-1",
+       "s5-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s5-3",
+       "s5-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s5-5"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "lead": "s6-1",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "HuffPost",
+     "outletId": "huffpost",
+     "caution": false,
+     "access": "free",
+     "headline": "Kering CEO Apologizes For Saying Gucci’s Biggest Spenders Were Milked ‘Like Cows’",
+     "url": "https://www.huffpost.com/entry/italy-fashion-gucci-backlash_n_6b357b6ce4b0a1b65003bdbb",
+     "published": "2026-12-30T21:49:52.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+     "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
+     "published": "2026-12-30T15:54:02.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Kering shares slip after CEO says customers milked ‘like cows’",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/30/kering-shares-fall-gucci-ceo-milked-like-cows-comment/2021798645829/",
+     "published": "2026-12-30T16:45:44.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Gucci Parent Company CEO Apologizes for Saying Brand's Top Spenders Were Milked 'Like Cows'",
+     "url": "https://www.breitbart.com/europe/2026/12/31/gucci-parent-company-ceo-apologizes-for-saying-brands-top-spenders-were-milked-like-cows/",
+     "published": "2026-12-31T11:13:29.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s6-2",
+       "s6-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "lead": "s7-2",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Pope calls for US-Cuba peace talks, respect for Cuba sovereignty",
+     "url": "https://thehill.com/policy/international/6308473-pope-leo-peace-trump-cuba-strikes/",
+     "published": "2026-12-30T19:18:21.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Pope Leo XIV calls for ‘urgent’ peace talks after US strikes on Cuba in latest clash with Trump",
+     "url": "https://nypost.com/2026/12/30/us-news/pope-leo-xiv-again-clashes-with-trump-urges-peace-talks-after-us-strikes-on-cuba/",
+     "published": "2026-12-30T22:38:28.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Pope Leo XIV Urges U.S. and Cuba to 'Engage in Sincere and Constructive Dialogue'",
+     "url": "https://www.breitbart.com/politics/2026/12/30/pope-leo-xiv-urges-u-s-and-cuba-to-engage-in-sincere-and-constructive-dialogue/",
+     "published": "2026-12-30T16:11:55.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "Soft-on-Communism Pope Leo XIV Jumps In to Lecture America on “Sovereignty” After Trump Strikes Cuban Naval Shipyard (VIDEO)",
+     "url": "https://www.thegatewaypundit.com/2026/12/soft-communism-pope-leo-xiv-jumps-lecture-america/",
+     "published": "2026-12-30T19:20:58.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s7-1"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-2"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s7-3",
+       "s7-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "lead": "s8-4",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+     "published": "2026-12-30T18:02:06.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Snapchat settles with states for $350 million, adds safety changes",
+     "url": "https://www.upi.com/Top_News/US/2026/12/30/snapchat-settles-350-million/6911798654750/",
+     "published": "2026-12-30T19:03:23.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Snapchat To Pay Up To $500 Million Over Claims It Endangered Kids, States Announce",
+     "url": "https://dailycaller.com/2026/12/30/snapchat-500-million-settlement-child-safety-states",
+     "published": "2026-12-30T20:53:28.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "far_right",
+     "outlet": "The National Pulse",
+     "outletId": "nationalpulse",
+     "caution": true,
+     "access": "free",
+     "headline": "Snapchat to Pay Up to $500 Million in Teen Safety Settlement",
+     "url": "https://thenationalpulse.com/2026/12/30/snapchat-to-pay-up-to-500-million-in-teen-safety-settlement/",
+     "published": "2026-12-30T18:09:44.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s8-1",
+       "s8-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s8-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s8-4"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 4,
+   "lead": "s9-3",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+     "published": "2026-12-31T12:18:58.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
+     "url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html",
+     "published": "2026-12-31T10:38:56.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+     "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+     "published": "2026-12-31T10:23:00.000Z"
+    },
+    {
+     "id": "s9-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+     "published": "2026-12-31T12:33:17.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s9-1",
+       "s9-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s9-3",
+       "s9-4"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 4,
+   "lead": "s10-1",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump signs ban on war and death bets on prediction markets",
+     "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+     "published": "2026-12-30T20:34:38.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs the DEATH BETS Act to rein in prediction markets",
+     "url": "https://www.upi.com/Top_News/US/2026/12/30/trump-signs-death-bets-act-prediction-markets/9921798663518/",
+     "published": "2026-12-30T20:56:37.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs bill banning prediction market wagers on death, military actions",
+     "url": "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/",
+     "published": "2026-12-30T19:02:42.000Z"
+    },
+    {
+     "id": "s10-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump signs bill banning prediction market bets on deaths and wars",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/",
+     "published": "2026-12-30T23:14:56.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s10-1",
+       "s10-2",
+       "s10-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-4"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

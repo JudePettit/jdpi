@@ -1,27 +1,32 @@
 {
-  "generated": "2026-12-30T17:12:50.924Z",
+  "generated": "2026-12-31T17:25:57.704Z",
   "ok": false,
-  "problems": 7,
+  "problems": 8,
   "failing": [
     {
       "name": "Realtime Calendar",
       "what": "calendar/data/2020s.json",
-      "detail": "11 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "12 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Integration Hub catalogue",
       "what": "integration/catalog.json",
-      "detail": "4 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "5 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Month by Month",
       "what": "monthly/data/marks.json",
-      "detail": "11 days old, limit 2 days (calendar-refresh.yml)"
+      "detail": "12 days old, limit 2 days (calendar-refresh.yml)"
     },
     {
       "name": "Calendars and Integration Hub refresh",
       "what": "calendar-refresh.yml",
-      "detail": "last scheduled run failure on 2026-12-30 12:56 UTC: https://github.com/JudePettit/jdpi/actions/runs/52754567372"
+      "detail": "last scheduled run failure on 2026-12-31 13:15 UTC: https://github.com/JudePettit/jdpi/actions/runs/52971305859"
+    },
+    {
+      "name": "Geopolitical Volatility refresh",
+      "what": "volatility-refresh.yml",
+      "detail": "last scheduled run failure on 2026-12-31 08:04 UTC: https://github.com/JudePettit/jdpi/actions/runs/52928233953"
     },
     {
       "name": "War Focus refresh",
@@ -39,5 +44,5 @@
       "detail": "last scheduled run failure on 2026-12-05 04:42 UTC: https://github.com/JudePettit/jdpi/actions/runs/47480083049"
     }
   ],
-  "run": "https://github.com/JudePettit/jdpi/actions/runs/52799752432"
+  "run": "https://github.com/JudePettit/jdpi/actions/runs/53008071832"
 }

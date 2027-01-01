@@ -405,7 +405,12 @@ describe('tools', () => {
     assert.ok(txt.matched >= 1);
   });
   test('query_dataset caps rows, size and long text, and says so', async () => {
-    const r = (await call('query_dataset', { id: 'science-briefing-stories', limit: 100 })).structuredContent;
+    // The size cap is shown on the country table: each of its rows carries 36 fields, so a hundred rows are always
+    // past 48 KB. A briefing's stories do not serve: on 1 January 2027 a refresh brought 58 papers without a summary among
+    // the Scientific Briefing's newest hundred stories, the hundred then fitted under the cap, the tool rightly returned
+    // them all, and this test failed.
+    const r = (await call('query_dataset', { id: 'national-countries', limit: 100 })).structuredContent;
+    assert.ok(r.matched >= 100, 'the table has a hundred rows to ask for');
     assert.ok(r.returned < 100, 'cut before 100 rows');
     assert.ok(JSON.stringify(r.rows).length <= 48_000 + 2_000, 'rows stay near the 48 KB cap');
     assert.ok(r.notes.some(n => /^Cut at \d+ rows/.test(n))); assert.equal(r.next_offset, r.returned);

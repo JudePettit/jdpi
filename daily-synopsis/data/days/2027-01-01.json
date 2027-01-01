@@ -1,0 +1,1249 @@
+{
+ "format": "vm-daily-synopsis-day/1",
+ "day": "2027-01-01",
+ "input": "2027-01-01-006fc9b871c9",
+ "generated": "2027-01-01T16:48:06.639Z",
+ "updated": "2027-01-01T16:48:06.639Z",
+ "window": {
+  "from": "2026-12-31T14:50:59.836Z",
+  "to": "2027-01-01T14:50:59.836Z"
+ },
+ "storeGenerated": "2027-01-01T14:50:59.836Z",
+ "authorship": "rules",
+ "model": null,
+ "label": {
+  "text": "This digest was assembled by rules, with no AI model: Vitruvian Manager’s code picked the stories and grouped the outlets’ own headlines beneath them, and no person checked it. The linked reports are the sources.",
+  "five": "The 5 Sided Analysis under each story lays out the outlets’ own headlines by side, far left to far right, by rules alone.",
+  "notProof": "A side with no headline here was not found among Vitruvian Manager’s outlets, which is not proof that the side did not report it.",
+  "meta": "Assembled by rules, with no AI model; no person checked it"
+ },
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "written": {
+  "status": "missing",
+  "note": "The written digest is not available for this day.",
+  "attempts": []
+ },
+ "lead": null,
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 10,
+   "lead": "s1-1",
+   "headlines": [
+    {
+     "id": "s1-1",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+     "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+     "published": "2026-12-31T22:58:21.000Z"
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump names Lee Zeldin as new UN ambassador",
+     "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+     "published": "2026-12-31T22:25:50.000Z"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump names Zeldin acting UN ambassador in addition to EPA role",
+     "url": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
+     "published": "2026-12-31T21:21:33.000Z"
+    },
+    {
+     "id": "s1-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump taps Lee Zeldin to serve as acting ambassador to UN",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4849349/trump-taps-lee-zeldin-acting-un-ambassador/",
+     "published": "2026-12-31T21:43:26.000Z"
+    },
+    {
+     "id": "s1-5",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+     "url": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+     "published": "2026-12-31T21:53:33.000Z"
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump hands EPA boss Lee Zeldin second job as acting US Ambassador to the UN",
+     "url": "https://www.dailymail.com/news/article-16404727/Trump-Lee-Zeldin-US-Ambassador-UN.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-31T21:35:42.000Z"
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+     "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+     "published": "2026-12-31T21:28:10.000Z"
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Zeldin Named Acting UN Ambassador",
+     "url": "https://www.theamericanconservative.com/zeldin-named-acting-un-ambassador/",
+     "published": "2027-01-01T03:20:00.000Z"
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "President Trump Announces Lee Zeldin will Serve as Acting US Ambassador to United Nations",
+     "url": "https://www.thegatewaypundit.com/2026/12/president-trump-announces-lee-zeldin-will-serve-as/",
+     "published": "2026-12-31T21:40:01.000Z"
+    },
+    {
+     "id": "s1-10",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump taps Lee Zeldin as acting UN ambassador after naming Mike Waltz as WH press secy.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWc0OTFqMVRDNUM4YUZ5WUxaM3FwN0hBNklhVDh0UWktdWpEZVRyVUxOa1V2RnZmLVNlMnRKMTRhR2FCSTRxcEhLUFp1V3FJNFN3TU1IYXlOcllRMlVmcnV1RlJ0cS13NDJ5THJEeVotVU83MUdfcWpyQ1lPaEJxeUhUaENuWVBaWkpYSUoyWmlYeWZGRXJfTm9DUm14aGVrRDVhOXUyamVCQlFVa05NRFY3ejFVMlB0?oc=5",
+     "published": "2026-12-31T22:18:43.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s1-1",
+       "s1-2",
+       "s1-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 5,
+      "headlines": [
+       "s1-4",
+       "s1-5",
+       "s1-6",
+       "s1-7",
+       "s1-8"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 2,
+      "headlines": [
+       "s1-9",
+       "s1-10"
+      ]
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 9,
+   "lead": "s2-4",
+   "headlines": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://www.independent.co.uk/news/world/americas/canada-trump-washington-white-house-plants-b3110871.html",
+     "published": "2026-12-31T22:42:15.000Z"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Canadian Auto Industry, Battered by Tariffs, Prepares for New Ones",
+     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+     "published": "2026-12-31T23:24:24.000Z"
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
+     "url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
+     "published": "2027-01-01T10:06:08.000Z"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US raises tariffs on Canadian vehicles, auto parts",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+     "published": "2027-01-01T08:37:00.000Z"
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump to increase tariffs on Canadian auto imports to 35% from 25%",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/canada-tariffs-autos-trump/1511798760494/",
+     "published": "2026-12-31T23:53:26.000Z"
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "published": "2026-12-31T23:22:08.000Z"
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "published": "2027-01-01T07:28:00.000Z"
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+     "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
+     "published": "2026-12-31T22:29:12.000Z"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+     "published": "2026-12-31T23:21:48.000Z"
+    },
+    {
+     "id": "s2-10",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Boosts Tariffs on Canadian Vehicle Imports to 35% from 25%",
+     "url": "https://www.breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25/",
+     "published": "2027-01-01T10:43:19.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 2,
+      "headlines": [
+       "s2-1",
+       "s2-2",
+       "s2-3"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 6,
+      "headlines": [
+       "s2-4",
+       "s2-5",
+       "s2-6",
+       "s2-7",
+       "s2-8",
+       "s2-9"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s2-10"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 5,
+   "lead": "s3-6",
+   "headlines": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Iran ready for renewed war, foreign minister says, as US mulls further strikes",
+     "url": "https://morningstaronline.co.uk/article/iran-ready-renewed-war-foreign-minister-us-mulls-further-strikes",
+     "published": "2026-12-31T15:18:10.000Z"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+     "published": "2026-12-31T15:08:32.000Z"
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Oil prices surge 6% as Trump weighs renewed strikes on Iran",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/oil-prices-iran-trump/9041798746658/",
+     "published": "2026-12-31T20:12:38.000Z"
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran warns US against renewed strikes as oil prices jump",
+     "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+     "published": "2026-12-31T15:41:55.000Z"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+     "url": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+     "published": "2026-12-31T18:01:30.000Z"
+    },
+    {
+     "id": "s3-6",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran War Day 307: Trump Weighs Renewed Strikes on Iran",
+     "url": "https://www.theamericanconservative.com/iran-war-day-307-trump-weighs-renewed-strikes-on-iran/",
+     "published": "2026-12-31T19:53:59.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 1,
+      "headlines": [
+       "s3-1"
+      ]
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s3-2"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s3-3",
+       "s3-4",
+       "s3-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s3-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "lead": "s4-2",
+   "headlines": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Mourners mark anniversary of deadly nightclub fire at Swiss ski resort",
+     "url": "https://www.independent.co.uk/news/world/europe/switzerland-bar-fire-ski-resort-le-constellation-b3111012.html",
+     "published": "2027-01-01T10:58:19.000Z"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Swiss ski resort marks anniversary of deadly New Year's bar fire",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/31/switzerland-new-year-fire-crans-montana-resort/8901798749443/",
+     "published": "2026-12-31T21:06:36.000Z"
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+     "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+     "published": "2027-01-01T03:16:07.000Z"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
+     "published": "2027-01-01T12:16:53.000Z"
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Crans Montana: Swiss bar fire remembered one year on",
+     "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+     "published": "2027-01-01T09:30:32.000Z"
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+     "url": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
+     "published": "2027-01-01T10:37:11.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s4-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 4,
+      "headlines": [
+       "s4-2",
+       "s4-3",
+       "s4-4",
+       "s4-5",
+       "s4-6"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "lead": "s5-1",
+   "headlines": [
+    {
+     "id": "s5-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Virginia governor declares state of emergency after cyberattacks",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/virginia-cyber-security-state-of-emergency/6691798743637/",
+     "published": "2026-12-31T19:42:47.000Z"
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Virginia is the 5th state this month to declare a cyber emergency",
+     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+     "published": "2026-12-31T20:41:50.000Z"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "These 5 states have declared emergencies over AI-driven cyberattacks",
+     "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
+     "published": "2026-12-31T20:49:09.000Z"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks",
+     "url": "https://dailycaller.com/2026/12/31/virginia-state-of-emergency-cyberattacks-abigail-spanberger-national-guard-snap-ebt",
+     "published": "2026-12-31T21:38:02.000Z"
+    },
+    {
+     "id": "s5-5",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+     "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
+     "published": "2026-12-31T20:01:22.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s5-1",
+       "s5-2",
+       "s5-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 2,
+      "headlines": [
+       "s5-4",
+       "s5-5"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "lead": "s6-2",
+   "headlines": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "China vows to retaliate for US law banning Chinese cars from roads",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html",
+     "published": "2027-01-01T14:21:29.000Z"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs legislation banning Chinese cars through 2042",
+     "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+     "published": "2026-12-31T16:58:38.000Z"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Why has the US banned Chinese cars?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+     "published": "2026-12-31T15:16:36.000Z"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Just Banned Chinese Cars For 15 Years, After Saying He'd Be \"Okay\" With Them Being Built Here",
+     "url": "https://www.zerohedge.com/markets/trump-just-banned-chinese-cars-15-years-after-saying-hed-be-okay-them-being-built-here",
+     "published": "2026-12-31T20:00:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s6-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s6-2",
+       "s6-3"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 1,
+      "headlines": [
+       "s6-4"
+      ]
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "lead": "s7-1",
+   "headlines": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+     "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+     "published": "2027-01-01T09:27:06.000Z"
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+     "published": "2026-12-31T21:51:20.000Z"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine, Russia begin two-day prisoner exchange during cease-fire",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/31/ukraine-russia-prisoner-exchange/2641798755951/",
+     "published": "2026-12-31T22:43:18.000Z"
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+     "published": "2027-01-01T06:10:28.000Z"
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia made almost no advances in Ukraine in 2026, analysis of ISW data shows",
+     "url": "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+     "published": "2027-01-01T06:38:33.000Z"
+    },
+    {
+     "id": "s7-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine hails 2026 as the year it regained more territory from Russia than war’s previous 3 years combined",
+     "url": "https://nypost.com/2026/12/31/world-news/ukraine-hails-2026-as-the-year-it-regained-more-territory-from-russia-than-wars-previous-3-years-combined/",
+     "published": "2026-12-31T22:28:35.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s7-1",
+       "s7-2",
+       "s7-3",
+       "s7-4",
+       "s7-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s7-6"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "lead": "s8-2",
+   "headlines": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+     "published": "2027-01-01T14:23:49.000Z"
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "published": "2027-01-01T13:34:34.000Z"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+     "published": "2027-01-01T11:03:29.000Z"
+    },
+    {
+     "id": "s8-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "14 killed in Israeli strikes on Gaza",
+     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+     "published": "2027-01-01T11:43:12.000Z"
+    },
+    {
+     "id": "s8-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Family killed as Israeli strikes on Gaza continue",
+     "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+     "published": "2027-01-01T12:49:00.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s8-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 3,
+      "headlines": [
+       "s8-2",
+       "s8-3",
+       "s8-4",
+       "s8-5"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "lead": "s9-3",
+   "headlines": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Nancy Mace Urged to Repay Congress for Thousands in Excess Expenses",
+     "url": "https://newrepublic.com/post/219485/nancy-mace-pay-back-thousands-congress-house-ethics",
+     "published": "2026-12-31T16:23:47.000Z"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Rep. Nancy Mace urged to repay $11,000 in housing reimbursements",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/south-carolina-nancy-mace-congress/7511798749756/",
+     "published": "2026-12-31T21:02:27.000Z"
+    },
+    {
+     "id": "s9-3",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Final embarrassment for Nancy Mace as she's ordered to repay $11,000 in taxpayer cash over 'excessive' expenses",
+     "url": "https://www.dailymail.com/news/article-16404571/Final-embarrassment-Nancy-Mace-shes-ordered-repay-11-000-taxpayer-cash-excessive-expenses.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-31T22:36:09.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 1,
+      "headlines": [
+       "s9-1"
+      ]
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 1,
+      "headlines": [
+       "s9-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s9-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": true,
+    "written": null,
+    "status": "missing",
+    "note": "The written comparison is not available for this story."
+   }
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "lead": "s10-1",
+   "headlines": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says ‘nothing imminent’ planned for Iran, but they’re ‘misbehaving’",
+     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+     "published": "2027-01-01T03:48:24.000Z"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+     "published": "2027-01-01T06:13:43.000Z"
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump says no ‘imminent’ strikes planned for Iran and won’t rule out ground troops in Cuba",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/",
+     "published": "2027-01-01T13:42:45.000Z"
+    }
+   ],
+   "sentences": null,
+   "five": {
+    "sides": [
+     {
+      "key": "far_left",
+      "label": "Far left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "left",
+      "label": "Left",
+      "outlets": 0,
+      "headlines": []
+     },
+     {
+      "key": "centre",
+      "label": "Centre",
+      "outlets": 2,
+      "headlines": [
+       "s10-1",
+       "s10-2"
+      ]
+     },
+     {
+      "key": "right",
+      "label": "Right",
+      "outlets": 1,
+      "headlines": [
+       "s10-3"
+      ]
+     },
+     {
+      "key": "far_right",
+      "label": "Far right",
+      "outlets": 0,
+      "headlines": []
+     }
+    ],
+    "eligible": false,
+    "written": null,
+    "status": "not-eligible",
+    "note": "No written comparison for this story: one is written only when at least three of the five sides carried it, one left of centre and one right of centre."
+   }
+  }
+ ]
+}

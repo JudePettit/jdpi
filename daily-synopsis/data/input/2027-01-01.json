@@ -1,0 +1,898 @@
+{
+ "format": "vm-daily-synopsis-input/1",
+ "day": "2027-01-01",
+ "id": "2027-01-01-006fc9b871c9",
+ "generated": "2027-01-01T16:48:06.639Z",
+ "window": {
+  "from": "2026-12-31T14:50:59.836Z",
+  "to": "2027-01-01T14:50:59.836Z"
+ },
+ "storeGenerated": "2027-01-01T14:50:59.836Z",
+ "rule": {
+  "minOutlets": 3,
+  "minSides": 2,
+  "cap": 10,
+  "fiveMinSides": 3,
+  "fiveNeedsLeftAndRight": true
+ },
+ "sides": [
+  {
+   "key": "far_left",
+   "label": "Far left"
+  },
+  {
+   "key": "left",
+   "label": "Left"
+  },
+  {
+   "key": "centre",
+   "label": "Centre"
+  },
+  {
+   "key": "right",
+   "label": "Right"
+  },
+  {
+   "key": "far_right",
+   "label": "Far right"
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "rank": 1,
+   "outlets": 10,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 5,
+    "far_right": 2
+   },
+   "written5": false,
+   "lead": "s1-1",
+   "items": [
+    {
+     "id": "s1-1",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+     "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+     "published": "2026-12-31T22:58:21.000Z",
+     "summary": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025."
+    },
+    {
+     "id": "s1-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump names Lee Zeldin as new UN ambassador",
+     "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+     "published": "2026-12-31T22:25:50.000Z",
+     "summary": "President Trump said Thursday that Environmental Protection Agency administrator Lee Zeldin will double as acting U.S. ambassador to the United Nations, effective immediately. Why it matters: The man spearheading Trump's dramatic overhaul o"
+    },
+    {
+     "id": "s1-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump names Zeldin acting UN ambassador in addition to EPA role",
+     "url": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
+     "published": "2026-12-31T21:21:33.000Z",
+     "summary": "In addition to his role as the Environmental Protection Agency (EPA) administrator, Lee Zeldin will serve as acting U.S. ambassador to the United Nations, President Trump announced Thursday. “I am pleased to announce that Lee Zeldin, in add"
+    },
+    {
+     "id": "s1-4",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump taps Lee Zeldin to serve as acting ambassador to UN",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4849349/trump-taps-lee-zeldin-acting-un-ambassador/",
+     "published": "2026-12-31T21:43:26.000Z",
+     "summary": "President Donald Trump announced that Environmental Protection Agency Administrator Lee Zeldin will immediately begin serving as acting U.S. Ambassador to the United Nations. Mike Waltz, the current ambassador, is slated to take over as Tru"
+    },
+    {
+     "id": "s1-5",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
+     "url": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+     "published": "2026-12-31T21:53:33.000Z",
+     "summary": "‘Effective immediately’"
+    },
+    {
+     "id": "s1-6",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump hands EPA boss Lee Zeldin second job as acting US Ambassador to the UN",
+     "url": "https://www.dailymail.com/news/article-16404727/Trump-Lee-Zeldin-US-Ambassador-UN.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-31T21:35:42.000Z",
+     "summary": "President Donald Trump has tapped one of his top cabinet lieutenants for double duty."
+    },
+    {
+     "id": "s1-7",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+     "url": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+     "published": "2026-12-31T21:28:10.000Z",
+     "summary": "EPA Administrator Lee Zeldin adds acting U.S. ambassador to the United Nations duties while keeping his agency role, President Donald Trump announced."
+    },
+    {
+     "id": "s1-8",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Zeldin Named Acting UN Ambassador",
+     "url": "https://www.theamericanconservative.com/zeldin-named-acting-un-ambassador/",
+     "published": "2027-01-01T03:20:00.000Z",
+     "summary": "State of the Union: The EPA Administrator will serve concurrently as ambassador to the United Nations following Mike Waltz’s departure. The post Zeldin Named Acting UN Ambassador appeared first on The American Conservative."
+    },
+    {
+     "id": "s1-9",
+     "side": "far_right",
+     "outlet": "The Gateway Pundit",
+     "outletId": "gatewaypundit",
+     "caution": true,
+     "access": "free",
+     "headline": "President Trump Announces Lee Zeldin will Serve as Acting US Ambassador to United Nations",
+     "url": "https://www.thegatewaypundit.com/2026/12/president-trump-announces-lee-zeldin-will-serve-as/",
+     "published": "2026-12-31T21:40:01.000Z",
+     "summary": "President Trump on Thursday announced Lee Zeldin will serve as Acting US Ambassador to the United Nations. The post President Trump Announces Lee Zeldin will Serve as Acting US Ambassador to United Nations appeared first on The Gateway Pund"
+    },
+    {
+     "id": "s1-10",
+     "side": "far_right",
+     "outlet": "One America News",
+     "outletId": "oann",
+     "caution": true,
+     "access": "unknown",
+     "headline": "Trump taps Lee Zeldin as acting UN ambassador after naming Mike Waltz as WH press secy.",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWc0OTFqMVRDNUM4YUZ5WUxaM3FwN0hBNklhVDh0UWktdWpEZVRyVUxOa1V2RnZmLVNlMnRKMTRhR2FCSTRxcEhLUFp1V3FJNFN3TU1IYXlOcllRMlVmcnV1RlJ0cS13NDJ5THJEeVotVU83MUdfcWpyQ1lPaEJxeUhUaENuWVBaWkpYSUoyWmlYeWZGRXJfTm9DUm14aGVrRDVhOXUyamVCQlFVa05NRFY3ejFVMlB0?oc=5",
+     "published": "2026-12-31T22:18:43.000Z",
+     "summary": "Trump taps Lee Zeldin as acting UN ambassador after naming Mike Waltz as WH press secy. One America News Network"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "rank": 2,
+   "outlets": 9,
+   "sides": {
+    "far_left": 0,
+    "left": 2,
+    "centre": 6,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s2-4",
+   "items": [
+    {
+     "id": "s2-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://www.independent.co.uk/news/world/americas/canada-trump-washington-white-house-plants-b3110871.html",
+     "published": "2026-12-31T22:42:15.000Z",
+     "summary": "President Donald Trump has raised tariffs on cars imported from Canada"
+    },
+    {
+     "id": "s2-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Canadian Auto Industry, Battered by Tariffs, Prepares for New Ones",
+     "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+     "published": "2026-12-31T23:24:24.000Z",
+     "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border."
+    },
+    {
+     "id": "s2-3",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
+     "url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
+     "published": "2027-01-01T10:06:08.000Z",
+     "summary": "The duty will take effect a week after the Commerce Department publishes a Federal Register notice"
+    },
+    {
+     "id": "s2-4",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "US raises tariffs on Canadian vehicles, auto parts",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+     "published": "2027-01-01T08:37:00.000Z",
+     "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
+    },
+    {
+     "id": "s2-5",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump to increase tariffs on Canadian auto imports to 35% from 25%",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/canada-tariffs-autos-trump/1511798760494/",
+     "published": "2026-12-31T23:53:26.000Z",
+     "summary": "U.S. President Donald Trump ordered tariffs on passenger cars produced in Canada raised to 35% from 25%, likely to raise trade tensions with Ottawa."
+    },
+    {
+     "id": "s2-6",
+     "side": "centre",
+     "outlet": "CNBC",
+     "outletId": "cnbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "published": "2026-12-31T23:22:08.000Z",
+     "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
+    },
+    {
+     "id": "s2-7",
+     "side": "centre",
+     "outlet": "Sky News",
+     "outletId": "skynews",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+     "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+     "published": "2027-01-01T07:28:00.000Z",
+     "summary": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour."
+    },
+    {
+     "id": "s2-8",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+     "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
+     "published": "2026-12-31T22:29:12.000Z",
+     "summary": "The White House announced a 35 percent tariff on Canadian cars and auto parts Thursday, stopping short of the originally threatened 50 percent tariffs that were to take effect in the new year. A White House fact sheet said the new tariff pe"
+    },
+    {
+     "id": "s2-9",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+     "published": "2026-12-31T23:21:48.000Z",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+    },
+    {
+     "id": "s2-10",
+     "side": "far_right",
+     "outlet": "Breitbart",
+     "outletId": "breitbart",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Boosts Tariffs on Canadian Vehicle Imports to 35% from 25%",
+     "url": "https://www.breitbart.com/politics/2027/01/01/trump-boosts-tariffs-on-canadian-vehicle-imports-to-35-from-25/",
+     "published": "2027-01-01T10:43:19.000Z",
+     "summary": "President Donald Trump raised tariffs on vehicles imported from Canada on Thursday in the latest round of an economic joust between the historic trading neighbours as the president works to shield U.S. industry, workers and national securit"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "rank": 3,
+   "outlets": 5,
+   "sides": {
+    "far_left": 1,
+    "left": 1,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s3-6",
+   "items": [
+    {
+     "id": "s3-1",
+     "side": "far_left",
+     "outlet": "Morning Star",
+     "outletId": "morningstar",
+     "caution": false,
+     "access": "metered",
+     "headline": "Iran ready for renewed war, foreign minister says, as US mulls further strikes",
+     "url": "https://morningstaronline.co.uk/article/iran-ready-renewed-war-foreign-minister-us-mulls-further-strikes",
+     "published": "2026-12-31T15:18:10.000Z",
+     "summary": "IRAN is “locked and loaded” for resumption of all-out war, its Foreign Minister Abbas Araghchi said today after reports of potential new US strikes. US media reported that President Donald Trump met advisers on Wednesday to discuss renewed"
+    },
+    {
+     "id": "s3-2",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+     "published": "2026-12-31T15:08:32.000Z",
+     "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action."
+    },
+    {
+     "id": "s3-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Oil prices surge 6% as Trump weighs renewed strikes on Iran",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/oil-prices-iran-trump/9041798746658/",
+     "published": "2026-12-31T20:12:38.000Z",
+     "summary": "Oil prices surged more than 6% on Thursday after reports that President Donald Trump is considering a new round of military strikes against Iran."
+    },
+    {
+     "id": "s3-4",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran warns US against renewed strikes as oil prices jump",
+     "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+     "published": "2026-12-31T15:41:55.000Z",
+     "summary": "Iranian Foreign Minister Abbas Araghchi on Thursday warned the U.S. against renewing hostilities after The New York Times reported President Trump is considering fresh strikes, causing oil prices to jump. “Our powerful armed forces are load"
+    },
+    {
+     "id": "s3-5",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+     "url": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+     "published": "2026-12-31T18:01:30.000Z",
+     "summary": "Conservative commentator Tucker Carlson bashed Defense Secretary Pete Hegseth over new reports indicating President Trump is weighing a renewed round of military strikes against Iran. “The United States is once again on the brink of carryin"
+    },
+    {
+     "id": "s3-6",
+     "side": "right",
+     "outlet": "The American Conservative",
+     "outletId": "amconmag",
+     "caution": false,
+     "access": "free",
+     "headline": "Iran War Day 307: Trump Weighs Renewed Strikes on Iran",
+     "url": "https://www.theamericanconservative.com/iran-war-day-307-trump-weighs-renewed-strikes-on-iran/",
+     "published": "2026-12-31T19:53:59.000Z",
+     "summary": "State of the Union: Two Israeli cities have reopened bomb shelters for the coming weekend. The post Iran War Day 307: Trump Weighs Renewed Strikes on Iran appeared first on The American Conservative."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "rank": 4,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 4,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s4-2",
+   "items": [
+    {
+     "id": "s4-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "Mourners mark anniversary of deadly nightclub fire at Swiss ski resort",
+     "url": "https://www.independent.co.uk/news/world/europe/switzerland-bar-fire-ski-resort-le-constellation-b3111012.html",
+     "published": "2027-01-01T10:58:19.000Z",
+     "summary": "Sparklers ignited acoustic foam on the ceiling of the bar, triggering a blaze that swept through the space within seconds"
+    },
+    {
+     "id": "s4-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Swiss ski resort marks anniversary of deadly New Year's bar fire",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/31/switzerland-new-year-fire-crans-montana-resort/8901798749443/",
+     "published": "2026-12-31T21:06:36.000Z",
+     "summary": "Survivors of a New Year's Day fire that killed 41 people in a Swiss ski resort were preparing Thursday to mark the first anniversary of the tragedy."
+    },
+    {
+     "id": "s4-3",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+     "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+     "published": "2027-01-01T03:16:07.000Z",
+     "summary": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and t"
+    },
+    {
+     "id": "s4-4",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
+     "published": "2027-01-01T12:16:53.000Z",
+     "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+    },
+    {
+     "id": "s4-5",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Crans Montana: Swiss bar fire remembered one year on",
+     "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+     "published": "2027-01-01T09:30:32.000Z",
+     "summary": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were teenagers and young adults celebrating the New Ye"
+    },
+    {
+     "id": "s4-6",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+     "url": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
+     "published": "2027-01-01T10:37:11.000Z",
+     "summary": "The fire at Le Constellation bar broke out in the early hours of 1 January 2026 as partygoers, mostly teenagers and young adults, celebrated the New Year."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "rank": 5,
+   "outlets": 5,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 2,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s5-1",
+   "items": [
+    {
+     "id": "s5-1",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Virginia governor declares state of emergency after cyberattacks",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/virginia-cyber-security-state-of-emergency/6691798743637/",
+     "published": "2026-12-31T19:42:47.000Z",
+     "summary": "Virginia Gov. Abigail Spanberger on Thursday declared a state of emergency in response to a wave of hacking attacks on government agencies."
+    },
+    {
+     "id": "s5-2",
+     "side": "centre",
+     "outlet": "Axios",
+     "outletId": "axios",
+     "caution": false,
+     "access": "unknown",
+     "headline": "Virginia is the 5th state this month to declare a cyber emergency",
+     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+     "published": "2026-12-31T20:41:50.000Z",
+     "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world. Why it matters: State and"
+    },
+    {
+     "id": "s5-3",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "These 5 states have declared emergencies over AI-driven cyberattacks",
+     "url": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
+     "published": "2026-12-31T20:49:09.000Z",
+     "summary": "A growing wave of cyberattacks, fueled in part by the rapid advancement of artificial intelligence and a lack of regulation, is putting state governments on high alert across the nation. Virginia on Thursday became the fifth state to issue"
+    },
+    {
+     "id": "s5-4",
+     "side": "right",
+     "outlet": "The Daily Caller",
+     "outletId": "dailycaller",
+     "caution": true,
+     "access": "free",
+     "headline": "Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks",
+     "url": "https://dailycaller.com/2026/12/31/virginia-state-of-emergency-cyberattacks-abigail-spanberger-national-guard-snap-ebt",
+     "published": "2026-12-31T21:38:02.000Z",
+     "summary": "‘Bad actors and AI agents’"
+    },
+    {
+     "id": "s5-5",
+     "side": "right",
+     "outlet": "Fox News",
+     "outletId": "foxnews",
+     "caution": true,
+     "access": "free",
+     "headline": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+     "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
+     "published": "2026-12-31T20:01:22.000Z",
+     "summary": "Gov. Abigail Spanberger activated the Virginia National Guard and authorized $12 million in emergency funding after Christmas cyberattacks hit agencies."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "rank": 6,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 2,
+    "right": 0,
+    "far_right": 1
+   },
+   "written5": true,
+   "lead": "s6-2",
+   "items": [
+    {
+     "id": "s6-1",
+     "side": "left",
+     "outlet": "The Independent",
+     "outletId": "independent",
+     "caution": true,
+     "access": "free",
+     "headline": "China vows to retaliate for US law banning Chinese cars from roads",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html",
+     "published": "2027-01-01T14:21:29.000Z",
+     "summary": "Critics of the US law said it will deny American consumers access to affordable electric vehicles as US automakers scale back EV models"
+    },
+    {
+     "id": "s6-2",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump signs legislation banning Chinese cars through 2042",
+     "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+     "published": "2026-12-31T16:58:38.000Z",
+     "summary": "President Trump signed a bill Wednesday that would ban Chinese cars through at least 2042, after receiving bipartisan support in Congress to help the U.S. auto industry and protect national security. The Connected Vehicle Security Act of 20"
+    },
+    {
+     "id": "s6-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Why has the US banned Chinese cars?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+     "published": "2026-12-31T15:16:36.000Z",
+     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+     "id": "s6-4",
+     "side": "far_right",
+     "outlet": "ZeroHedge",
+     "outletId": "zerohedge",
+     "caution": true,
+     "access": "free",
+     "headline": "Trump Just Banned Chinese Cars For 15 Years, After Saying He'd Be \"Okay\" With Them Being Built Here",
+     "url": "https://www.zerohedge.com/markets/trump-just-banned-chinese-cars-15-years-after-saying-hed-be-okay-them-being-built-here",
+     "published": "2026-12-31T20:00:00.000Z",
+     "summary": "Trump Just Banned Chinese Cars For 15 Years, After Saying He'd Be \"Okay\" With Them Being Built Here President Trump has signed a law that shuts Chinese cars out of the US for at least 15 years, even if they're built in American factories by"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "rank": 7,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 3,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s7-1",
+   "items": [
+    {
+     "id": "s7-1",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+     "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+     "published": "2027-01-01T09:27:06.000Z",
+     "summary": "Russia and Ukraine exchange 700 prisoners under a US-brokered deal as a New Year ceasefire begins, with emotional scenes as freed soldiers return home."
+    },
+    {
+     "id": "s7-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+     "published": "2026-12-31T21:51:20.000Z",
+     "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be"
+    },
+    {
+     "id": "s7-3",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Ukraine, Russia begin two-day prisoner exchange during cease-fire",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/31/ukraine-russia-prisoner-exchange/2641798755951/",
+     "published": "2026-12-31T22:43:18.000Z",
+     "summary": "Ukraine and Russia began a two-day prison exchange, with 700 men swapped as part of a deal mediated by the United States and United Arab Emirates."
+    },
+    {
+     "id": "s7-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+     "published": "2027-01-01T06:10:28.000Z",
+     "summary": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates."
+    },
+    {
+     "id": "s7-5",
+     "side": "centre",
+     "outlet": "Euronews",
+     "outletId": "euronews",
+     "caution": false,
+     "access": "free",
+     "headline": "Russia made almost no advances in Ukraine in 2026, analysis of ISW data shows",
+     "url": "https://www.euronews.com/2027/01/01/russia-made-almost-no-advances-in-ukraine-in-2026-analysis-of-isw-data-shows",
+     "published": "2027-01-01T06:38:33.000Z",
+     "summary": "Ukrainian forces have also recaptured around 150 square kilometres from the Russians since early September, including 60 square kilometres in December, after Moscow made some gains over the summer."
+    },
+    {
+     "id": "s7-6",
+     "side": "right",
+     "outlet": "New York Post",
+     "outletId": "nypost",
+     "caution": true,
+     "access": "free",
+     "headline": "Ukraine hails 2026 as the year it regained more territory from Russia than war’s previous 3 years combined",
+     "url": "https://nypost.com/2026/12/31/world-news/ukraine-hails-2026-as-the-year-it-regained-more-territory-from-russia-than-wars-previous-3-years-combined/",
+     "published": "2026-12-31T22:28:35.000Z",
+     "summary": "Along with marking Ukraine's biggest success so far, 2026 also marks one of the worst years in the war for Moscow, with leaked records revealing last month that more than 700,000 Russian soldiers have been killed since the start of the inva"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "rank": 8,
+   "outlets": 4,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 3,
+    "right": 0,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s8-2",
+   "items": [
+    {
+     "id": "s8-1",
+     "side": "left",
+     "outlet": "The New York Times",
+     "outletId": "nyt",
+     "caution": false,
+     "access": "paid",
+     "headline": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+     "published": "2027-01-01T14:23:49.000Z",
+     "summary": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants."
+    },
+    {
+     "id": "s8-2",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "published": "2027-01-01T13:34:34.000Z",
+     "summary": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister"
+    },
+    {
+     "id": "s8-3",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+     "published": "2027-01-01T11:03:29.000Z",
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+    },
+    {
+     "id": "s8-4",
+     "side": "centre",
+     "outlet": "France 24",
+     "outletId": "france24",
+     "caution": false,
+     "access": "free",
+     "headline": "14 killed in Israeli strikes on Gaza",
+     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+     "published": "2027-01-01T11:43:12.000Z",
+     "summary": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite th"
+    },
+    {
+     "id": "s8-5",
+     "side": "centre",
+     "outlet": "Deutsche Welle",
+     "outletId": "dw",
+     "caution": false,
+     "access": "free",
+     "headline": "Family killed as Israeli strikes on Gaza continue",
+     "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+     "published": "2027-01-01T12:49:00.000Z",
+     "summary": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "rank": 9,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 1,
+    "centre": 1,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": true,
+   "lead": "s9-3",
+   "items": [
+    {
+     "id": "s9-1",
+     "side": "left",
+     "outlet": "The New Republic",
+     "outletId": "newrepublic",
+     "caution": false,
+     "access": "paid",
+     "headline": "Nancy Mace Urged to Repay Congress for Thousands in Excess Expenses",
+     "url": "https://newrepublic.com/post/219485/nancy-mace-pay-back-thousands-congress-house-ethics",
+     "published": "2026-12-31T16:23:47.000Z",
+     "summary": "South Carolina Representative Nancy Mace was urged by her colleagues this week to repay Congress for thousands of dollars in excess travel expenses. A report from the House Ethics Committee Thursday found that Mace had “likely violated Hous"
+    },
+    {
+     "id": "s9-2",
+     "side": "centre",
+     "outlet": "UPI",
+     "outletId": "upi",
+     "caution": false,
+     "access": "free",
+     "headline": "Rep. Nancy Mace urged to repay $11,000 in housing reimbursements",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/south-carolina-nancy-mace-congress/7511798749756/",
+     "published": "2026-12-31T21:02:27.000Z",
+     "summary": "Rep. Nancy Mace, R-S.C., should pay back $11,000 in excess lodging reimbursements, according to a House Ethics Committee report released Thursday."
+    },
+    {
+     "id": "s9-3",
+     "side": "right",
+     "outlet": "Daily Mail",
+     "outletId": "dailymail",
+     "caution": false,
+     "access": "free",
+     "headline": "Final embarrassment for Nancy Mace as she's ordered to repay $11,000 in taxpayer cash over 'excessive' expenses",
+     "url": "https://www.dailymail.com/news/article-16404571/Final-embarrassment-Nancy-Mace-shes-ordered-repay-11-000-taxpayer-cash-excessive-expenses.html?ns_mchannel=rss&ns_campaign=1490",
+     "published": "2026-12-31T22:36:09.000Z",
+     "summary": "Outgoing South Carolina Republican Congresswoman Nancy Mace has been dealt a blow by her soon-to-be former colleagues."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "rank": 10,
+   "outlets": 3,
+   "sides": {
+    "far_left": 0,
+    "left": 0,
+    "centre": 2,
+    "right": 1,
+    "far_right": 0
+   },
+   "written5": false,
+   "lead": "s10-1",
+   "items": [
+    {
+     "id": "s10-1",
+     "side": "centre",
+     "outlet": "The Hill",
+     "outletId": "thehill",
+     "caution": false,
+     "access": "free",
+     "headline": "Trump says ‘nothing imminent’ planned for Iran, but they’re ‘misbehaving’",
+     "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+     "published": "2027-01-01T03:48:24.000Z",
+     "summary": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was “misbehaving.” “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is mis"
+    },
+    {
+     "id": "s10-2",
+     "side": "centre",
+     "outlet": "BBC News",
+     "outletId": "bbc",
+     "caution": false,
+     "access": "free",
+     "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+     "published": "2027-01-01T06:13:43.000Z",
+     "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+    },
+    {
+     "id": "s10-3",
+     "side": "right",
+     "outlet": "Washington Examiner",
+     "outletId": "washingtonexaminer",
+     "caution": false,
+     "access": "paid",
+     "headline": "Trump says no ‘imminent’ strikes planned for Iran and won’t rule out ground troops in Cuba",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/",
+     "published": "2027-01-01T13:42:45.000Z",
+     "summary": "President Donald Trump left open the possibility of renewed fighting with Iran in New Year’s Eve remarks but said that he wasn’t planning any “imminent” strikes. The president has been in Florida since mid-December, and he spent New Year’s"
+    }
+   ]
+  }
+ ]
+}

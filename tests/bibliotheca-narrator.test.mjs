@@ -637,6 +637,8 @@ describe('Screens only: pictures and screens in turn', () => {
       'memoirs-of-a-chinese-revolutionary': 'no Kino film has its scenes yet',
       'my-life-trotsky': 'no Kino film has its scenes yet',
       'imperialism-a-study': 'no Kino film has its scenes yet',
+      'bismarck-the-man-and-the-statesman-1': 'no Kino film has its scenes yet',
+      'bismarck-the-man-and-the-statesman-2': 'no Kino film has its scenes yet',
       'free-trade': 'no Kino film has its scenes yet',
       'j-accuse': 'no Kino film has its scenes yet',
       'junius-pamphlet': 'no Kino film has its scenes yet',

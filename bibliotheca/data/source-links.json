@@ -1,6 +1,6 @@
 {
  "judged": "2026-11-22",
- "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19, 20, 23, 24 or 25 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
+ "about": "Judged by an AI model (Claude) for ledger MI-14, from Wikidata statements read on the day judged and the chapters of the books on the shelf, then read again by a second AI review the same day and corrected where it found the evidence wanting; no person checked it. The rule and its wording are in bibliotheca/lib/sources.js. The links whose own day is 16, 17, 18, 19, 20, 23, 24, 25 or 31 December 2026 were judged once, in the same way, from the same kinds of evidence, and were not read again by a second review.",
  "links": [
   {
    "work": "the-prince",
@@ -8875,6 +8875,958 @@
    "why": "The whole book is an account and critique of imperialism.",
    "judged": "2026-12-26",
    "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q8442",
+    "label": "Otto von Bismarck",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "Wikidata names Bismarck as the author, and the German editor’s preface tells how he began the notes soon after his dismissal, dictated them to Lothar Bucher and went over the draft again and again until his last years.",
+   "source": [
+    {
+     "wd": "Q1497435",
+     "p": "P50",
+     "v": "Q8442"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "His own recollections of his life and policy, from his school days to the making of the Empire and his work as its Chancellor.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q57180",
+    "label": "Frederick William IV of Prussia",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author tells of his own talks with the King at Sans-Souci after the days of March 1848 (volume I, chapter II), of the King’s sending him to Vienna in 1852 (chapter IV) and of being called again and again from Frankfort to draft for him and to advise him (chapter VII).",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 2
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 4
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 7
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q57180",
+     "p": "P569"
+    },
+    {
+     "wd": "Q57180",
+     "p": "P570"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1795,
+     "Q57180",
+     "P569"
+    ],
+    "end": [
+     1861,
+     "Q57180",
+     "P570"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "Much of the first volume’s first half is about the King he served as a member of the Diet and as envoy at Frankfort.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q150652",
+    "label": "Wilhelm I",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author served him as envoy and then as his minister, and tells of their own conversations, among them the one at Babelsberg in September 1862 in which the King gave up his thought of abdicating and made him minister (volume I, chapter XI) and the council of war of 23 July 1866 (volume II, chapter XX), and prints letters that passed between them. Chapter XXXII of the second volume is his portrait of him.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 9
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 11
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 14
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 20
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 32
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q150652",
+     "p": "P569"
+    },
+    {
+     "wd": "Q150652",
+     "p": "P570"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1797,
+     "Q150652",
+     "P569"
+    ],
+    "end": [
+     1888,
+     "Q150652",
+     "P570"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "King and then Emperor, he is the master whom the author served from 1862; he stands in most of the chapters after the ninth and has one to himself.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q7721",
+    "label": "Napoleon III",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "Chapter VIII of the first volume tells of the author’s visit to Paris in 1855, where he was presented to the Emperor, and of the talks he had with him there in 1857, and gives his letters of that year about him to Leopold von Gerlach.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 8
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q7721",
+     "p": "P569"
+    },
+    {
+     "wd": "Q7721",
+     "p": "P570"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1808,
+     "Q7721",
+     "P569"
+    ],
+    "end": [
+     1873,
+     "Q7721",
+     "P570"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "The long eighth chapter is about the Emperor and how Prussia should deal with him.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q3588",
+    "label": "European Revolutions of 1848",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 41,
+     "to": 49
+    }
+   ],
+   "evidence": "The second chapter of the first volume is the author’s account of the year 1848 in Prussia: he armed the peasants of Schönhausen, went to Potsdam and into Berlin in the days after 18 March, and spoke in the second United Diet. Wikidata dates the revolutions from 1848 to 1849, within his life.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 2
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 3
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q3588",
+     "p": "P580"
+    },
+    {
+     "wd": "Q3588",
+     "p": "P582"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1848,
+     "Q3588",
+     "P580"
+    ],
+    "end": [
+     1849,
+     "Q3588",
+     "P582"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "Two chapters are his account of the revolution in Prussia and of the German parliament that came of it.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q154981",
+    "label": "Second Schleswig War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 26,
+     "to": 34
+    }
+   ],
+   "evidence": "The first chapter of the second volume is the author’s account of how he, as Minister-President, dealt with the Duchies before, during and after the war of 1864. It prints his letter to Count Goltz of 24 December 1863 and tells of his talk with the Hereditary Prince of Augustenburg on the evening of 1 June 1864. Wikidata dates the war to 1864, within his life.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 19
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q154981",
+     "p": "P580"
+    },
+    {
+     "wd": "Q154981",
+     "p": "P582"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1864,
+     "Q154981",
+     "P580"
+    ],
+    "end": [
+     1864,
+     "Q154981",
+     "P582"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "The longest chapter but one of the second volume tells of the Danish question from the side of the minister who directed it.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q153650",
+    "label": "Austro-Prussian War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 24,
+     "to": 32
+    }
+   ],
+   "evidence": "Chapter XX of the second volume tells how the author went with the King to headquarters on 30 June 1866, sat in the councils of war at Czernahora and Nikolsburg, and settled the peace with Austria against the wish of the generals. Wikidata dates the war to June and July 1866, within his life.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 20
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q153650",
+     "p": "P580"
+    },
+    {
+     "wd": "Q153650",
+     "p": "P582"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1866,
+     "Q153650",
+     "P580"
+    ],
+    "end": [
+     1866,
+     "Q153650",
+     "P582"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "His own account of the headquarters after Königgrätz and of the making of the peace.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q46083",
+    "label": "Franco-Prussian War",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 19,
+     "to": 27
+    }
+   ],
+   "evidence": "The author tells how he received the telegram from Ems on 13 July 1870 at table with Roon and Moltke (volume II, chapter XXII), and of his time at the headquarters at Versailles and his quarrel with the staff over the bombardment of Paris (chapter XXIII). Wikidata dates the war from July 1870 to January 1871, within his life.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 22
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 23
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q46083",
+     "p": "P580"
+    },
+    {
+     "wd": "Q46083",
+     "p": "P582"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1870,
+     "Q46083",
+     "P580"
+    ],
+    "end": [
+     1871,
+     "Q46083",
+     "P582"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "Two chapters give his account of how the war came about and of the headquarters before Paris.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q154705",
+    "label": "unification of Germany",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 19,
+     "to": 27
+    }
+   ],
+   "evidence": "The author was Minister-President of Prussia while the North German Confederation was made, and writes of it in chapter XXI of the second volume. Chapter XXIII tells of his talks with the Crown Prince and the King about the title of Emperor and of the proclamation at Versailles. Wikidata dates the unification from 1866 to 1871, within his life.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 21
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 23
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q154705",
+     "p": "P580"
+    },
+    {
+     "wd": "Q154705",
+     "p": "P582"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1866,
+     "Q154705",
+     "P580"
+    ],
+    "end": [
+     1871,
+     "Q154705",
+     "P582"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "The statesman who directed it tells how the Confederation and then the Empire were made.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q159879",
+    "label": "Kulturkampf",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 12,
+     "to": 20
+    }
+   ],
+   "evidence": "Chapter XXIV of the second volume is the author’s account of the conflict: his dealings with Ledochowski and Ketteler, how he began it, what part he and Falk had in the May Laws, and why he made peace in it. Wikidata dates the conflict from 1872 to 1878, within his life.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 24
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q159879",
+     "p": "P580"
+    },
+    {
+     "wd": "Q159879",
+     "p": "P582"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1872,
+     "Q159879",
+     "P580"
+    ],
+    "end": [
+     1878,
+     "Q159879",
+     "P582"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "The chancellor who began and ended the conflict gives his reasons for both.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": false
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q151423",
+    "label": "congress of Berlin",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [
+    {
+     "id": "RETROSPECTIVE",
+     "years": 12,
+     "to": 20
+    }
+   ],
+   "evidence": "Chapter XXVIII of the second volume bears the name of the congress. The author tells of the Russian questions put to him from 1876, prints letters he exchanged with Count Shuvaloff in 1877, and gives their talks before the congress on an alliance. Wikidata dates the congress to June and July 1878, within his life.",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 28
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q151423",
+     "p": "P580"
+    },
+    {
+     "wd": "Q151423",
+     "p": "P582"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1878,
+     "Q151423",
+     "P580"
+    ],
+    "end": [
+     1878,
+     "Q151423",
+     "P582"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "The chapter gives the German chancellor’s view of the Russian policy that led to the congress and followed it.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": true
+  },
+  {
+   "work": "bismarck-the-man-and-the-statesman",
+   "wq": "Q1497435",
+   "part": null,
+   "subject": {
+    "q": "Q58600",
+    "label": "Frederick III, German Emperor",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The author served him as Chancellor in 1888 and tells how he came to know him in 1848, of their talks at Versailles about the title of Emperor (volume II, chapter XXIII) and at Potsdam in 1885 about his staying in office, and prints a letter of his (chapter XXXIII).",
+   "source": [
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 23
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-2",
+     "ch": 33
+    },
+    {
+     "wd": "Q8442",
+     "p": "P569"
+    },
+    {
+     "wd": "Q8442",
+     "p": "P570"
+    },
+    {
+     "wd": "Q58600",
+     "p": "P569"
+    },
+    {
+     "wd": "Q58600",
+     "p": "P570"
+    },
+    {
+     "book": "bismarck-the-man-and-the-statesman-1",
+     "ch": 0
+    }
+   ],
+   "dates": {
+    "born": [
+     1815,
+     "Q8442",
+     "P569"
+    ],
+    "died": [
+     1898,
+     "Q8442",
+     "P570"
+    ],
+    "start": [
+     1831,
+     "Q58600",
+     "P569"
+    ],
+    "end": [
+     1888,
+     "Q58600",
+     "P570"
+    ],
+    "written": [
+     1898,
+     "shelf"
+    ],
+    "begun": [
+     1890,
+     "bismarck-the-man-and-the-statesman-1",
+     0
+    ]
+   },
+   "confidence": "high",
+   "why": "The last chapter is about the Emperor and how he stood towards the author.",
+   "note": "The Reflections and Reminiscences stand on the shelf in two volumes. The preface and the numbered notes are the German editor’s, Horst Kohl’s, and the notes in square brackets the English edition’s; only Bismarck’s text is tagged.",
+   "judged": "2026-12-31",
+   "entry": false
   },
   {
    "work": "free-trade",

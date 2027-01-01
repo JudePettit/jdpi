@@ -167,7 +167,11 @@ test('catalogue: every link is a row of its own dataset, with the words, the evi
   assert.ok(d, `the catalogue has ${DS}`);
   assert.equal(d.module, 'bibliotheca'); assert.equal(d.submodule, 'neo-classic'); assert.equal(d.page, 'bibliotheca/neo/index.html');
   assert.match(d.description, /AI model \(Claude\)/); assert.match(d.description, /link/);
-  const file = read('bibliotheca/data/source-links.json'), rows = read(d.url)[d.records || 'records'] ?? read(d.url);
+  // The dataset is one file (`url`) while it is small and a folder of parts (`urls`) once it has outgrown one, as it
+  // did on 1 January 2027 at 284 rows: the rows are read from every part, in the catalogue's order.
+  const partRows = u => { const j = read(u); return j[d.records || 'records'] ?? j; };
+  const file = read('bibliotheca/data/source-links.json'), rows = (d.urls || [d.url]).flatMap(partRows);
+  assert.equal(rows.length, d.rows, 'the parts hold every row between them');
   assert.equal(d.rows, file.links.length);
   const want = ['work', 'work_qid', 'work_title', 'part', 'part_by', 'subject_qid', 'subject_label', 'subject_kind', 'tag', 'tag_words', 'basis', 'basis_words', 'flags', 'flag_words', 'evidence', 'sources', 'source_words', 'confidence', 'shown', 'held', 'why', 'note', 'judged', 'entry'];
   assert.deepEqual(d.fields.map(f => f.name), want);
@@ -374,7 +378,7 @@ test('X6: wherever a judgement is served or filtered, it is said that an AI mode
   assert.match(WORDING.tagNote, /by an AI model \(Claude\).*no person checked it$/);
   const d = read('integration/catalog.json').datasets.find(x => x.id === DS);
   assert.equal(d.notes[0], WORDING.made);
-  assert.deepEqual(read(d.url).notes, d.notes, 'the downloaded file says it too');
+  for (const u of d.urls || [d.url]) assert.deepEqual(read(u).notes, d.notes, `the downloaded file says it too (${u})`);
   const answer = await call('query_dataset', { id: DS, limit: 2 });
   assert.equal(answer.rows.length, 2);
   assert.deepEqual(answer.dataset_notes, d.notes, 'and so does every answer from it');

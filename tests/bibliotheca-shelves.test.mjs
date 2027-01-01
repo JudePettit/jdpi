@@ -126,7 +126,8 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // And, since step 8's Batch 12 (26 December 2026), Corbett's Some Principles of Maritime Strategy, Franklin's Autobiography,
 // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
 // And, the same day, Trotsky's My Life and Hobson's Imperialism: A Study.
-const ON_BOOKS = 116;
+// And, since step 8's card 13.1 (31 December 2026), both volumes of Bismarck, the Man and the Statesman.
+const ON_BOOKS = 118;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -324,6 +325,8 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['memoirs-of-a-chinese-revolutionary', 'applies-none'],
     ['my-life-trotsky', 'applies-none'],
     ['imperialism-a-study', 'applies-none'],
+    ['bismarck-the-man-and-the-statesman-1', 'applies-none'],
+    ['bismarck-the-man-and-the-statesman-2', 'applies-none'],
     ['free-trade', 'applies-none'],
     ['j-accuse', 'applies-none'],
     ['junius-pamphlet', 'applies-none'],

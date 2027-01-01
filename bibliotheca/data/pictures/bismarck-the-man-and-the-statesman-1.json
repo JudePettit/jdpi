@@ -1,0 +1,342 @@
+{
+ "slug": "bismarck-the-man-and-the-statesman-1",
+ "built": "2026-12-31",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "bismarck-lenbach-1890",
+   "place": "front",
+   "file": "File:Franz von Lenbach - Otto von Bismarck (1890).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franz_von_Lenbach_-_Otto_von_Bismarck_(1890).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Franz_von_Lenbach_-_Otto_von_Bismarck_%281890%29.jpg/500px-Franz_von_Lenbach_-_Otto_von_Bismarck_%281890%29.jpg",
+   "width": 500,
+   "height": 622,
+   "title": "Otto von Bismarck",
+   "author": "Franz von Lenbach",
+   "date": "1890",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Franz von Lenbach",
+     "year": 1904,
+     "source": "https://www.wikidata.org/wiki/Q585323"
+    }
+   ],
+   "bytes": 48505,
+   "read": "2026-12-31",
+   "alt": "Franz von Lenbach’s portrait of Bismarck in 1890, the year he left office: an old man in a black coat, white neckcloth and broad black hat, sitting with both hands folded on the head of his stick",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     48,
+     25,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "bismarck-1847",
+   "place": {
+    "chapters": [
+     1,
+     1
+    ]
+   },
+   "file": "File:Otto von Bismarck 1847 (115264662).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1847_(115264662).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Otto_von_Bismarck_1847_%28115264662%29.jpg/500px-Otto_von_Bismarck_1847_%28115264662%29.jpg",
+   "width": 500,
+   "height": 580,
+   "title": "Otto von Bismarck. Eduard Heyck: Bismarck Bielefeld : Velhagen und Klasing, 1898",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1847",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 106203,
+   "read": "2026-12-31",
+   "alt": "Bismarck in 1847, the year of the first United Diet, in a lithograph: a man of thirty-two with cropped hair and a full beard, in a dark coat, pale waistcoat and high white neckcloth",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     48,
+     30,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "frederick-william-iv-ride-1848",
+   "place": {
+    "chapters": [
+     2,
+     2
+    ]
+   },
+   "file": "File:Friedrich Wilhelm IV 1848.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_IV_1848.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Friedrich_Wilhelm_IV_1848.jpg/500px-Friedrich_Wilhelm_IV_1848.jpg",
+   "width": 500,
+   "height": 536,
+   "title": "Frederick William IV, riding through the streets of Berlin, proclaims the unity of the German nation in 1848. Coloured drawing (1848) from the Neuruppiner…",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1848",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "bytes": 137348,
+   "read": "2026-12-31",
+   "alt": "A coloured broadsheet of 1848: Frederick William IV rides through a Berlin street among officers in plumed hats, with black, red and gold flags carried before and behind him and men and women cheering along the way",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     60,
+     1.04
+    ],
+    "to": [
+     60,
+     40,
+     1.14
+    ],
+    "seconds": 28
+   }
+  },
+  {
+   "id": "napoleon-iii-winterhalter-1855",
+   "place": {
+    "chapters": [
+     8,
+     8
+    ]
+   },
+   "file": "File:Portrait of Napoleon III in Coronation Robes (by Franz Xaver Winterhalter).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Napoleon_III_in_Coronation_Robes_(by_Franz_Xaver_Winterhalter).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Portrait_of_Napoleon_III_in_Coronation_Robes_%28by_Franz_Xaver_Winterhalter%29.jpg/500px-Portrait_of_Napoleon_III_in_Coronation_Robes_%28by_Franz_Xaver_Winterhalter%29.jpg",
+   "width": 500,
+   "height": 767,
+   "title": "Portrait of Napoleon III",
+   "author": "Franz Xaver Winterhalter",
+   "date": "1855",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Franz Xaver Winterhalter",
+     "year": 1873,
+     "source": "https://www.wikidata.org/wiki/Q168659"
+    }
+   ],
+   "bytes": 112047,
+   "read": "2026-12-31",
+   "alt": "Franz Xaver Winterhalter’s portrait of Napoleon III in 1855: he stands in uniform with a red sash and an ermine robe, one hand on a sceptre laid beside a crown on a red cushion",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "alexander-ii-lavrov-1860",
+   "place": {
+    "chapters": [
+     10,
+     10
+    ]
+   },
+   "file": "File:Alexander II by Lavrov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexander_II_by_Lavrov.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Alexander_II_by_Lavrov.jpg/500px-Alexander_II_by_Lavrov.jpg",
+   "width": 500,
+   "height": 808,
+   "title": "Alexander II of Russia (1818-1881)",
+   "author": "Nikolay Lavrov",
+   "date": "1860",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Nikolay Lavrov",
+     "year": 1875,
+     "source": "https://www.wikidata.org/wiki/Q4252210"
+    }
+   ],
+   "bytes": 99850,
+   "read": "2026-12-31",
+   "alt": "Nikolay Lavrov’s portrait of the Emperor Alexander II in 1860, when Bismarck was envoy at St. Petersburg: he stands in a white hussar’s jacket edged with dark fur and laced with gold, a blue sash across it, his plumed cap in one hand and the other on his sabre",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     25,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "roon-brendamour-1895",
+   "place": {
+    "chapters": [
+     11,
+     11
+    ]
+   },
+   "file": "File:Kriegsminister von Roon.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kriegsminister_von_Roon.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Kriegsminister_von_Roon.JPG/500px-Kriegsminister_von_Roon.JPG",
+   "width": 500,
+   "height": 614,
+   "title": "Kriegsminister von Roon",
+   "author": "Franz Robert Richard Brendámour",
+   "date": "between 1895 and 1896",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Franz Robert Richard Brendámour",
+     "year": 1915,
+     "source": "https://www.wikidata.org/wiki/Q2149127"
+    }
+   ],
+   "bytes": 70166,
+   "read": "2026-12-31",
+   "alt": "Albrecht von Roon, the Minister of War, in a wood engraving by Richard Brend’amour: head and shoulders in profile, with a heavy moustache and a spiked helmet",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     35,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "furstentag-frankfort-1863",
+   "place": {
+    "chapters": [
+     17,
+     17
+    ]
+   },
+   "file": "File:Frankfurter Fürstentag 1863 Abschlußphoto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_F%C3%BCrstentag_1863_Abschlu%C3%9Fphoto.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Frankfurter_F%C3%BCrstentag_1863_Abschlu%C3%9Fphoto.jpg/500px-Frankfurter_F%C3%BCrstentag_1863_Abschlu%C3%9Fphoto.jpg",
+   "width": 500,
+   "height": 194,
+   "title": "Frankfurter Fürstentag 1863 Abschlußphoto",
+   "author": "Josef Albert",
+   "date": "1863-09-01",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Josef Albert",
+     "year": 1886,
+     "source": "https://www.wikidata.org/wiki/Q72618"
+    }
+   ],
+   "bytes": 49228,
+   "read": "2026-12-31",
+   "alt": "The German princes who met at Frankfort in 1863, photographed by Josef Albert on 1 September: some two dozen men, most of them in uniform, stand in a row on and beside the steps of a garden front",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     20,
+     50,
+     1.06
+    ],
+    "to": [
+     80,
+     50,
+     1.16
+    ],
+    "seconds": 30
+   }
+  },
+  {
+   "id": "ludwig-ii-piloty-1865",
+   "place": {
+    "chapters": [
+     18,
+     18
+    ]
+   },
+   "file": "File:König Ludwig II. von Bayern in Generalsuniform mit dem Krönungsmantel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6nig_Ludwig_II._von_Bayern_in_Generalsuniform_mit_dem_Kr%C3%B6nungsmantel.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/K%C3%B6nig_Ludwig_II._von_Bayern_in_Generalsuniform_mit_dem_Kr%C3%B6nungsmantel.jpg/500px-K%C3%B6nig_Ludwig_II._von_Bayern_in_Generalsuniform_mit_dem_Kr%C3%B6nungsmantel.jpg",
+   "width": 500,
+   "height": 750,
+   "title": "King Ludwig II of Bavaria in generals' uniform and coronation robe",
+   "author": "Ferdinand von Piloty (1828-1895)",
+   "date": "1865",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Ferdinand von Piloty",
+     "year": 1895,
+     "source": "https://www.wikidata.org/wiki/Q164366"
+    }
+   ],
+   "bytes": 106732,
+   "read": "2026-12-31",
+   "alt": "Ferdinand von Piloty’s portrait of Ludwig II of Bavaria in 1865, at twenty: he stands in a dark green uniform with a red sash under an ermine coronation robe, the crown on a table behind him",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     20,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

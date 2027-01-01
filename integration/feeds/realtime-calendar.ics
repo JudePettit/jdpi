@@ -5,177 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-06-26 to 2028-06-26)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-07-01 to 2028-07-01)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:079800f3449dcb83@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:Gen Z protests (Indonesia)
-DESCRIPTION:Indonesian police arrest at least 24 protesters following a dem
- onstration in Surabaya\, East Java\, against fuel price increases and gove
- rnment policies. The arrests occur after clashes in which some participant
- s threw objects and set fires in the street.\n\nProtest: Indonesia\nReport
- ed by AFP via South China Morning Post: https://www.scmp.com/news/asia/sou
- theast-asia/article/3358587/dozens-arrested-indonesia-after-anti-governmen
- t-protest-turns-violent\nSource: https://en.wikipedia.org/wiki/Gen_Z_prote
- sts\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.de
- v).
-CATEGORIES:Protest
-URL:https://en.wikipedia.org/wiki/Gen_Z_protests
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:8702c7f34864061f@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Argentine cabinet chief and government spokesperson Manuel Adorni r
- esigns (Argentina)
-DESCRIPTION:Argentine cabinet chief and government spokesperson Manuel Ador
- ni resigns following weeks of controversy over his wealth.\n\nResignation:
-  Argentina\nReported by Clarín: https://www.clarin.com/politica/cuestiona
- do-respaldo-interno-adorni-renuncio-va-gobierno_0_GNjEz7xIRi.html\nSource:
-  https://en.wikipedia.org/wiki/Manuel_Adorni\nText: Wikipedia (CC BY-SA 4.
- 0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Resignation
-URL:https://en.wikipedia.org/wiki/Manuel_Adorni
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:468f5fbd25cc5e03@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Serbian president Aleksandar Vučić announces his intention to res
- ign within weeks
-DESCRIPTION:Serbian president Aleksandar Vučić announces his intention to
-  resign within weeks amid anti-corruption protests and will call for early
-  presidential and parliamentary elections.\n\nResignation: Serbia\nReporte
- d by AP: https://apnews.com/article/serbia-president-resign-election-vucic
- -protests-opposition-af12b9ce0a06568444ad41d388e6e232\nSource: https://en.
- wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87\nText: Wikipedia (CC BY-SA 4
- .0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Resignation
-URL:https://en.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d2e0ace1ce33c61f@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260627
-DTEND;VALUE=DATE:20260628
-SUMMARY:Gaza war protests (Sweden)
-DESCRIPTION:Demonstrators rally in central Stockholm\, Sweden\, including t
- he Odenplan area\, against Israeli strikes against Gaza and restrictions o
- n humanitarian aid entering the enclave.\n\nProtest: Sweden\nReported by M
- iddle East Monitor: https://www.middleeastmonitor.com/20260627-hundreds-ra
- lly-in-stockholm-against-israeli-strikes-on-gaza/\nSource: https://en.wiki
- pedia.org/wiki/Gaza_war_protests\nText: Wikipedia (CC BY-SA 4.0)\, via Vit
- ruvian Manager (jdpi.pages.dev).
-CATEGORIES:Protest
-URL:https://en.wikipedia.org/wiki/Gaza_war_protests
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:933a26df69bc4631@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
-SUMMARY:Parliamentary by-elections and fresh elections (Malawi)
-DESCRIPTION:By-elections in Lilongwe City Bwaila and Machinga Mikoko and a 
- fresh election in Balaka Mulunguzi\, among other by-polls held in 2026. Po
- litical Atlas\, checked 13 November 2026.\n\nElection: Malawi\nSource: htt
- ps://political-atlas.pages.dev/#MWI\nText: Wikipedia (CC BY-SA 4.0)\, via 
- Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Election
-URL:https://political-atlas.pages.dev/#MWI
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:52a8d1a2a8846536@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
-SUMMARY:The U.S. treasury department announces sanctions on two men and nin
- e companies accused of being involved in… (Mexico)
-DESCRIPTION:The U.S. treasury department announces sanctions on two men and
-  nine companies accused of being involved in transportation\, financial se
- rvices\, and real estate for the Jalisco New Generation Cartel.\n\nSanctio
- ns: Mexico\nReported by AFP via France 24: https://www.france24.com/en/liv
- e-news/20260630-us-treasury-sanctions-target-alleged-drug-cartel-linked-fu
- el-smuggling-ring\nSource: https://en.wikipedia.org/wiki/Mexico%E2%80%93Un
- ited_States_relations\nText: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Mana
- ger (jdpi.pages.dev).
-CATEGORIES:Sanctions
-URL:https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_relations
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:adb312c152f5d947@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
-SUMMARY:2025–2026 Philippine anti-corruption protests (Philippines)
-DESCRIPTION:More than 14\,000 people participate in rallies organized by th
- e Iglesia ni Cristo (INC) in Metro Manila\, Philippines\, mainly to suppor
- t senator and INC member Rodante Marcoleta who is under investigation for 
- plunder. Five people are arrested at the People Power Monument in Quezon C
- ity and three police officers are injured.\n\nProtest: Philippines\nReport
- ed by Bloomberg via Taipei Times: https://www.taipeitimes.com/News/front/a
- rchives/2026/07/01/2003860031\nSource: https://en.wikipedia.org/wiki/2025%
- E2%80%932026_Philippine_anti-corruption_protests\nText: Wikipedia (CC BY-S
- A 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Protest
-URL:https://en.wikipedia.org/wiki/2025%E2%80%932026_Philippine_anti-corrupt
- ion_protests
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:987ce8ea2d5242d4@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
-SUMMARY:Tulsi Gabbard resigns as Director of National Intelligence (United 
- States)
-DESCRIPTION:Tulsi Gabbard resigned as Director of National Intelligence on 
- 30 June 2026\, having held the office since 12 February 2025.\n\nResignati
- on: United States\nSource: https://en.wikipedia.org/wiki/Tulsi_Gabbard\nTe
- xt: Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Resignation
-URL:https://en.wikipedia.org/wiki/Tulsi_Gabbard
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:300d62ac61fbb73a@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
-SUMMARY:The Supreme Court of the United States rules 6–3 that president D
- onald Trump's executive order restricting birthright…
-DESCRIPTION:The Supreme Court of the United States rules 6–3 that preside
- nt Donald Trump's executive order restricting birthright citizenship viola
- tes the 14th Amendment\, with chief justice John Roberts writing that citi
- zenship "was the right to have rights."\n\nCourt ruling: United States\nRe
- ported by AP: https://apnews.com/article/supreme-court-birthright-citizens
- hip-trump-immigration-c73cf0c70bb550ebf0a55fafddbd935c\nSource: https://en
- .wikipedia.org/wiki/Trump_v._Barbara\nText: Wikipedia (CC BY-SA 4.0)\, via
-  Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Court ruling
-URL:https://en.wikipedia.org/wiki/Trump_v._Barbara
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:5015e97a020bb0c2@jdpi.pages.dev
 DTSTAMP:20261219T105253Z
@@ -4957,6 +4789,36 @@ DESCRIPTION:Could be brought forward. Political Atlas\, checked 25 October
  er (jdpi.pages.dev).
 CATEGORIES:Election
 URL:https://political-atlas.pages.dev/#TUR
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a3e53addfa04abb@jdpi.pages.dev
+DTSTAMP:20261219T105253Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:National Assembly (general) election (date to be confirmed) (Cambod
+ ia)
+DESCRIPTION:Due by law in July 2028. The exact date has not been set. Polit
+ ical Atlas\, checked 13 November 2026.\n\nElection: Cambodia (date not yet
+  fixed)\nSource: https://political-atlas.pages.dev/#KHM\nText: Wikipedia (
+ CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
+CATEGORIES:Election
+URL:https://political-atlas.pages.dev/#KHM
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:178fae9a143a7ec8@jdpi.pages.dev
+DTSTAMP:20261219T105253Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:House of Councillors election (date to be confirmed) (Japan)
+DESCRIPTION:Political Atlas\, checked 25 October 2026.\n\nElection: Japan (
+ date not yet fixed)\nSource: https://political-atlas.pages.dev/#JPN\nText:
+  Wikipedia (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
+CATEGORIES:Election
+URL:https://political-atlas.pages.dev/#JPN
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT

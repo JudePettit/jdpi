@@ -20,6 +20,9 @@ import { ideaDecisions } from './ideas.mjs';
 import { openings as EQ_OPENINGS, respell as EQ_RESPELL, fix as EQ_FIX } from './eastern-question.mjs';
 import { SPIRIT_FIXES_1, SPIRIT_FIXES_2 } from './spirit-fixes.mjs';
 import { GRANT_LAYOUT, GRANT_FIX, grantBasis } from './grant-memoirs.mjs';
+import { bismarckEntry } from './bismarck-memoirs.mjs';
+import NAMES_BISMARCK_1 from './bismarck-names-1.mjs';
+import NAMES_BISMARCK_2 from './bismarck-names-2.mjs';
 import { TROTSKY_MENDS, TROTSKY_TITLES } from './trotsky-my-life.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
@@ -12856,6 +12859,10 @@ export const SHELF = [
       // Æschylus likewise is in the index only through Thoreau: the two links the builder’s copy had (c20-p25, c90-p18), which
       // the re-tag against the joined index of Batch 12 no longer gave, are given back by name (26 December 2026).
       'Æschylus': 'Q40939',
+      // "Napoleon Bonaparte" (c30-n12): the index build of 1 January 2027 no longer holds the whole name for Q517, which
+      // it keeps under its own label "Napoleon", and the re-tag linked "Napoleon" alone. The link the book had is kept
+      // by name.
+      'Napoleon Bonaparte': 'Q517',
     },
   },
 
@@ -14882,6 +14889,10 @@ export const SHELF = [
       'U.S.S.R': 'Q15180', 'U.S': 'Q30', 'U.N': 'Q1065',
       // “a market for free trade in ideas” (Section IV): a figure of speech, not the trade policy Q200435.
       'free trade': null,
+      // "Communist China" (Section VI, c06-p60): the index build of 1 January 2027 no longer holds that name for the
+      // People's Republic (Q148), and the re-tag linked only "China", to the index's entry of that name (Q29520). The
+      // link the report had is kept by name.
+      'Communist China': 'Q148',
     },
   },
   {
@@ -16703,6 +16714,41 @@ export const SHELF = [
       Shakspere: 'Q692', 'Contemporary Review': 'Q7727452', 'Nineteenth Century': 'Q7754213',
     },
   },
+  /* Bismarck’s memoirs, the Gedanken und Erinnerungen of 1898, in the English of the same year: one work in the two volumes it was
+     printed in, tied by `set` (step 8, 31 December 2026). No transcription of the English was found, so each volume is typed from its
+     scans; what the two entries share is in bismarck-memoirs.mjs. */
+  bismarckEntry(1, VOLUME[1], {
+    scan: {
+      id: 'bismarckmanstate01bismuoft', typed: 'bismarck-the-man-and-the-statesman-1.txt', read: '2026-12-31',
+      from: /EDITOR'S +PEEFACE/, to: /END +OF +THE +FIEST +VOLUME/, agree: 0.9,
+      // (the preface's pages v to vii, given in figures, then the text's)
+      pages: '5-7,1-408',
+      licence: 'Internet Archive scan bismarckmanstate01bismuoft, the University of Toronto’s copy of the London edition (Smith, Elder, & Co., 1898). The words are those on which its OCR and that of two more copies of the same printing agree '
+        + '(bismarckmanstate0001unse and dli.ministry.10350); where they differ, the page image or the plain sense of the misread letters decided. The notes, numbered or starred anew on each page in the print, are numbered through each chapter '
+        + 'here and follow the paragraph that cites them: one that opens with an asterisk or a dagger here is so marked in the print, which gives those signs to Bismarck’s own notes and, in square brackets, to the English edition’s; '
+        + 'the rest are the German editor’s, Horst Kohl’s. The text is in the public domain.',
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...NAMES_BISMARCK_1,
+    },
+  }),
+  bismarckEntry(2, VOLUME[2], {
+    scan: {
+      id: 'bismarckmanstate02bism_0', typed: 'bismarck-the-man-and-the-statesman-2.txt', read: '2026-12-31',
+      // (the text's own first page and the index's; the OCR reads CHAPTEK for CHAPTER there and never in the contents)
+      from: /CHAPTEK +XIX/, to: /\bINDEX\b/, agree: 0.9,
+      pages: '1-337',
+      licence: 'Internet Archive scan bismarckmanstate02bism_0, the University of Toronto’s copy of the London edition (Smith, Elder, & Co., 1898). The words are those on which its OCR and that of two more copies of the same printing agree '
+        + '(bismarckmanstate0002otto and dli.ministry.10350); where they differ, the page image or the plain sense of the misread letters decided. The notes, numbered or starred anew on each page in the print, are numbered through each chapter '
+        + 'here and follow the paragraph that cites them: one that opens with an asterisk or a dagger here is so marked in the print, which gives those signs to Bismarck’s own notes and, in square brackets, to the English edition’s; '
+        + 'the rest are the German editor’s, Horst Kohl’s. The text is in the public domain.',
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      ...NAMES_BISMARCK_2,
+    },
+  }),
   {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
@@ -20046,6 +20092,10 @@ const DEATH_SOURCES = {
   'Sun Yat-sen': `${wdLater('Q8573', 1925, '25 December 2026')} (12 March 1925); English Wikipedia, Sun Yat-sen, revision 1392338404, gives 12 March 1925, read the same day`,
   'Leon Trotsky': `${wdLater('Q33391', 1940, '26 December 2026')} (21 August 1940); English Wikipedia, Leon Trotsky, revision 1393124073, gives 21 August 1940, read the same day`,
   'J. A. Hobson': `${wdLater('Q962155', 1940, '26 December 2026')} (1 April 1940); English Wikipedia, J. A. Hobson, revision 1392644781, gives 1 April 1940, read the same day`,
+  'Otto von Bismarck': `${wdLater('Q8442', 1898, '31 December 2026')} (30 July 1898); English Wikipedia, Otto von Bismarck, revision 1394122189, gives 30 July 1898, read the same day`,
+  'A. J. Butler': `${wdLater('Q15989879', 1910, '31 December 2026')} (26 February 1910); English Wikipedia, Arthur John Butler, revision 1389634108, gives 26 February 1910, read the same day`,
+  'Horst Kohl': `${wdLater('Q88025', 1917, '31 December 2026')}; German Wikipedia, Horst Kohl (Historiker), revision 268727036, gives 2 May 1917, read the same day`,
+  'James Wycliffe Headlam': 'English Wikipedia, James Headlam-Morley, revision 1369078784, gives 24 December 1863 – 6 September 1929; Wikidata Q6145870, James Wycliffe Headlam, “British historian (1863–1929)”; both read 31 December 2026',
   'Mahatma Gandhi': `${wdLater('Q1001', 1948, '25 December 2026')} (30 January 1948); English Wikipedia, Mahatma Gandhi, revision 1391562654, gives 30 January 1948, read the same day`,
   'Vladimir Lenin': `${wdLater('Q1394', 1924, '25 December 2026')} (21 January 1924); Wikisource, Author:Vladimir Ilyich Lenin, gives public domain by a death in 1924, read the same day`,
   // Step 8, Batch 8 (25 December 2026).

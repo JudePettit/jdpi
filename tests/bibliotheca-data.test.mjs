@@ -851,6 +851,10 @@ const STATED = {
   // Hobson's Imperialism: the preface (0), the introduction (1), Part I's seven chapters (101-107) and Part II's seven (201-207);
   // 143 paragraphs of notes, and the twenty-nine tables, which are verse.
   'imperialism-a-study': { n: [0, 1, ...range(101, 107), ...range(201, 207)], notes: 143, verse: 29, words: [108600, 109600] },
+  // Bismarck, the Man and the Statesman (31 December 2026): volume I, the two editors’ notes (0) and chapters I to XVIII; volume II,
+  // chapters XIX to XXXIII; the notes under the pages, and the verse he quotes.
+  'bismarck-the-man-and-the-statesman-1': { n: range(0, 18), notes: 133, verse: 8, words: [120600, 121400] },
+  'bismarck-the-man-and-the-statesman-2': { n: range(19, 33), notes: 99, verse: 1, words: [97400, 98100] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -1169,7 +1173,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // and step 8's Batch 12 (26 December 2026): Corbett's Some Principles of Maritime Strategy, Franklin's Autobiography,
   // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
   // And Trotsky's My Life and Hobson's Imperialism (26 December 2026).
-  assert.equal(files.length, 131);
+  // And step 8's card 13.1 (31 December 2026): Bismarck, the Man and the Statesman in its two volumes.
+  assert.equal(files.length, 133);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1257,6 +1262,12 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('my-life-trotsky', 45, /^We found ourselves in Constantinople, first in the consulate building/, /I subscribe to them\.$/);
   ends('imperialism-a-study', 0, /^THIS study of modern Imperialism is designed to give more precision/, /^August 1902\.$/);
   ends('imperialism-a-study', 207, /^IF Imperialism may no longer be regarded as a blind inevitable destiny/, /its penalty is unalterable in the order of nature\.$/);
+  ends('bismarck-the-man-and-the-statesman-1', 0, /^Prince Bismarck began his notes soon after his dismissal/, /^November 12, 1898\.$/);
+  ends('bismarck-the-man-and-the-statesman-1', 1, /^I left school at Easter 1832/, /let others see his approval of me\.$/);
+  ends('bismarck-the-man-and-the-statesman-1', 18, /^On our way from Gastein to Baden-Baden we visited Munich/, /‘Lewis\.’$/);
+  ends('bismarck-the-man-and-the-statesman-2', 19, /^My successor at Paris was Count Robert von der Goltz/, /impracticable\.$/);
+  ends('bismarck-the-man-and-the-statesman-2', 29, /^The triple alliance which I originally sought/, /toujours en vedette\.$/);
+  ends('bismarck-the-man-and-the-statesman-2', 33, /^It was a widespread error/, /‘Frederick\.’$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);

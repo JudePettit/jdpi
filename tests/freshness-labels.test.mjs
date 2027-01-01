@@ -189,8 +189,12 @@ describe('every entry\'s line today, worked out from the committed files', () =>
     // health.json that reports it included. Being late is tested with a fixed time below ('each class of line, and Late').
     const text = id => lines.get(id).text;
     const orLate = re => new RegExp(re.source.replace(/^\^([A-Z])/, (_, c) => `^(?:Late: ${c.toLowerCase()}|${c})`));
-    assert.match(text('econ-briefing'), orLate(/^Updated \d{1,2} [A-Z][a-z]{2} \d\d:\d\d UTC · every six hours$/));
-    assert.match(text('briefing'), orLate(/^Updated \d{1,2} [A-Z][a-z]{2} \d\d:\d\d UTC · twice a day$/));
+    // A date carries its year when the store was made in another year than now's (day() and dayTime() in
+    // design/prp-freshness.js), as every store of December does in the first days of January: the year is allowed in
+    // each line below. Until 1 January 2027 four of them did not allow it, and the first commit of that year that
+    // carried a store of 2027 beside one of 2026 could not have been deployed.
+    assert.match(text('econ-briefing'), orLate(/^Updated \d{1,2} [A-Z][a-z]{2}( \d{4})? \d\d:\d\d UTC · every six hours$/));
+    assert.match(text('briefing'), orLate(/^Updated \d{1,2} [A-Z][a-z]{2}( \d{4})? \d\d:\d\d UTC · twice a day$/));
     assert.match(text('volatility'), orLate(/^Scored to \d{1,2} [A-Z][a-z]{2}( \d{4})? · daily$/));
     assert.match(text('battlefield'), orLate(/^Figures to [A-Z][a-z]{2} \d{4} · UCDP monthly, checked weekly$/));
     assert.match(text('war-focus'), orLate(/^Figures to \d{1,2} [A-Z][a-z]{2}( \d{4})? · checked monthly$/));
@@ -203,12 +207,12 @@ describe('every entry\'s line today, worked out from the committed files', () =>
     assert.equal(text('retrospective'), 'Reference · no schedule');
     assert.equal(text('dashboard'), 'Each card dated');
     assert.equal(text('headlines'), 'Collected daily, country by country');
-    assert.match(text('highbrowse'), /^Reads the four briefings · (all updated since \d{1,2} [A-Z][a-z]{2} \d\d:\d\d UTC|[A-Z][a-z]+ late: updated \d{1,2} [A-Z][a-z]{2} \d\d:\d\d UTC|late: .+)$/);
+    assert.match(text('highbrowse'), /^Reads the four briefings · (all updated since \d{1,2} [A-Z][a-z]{2}( \d{4})? \d\d:\d\d UTC|[A-Z][a-z]+ late: updated \d{1,2} [A-Z][a-z]{2}( \d{4})? \d\d:\d\d UTC|late: .+)$/);
     assert.match(text('data-analytics'), orLate(/^Catalogue built .+ UTC · daily$/));
     // Kino's time is in its Wikidata cache (heavy): the sidebar gives its rhythm alone, and its own pages the date.
     assert.equal(text('kino-wars'), 'Checked monthly');
     const cache = 'kino/scripts/cache.json', kino = freshnessLine(byId('kino-wars'), { ...reads, [cache]: pick(JSON.parse(read(cache)), ['generated']) }, { now });
-    assert.match(kino.text, orLate(/^Checked \d{1,2} [A-Z][a-z]{2} · monthly$/));
+    assert.match(kino.text, orLate(/^Checked \d{1,2} [A-Z][a-z]{2}( \d{4})? · monthly$/));
   });
   test('the heavy files are read only where asked for, and only the fields a line needs are kept', () => {
     const light = readsOf(modules), all = readsOf(modules, { heavy: true });
@@ -236,6 +240,10 @@ describe('each class of line, and Late', () => {
       { cls: 'updated', text: 'Updated 13 Nov 20:37 UTC · every six hours', short: 'Updated 13 Nov', late: false, made: Date.parse('2026-11-13T20:37:11.628Z') });
     const nat = byId('pestle');
     assert.equal(freshnessLine(nat, { [nat.data.parts[0].read]: { generated: '2026-11-13T02:14:33Z' } }, { now: NOW }).text, 'Updated 13 Nov · monthly');
+    // Across the turn of a year the line shows the store's own year.
+    const newYear = freshnessLine(econ, { [econ.data.parts[0].read]: { generated: '2026-12-31T20:43:00Z' } }, { now: Date.parse('2027-01-01T03:00:00Z') });
+    assert.equal(newYear.text, 'Updated 31 Dec 2026 20:43 UTC · every six hours');
+    assert.equal(newYear.late, false);
     assert.equal(freshnessLine(econ, {}, { now: NOW }).text, 'Updated every six hours');
     assert.equal(freshnessLine(econ, { [econ.data.parts[0].read]: null }, { now: NOW }).text, 'Updated every six hours', 'a failed read');
   });

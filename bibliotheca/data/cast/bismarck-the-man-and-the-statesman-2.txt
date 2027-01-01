@@ -1,0 +1,1571 @@
+Bismarck, the Man and the Statesman, Volume II: the cast — 968 names the lake does not know, seen at least once (Wikidata: 0 requests, 7222 answers from the cache)
+  resolved 387 into 359 records: 359 auto (fed to the lake), 0 review (fed once a human flips them); 363 unresolved; 218 skipped by the overrides
+  threshold 0.75; 540 overrides; era 1832–1890, names bound to 1898 (1898 for a name only a note uses)
+
+Auto: fed to the lake: 359
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.94  Q64        polity       1244–       Berlin (94)                                     Berlin — federated state, capital and largest city of Germany
+  0.92  Q327020    person       1798–1883   Gortchakoff (59) + Prince Gortchakoff           Alexander Gorchakov — Russian diplomat, minister, chancellor (1798-1883)
+  0.87  Q656       place        1703–       Petersburg (50) + Saint Petersburg              Saint Petersburg — federal city and former capital of Russia
+  0.91  Q90        place        300 BC–     Paris (47)                                      Paris — capital and most populous city in France
+  0.93  Q1741      polity       100 BC–     Vienna (38)                                     Vienna — capital of and state in Austria
+  0.57  Q57541     person       1811–1890   Queen (36) + Empress, Empress Augusta, Queen A  Augusta of Saxe-Weimar-Eisenach — German empress (1811-1890)
+  0.80  Q77281     person       1803–1879   Roon (33) + Count Roon                          Albrecht von Roon — Prussian general (1803-1879)
+  0.85  Q46        place                    Europe (32)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.74  Q58600     person       1831–1888   Crown Prince (31) + Crown Prince Frederick Wil  Frederick III, German Emperor — as King of Prussia German Emperor (1831–1888)
+  0.83  Q213937    person       1824–1881   Arnim (27) + Count Arnim, Harry Arnim           Harry von Arnim — German diplomat
+  0.79  Q71203     person       1815–1881   Eulenburg (17) + Count Eulenburg                Friedrich Albrecht zu Eulenburg — German diplomat (1815-1881)
+  0.61  Q347336    person       1827–1900   Falk (17)                                       Adalbert Falk — Prussian minister of education, president of the supreme court of justice at Hamm,
+  0.72  Q254835    place                    Gastein (15)                                    Bad Gastein — municipality in St. Johann/Pongau District, Salzburg, Austria
+  0.88  Q84        place        47–         London (14)                                     London — capital and largest city of England and the United Kingdom
+  0.75  Q69395     person       1824–1902   Bennigsen (13)                                  Rudolf von Bennigsen — German politician (1824–1902)
+  0.52  Q159879    null         1872–1878   Culturkampf (13)                                Kulturkampf — culture struggle on the part of the German chancellor Otto von Bismarck to subject t
+  0.98  Q1707      polity       1242–       Kiel (13)                                       Kiel — German city, capital of Schleswig-Holstein
+  0.73  Q1648      place                    Ems (12)                                        Ems — river in northwestern Europe in Germany and the Netherlands
+  0.85  Q156433    organisation –1918       Guelfs (12) + Guelf                             House of Welf — Royal House
+  0.83  Q682544    polity                   Nikolsburg (12)                                 Mikulov — town in the Czech Republic
+  0.89  Q166       place                    Black Sea (10)                                  Black Sea — sea between Europe and Asia
+  0.85  Q35958     place                    Bosphorus (10)                                  Bosporus Strait — narrow strait in northwestern Turkey
+  0.73  Q95419     person       1807–1885   Schleinitz (10)                                 Alexander von Schleinitz — Prussian politician and diplomat (1807-1885)
+  0.70  Q111102    person       1815–1888   Blanckenburg (9)                                Moritz von Blanckenburg — German politician and jurist (1815-1888)
+  0.82  Q694299    organisation 1867–1918   National Liberals (9)                           National Liberal Party — liberal political party of the German Empire
+  0.39  Q685933    null         1876–       Reichstadt (9)                                  Reichstadt Agreement — 1876 treaty between Austria-Hungary and Russia
+  0.85  Q16869     place        330–1922    Constantinople (8)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.55  Q3587779   person       1817–1890   Gontaut (8) + Gontaut-Biron                     Élie de Gontaut-Biron — French politician and diplomat (1817–1890)
+  0.58  Q1350848   person       1817–1900   Benedetti (7)                                   Vincent, Count Benedetti — French diplomat and politician (1817-1900)
+  0.86  Q313557    person       1823–1890   Count Andrassy (7) + Andrassy                   Gyula Andrássy — Hungarian statesman (1823–1890)
+  0.65  Q547751    organisation 1815–       Federal Diet (7)                                Federal Convention — central institution of the German Confederation
+  0.60  Q700644    person       1829–1880   Hereditary Prince (7) + Hereditary Prince of A  Frederick VIII, Duke of Schleswig-Holstein — German noble (1829–1880)
+  0.59  Q44039     person       1845–1886   King of Bavaria (7)                             Ludwig II of Bavaria — King of Bavaria (1845–1886)
+  0.82  Q584       place                    Rhine (7)                                       Rhine — river in Western Europe to the North Sea
+  0.61  Q108169    null                     Roman Curia (7) + Curia                         Roman Curia — administrative apparatus of the Holy See and the central governing body of the Catho
+  0.58  Q215482    person       1831–1897   Stephan (7)                                     Heinrich von Stephan — postmaster (1831-1897)
+  0.55  Q105786    person       1823–1907   Werder (7)                                      Bernhard von Werder — officer (1823-1907)
+  0.26  Q56292890  null         1817–1918   Council of State (6)                            State Council of Prussia (1817–1918)
+  0.87  Q1653      place                    Danube (6)                                      Danube — second-longest river in Europe
+  0.62  Q19172264  null         1877–       Deutsche Revue (6)                              Deutsche Revue — German monthly magazine (1877–1922)
+  0.58  Q72762     person       1790–1861   Gerlach (6)                                     Ludwig Friedrich Leopold von Gerlach — German general (1790-1861)
+  0.81  Q57483     person       1826–1907   Grand Duke of Baden (6)                         Frederick I, Grand Duke of Baden — sixth Grand Duke of Baden from 1856 to 1907
+  0.44  Q2287115   place                    Livadia (6)                                     Livadiya — urban-type settlement in Yalta Rayon of the Crimea, Ukraine
+  0.59  Q1780      place        907–        Pressburg (6)                                   Bratislava — capital city of Slovakia
+  0.89  Q23540     organisation 1517–       Protestant (6)                                  Protestantism — branch of Christianity that emerged following the Protestant Reformation of the 16
+  0.59  Q113424    person       1834–1901   Stauffenberg (6)                                Franz August Schenk von Stauffenberg — German lawyer, landowner and politician (DFP), Member of th
+  0.69  Q1733699   person       1809–1889   Varnbüler (6)                                   Friedrich Karl Gottlob Varnbüler von und zu Hemmingen — German politician (1809-1889)
+  0.62  Q387614    person       1809–1886   Beust (5)                                       Count Friedrich Ferdinand von Beust — German politician (1809-1886)
+  0.69  Q264645    null                     Floridsdorf (5)                                 Floridsdorf — 21st district of Vienna
+  0.83  Q180086    place                    Galicia (5)                                     Galicia — historical and geographic region in western Ukraine and southern Poland
+  0.55  Q102582    person       1817–1869   Goltz (5) + Robert Goltz                        Robert Heinrich Ludwig von der Goltz — German diplomat (1817–1869)
+  0.45  Q699765    null         1867–       Luxemburg question (5)                          Luxembourg Crisis — Diplomatic dispute and confrontation
+  0.68  Q326359    place                    Palatinate (5) + Bavarian Palatinate            Palatinate — historical region in the south-west of Germany
+  0.38  Q1757859   null                     Provincial Correspondence (5)                   Q1757859 — newspaper
+  0.84  Q9439      person       1819–1901   Queen Victoria (5)                              Victoria — Queen of the United Kingdom from 1837 to 1901 (1819–1901)
+  0.50  Q260388    organisation             Radziwill (5)                                   House of Radziwiłł — Polish noble family
+  0.72  Q34713     place                    Salzburg (5)                                    Salzburg — city in Austria, eponymous capital city of the federal state of Salzburg
+  0.84  Q184371    place        1424–       Sedan (5)                                       Sedan — commune in Ardennes, France
+  0.71  Q86606     person       1818–1896   Stosch (5)                                      Albrecht von Stosch — German general (1818–1896)
+  0.57  Q65600     person       1817–1895   Sybel (5)                                       Heinrich von Sybel — German historian (1817–1895)
+  0.76  Q1015028   place                    Varzin (5)                                      Warcino — village of Poland
+  0.62  Q325124    place        1834–       Alexandrovo (4)                                 Aleksandrów Kujawski — city and urban gmina of Poland
+  0.49  Q14859     place                    Anspach (4)                                     Ansbach — town in Bavaria, Germany
+  0.83  Q132790    place                    Biarritz (4)                                    Biarritz — commune in Pyrénées-Atlantiques, France
+  0.37  Q454999    null         1863–1863   Congress of Princes (4) + Diet of Princes       Frankfurter Fürstentag
+  0.59  Q92370     person       1827–1890   Friedenthal (4)                                 Karl Rudolf Friedenthal — German politician (1827-1890)
+  0.84  Q214180    person       1820–1902   Georg Herbert zu Münster (4)                    Georg Herbert zu Münster — German diplomat (1820-1902)
+  0.80  Q160852    person       1809–1898   Gladstone (4)                                   William Ewart Gladstone — British Liberal prime minister (1809–1898)
+  0.48  Q585590    person       1819–1880   Gramont (4)                                     Agenor, duc de Gramont — French politician and diplomat (1819-1880)
+  0.88  Q36380     organisation 1540–       Jesuits (4)                                     Society of Jesus — Catholic order of priests and brothers founded by Ignatius of Loyola and his co
+  0.78  Q488346    place                    Kissingen (4)                                   Bad Kissingen — town in Bavaria, Germany
+  0.67  Q88776     person       1814–1892   Kleist-Retzow (4)                               Hans Hugo von Kleist-Retzow — German politician (1814-1892)
+  0.49  Q38346     person       1829–1884   Lord Odo Russell (4) + Russell                  Odo Russell, 1st Baron Ampthill — British diplomat (1829-1884)
+  0.81  Q68207     person       1848–1878   Nobiling (4)                                    Karl Nobiling — German assassin who attacked Wilhelm I of Germany (1848-1878)
+  0.46  Q451144    person       1818–1896   Oubril (4)                                      Pavel Ubri — Russian diplomat (1818-1896)
+  0.51  Q1448492   person       1835–1891   Perrot (4)                                      Franz Perrot — German politician (1835-1891)
+  0.68  Q85092     person       1811–1880   Pfordten (4)                                    Baron Karl Ludwig von der Pfordten — Minister-President of Bavaria (1811-1880)
+  0.45  Q58012     person       1811–1885   Prince Anthony (4) + Prince Hohenzollern        Karl Anton, Prince of Hohenzollern — Prince of Hohenzollern-Sigmaringen (1811–1885)
+  0.57  Q553168    person       1835–1905   Prince Leopold (4) + Hereditary Prince of Hohe  Prince Leopold, Prince of Hohenzollern — German prince (1835-1905)
+  0.63  Q63025     person       1828–1900   Puttkamer (4)                                   Robert von Puttkamer — Prussian statesman and orthography reformer (1828-1900)
+  0.53  Q146351    polity       1352–       Reichenberg (4)                                 Liberec — statutory city in the Czech Republic
+  0.53  Q214659    person       1805–1878   Schneider (4) + Hofrath Schneider               Louis Schneider — German actor and writer (1805-1878)
+  0.83  Q81720     place                    Silesia (4)                                     Silesia — region of Central Europe now located mostly in Poland, with small parts in the Czech Rep
+  0.67  Q71716     person       1809–1872   Abeken (3)                                      Heinrich Abeken — theologian (1809-1872)
+  0.86  Q1142      place        –2015       Alsace (3)                                      Alsace — territorial community and former administrative region of France
+  0.81  Q4100      place                    Baden-Baden (3)                                 Baden-Baden — town in Baden-Württemberg, Germany
+  0.77  Q3923      place                    Baireuth (3)                                    Bayreuth — medium-sized town in northern Bavaria, Germany
+  0.80  Q188736    polity                   Bosnia (3)                                      Bosnia — historical country in central Europe
+  0.53  Q66493     person       1815–1879   Bülow (3)                                       Bernhard Ernst von Bülow — Danish and German politician (1815-1879)
+  0.51  Q75267     person       1812–1896   Camphausen (3)                                  Otto von Camphausen — Prussian statesman (1812-1896)
+  0.60  Q10873     person       1831–1899   Caprivi (3)                                     Leo von Caprivi — German Chancellor and Prussian General of the Infantry and Prime Minister (1831–
+  0.62  Q695107    battle       1864–       Düppel (3)                                      Battle of Dybbøl — battle in Denmark 1864
+  0.74  Q105013    person       1688–1740   Frederick William I (3)                         Friedrich Wilhelm I of Prussia — king of Prussia (1688-1740)
+  0.66  Q152229    person       1744–1797   Frederick William II (3)                        Friedrich Wilhelm II of Prussia — King of Prussia from 1786 to 1797 (1744–1797)
+  0.85  Q550714    person       1802–1875   Frederick William, Elector of Hesse (3)         Frederick William, Elector of Hesse — last Elector of Hesse-Kassel
+  0.63  Q520149    null         1865–       Gastein Convention (3)                          Gastein Convention — treaty
+  0.56  Q70372     person       1830–1896   Geffcken (3)                                    Friedrich Heinrich Geffcken — German jurist and diplomat (1830-1896)
+  0.51  Q2384689   person       1852–1922   Gérard (3)                                      Auguste Gérard — French diplomat and writer (1852–1922)
+  0.82  Q83969     organisation 1100–       Hohenzollerns (3) + House of Hohenzollern       House of Hohenzollern — German royal and imperial dynasty
+  0.49  Q1913992   person       1835–1895   Holnstein (3)                                   Maximilian von Holnstein — German politician (1835-1895)
+  0.53  Q927541    polity                   Horsitz (3) + Hořicz                            Hořice — town in Czechia
+  0.55  Q504571    place                    Jahde (3)                                       Jade Bight — bay on the North Sea Coast of Germany
+  0.67  Q327801    person       1825–1889   Karolyi (3)                                     Alajos Károlyi — Hungarian diplomat
+  0.69  Q626805    person       1811–1877   Ketteler (3)                                    Wilhelm Emmanuel Freiherr von Ketteler — German theologian and politician who served as Bishop of 
+  0.82  Q1733      polity                   Magdeburg (3)                                   Magdeburg — capital city of the German state of Saxony-Anhalt
+  0.84  Q1720      place        12 BC–      Mainz (3)                                       Mainz — capital of the federal state Rhineland-Palatinate, Germany
+  0.61  Q13634411  null         1870–       May Laws (3)                                    May Laws — legislation of the German Kingdom of Prussia in 1873
+  0.65  Q2087412   person       1842–1900   Nathusius (3) + Nathusius Ludom, Nathusius-Lud  Philipp Nathusius-Ludom — German politician, writer and opinion journalist (1842-1900)
+  0.82  Q2090      place                    Nuremberg (3)                                   Nuremberg — city in Middle Franconia, Bavaria, Germany
+  0.84  Q213852    person       1837–1896   Otto of Stolberg-Wernigerode (3)                Otto of Stolberg-Wernigerode — Vice-Chancellor of Germany (1837-1896)
+  0.87  Q1085      polity       800–        Prague (3)                                      Prague — capital city of the Czech Republic
+  0.64  Q159591    person       1857–1893   Prince of Battenberg (3)                        Alexander of Battenberg — Bulgarian ruler (1857–1893)
+  0.82  Q12431     place                    Pyrenees (3)                                    Pyrenees — range of mountains in southwest Europe
+  0.52  Q84704     person       1833–1902   Rickert (3)                                     Heinrich Rickert — German journalist and author (1833-1902)
+  0.66  Q103926    person       1825–1907   Roggenbach (3)                                  Franz von Roggenbach — German politician (1825-1907)
+  0.50  Q1581111   person       1822–1901   Schweinitz (3)                                  Hans Lothar von Schweinitz — German diplomat (1822–1901)
+  0.59  Q778295    person       1827–1889   Shuvaloff (3) + Schuvaloff                      Pyotr Andreyevich Shuvalov — Russian diplomat (1827–1889)
+  0.50  Q95969     person       1836–1907   Tiedemann (3)                                   Christoph von Tiedemann — German politician and jurist (1836-1907)
+  0.53  Q533645    person       1812–1891   Windthorst (3)                                  Ludwig Windthorst — German politician (1812-1891)
+  0.84  Q57302     person       1817–1905   Adolphe, Grand Duke of Luxembourg (2)           Adolphe, Grand Duke of Luxembourg — Duke of Nassau (1839–1866), later Grand Duke of Luxembourg (18
+  0.81  Q1286      place                    Alps (2)                                        Alps — major mountain range system in central Europe
+  0.78  Q3942      place                    Aschaffenburg (2)                               Aschaffenburg — town in Lower Franconia, Bavaria, Germany
+  0.65  Q545628    person       1795–1866   Auerswald (2)                                   Rudolf von Auerswald — Prussian politician (1795-1866)
+  0.81  Q23522     place                    Balkans (2)                                     Balkans — geopolitical and cultural region of Southeast Europe
+  0.48  Q1556604   person       1829–1906   Blome (2)                                       Gustav Blome — German diplomat (1829-1906)
+  0.50  Q75275     person       1800–1873   Bodelschwingh (2)                               Karl von Bodelschwingh-Velmede — Prussian politician (1800-1873)
+  0.73  Q268214    place                    Bordighera (2)                                  Bordighera — Italian comune
+  0.54  Q315747    person       1837–1891   Boulanger (2)                                   Georges Ernest Boulanger — French general (1837-1891)
+  0.75  Q2865      place        1330–       Cassel (2)                                      Kassel — city in Hesse, Germany
+  0.85  Q1748      place        1167–       Copenhagen (2)                                  Copenhagen — capital and largest city of Denmark
+  0.75  Q314196    person       1780–1862   Count Nesselrode (2)                            Karl Nesselrode — Russian diplomat of Baltic German origin (1780-1862)
+  0.74  Q116728    person       1840–1901   Crown Princess (2)                              Victoria, Princess Royal — British princess (1840-1901), Empress of Germany and Queen consort of P
+  0.62  Q130752    person       1709–1762   Czarina Elizabeth (2)                           Elizabeth I of Russia — sixth Empress of Russia from 1741 to 1762 (lived 1709-1762)
+  0.47  Q1556614   person       1826–1911   Diest (2)                                       Gustav Diest — politician (1826-1911)
+  0.82  Q1731      place        1206–       Dresden (2)                                     Dresden — capital city of the Free State of Saxony in Germany
+  0.70  Q107149    person       1810–1872   Eberhard Stolberg (2)                           Eberhard zu Stolberg-Wernigerode — German politician (1810-1872)
+  0.75  Q157130    person       1826–1920   Empress Eugénie (2)                             Eugénie de Montijo — Empress consort of the French from 1853 to 1870 (1826–1920)
+  0.64  Q75696     person       1821–1892   Forckenbeck (2)                                 Max von Forckenbeck — German politician (1821-1892)
+  0.84  Q539       person       1807–1882   Garibaldi (2)                                   Giuseppe Garibaldi — Italian general, patriot and republican (1807–1882)
+  0.76  Q151624    polity       1815–1866   German Confederation (2)                        German Confederation — confederation of states in Germany from 1815 to 1866
+  0.44  Q392639    person       1812–1875   Goluchowski (2)                                 Agenor Romuald Gołuchowski — Austrian politician (1812–1875)
+  0.69  Q1808250   person       1784–1868   Hannibal Fischer (2)                            Laurenz Hannibal Fischer — German politician (1784-1868)
+  0.51  Q213645    person       1750–1822   Hardenberg (2)                                  Karl August von Hardenberg — Chancellor of Prussia
+  0.38  Q161988    null         1837–       Hohenschwangau (2)                              Hohenschwangau Castle — castle in Germany
+  0.39  Q316276    null         1848–       House of Deputies (2)                           Prussian House of Representatives — second chamber of the Prussian Landtag
+  0.46  Q2642365   person       1814–1888   Jomini (2)                                      Alexander Jomini — (1814-1888)
+  0.65  Q214186    person       1824–1903   Keudell (2)                                     Robert von Keudell — German diplomat and politician (1824-1903)
+  0.76  Q57428     person       1819–1878   King of Hanover (2)                             Georg V of Hanover — King of Hanover (1819–1878)
+  0.66  Q712071    person       1822–1902   Ledochowski (2)                                 Mieczysław Halka Ledóchowski — Polish cardinal (1822–1902)
+  0.51  Q13177385  null                     London Conference (2)                           London Conference of 1864 — peace conference
+  0.83  Q75809     organisation 1517–       Lutherans (2)                                   Lutheranism — form of Protestantism commonly associated with the teachings of Martin Luther
+  0.60  Q1232419   person       1816–1912   Milutin (2)                                     Dmitry Milyutin — Russian general and noble (1816-1912)
+  0.63  Q3846      place                    Minden (2)                                      Minden — town in the Minden-Lübbecke district, in North Rhine-Westphalia, Germany
+  0.61  Q1599602   person       1813–1874   Mühler (2)                                      Heinrich Mühler — German politician (1813-1874)
+  0.63  Q446472    person       1805–1881   Nothomb (2)                                     Jean-Baptiste Nothomb — Belgian politician (1805-1881)
+  0.45  Q363235    person       1814–1889   Platen (2)                                      Adolf von Platen-Hallermund — German politician and jurist (1814-1889)
+  0.43  Q72544     person       1809–1873   Prince Boguslaw (2)                             Bogusław Fryderyk Radziwiłł — German general (1809-1873)
+  0.67  Q60505     person       1828–1885   Prince Frederick Charles (2)                    Prince Friedrich Karl of Prussia — German general (1828–1885)
+  0.82  Q42199     polity       1486–1806   Principality of Ansbach (2)                     Principality of Ansbach — Immediate territory of the Holy Roman Empire, ruled by the Hohenzollerns
+  0.62  Q168674    person       1818–1877   Queen of Holland (2)                            Sophie of Württemberg — Queen Consort of the Netherlands (1818–1877)
+  0.65  Q72838     person       1839–1912   Radowitz (2)                                    Joseph Maria von Radowitz — German diplomat (1839–1912)
+  0.48  Q25803984  person       1790–1850   Rauch (2)                                       Friedrich Wilhelm von Rauch — Prussian lieutenant general (1790-1850)
+  0.32  Q2177980   place                    Russbach (2)                                    Rußbach — river in Lower Austria, tributary of Danube
+  0.81  Q154942    battle       1866–       Sadowa (2)                                      Battle of Königgrätz — 1866 decisive battle of the Austro-Prussian War
+  0.63  Q102588    person       1819–1882   Samwer (2)                                      Karl Samwer — German politician, jurist and librarian (1819–1882)
+  0.28  Q194113    null         1878–       San Stefano (2)                                 Treaty of San Stefano — peace treaty
+  0.49  Q68828     person       1814–1875   Savigny (2)                                     Karl Friedrich von Savigny — German politician (1814-1875)
+  0.66  Q596470    person       1805–1893   Schmerling (2)                                  Anton von Schmerling — Austrian statesman (1805–1893)
+  0.64  Q534956    person       1831–1900   Schnäbele (2)                                   Guillaume Schnaebelé — French police officer (1827–1900)
+  0.48  Q99508     person       1833–1924   Scholz (2)                                      Adolf von Scholz — German politician (1833-1924)
+  0.45  Q59974     place                    Schönhausen (2)                                 Schönhausen (Elbe) — municipality of Saxony-anhalt
+  0.52  Q547074    person       1800–1852   Schwarzenberg (2)                               Prince Felix of Schwarzenberg — Austrian prince (1800-1852)
+  0.69  Q57173     person       1843–1882   Skobeleff (2)                                   Mikhail Skobelev — Russian general (1843–1882)
+  0.83  Q160499    person       1754–1839   Talleyrand (2)                                  Charles-Maurice de Talleyrand-Périgord — French diplomat (1754-1838)
+  0.40  Q658078    null         1850–1918   Upper House (2)                                 House of Lords of Prussia — upper house
+  0.49  Q6236879   person       1809–1894   Werther (2)                                     Karl von Werther — (1809-1894)
+  0.78  Q1650      place                    Weser (2)                                       Weser — river in north-western Germany
+  0.81  Q77693     person       1797–1870   Wilhelm Fürst von Radziwill (2)                 Wilhelm Fürst von Radziwill — (1797-1870)
+  0.47  Q15732815  person       1827–1882   Wimpffen (2)                                    Felix von Wimpffen — Austrian diplomat and jurist
+  0.64  Q16013     place        1320–       Wusterhausen (2)                                Königs Wusterhausen — town in Brandenburg, Germany
+  0.45  Q319700    person       1792–1828   Ypsilanti (2)                                   Alexander Ypsilantis — Greek general (1792-1828)
+  0.82  Q228655    place        –1932       Zuider Zee (2)                                  Zuiderzee — former bay of the North Sea in the Netherlands, now a separate inland sea or artificia
+  0.79  Q375933    person       1805–1841   Alexander Burnes (1)                            Alexander Burnes — British explorer and political officer in British India (1805-1841)
+  0.61  Q165383    place                    Alsen (1)                                       Als — Danish island in the Baltic Sea
+  0.57  Q448675    null         1863–       Alvensleben convention (1)                      Alvensleben Convention — 1863 treaty between Russia and Prussia
+  0.76  Q1447      place                    Apulia (1)                                      Apulia — region of Italy
+  0.57  Q315858    person       1769–1834   Araktcheyeff (1)                                Alexey Andreevich Arakcheyev — Russian general/statesman under the reign of Alexander I (1769-1834
+  0.49  Q448912    person       1813–1893   Bach (1)                                        Baron Alexander von Bach — Austrian politician (1813-1893)
+  0.61  Q215462    person       1809–1873   Bernstorff (1)                                  Albrecht von Bernstorff — German diplomat (1809-1873)
+  0.78  Q57236     person       1785–1859   Bettina (1)                                     Bettina von Arnim — German writer and novelist (1785-1859)
+  0.59  Q105651    person       1818–1894   Bismarck-Bohlen (1)                             Q105651 — German politician (1818–1894)
+  0.39  Q561512    battle       1866–       Blumenau (1)                                    Battle of Blumenau — 1866 battle
+  0.48  Q69748     person       1810–1900   Blumenthal (1)                                  Leonhard Graf von Blumenthal — Prussian field marshal (1810-1900)
+  0.55  Q2707648   person       1800–1883   Bonnechose (1)                                  Henri-Marie-Gaston Boisnormand de Bonnechose — Catholic cardinal (1800–1883)
+  0.82  Q1479      place        500 BC–     Bordeaux (1)                                    Bordeaux — city and commune in Gironde, New Aquitaine, France
+  0.69  Q680674    person       1831–1912   Botho Eulenburg (1)                             Botho zu Eulenburg — Prussian politician (1831-1912)
+  0.51  Q249976    person       1816–1897   Bourbaki (1)                                    Charles Denis Bourbaki — French general (1816–1897)
+  0.35  Q990988    polity                   Braunau (1)                                     Broumov — town in the Czech Republic
+  0.75  Q1737      place                    Bregenz (1)                                     Bregenz — urban municipality in the Bregenz District, Vorarlberg, Austria
+  0.57  Q105206    place                    Bukowina (1)                                    Bukovina — historical region in Central Europe
+  0.66  Q712085    person       1806–1876   Cardinal Antonelli (1)                          Giacomo Antonelli — Catholic cardinal (1806–1876)
+  0.66  Q384544    polity       1350–       Carlsbad (1)                                    Karlovy Vary — city in Karlovy Vary Region, Czech Republic
+  0.79  Q33923     person       1 BC–65     Cephas (1)                                      Saint Peter — apostle of Jesus Christ
+  0.30  Q154996    null         1791–       Charlottenburg (1)                              Schloss Charlottenburg — Baroque palace in Berlin, Germany
+  0.76  Q2795      place                    Chemnitz (1)                                    Chemnitz — city in Saxony, Germany
+  0.61  Q348098    person       1829–1896   Chotek (1)                                      Bohuslav, Count Chotek of Chotkow and Wognin — Czech diplomat (1829-1896)
+  0.78  Q151305    person       1818–1906   Christian IX (1)                                Christian IX of Denmark — King of Denmark from 1863 to 1906
+  0.53  Q43958     person       –1099       Cid (1)                                         Rodrigo Díaz de Villarreal — 11th century Castilian nobleman and military leader
+  0.49  Q213630    person       1818–1893   Coburg (1)                                      Ernest II, Duke of Saxe-Coburg and Gotha — German prince (1818–1893)
+  0.57  Q1110818   null         1856–       congress of Paris (1)                           Congress of Paris — negotiations ending the Crimean War
+  0.48  Q161106    person       1779–1831   Constantine (1)                                 Grand Duke Konstantin Pavlovich of Russia — Russian grand duke (1779–1831)
+  0.62  Q2997795   organisation 1852–1870   Corps Législatif (1)                            Corps législatif — lower house of the Parliament under the French Second Empire
+  0.48  Q457303    place                    Creisau (1)                                     Krzyżowa — village of Poland
+  0.36  Q585238    null         1861–1918   Crown Order (1)                                 Order of the Crown — Prussia's ranking order of chivalry
+  0.59  Q97517     person       1802–1880   Dalwigk (1)                                     Reinhard Carl Friedrich von Dalwigk — German politician (1802-1880)
+  0.82  Q3766      place        2000 BC–    Damascus (1)                                    Damascus — capital and largest city of Syria
+  0.61  Q3108606   person       1819–1886   Decazes (1)                                     Louis, duc de Decazes — French politician (1819–1886)
+  0.79  Q487070    place        –2007       Dessau (1)                                      Dessau — city in Saxony-Anhalt, Germany; since 2007 district of Dessau-Roßlau
+  0.73  Q660921    place                    Deutsch-Wagram (1)                              Deutsch-Wagram — municipality in Gänserndorf District, Lower Austria, Austria
+  0.73  Q378559    place                    Donchéry (1)                                    Donchery — commune in Ardennes, France
+  0.70  Q165269    polity                   East Friesland (1)                              East Frisia — historic and cultural region in Lower Saxony, Germany
+  0.50  Q155045    place                    Eger valley (1)                                 Ohře — river in Germany and the Czech Republic
+  0.55  Q61336     person       1371–1440   Elector Frederick I (1)                         Frederick I, Elector of Brandenburg — 1371 – 1440, Burgrave of Nuremberg as Frederick VI and Elect
+  0.43  Q155585    person       1824–1880   Empress Marie (1)                               Maria Alexandrovna of Russia (Marie of Hesse) — Empress consort of Russia (1855-1880)
+  0.21  Q677844    null         1808–       Erfurt (1)                                      Congress of Erfurt — convention
+  0.57  Q645118    null                     Fanariots (1)                                   Phanariotes — members of prominent Greek families in Constantinople
+  0.20  Q1461848   null         1855–       Ferrières (1)                                   Château de Ferrières — château in Seine-et-Marne, France
+  0.47  Q647382    person       1819–1878   Franchi (1)                                     Alessandro Franchi — Italian cardinal in the Roman Catholic Church (1819-1878)
+  0.59  Q76027     person       1807–1890   Fransecky (1)                                   Eduard von Fransecky — German general (1807–1890)
+  0.43  Q695011    null                     Friedrichsruh (1)                               Friedrichsruh — human settlement in Germany
+  0.44  Q1635040   person       1818–1889   Fries (1)                                       Hugo Friedrich Fries — German judge, politician and lawyer (1818-1889)
+  0.74  Q3963      place        1101–       Fulda (1)                                       Fulda — seat of Landkreis Fulda and city in Hesse, Germany
+  0.49  Q262269    place                    Further Pomerania (1)                           Farther Pomerania — geographic region in Poland
+  0.47  Q466284    person       1814–1874   Gablenz (1)                                     Ludwig von Gablenz — Austrian general (1814–1874)
+  0.63  Q65230     person       1799–1880   Gagern (1)                                      Heinrich von Gagern — President of the Frankfurt Parliament, leader of the German government (1799
+  0.22  Q104821408 null         1814–       Galignani (1)                                   The Galignani Messenger — French English-language news daily launched in Paris in 1814 by Giovanni
+  0.54  Q319370    person       1825–1872   General Govone (1)                              Giuseppe Govone — Italian politician (1825-1872)
+  0.52  Q1458274   person       1808–1888   General von Etzel (1)                           Friedrich August von Etzel — German politician (1808-1888)
+  0.52  Q51432     place                    Gnesen (1)                                      Gniezno — city in central-western Poland
+  0.58  Q215730    person       1776–1848   Görres (1)                                      Joseph Görres — German writer and journalist (1776-1848)
+  0.80  Q3033      place        953–        Göttingen (1)                                   Göttingen — large city in Lower Saxony, Germany
+  0.56  Q60743     person       1818–1901   Grand Duke of Saxony (1)                        Carl Alexander I, Grand Duke of Saxe-Weimar-Eisenach — Monarch of the Grand Duchy of Saxe-Weimar-E
+  0.57  Q60232     person       1807–1873   Grand Princess Helene (1)                       Princess Charlotte of Württemberg — Russian Grand duchess (1807-1873)
+  0.39  Q207468    null                     Gulf of Cattaro (1)                             Bay of Kotor — bay
+  0.59  Q88425     person       1820–1888   Hahn (1)                                        Ludwig Ernst Hahn — German journalist (1820-1888)
+  0.64  Q41567     null         1602–       Hamlet (1)                                      Hamlet — tragedy by William Shakespeare
+  0.74  Q3802      place                    Hanau (1)                                       Hanau — city in Main-Kinzig-Kreis in Hesse, Germany
+  0.62  Q78771     person       1828–1881   Haymerle (1)                                    Baron Heinrich Karl von Haymerle — Austrian-Hungarian diplomat and Minister of Foreign Affairs (18
+  0.55  Q634186    organisation 1814–1822   Hetæria (1)                                     Filiki Eteria — 19th-century secret society opposing Ottoman rule in Greece
+  0.60  Q765327    person       1801–1874   Heydt (1)                                       August von der Heydt — German economist (1801-1874)
+  0.60  Q95289     person       1804–1872   Hindersin (1)                                   Gustav Eduard von Hindersin — German general (1804–1872)
+  0.37  Q150108    null                     Hither Pomerania (1)                            Western Pomerania — historical region in Germany and Poland
+  0.62  Q67980     person       1857–1878   Hödel (1)                                       Max Hödel — German anarchist, failed assassin (1857–1878)
+  0.36  Q877258    null         1556–1848   Hofkriegsrath (1)                               Court Council of War — Central military administrative authority of the Habsburg monarchy
+  0.64  Q455205    person       1832–1908   Ignatieff (1)                                   Nikolay Pavlovich Ignatyev — Russian politician (1832-1908)
+  0.58  Q77098     person       1778–1853   Jahn (1)                                        Friedrich Ludwig Jahn — German educator, writer and politician (1778-1852)
+  0.59  Q557315    place                    Karlsburg (1)                                   Karlsburg — municipality of Germany
+  0.63  Q441628    person       1818–1887   Katkoff (1)                                     Mikhail Katkov — Russian publicist and politician (1818–1887)
+  0.41  Q1377579   person       1818–1882   Kauffmann (1)                                   Konstantin von Kaufman — Russian statesman (1818-1882)
+  0.59  Q57146     person       1839–1914   King of Roumania (1)                            Carol I of Romania — king of Romania from 1881 to 1914
+  0.43  Q88025     person       1855–1917   Kohl (1)                                        Horst Kohl — German historian of modern age (1855–1917)
+  0.79  Q110011    place        1000–       Kolberg (1)                                     Kołobrzeg — city and urban gmina of Poland
+  0.43  Q9155      place                    Lagny (1)                                       Lagny-sur-Marne — commune in Seine-et-Marne, France
+  0.47  Q213981    person       1829–1884   Lasker (1)                                      Eduard Lasker — German politician and jurist (1829-1884)
+  0.36  Q3719696   person       1820–1892   Launay (1)                                      Edoardo de Launay — Italian noble and diplomat (1820-1892)
+  0.59  Q96608     person       1829–1905   Lehndorff (1)                                   Heinrich von Lehndorff — politician (1829-1905)
+  0.44  Q119096    person       1815–1880   Leonhardt (1)                                   Adolph Leonhardt — German judge and politician (1815-1880)
+  0.52  Q104288    person       1800–1869   Lieutenant-Colonel von Vincke (1)               Karl Friedrich von Vincke — German officer (1800-1869)
+  0.45  Q1827835   place                    Lisaine (1)                                     Lizaine — river in France
+  0.73  Q21175813  person       1839–1900   Louis Peyramont (1)                             Louis Peyramont — French journalist (1839-1900)
+  0.54  Q1759327   person       1741–1812   Lucadou (1)                                     Ludwig Moritz Lucadou — (1741-1812)
+  0.54  Q65780     person       1795–1877   Ludwig von Gerlach (1)                          Ernst Ludwig von Gerlach — German politician (1795-1877)
+  0.81  Q44785     person       1821–1912   Luitpold, Prince Regent of Bavaria (1)          Luitpold, Prince Regent of Bavaria — Ruler of Bavaria (1821–1912)
+  0.36  Q581478    polity                   Lundenburg (1)                                  Břeclav — town in the Czech Republic
+  0.57  Q270617    person       1836–1936   Madame Adam (1)                                 Juliette Adam — French writer and salonnière (1836–1936)
+  0.52  Q1186118   person       1830–1883   Makoff (1)                                      Lev Makov — Russian politician (1830-1883)
+  0.61  Q465717    person       1821–1874   Mallinckrodt (1)                                Hermann von Mallinckrodt — German politician (Centrist) (1821-1874)
+  0.60  Q95528     person       1840–1923   Maltzahn (1)                                    Helmuth von Maltzahn — German politician (1840-1923)
+  0.59  Q383169    null                     Marchfeld (1)                                   Marchfeld — plain in Austria
+  0.58  Q379787    person       1814–1870   Marshal Prim (1)                                Juan Prim, 1st Marquis of los Castillejos — Catalan noble (1814-1870)
+  0.69  Q207620    place                    Meaux (1)                                       Meaux — commune in Seine-et-Marne, France
+  0.44  Q2575980   person       1840–1913   Minnigerode (1)                                 Wilhelm Minnigerode — German politician (1840-1913)
+  0.32  Q1945381   null                     Mont Avron (1)                                  Plateau d'Avron — mountain in France
+  0.76  Q40898     place                    Nancy (1)                                       Nancy — city and commune in Meurthe-et-Moselle, Grand Est, France
+  0.77  Q848999    place        1310–       Neustettin (1)                                  Szczecinek — city and urban gmina of Poland
+  0.33  Q646012    war          1883–       Niederwald (1)                                  Niederwalddenkmal — monument commemorating the founding of Germany
+  0.36  Q1494934   null                     Nihilists (1)                                   Russian nihilism — Russian movement in the 1860s that rejected all authorities
+  0.62  Q330986    person       1827–1885   Nikolay Orlov (1)                               Nikolay Orlov — Russian diplomat (1827–1885)
+  0.34  Q567313    null         1861–1945   Nord-Deutsche Allgemeine Zeitung (1)            Deutsche Allgemeine Zeitung — periodical literature
+  0.74  Q23968     place                    Norderney (1)                                   Norderney — municipality in the German North Sea
+  0.41  Q1733643   person       1827–1888   Normann (1)                                     Karl von Normann — German chamberlain and diplomat (1827-1888)
+  0.55  Q2492524   person       1830–1904   Obrucheff (1)                                   Nikolai Obruchev — General Staff officer in the Imperial Russian Army
+  0.73  Q5169816   organisation             Old Catholics (1)                               Old Catholics — churches that split from Roman Catholic Church in the 1870s
+  0.39  Q525115    person       1825–1903   Oppert (1)                                      Henri Blowitz — Czech publicist (1825–1903)
+  0.82  Q12996     place        1265–       Ostend (1)                                      Ostend — coastal city in West Flanders, Belgium
+  0.77  Q1349158   person       1552–1623   Paolo Sarpi (1)                                 Paolo Sarpi — Venetian patriot, scholar, scientist and church reformer
+  0.60  Q36989     polity       1295–       Pardubitz (1)                                   Pardubice — city in Czechia
+  0.44  Q157638    organisation 1848–1849   Paulskirche (1)                                 Frankfurt National Assembly — first parliament for all of Germany (1848-1849)
+  0.69  Q210205    place        1148–       Pesth (1)                                       Pest — eastern part of Budapest, Hungary, former independent city (–1873)
+  0.61  Q75094     person       1814–1879   Podbielski (1)                                  Eugen Anton Theophil von Podbielski — German general (1814–1879)
+  0.44  Q109459    person       1845–1911   Poschinger (1)                                  Heinrich von Poschinger — writer (1845-1911)
+  0.45  Q1769021   person       1812–1861   Pourtalès (1)                                   Albert Pourtalès — Prussian diplomat (1812-1861)
+  0.77  Q8442      person       1815–1898   Prince Bismarck (1)                             Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.56  Q615082    person       1808–1870   Prince Frederick of Wurtemberg (1)              Prince Frederick of Württemberg — German prince and general (1808-1870)
+  0.55  Q60744     person       1820–1884   Prince Frederick William (1)                    Prince Frederick William of Hesse-Kassel — Germanic prince (1820–1884)
+  0.54  Q98017     person       1834–1921   Prince Löwenstein-Wertheim (1)                  Charles, 6th Prince of Löwenstein-Wertheim-Rosenberg — Prince of Löwenstein-Wertheim-Rosenberg fro
+  0.75  Q70766     person       1848–1926   Princess Frederica of Hanover (1)               Princess Friederike, Baroness of Pawel-Rammingen — Hanoverian Royal (1848–1926)
+  0.62  Q84618     person       1795–1876   Prokesch (1)                                    Anton von Prokesch-Osten — Austro-Hungarian diplomat, statesman and general (1795-1876)
+  0.81  Q572006    place        1810–       Putbus (1)                                      Putbus — town on Rügen Island, Germany
+  0.42  Q234237    person       1825–1889   Queen Mary (1)                                  Marie of Prussia — Queen consort of Bavaria; youngest child of Prince Wilhelm of Prussia and Princ
+  0.57  Q99478     person       1580–1646   Questenberg (1)                                 Gerhard von Questenberg — politician (1580-1646)
+  0.42  Q1792276   person       1843–1917   Rantzau (1)                                     Cuno Rantzau — German diplomat (1843–1917)
+  0.74  Q490025    place                    Ratzeburg (1)                                   Ratzeburg — town in Schleswig-Holstein, Germany
+  0.60  Q100278    person       1805–1859   Raumer (1)                                      Karl Otto von Raumer — German politician (1805-1859)
+  0.47  Q78831     person       1806–1899   Rechberg (1)                                    Count Johann Bernhard von Rechberg und Rothenlöwen — Austrian diplomat, foreign minister and prime
+  0.21  Q93732     null         1792–       Red Eagle (1)                                   Order of the Red Eagle — Prussian Order of Merit (1705-1918)
+  0.70  Q566481    place                    Red Main (1)                                    Red Main — river in Germany
+  0.74  Q490457    place                    Rendsburg (1)                                   Rendsburg — town in Schleswig-Holstein, Germany
+  0.59  Q212376    null         937–1866    Rheingau (1)                                    Rheingau — landscape at the Northern side of the Rhine between Wiesbaden and Lorch in Hesse, Germa
+  0.76  Q9592      organisation 1–          Roman Church (1)                                Catholic Church — largest Christian Church, made up of 24 autonomous Churches in communion with th
+  0.46  Q67742     person       1795–1820   Sand (1)                                        Karl Ludwig Sand — German murderer (1795-1820)
+  0.46  Q71089     person       1850–1924   Schweninger (1)                                 Ernst Schweninger — German physician (1850–1924)
+  0.44  Q89848     person       1804–1872   Schwerin (1)                                    Maximilian von Schwerin-Putzar — German politician and jurist (1804-1872)
+  0.82  Q71092     polity       1852–1870   Second French Empire (1)                        Second French Empire — government of France under Napoleon III, from 1852 to 1870
+  0.32  Q2271773   null                     Septennate (1)                                  septennat (German Empire) — Duration of the validity of the military budget in the German Empire.
+  0.59  Q2734      place        1457–       Skiernevice (1)                                 Skierniewice — city in central Poland
+  0.22  Q3227256   null         1873–       Soleil (1)                                      Le Soleil — French daily newspaper
+  0.80  Q302       person       7 BC–30     Son of God (1)                                  Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.31  Q4688847   null                     Spanish marriages (1)                           Affair of the Spanish Marriages — series of scandals involving France, Spain, and Great Britain
+  0.29  Q2309057   null                     Spener’sche Zeitung (1)                         Spenersche Zeitung — German Berlin based newspaper, 1740-1874
+  0.41  Q699238    battle       1870–       Spichern (1)                                    Battle of Spicheren — 1870 battle during the Franco-Prussian War
+  0.47  Q213542    person       1757–1831   Stein (1)                                       Heinrich Friedrich Karl vom und zum Stein — Prussian and German politician (1757-1831)
+  0.74  Q7082      place                    Stendal (1)                                     Stendal — town in Saxony-Anhalt, Germany
+  0.56  Q1794318   person       1805–1872   Sydow (1)                                       Rudolf Sydow — German diplomat (1805-1872)
+  0.41  Q1620408   battle       1770–1770   Tchesme (1)                                     Battle of Chesma — 1770 battle
+  0.65  Q2418585   person       1827–1902   Theodor Stolberg (1)                            Theodor Stolberg-Wernigerode — German politician (1827–1902)
+  0.61  Q215759    person       1812–1889   Thile (1)                                       Hermann von Thile — German diplomat
+  0.49  Q62400     person       1834–1896   Treitschke (1)                                  Heinrich von Treitschke — German historian and political writer (1834-1896)
+  0.76  Q546       place                    Trieste (1)                                     Trieste — city and seaport in northeastern Italy
+  0.46  Q78286     person       1820–1870   Twesten (1)                                     Karl Twesten — German politician (1820-1870)
+  0.55  Q160899    null                     Unter den Linden (1)                            Unter den Linden — street in Berlin, Germany
+  0.62  Q10555     null                     Upper Palatinate (1)                            Upper Palatinate — administrative region of Bavaria, Germany
+  0.55  Q1329535   person       1822–1904   Vannovski (1)                                   Pyotr Vannovskiy — Russian general (1822–1904)
+  0.78  Q190857    organisation 1869–1870   Vatican council (1)                             First Vatican Council — synod of the Catholic church (1869–1870)
+  0.34  Q432081    null         1756–1918   Viedomosti (1)                                  Moskovskiye Vedomosti — periodical literature
+  0.39  Q715296    place        1169–       Vilagos (1)                                     Șiria — village in Arad County, Romania
+  0.51  Q18117953  person       1819–1895   Vitzthum von Eckstädt (1)                       Charles Frédéric Vitzthum d’Eckstaedt
+  0.64  Q153545    person       1583–1634   Wallenstein (1)                                 Albrecht von Wallenstein — Bohemian military leader and statesman who fought on the Catholic side 
+  0.40  Q574362    organisation 1817–       Wartburg (1)                                    Wartburg Festival — Student demonstration in 1817
+  0.55  Q22636     place        700–        Weissenburg (1)                                 Wissembourg — commune in Bas-Rhin, France
+  0.44  Q2563837   null         1844–1934   Weser Zeitung (1)                               Weser-Zeitung — German newspaper
+  0.76  Q27496     place                    Western Europe (1)                              Western Europe — western part of the European continent
+  0.70  Q531822    place                    White Main (1)                                  White Main — river in Germany
+  0.42  Q700397    place                    Wolkersdorf (1)                                 Wolkersdorf im Weinviertel — municipality in Mistelbach District, Lower Austria, Austria
+  0.41  Q684479    battle       1870–       Wörth (1)                                       Battle of Wörth — 1870 battle
+  0.72  Q246837    polity                   Zákupy (1)                                      Zákupy — town in the Czech Republic
+  0.59  Q104949    person       1837–1914   Zedlitz-Trützschler (1)                         Robert von Zedlitz-Trützschler — German politician (1837-1914)
+  0.74  Q3778      place                    Zwickau (1)                                     Zwickau — town in Saxony, Germany
+  0.50  Q755698    polity                   Zwittau (1)                                     Svitavy — town in the Czech Republic
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 252, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Queen": 'Q57541', // Augusta of Saxe-Weimar-Eisenach (in the shelf)
+  "Empress": 'Q57541', // Augusta of Saxe-Weimar-Eisenach (in the shelf)
+  "Empress Augusta": 'Q57541', // Augusta of Saxe-Weimar-Eisenach (in the shelf)
+  "Queen Augusta": 'Q57541', // Augusta of Saxe-Weimar-Eisenach (in the shelf)
+  "Princess Augusta": 'Q57541', // Augusta of Saxe-Weimar-Eisenach (in the shelf)
+  "Roon": 'Q77281', // Albrecht von Roon (in the shelf)
+  "Crown Prince": 'Q58600', // Frederick III, German Emperor (in the shelf)
+  "Crown Prince Frederick William": 'Q58600', // Frederick III, German Emperor (in the shelf)
+  "Arnim": 'Q213937', // Harry von Arnim (in the shelf)
+  "Harry Arnim": 'Q213937', // Harry von Arnim (in the shelf)
+  "Eulenburg": 'Q71203', // Friedrich Albrecht zu Eulenburg (in the shelf)
+  "Falk": 'Q347336', // Adalbert Falk (in the shelf)
+  "Gastein": 'Q254835', // Bad Gastein (in the shelf)
+  "Bennigsen": 'Q69395', // Rudolf von Bennigsen (in the shelf)
+  "Culturkampf": 'Q159879', // Kulturkampf (in the shelf)
+  "Guelfs": 'Q156433', // House of Welf (in the shelf)
+  "Schleinitz": 'Q95419', // Alexander von Schleinitz (in the shelf)
+  "Blanckenburg": 'Q111102', // Moritz von Blanckenburg (in the shelf)
+  "Reichstadt": 'Q685933', // Reichstadt Agreement (in the shelf)
+  "Gontaut": 'Q3587779', // Élie de Gontaut-Biron (in the shelf)
+  "Gontaut-Biron": 'Q3587779', // Élie de Gontaut-Biron (in the shelf)
+  "Benedetti": 'Q1350848', // Vincent, Count Benedetti (in the shelf)
+  "Andrassy": 'Q313557', // Gyula Andrássy (in the shelf)
+  "Federal Diet": 'Q547751', // Federal Convention (in the shelf)
+  "Hereditary Prince": 'Q700644', // Frederick VIII, Duke of Schleswig-Holstein (in the shelf)
+  "Hereditary Prince of Augustenburg": 'Q700644', // Frederick VIII, Duke of Schleswig-Holstein (in the shelf)
+  "King of Bavaria": 'Q44039', // Ludwig II of Bavaria (in the shelf)
+  "Curia": 'Q108169', // Roman Curia (in the shelf)
+  "Stephan": 'Q215482', // Heinrich von Stephan (in the shelf)
+  "Werder": 'Q105786', // Bernhard von Werder (in the shelf)
+  "Council of State": 'Q56292890', // State Council of Prussia (1817–1918) (in the shelf)
+  "Gerlach": 'Q72762', // Ludwig Friedrich Leopold von Gerlach (in the shelf)
+  "Grand Duke of Baden": 'Q57483', // Frederick I, Grand Duke of Baden (in the shelf)
+  "Livadia": 'Q2287115', // Livadiya (in the shelf)
+  "Pressburg": 'Q1780', // Bratislava (in the shelf)
+  "Stauffenberg": 'Q113424', // Franz August Schenk von Stauffenberg (in the shelf)
+  "Varnbüler": 'Q1733699', // Friedrich Karl Gottlob Varnbüler von und zu Hemmingen (in the shelf)
+  "Beust": 'Q387614', // Count Friedrich Ferdinand von Beust (in the shelf)
+  "Goltz": 'Q102582', // Robert Heinrich Ludwig von der Goltz (in the shelf)
+  "Robert Goltz": 'Q102582', // Robert Heinrich Ludwig von der Goltz (in the shelf)
+  "Luxemburg question": 'Q699765', // Luxembourg Crisis (in the shelf)
+  "Bavarian Palatinate": 'Q326359', // Palatinate (in the shelf)
+  "Provincial Correspondence": 'Q1757859', // Q1757859 (in the shelf)
+  "Radziwill": 'Q260388', // House of Radziwiłł (in the shelf)
+  "Stosch": 'Q86606', // Albrecht von Stosch (in the shelf)
+  "Sybel": 'Q65600', // Heinrich von Sybel (in the shelf)
+  "Alexandrovo": 'Q325124', // Aleksandrów Kujawski (in the shelf)
+  "Anspach": 'Q14859', // Ansbach (in the shelf)
+  "Friedenthal": 'Q92370', // Karl Rudolf Friedenthal (in the shelf)
+  "Gramont": 'Q585590', // Agenor, duc de Gramont (in the shelf)
+  "Kleist-Retzow": 'Q88776', // Hans Hugo von Kleist-Retzow (in the shelf)
+  "Lord Odo Russell": 'Q38346', // Odo Russell, 1st Baron Ampthill (in the shelf)
+  "Russell": 'Q38346', // Odo Russell, 1st Baron Ampthill (in the shelf)
+  "Oubril": 'Q451144', // Pavel Ubri (in the shelf)
+  "Perrot": 'Q1448492', // Franz Perrot (in the shelf)
+  "Pfordten": 'Q85092', // Baron Karl Ludwig von der Pfordten (in the shelf)
+  "Prince Anthony": 'Q58012', // Karl Anton, Prince of Hohenzollern (in the shelf)
+  "Prince Hohenzollern": 'Q58012', // Karl Anton, Prince of Hohenzollern (in the shelf)
+  "Prince Leopold": 'Q553168', // Prince Leopold, Prince of Hohenzollern (in the shelf)
+  "Hereditary Prince of Hohenzollern": 'Q553168', // Prince Leopold, Prince of Hohenzollern (in the shelf)
+  "Puttkamer": 'Q63025', // Robert von Puttkamer (in the shelf)
+  "Reichenberg": 'Q146351', // Liberec (in the shelf)
+  "Schneider": 'Q214659', // Louis Schneider (in the shelf)
+  "Hofrath Schneider": 'Q214659', // Louis Schneider (in the shelf)
+  "Abeken": 'Q71716', // Heinrich Abeken (in the shelf)
+  "Bülow": 'Q66493', // Bernhard Ernst von Bülow (in the shelf)
+  "Camphausen": 'Q75267', // Otto von Camphausen (in the shelf)
+  "Caprivi": 'Q10873', // Leo von Caprivi (in the shelf)
+  "Düppel": 'Q695107', // Battle of Dybbøl (in the shelf)
+  "Frederick William II": 'Q152229', // Friedrich Wilhelm II of Prussia (in the shelf)
+  "Geffcken": 'Q70372', // Friedrich Heinrich Geffcken (in the shelf)
+  "Gérard": 'Q2384689', // Auguste Gérard (in the shelf)
+  "Holnstein": 'Q1913992', // Maximilian von Holnstein (in the shelf)
+  "Horsitz": 'Q927541', // Hořice (in the shelf)
+  "Hořicz": 'Q927541', // Hořice (in the shelf)
+  "Jahde": 'Q504571', // Jade Bight (in the shelf)
+  "Karolyi": 'Q327801', // Alajos Károlyi (in the shelf)
+  "Ketteler": 'Q626805', // Wilhelm Emmanuel Freiherr von Ketteler (in the shelf)
+  "Nathusius": 'Q2087412', // Philipp Nathusius-Ludom (in the shelf)
+  "Nathusius Ludom": 'Q2087412', // Philipp Nathusius-Ludom (in the shelf)
+  "Nathusius-Ludom": 'Q2087412', // Philipp Nathusius-Ludom (in the shelf)
+  "Prince of Battenberg": 'Q159591', // Alexander of Battenberg (in the shelf)
+  "Rickert": 'Q84704', // Heinrich Rickert (in the shelf)
+  "Roggenbach": 'Q103926', // Franz von Roggenbach (in the shelf)
+  "Schweinitz": 'Q1581111', // Hans Lothar von Schweinitz (in the shelf)
+  "Shuvaloff": 'Q778295', // Pyotr Andreyevich Shuvalov (in the shelf)
+  "Schuvaloff": 'Q778295', // Pyotr Andreyevich Shuvalov (in the shelf)
+  "Tiedemann": 'Q95969', // Christoph von Tiedemann (in the shelf)
+  "Windthorst": 'Q533645', // Ludwig Windthorst (in the shelf)
+  "Auerswald": 'Q545628', // Rudolf von Auerswald (in the shelf)
+  "Blome": 'Q1556604', // Gustav Blome (in the shelf)
+  "Bodelschwingh": 'Q75275', // Karl von Bodelschwingh-Velmede (in the shelf)
+  "Boulanger": 'Q315747', // Georges Ernest Boulanger (in the shelf)
+  "Crown Princess": 'Q116728', // Victoria, Princess Royal (in the shelf)
+  "Czarina Elizabeth": 'Q130752', // Elizabeth I of Russia (in the shelf)
+  "Diest": 'Q1556614', // Gustav Diest (in the shelf)
+  "Eberhard Stolberg": 'Q107149', // Eberhard zu Stolberg-Wernigerode (in the shelf)
+  "Forckenbeck": 'Q75696', // Max von Forckenbeck (in the shelf)
+  "Goluchowski": 'Q392639', // Agenor Romuald Gołuchowski (in the shelf)
+  "Hannibal Fischer": 'Q1808250', // Laurenz Hannibal Fischer (in the shelf)
+  "Hardenberg": 'Q213645', // Karl August von Hardenberg (in the shelf)
+  "Hohenschwangau": 'Q161988', // Hohenschwangau Castle (in the shelf)
+  "House of Deputies": 'Q316276', // Prussian House of Representatives (in the shelf)
+  "Jomini": 'Q2642365', // Alexander Jomini (in the shelf)
+  "Keudell": 'Q214186', // Robert von Keudell (in the shelf)
+  "King of Hanover": 'Q57428', // Georg V of Hanover (in the shelf)
+  "Ledochowski": 'Q712071', // Mieczysław Halka Ledóchowski (in the shelf)
+  "London Conference": 'Q13177385', // London Conference of 1864 (in the shelf)
+  "Milutin": 'Q1232419', // Dmitry Milyutin (in the shelf)
+  "Mühler": 'Q1599602', // Heinrich Mühler (in the shelf)
+  "Nothomb": 'Q446472', // Jean-Baptiste Nothomb (in the shelf)
+  "Platen": 'Q363235', // Adolf von Platen-Hallermund (in the shelf)
+  "Prince Boguslaw": 'Q72544', // Bogusław Fryderyk Radziwiłł (in the shelf)
+  "Queen of Holland": 'Q168674', // Sophie of Württemberg (in the shelf)
+  "Radowitz": 'Q72838', // Joseph Maria von Radowitz (in the shelf)
+  "Rauch": 'Q25803984', // Friedrich Wilhelm von Rauch (in the shelf)
+  "Russbach": 'Q2177980', // Rußbach (in the shelf)
+  "Samwer": 'Q102588', // Karl Samwer (in the shelf)
+  "Savigny": 'Q68828', // Karl Friedrich von Savigny (in the shelf)
+  "Schmerling": 'Q596470', // Anton von Schmerling (in the shelf)
+  "Schnäbele": 'Q534956', // Guillaume Schnaebelé (in the shelf)
+  "Scholz": 'Q99508', // Adolf von Scholz (in the shelf)
+  "Schönhausen": 'Q59974', // Schönhausen (Elbe) (in the shelf)
+  "Schwarzenberg": 'Q547074', // Prince Felix of Schwarzenberg (in the shelf)
+  "Skobeleff": 'Q57173', // Mikhail Skobelev (in the shelf)
+  "Upper House": 'Q658078', // House of Lords of Prussia (in the shelf)
+  "Werther": 'Q6236879', // Karl von Werther (in the shelf)
+  "Wimpffen": 'Q15732815', // Felix von Wimpffen (in the shelf)
+  "Wusterhausen": 'Q16013', // Königs Wusterhausen (in the shelf)
+  "Ypsilanti": 'Q319700', // Alexander Ypsilantis (in the shelf)
+  "Araktcheyeff": 'Q315858', // Alexey Andreevich Arakcheyev (in the shelf)
+  "Bach": 'Q448912', // Baron Alexander von Bach (in the shelf)
+  "Bernstorff": 'Q215462', // Albrecht von Bernstorff (in the shelf)
+  "Bismarck-Bohlen": 'Q105651', // Q105651 (in the shelf)
+  "Blumenau": 'Q561512', // Battle of Blumenau (in the shelf)
+  "Blumenthal": 'Q69748', // Leonhard Graf von Blumenthal (in the shelf)
+  "Bonnechose": 'Q2707648', // Henri-Marie-Gaston Boisnormand de Bonnechose (in the shelf)
+  "Botho Eulenburg": 'Q680674', // Botho zu Eulenburg (in the shelf)
+  "Bourbaki": 'Q249976', // Charles Denis Bourbaki (in the shelf)
+  "Braunau": 'Q990988', // Broumov (in the shelf)
+  "Charlottenburg": 'Q154996', // Schloss Charlottenburg (in the shelf)
+  "Chotek": 'Q348098', // Bohuslav, Count Chotek of Chotkow and Wognin (in the shelf)
+  "Cid": 'Q43958', // Rodrigo Díaz de Villarreal (in the shelf)
+  "Coburg": 'Q213630', // Ernest II, Duke of Saxe-Coburg and Gotha (in the shelf)
+  "Constantine": 'Q161106', // Grand Duke Konstantin Pavlovich of Russia (in the shelf)
+  "Creisau": 'Q457303', // Krzyżowa (in the shelf)
+  "Crown Order": 'Q585238', // Order of the Crown (in the shelf)
+  "Dalwigk": 'Q97517', // Reinhard Carl Friedrich von Dalwigk (in the shelf)
+  "Decazes": 'Q3108606', // Louis, duc de Decazes (in the shelf)
+  "Donchéry": 'Q378559', // Donchery (in the shelf)
+  "Eger valley": 'Q155045', // Ohře (in the shelf)
+  "Elector Frederick I": 'Q61336', // Frederick I, Elector of Brandenburg (in the shelf)
+  "Empress Marie": 'Q155585', // Maria Alexandrovna of Russia (Marie of Hesse) (in the shelf)
+  "Erfurt": 'Q677844', // Congress of Erfurt (in the shelf)
+  "Ferrières": 'Q1461848', // Château de Ferrières (in the shelf)
+  "Franchi": 'Q647382', // Alessandro Franchi (in the shelf)
+  "Fransecky": 'Q76027', // Eduard von Fransecky (in the shelf)
+  "Fries": 'Q1635040', // Hugo Friedrich Fries (in the shelf)
+  "Further Pomerania": 'Q262269', // Farther Pomerania (in the shelf)
+  "Gablenz": 'Q466284', // Ludwig von Gablenz (in the shelf)
+  "Gagern": 'Q65230', // Heinrich von Gagern (in the shelf)
+  "Galignani": 'Q104821408', // The Galignani Messenger (in the shelf)
+  "General Govone": 'Q319370', // Giuseppe Govone (in the shelf)
+  "General von Etzel": 'Q1458274', // Friedrich August von Etzel (in the shelf)
+  "Gnesen": 'Q51432', // Gniezno (in the shelf)
+  "Görres": 'Q215730', // Joseph Görres (in the shelf)
+  "Grand Duke of Saxony": 'Q60743', // Carl Alexander I, Grand Duke of Saxe-Weimar-Eisenach (in the shelf)
+  "Grand Princess Helene": 'Q60232', // Princess Charlotte of Württemberg (in the shelf)
+  "Gulf of Cattaro": 'Q207468', // Bay of Kotor (in the shelf)
+  "Hahn": 'Q88425', // Ludwig Ernst Hahn (in the shelf)
+  "Haymerle": 'Q78771', // Baron Heinrich Karl von Haymerle (in the shelf)
+  "Hetæria": 'Q634186', // Filiki Eteria (in the shelf)
+  "Heydt": 'Q765327', // August von der Heydt (in the shelf)
+  "Hindersin": 'Q95289', // Gustav Eduard von Hindersin (in the shelf)
+  "Hither Pomerania": 'Q150108', // Western Pomerania (in the shelf)
+  "Hödel": 'Q67980', // Max Hödel (in the shelf)
+  "Hofkriegsrath": 'Q877258', // Court Council of War (in the shelf)
+  "Ignatieff": 'Q455205', // Nikolay Pavlovich Ignatyev (in the shelf)
+  "Jahn": 'Q77098', // Friedrich Ludwig Jahn (in the shelf)
+  "Katkoff": 'Q441628', // Mikhail Katkov (in the shelf)
+  "Kauffmann": 'Q1377579', // Konstantin von Kaufman (in the shelf)
+  "King of Roumania": 'Q57146', // Carol I of Romania (in the shelf)
+  "Lagny": 'Q9155', // Lagny-sur-Marne (in the shelf)
+  "Lasker": 'Q213981', // Eduard Lasker (in the shelf)
+  "Launay": 'Q3719696', // Edoardo de Launay (in the shelf)
+  "Lehndorff": 'Q96608', // Heinrich von Lehndorff (in the shelf)
+  "Leonhardt": 'Q119096', // Adolph Leonhardt (in the shelf)
+  "Lieutenant-Colonel von Vincke": 'Q104288', // Karl Friedrich von Vincke (in the shelf)
+  "Lisaine": 'Q1827835', // Lizaine (in the shelf)
+  "Lucadou": 'Q1759327', // Ludwig Moritz Lucadou (in the shelf)
+  "Ludwig von Gerlach": 'Q65780', // Ernst Ludwig von Gerlach (in the shelf)
+  "Lundenburg": 'Q581478', // Břeclav (in the shelf)
+  "Madame Adam": 'Q270617', // Juliette Adam (in the shelf)
+  "Makoff": 'Q1186118', // Lev Makov (in the shelf)
+  "Mallinckrodt": 'Q465717', // Hermann von Mallinckrodt (in the shelf)
+  "Maltzahn": 'Q95528', // Helmuth von Maltzahn (in the shelf)
+  "Marshal Prim": 'Q379787', // Juan Prim, 1st Marquis of los Castillejos (in the shelf)
+  "Minnigerode": 'Q2575980', // Wilhelm Minnigerode (in the shelf)
+  "Mont Avron": 'Q1945381', // Plateau d'Avron (in the shelf)
+  "Niederwald": 'Q646012', // Niederwalddenkmal (in the shelf)
+  "Nihilists": 'Q1494934', // Russian nihilism (in the shelf)
+  "Nord-Deutsche Allgemeine Zeitung": 'Q567313', // Deutsche Allgemeine Zeitung (in the shelf)
+  "Normann": 'Q1733643', // Karl von Normann (in the shelf)
+  "Obrucheff": 'Q2492524', // Nikolai Obruchev (in the shelf)
+  "Oppert": 'Q525115', // Henri Blowitz (in the shelf)
+  "Pardubitz": 'Q36989', // Pardubice (in the shelf)
+  "Paulskirche": 'Q157638', // Frankfurt National Assembly (in the shelf)
+  "Podbielski": 'Q75094', // Eugen Anton Theophil von Podbielski (in the shelf)
+  "Poschinger": 'Q109459', // Heinrich von Poschinger (in the shelf)
+  "Pourtalès": 'Q1769021', // Albert Pourtalès (in the shelf)
+  "Prince Frederick of Wurtemberg": 'Q615082', // Prince Frederick of Württemberg (in the shelf)
+  "Prince Frederick William": 'Q60744', // Prince Frederick William of Hesse-Kassel (in the shelf)
+  "Prince Löwenstein-Wertheim": 'Q98017', // Charles, 6th Prince of Löwenstein-Wertheim-Rosenberg (in the shelf)
+  "Prokesch": 'Q84618', // Anton von Prokesch-Osten (in the shelf)
+  "Queen Mary": 'Q234237', // Marie of Prussia (in the shelf)
+  "Questenberg": 'Q99478', // Gerhard von Questenberg (in the shelf)
+  "Rantzau": 'Q1792276', // Cuno Rantzau (in the shelf)
+  "Raumer": 'Q100278', // Karl Otto von Raumer (in the shelf)
+  "Rechberg": 'Q78831', // Count Johann Bernhard von Rechberg und Rothenlöwen (in the shelf)
+  "Red Eagle": 'Q93732', // Order of the Red Eagle (in the shelf)
+  "Sand": 'Q67742', // Karl Ludwig Sand (in the shelf)
+  "Schwerin": 'Q89848', // Maximilian von Schwerin-Putzar (in the shelf)
+  "Septennate": 'Q2271773', // septennat (German Empire) (in the shelf)
+  "Skiernevice": 'Q2734', // Skierniewice (in the shelf)
+  "Soleil": 'Q3227256', // Le Soleil (in the shelf)
+  "Spanish marriages": 'Q4688847', // Affair of the Spanish Marriages (in the shelf)
+  "Spener’sche Zeitung": 'Q2309057', // Spenersche Zeitung (in the shelf)
+  "Spichern": 'Q699238', // Battle of Spicheren (in the shelf)
+  "Stein": 'Q213542', // Heinrich Friedrich Karl vom und zum Stein (in the shelf)
+  "Sydow": 'Q1794318', // Rudolf Sydow (in the shelf)
+  "Tchesme": 'Q1620408', // Battle of Chesma (in the shelf)
+  "Theodor Stolberg": 'Q2418585', // Theodor Stolberg-Wernigerode (in the shelf)
+  "Thile": 'Q215759', // Hermann von Thile (in the shelf)
+  "Treitschke": 'Q62400', // Heinrich von Treitschke (in the shelf)
+  "Twesten": 'Q78286', // Karl Twesten (in the shelf)
+  "Vannovski": 'Q1329535', // Pyotr Vannovskiy (in the shelf)
+  "Vilagos": 'Q715296', // Șiria (in the shelf)
+  "Vitzthum von Eckstädt": 'Q18117953', // Charles Frédéric Vitzthum d’Eckstaedt (in the shelf)
+  "Wallenstein": 'Q153545', // Albrecht von Wallenstein (in the shelf)
+  "Wartburg": 'Q574362', // Wartburg Festival (in the shelf)
+  "Weissenburg": 'Q22636', // Wissembourg (in the shelf)
+  "Weser Zeitung": 'Q2563837', // Weser-Zeitung (in the shelf)
+  "Wolkersdorf": 'Q700397', // Wolkersdorf im Weinviertel (in the shelf)
+  "Wörth": 'Q684479', // Battle of Wörth (in the shelf)
+  "Zedlitz-Trützschler": 'Q104949', // Robert von Zedlitz-Trützschler (in the shelf)
+  "Zwittau": 'Q755698', // Svitavy (in the shelf)
+  None proposed for 6, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Congress of Princes" (Q454999 Frankfurter Fürstentag): Frankfurter Fürstentag; the bare name stands only inside the longer one the shelf gives (31 December 2026)
+    "Diet of Princes" (Q454999 Frankfurter Fürstentag): Frankfurter Fürstentag; the bare name stands only inside the longer one the shelf gives (31 December 2026)
+    "San Stefano" (Q194113 Treaty of San Stefano): Treaty of San Stefano, peace treaty; the bare name stands only inside the longer one the shelf gives (31 December 2026)
+    "Kohl" (Q88025 Horst Kohl): Horst Kohl, German historian of modern age (1855–1917); the bare name stands only inside the longer one the shelf gives (31 December 2026)
+    "Schweninger" (Q71089 Ernst Schweninger): Ernst Schweninger, German physician (1850–1924); the bare name stands only inside the longer one the shelf gives (31 December 2026)
+    "Viedomosti" (Q432081 Moskovskiye Vedomosti): Moskovskiye Vedomosti, periodical literature; the bare name stands only inside the longer one the shelf gives (31 December 2026)
+
+Skipped by the overrides: 218
+  "German" (176) → Q43287 German Empire: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "St" (50) → Q656 Saint Petersburg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Catholic" (46) → Q9592 Catholic Church: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Herr" (41) → Q165140 Herrnhut: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Germany" (34) → Q64 Berlin: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "European" (24) → Q46 Europe: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bismarck" (23) → Q37066 Bismarck: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "October" (17) → Q116476883 October: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Frederick" (14) → Q472675 Frederick: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "God" (13) → Q302 Jesus Christ: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Hohenzollern" (12) → Q83969 House of Hohenzollern: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Poles" (12) → Q1027274 Polesí: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "National Liberal" (10) → Q686228 National Liberal Party: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Diet" (9) → Q157638 Frankfurt National Assembly: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Grand Duke" (9) → Q151321 Leopold II, Holy Roman Emperor: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Catholics" (7) → Q5169816 Old Catholics: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Beust" (7) → Q387614 Count Friedrich Ferdinand von Beust: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Excellency" (7) → Q70596 Count Otto von Bray-Steinburg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "South German" (7) → Q1710037 Süddeutsche Eisenbahn-Gesellschaft: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Balkan" (6) → Q23522 Balkans: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Hanoverian" (6) → Q1203216 German Chancery: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Duke" (5) → Q8442 Otto von Bismarck: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Königgrätz" (5) → Q180139 Hradec Králové: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Papal" (5) → Q12512 St. Peter's Basilica: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bohemian" (4) → Q352 Adolf Hitler: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Bismarck" (4) → Q37066 Bismarck: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Münster" (4) → Q2742 Münster: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Stolberg" (4) → Q4068 Stolberg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Denkwürdigkeiten" (4) → Q113636306 Denkwürdigkeiten einer deutschen Erzieherin in Belgien, England, Spanien, Portugal, Polen und Deutschland: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Diets" (4) → Q15453235 Johann Christoph Dietzsch: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Elector" (4) → Q61336 Frederick I, Elector of Brandenburg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Sept" (4) → Q1442 Septimius Severus: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Aus" (3) → Q16559 Austin: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Austrians" (3) → Q303649 culture of Austria: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Battenberg" (3) → Q22966 Battenberg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Chambers" (3) → Q455155 William Chambers: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Christian" (3) → Q23540 Protestantism: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Benedetti" (3) → Q1350848 Vincent, Count Benedetti: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Holnstein" (3) → Q77928 Caroline von Holnstein: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Junker" (3) → Q9554 Martin Luther: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Parisian" (3) → Q7137461 Parisian: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Slav" (3) → Q4686 Slavonski Brod: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Vatican" (3) → Q12512 St. Peter's Basilica: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Anthony" (2) → Q150679 Anthony van Dyck: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Baron" (2) → Q181499 Baron: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Berlin I" (2) → Q17403358 Technische Hochschule Berlin: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Christmas" (2) → Q1996021 Christmas Eve: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Colonel" (2) → Q966125 Charles Hamilton Smith: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Blome" (2) → Q329811 Abraham Bloemaert: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Goluchowski" (2) → Q392632 Agenor Maria Gołuchowski: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Kutusoff" (2) → Q185801 Mikhail Kutuzov: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Launay" (2) → Q1419062 Launay: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Platen" (2) → Q21523048 Paul Louis Platen: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Wimpffen" (2) → Q569420 Emmanuel Félix de Wimpffen: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Dutch" (2) → Q115148 Dutchess County: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Electorate" (2) → Q22880 Electoral Palatinate: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Franco-German" (2) → Q46083 Franco-Prussian War: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Franconian" (2) → Q330129 Franconian: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "George" (2) → Q48438 Saint George: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Germanic" (2) → Q21200 Germanic languages: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Greek" (2) → Q9129 Greek: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Jan" (2) → Q150679 Anthony van Dyck: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Junkers" (2) → Q26795 Junkers Ju 87: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Magyar" (2) → Q28 Hungary: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "North German" (2) → Q150981 North German Confederation: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Oriental" (2) → Q77 Uruguay: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Prince Frederick" (2) → Q754567 Prince Frederick: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Roman" (2) → Q202458 Roman: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Si" (2) → Q36380 Society of Jesus: not the item the search found: an Italian or French word (1 January 2027)
+  "Slavs" (2) → Q194708 Slavsk: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Socialists" (2) → Q104212343 Socialists: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Spaniards" (2) → Q19170352 Ispantsy: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Væ" (2) → Q48629 Værøy Municipality: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Viennese" (2) → Q1501458 Meister der Wunder von Mariazell: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Vincke" (2) → Q1176989 David Vinckboons: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "William" (2) → Q129987 William III of England: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Würzburg" (2) → Q2999 Würzburg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Yes" (2) → Q302 Jesus Christ: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Alpine" (1) → Q1286 Alps: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Alvensleben" (1) → Q124261 Gustav Hermann von Alvensleben: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "America" (1) → Q828 Americas: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Amsberg" (1) → Q5546707 George von Amsberg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Annunciation" (1) → Q9392232 Annunciation: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Asiatic" (1) → Q51614 Anatolia: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Augusta" (1) → Q84 London: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Augustenburger" (1) → Q767462 Augustenburger Briefe: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bacchic" (1) → Q75855183 Bacchic Cassone: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Befreiung" (1) → Q814235 German campaign of 1813: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bengal" (1) → Q80338 Bengal: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Berlino" (1) → Q64 Berlin: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bernard" (1) → Q264193 Émile Bernard: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bishop" (1) → Q583637 Bishop: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bourse" (1) → Q843874 Bourseul: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Brauchitsch" (1) → Q57140 Walther von Brauchitsch: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bruderkrieg" (1) → Q153650 Austro-Prussian War: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Brussels" (1) → Q239 Brussels: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bug" (1) → Q202309 Buggenhout: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Bulgarian" (1) → Q219 Bulgaria: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Cæsarean" (1) → Q64521142 Caesarean Birth of Rustam: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Carlist" (1) → Q679189 Carlism: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Cet" (1) → Q173338 Cetinje: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Chamber" (1) → Q165090 Chambéry: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Champagne" (1) → Q195110 Champagne: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Chancery" (1) → Q1203216 German Chancery: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Charles" (1) → Q1035 Charles Darwin: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Christian Church" (1) → Q34651 Christian Church: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Christmas Eve" (1) → Q1996021 Christmas Eve: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Conjugal" (1) → Q720069 nuclear family: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Continent" (1) → Q46 Europe: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Cossack" (1) → Q212439 Cossack Hetmanate: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Blumenthal" (1) → Q16427738 Mașloc: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count E" (1) → Q41 Greece: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Fritz Eulenburg" (1) → Q14938098 Fritz Eulenburg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Rantzau" (1) → Q555551 Rantzau: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Rechberg" (1) → Q78831 Count Johann Bernhard von Rechberg und Rothenlöwen: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Robert" (1) → Q155764 Robert Brown: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Schwerin" (1) → Q1709 Schwerin: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Count Theodor Stolberg" (1) → Q2418585 Theodor Stolberg-Wernigerode: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Cp" (1) → Q1748 Copenhagen: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Curiously" (1) → Q135409601 Curiously Wrought Red Sandstone Arches, Fort Agra, India: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Czernahora" (1) → Q339213 Černá Hora: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Danes" (1) → Q5064390 Daneș: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Danubian" (1) → Q1241026 Danubian Plain: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Dönhoff" (1) → Q1396491 Sibylle Margarethe von Brieg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Eastern Galicia" (1) → Q132705705 Eastern Galician Conservators Circle: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Eger" (1) → Q167109 Eger: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Eh" (1) → Q6250 Western Sahara: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Ei" (1) → Q9832 Eindhoven: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Etzel" (1) → Q520834 Etzelwang: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Evangelical Church" (1) → Q27533381 Evangelical church: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Frau" (1) → Q68120 Frauenfeld: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Frederick I" (1) → Q151826 Frederick I of Prussia: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Frederick III" (1) → Q150966 Frederick III, Holy Roman Emperor: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Freiherr" (1) → Q9047 Gottfried Wilhelm Leibniz: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "French-speaking" (1) → Q214086 Romandy: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Galerie" (1) → Q826482 Bernheim-Jeune: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Galician" (1) → Q185003 Jew's harp: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Geest" (1) → Q494790 Geesthacht: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Geheimrath" (1) → Q164961 Adolph von Menzel: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Gesammelte Schriften" (1) → Q107464686 Q107464686: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Gottberg" (1) → Q627084 Märkisch Linden: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Grand Vizier" (1) → Q17326869 Grand Vizier: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Harry" (1) → Q11613 Harry S. Truman: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Hast" (1) → Q29245 Hastings: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Herren" (1) → Q118618 Herrenchiemsee: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "High Church" (1) → Q18378294 High church of Saint Magnus: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Historically" (1) → Q1620945 historically black college or university: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Hither" (1) → Q79734 Middle-earth: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Hofman" (1) → Q7411711 Samuel Hoffmann: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Holy Ghost" (1) → Q687562 Holy Ghost Fathers: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Iam" (1) → Q310916 Iamblichus: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Imperial Court" (1) → Q11680900 Imperial Court in Kyoto: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Imperial Post Office" (1) → Q944210 Imperial Post Office (Berlin): not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Imperial Russian" (1) → Q1078222 Imperial Russian Army: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Imperial-German" (1) → Q43287 German Empire: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Interior" (1) → Q6046671 Interior: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Jesuitic" (1) → Q36380 Society of Jesus: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Justus Gruner" (1) → Q215507 Justus von Gruner: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Kleist" (1) → Q28494 Heinrich von Kleist: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Kutu" (1) → Q310756 Al-Kutub al-Sittah: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "L’Empereur" (1) → Q29651269 L'Empereur Héraclius en chemise et pieds nus rapporte la croix à Jérusalem: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Leipzig" (1) → Q2079 Leipzig: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Leopold" (1) → Q8442 Otto von Bismarck: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Lieutenant-Colonel" (1) → Q966125 Charles Hamilton Smith: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Linden" (1) → Q982431 Linden: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Lutheran" (1) → Q75809 Lutheranism: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Mecca" (1) → Q5806 Mecca: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Moritz" (1) → Q61751 Moritz Cantor: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "National Defence" (1) → Q24089899 National Defence League: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "National-Liberal" (1) → Q686228 National Liberal Party: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Netherland" (1) → Q55 Netherlands: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Noblesse" (1) → Q134737 nobility: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "October I" (1) → Q20737868 October in the Catskills: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Odo" (1) → Q623099 Odorheiu Secuiesc: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Olbendorf" (1) → Q670736 Olbendorf: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Oratores" (1) → Q177826 clergy: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Palladium" (1) → Q829650 Palladium: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Paris I" (1) → Q859363 Paris Institute of Political Studies: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Pitts" (1) → Q1342 Pittsburgh: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Portuguese" (1) → Q45 Portugal: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Prince-Bishop" (1) → Q158835 Prince-Bishopric of Liège: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Princess Frederica" (1) → Q70766 Princess Friederike, Baroness of Pawel-Rammingen: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Princess Putbus" (1) → Q572006 Putbus: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Privy Councillor" (1) → Q60866 Hinrich Lichtenstein: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Queen I" (1) → Q45859 Isabella I of Castile: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Quos" (1) → Q3057146 Ernest Quost: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Radziwills" (1) → Q36617 Radziwiłł Chronicle: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Rhineland" (1) → Q152243 Rhineland: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Roma" (1) → Q218 Romania: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Roman Emperor" (1) → Q151321 Leopold II, Holy Roman Emperor: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Romance" (1) → Q19814 Romance langages: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Royal Prussian" (1) → Q706042 Prussian Army: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Rudolf" (1) → Q2627064 Rudolf Felder: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Russian I" (1) → Q1078222 Imperial Russian Army: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Russo-Turkish" (1) → Q174205 Tenth Russo-Turkish War: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Saint-Pierre" (1) → Q249884 Saint-Pierre: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Save" (1) → Q14383 Sava: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Schaumburg" (1) → Q988162 Schaumburg: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Seraglio" (1) → Q20891422 Seraglio, Constantinople: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Servian" (1) → Q1073096 Servian: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Silesian" (1) → Q633849 Silesian Beskids: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Slaves" (1) → Q3911405 Slaves: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Slavonic" (1) → Q1727398 Slavonice: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Spaniard" (1) → Q17491347 Spaniard: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "State Council" (1) → Q1165836 State Council of the Russian Empire: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Tam" (1) → Q40840 Tampere: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Thou" (1) → Q1172202 Thou: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Thüngen" (1) → Q517233 Thüngen: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Tours" (1) → Q288 Tours: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Two Years" (1) → Q232055 Two Years' Vacation: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "University" (1) → Q3918 university: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Unter" (1) → Q264899 Unterhaching: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Vienna I" (1) → Q1674726 Jewish Community of Vienna: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Vladika" (1) → Q5239 Vladikavkaz: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Warsaw" (1) → Q270 Warsaw: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Werke" (1) → Q9880 Werkendam: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Westphalian" (1) → Q153943 Kingdom of Westphalia: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+  "Windsor" (1) → Q182625 Windsor: not the item the search found: a word, or a name with no item of its own (31 December 2026)
+
+Unresolved: 363
+  "Majesty" (161): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p04: …advising the King in this matter; and if his [Majesty] were to call on me to do any such thing, I s…
+  "July" (27): no candidate fits: Q16183076 July (first dated 1980, after 1898)
+        c19-n28: …open the letter till he was at Nikolsburg in [July] 1866. His answer began: ‘I first opened your…
+  "December" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p01: …no longer in my possession; of his letter of [December] 22, which was the immediate occasion of the …
+  "February" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p13: …hat was the essential part of the subsequent [February] conditions—that is, a military convention, K…
+  "Reichsglocke" (17): Wikidata has no item of that name
+        c25-p23: … his personal relations to the staff of the ‘[Reichsglocke],’ e.g. Geheimrath von Lebbin, an official in…
+  "September" (17): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1898); Q150812 1939 Invasion of Poland (first dated 1939, after 1898)
+        c19-p50: ‘Berlin: [September] 15, 1865.
+  "June" (16): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c19-p18: …Herr von Bethmann-Hollweg to the King, dated [June] 15, 1866, whose main points are as follows:[…
+  "Germans" (14): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c19-p05: …sign what we do; but the twenty per cent. of [Germans] that she has in her population are not in th…
+  "January" (14): no candidate fits: Q223786 January Jones (first dated 1978, after 1898); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c19-p55: … Platen was negotiating with me in Berlin on [January] 21, 1866, about the marriage of Princess Fre…
+  "Fatherland" (11): no candidate fits: Q163347 Isamaa (first dated 2006, after 1898); Q845167 Fatherland (dated 1992, after 1898); Q24582 Ata-Zhurt (first dated 2004, after 1898)
+        c19-p47: …rsal national feeling and love for the whole [Fatherland] offered so little resistance to the excesses…
+  "Great Power" (10): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p05: …ng thereto. The question is whether we are a [Great Power] or a state in the German Federation; and whe…
+  "Politische Reden" (10): Wikidata has no item of that name
+        c19-n37: [12] Cf. the speech of June 1, 1865. [Politische Reden], ii. 356.
+  "April" (9): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1898); Q2858967 April (first dated 1996, after 1898)
+        c19-p56: But as early as March or [April] they began in Hanover to call up their reser…
+  "November" (8): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c19-p62: … to the former of these, which took place on [November] 18, 1863.
+  "Count Shuvaloff" (7): Wikidata has no item of that name
+        c23-p24: …m, for the Emperor had not appointed him but [Count Shuvaloff] as chief plenipotentiary, so that only the l…
+  "Russians" (6): no candidate fits: Q19216930 Russians (first dated 1923, after 1898)
+        c26-p23: …me. Probably it was a mere slander when some [Russians] asserted that the motive for this proceeding…
+  "Bund" (5): no candidate fits: Q713750 West Germany (first dated 1949, after 1898); Q82595 Bundesliga (first dated 1963, after 1898); Q154797 German Bundestag (first dated 1949, after 1898)
+        c19-p06: …eserve his new sovereignty would vote in the [Bund] against Prussia—one Würzburger more, in fact…
+  "Count Harry Arnim" (5): Wikidata has no item of that name
+        c25-p22: …ticians of the Right who were opposed to me. [Count Harry Arnim], who was not in the habit of attending gentl…
+  "Geheimrath Tiedemann" (5): Wikidata has no item of that name
+        c26-p46: …d confidential course of business relations. [Geheimrath Tiedemann], at that time my assistant in confidential b…
+  "Minister of the Interior" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p09: … must, in the first instance, devolve on the [Minister of the Interior]. But does Count E. possess the confidence (a…
+  "Polonism" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p18: …udgement as at an earlier period palmed off ‘[Polonism]’ as the German national interest, and at a l…
+  "Ultramontane" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p06: …de of certain West German ministers; also by [Ultramontane] influences, in the hope that the conquests o…
+  "Austro-German" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p09: …velopment. Misgivings as to the future of an [Austro-German] confederation were also suggested by the rel…
+  "Eastern Powers" (4): Wikidata has no item of that name
+        c21-p22: The geographical position of the three great [Eastern Powers] is of such a kind that each of them, as soon…
+  "Foreign Minister" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p09: …take the same point of view as a responsible [Foreign Minister]. During our conversation I was informed that…
+  "Greeks" (4): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c30-p12: …o Russia the Roumanians, the Bulgarians, the [Greeks], occasionally also the Roman Catholic Servia…
+  "Italians" (4): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c20-p32: … once more revive the military ardour of the [Italians] which, already depressed, had been restricte…
+  "Serene Highness" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p56: ‘Your [Serene Highness] commissioned Geheimrath Tiedemann to express…
+  "Western Powers" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p21: … Emperor was tired of the chicaneries of the [Western Powers] and of Austria and Poland, and had determine…
+  "Count Botho Eulenburg" (3): Wikidata has no item of that name
+        c26-p46: …à la Gladstone was calculated with a view to [Count Botho Eulenburg], who had been Minister of the Interior since…
+  "Englishman" (3): no candidate fits: Q5378706 Englishman River (undated and little known (7 sitelinks): a namesake); Q5378707 Englishman River (undated and little known (3 sitelinks): a namesake); Q28736310 Englishman (undated and little known (0 sitelinks): a namesake)
+        c26-p16: …as good a recommendation as that of being an [Englishman].[2] Her Majesty had French-speaking servants…
+  "Extreme Right" (3): no candidate fits: Q139734560 Extreme Right Activists in Europe (undated and little known (0 sitelinks): a namesake)
+        c21-p09: … not without knowledge of the efforts of the [Extreme Right], whether the government was prepared to intr…
+  "Frenchman" (3): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c26-p16: … was in conflict; and also in his quality as [Frenchman], which, recalling the Empress’s youthful mem…
+  "Gallic" (3): no candidate fits: Q3094824 Gallichan (first dated 1958, after 1898)
+        c22-p14: …, will have the effect of a red rag upon the [Gallic] bull. Fight we must if we do not want to act…
+  "Household Minister" (3): Wikidata has no item of that name
+        c26-p88: …“Royal Household Gazette,” the orders of the [Household Minister] have, in my opinion, no right to a place in …
+  "Krätzig" (3): no candidate fits: Q82727 Kraśnik Koszaliński (undated and little known (12 sitelinks): a namesake)
+        c24-p07: …ief of the Catholic section at that time was [Krätzig], who had formerly been in the private employ…
+  "Minister of Foreign Affairs" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p05: …science, can be expressed by saying that the [Minister of Foreign Affairs] comes again to the fore only when the comman…
+  "New Year" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p22: … the chairmanship of the ministry, 1.e. from [New Year] till September 1873, he used every evening t…
+  "Parisians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p36: …00 trucks were laden with provisions for the [Parisians], in order to assist them at once, if they su…
+  "Polish-French" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p46: …disingenuousness was less of Russian than of [Polish-French], the stupidity less of Polish-French than of…
+  "Prussian Constitution" (3): Wikidata has no item of that name
+        c21-p09: …the government was prepared to introduce the [Prussian Constitution] in the New Provinces. An evasive answer woul…
+  "Prussian Diet" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p02: …with the question of the constitution in the [Prussian Diet], I felt the urgent necessity of letting othe…
+  "Prussian Minister of Finance" (3): Wikidata has no item of that name
+        c27-p04: … his discussions and understandings with the [Prussian Minister of Finance]. In questions of finance, the Prussian Minis…
+  "Prussian Parliament" (3): Wikidata has no item of that name
+        c21-p18: The opening of the [Prussian Parliament] was to follow immediately upon our arrival a…
+  "Russo-German" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p22: … a disadvantage if Austria were exposed to a [Russo-German] attack; least, if it were a case of Russia a…
+  "Turks" (3): no candidate fits: Q18221 Turks and Caicos Islands (first dated 1973, after 1898); Q2590736 Ruud Feltkamp (first dated 1989, after 1898); Q2670634 Turks Fruit (dated 1969, after 1898)
+        c23-p32: … mood, that we ought to take up arms for the [Turks] ‘for the saving of civilisation.’ The decisi…
+  "Bulgarians" (2): no candidate fits: Q29933863 Bulgarians overrun the Turkish positions (first dated 1912, after 1898)
+        c30-p12: …hereby binding to Russia the Roumanians, the [Bulgarians], the Greeks, occasionally also the Roman Cat…
+  "Catholic Powers" (2): Wikidata has no item of that name
+        c21-p06: …ecome a third in the league of the two great [Catholic Powers]. I considered it, however, probable, that un…
+  "Chargé d’Affaires" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-n18: …press, then Secretary of Legation at Madrid, [Chargé d’Affaires] in Rome, and in 1890 Envoy to Montenegro.
+  "Count Peter Shuvaloff" (2): Wikidata has no item of that name
+        c28-p13: …iance without Austria. I do not know how far [Count Peter Shuvaloff], before the beginning of the last Balkan war…
+  "Czechs" (2): no candidate fits: Q139733783 CZECHS, GERMANS, JEWS? (undated and little known (0 sitelinks): a namesake)
+        c29-p45: …n Russia a keener edge than it has among the [Czechs] in Bohemia and Moravia, the Slovenes of the …
+  "English Court" (2): no candidate fits: Q30256240 English Courtyards (undated and little known (0 sitelinks): a namesake)
+        c26-p04: …that he was not desired as ambassador at the [English Court] ‘because no one would believe a word he said…
+  "European Power" (2): no candidate fits: Q1275627 Epex Spot SE (first dated 2008, after 1898); Q131883794 Q131883794 (undated and little known (0 sitelinks): a namesake)
+        c26-p78: The task of a leading minister of a great [European Power], with a parliamentary constitution, is in it…
+  "Finance Ministry" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c27-p03: … additions. Scholz, my last colleague in the [Finance Ministry], with whom I always maintained friendly rela…
+  "Franco-Austrian" (2): no candidate fits: Q2838109 Franco-Austrian Alliance (undated and little known (2 sitelinks): a namesake)
+        c21-p06: …could tolerate the proximity of a victorious [Franco-Austrian] coalition on her Polish frontiers would be b…
+  "Francos" (2): no candidate fits: Q86326505 Francos (undated and little known (3 sitelinks): a namesake)
+        c22-p06: …that the conquests of France, ‘gesta Dei per [Francos],’ would make it easier in Germany to draw fu…
+  "Geheimrath Hahn" (2): Wikidata has no item of that name
+        c26-p48: …press to the Minister Count Eulenburg and to [Geheimrath Hahn] my regret that the draft of the Socialist La…
+  "German Prince" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p01: …would be a persona grata beyond many another [German Prince]. I remember that on the night after the batt…
+  "German-Austrian" (2): no candidate fits: Q130905992 German-Austrian Reading Club of Viennese Universities (undated and little known (0 sitelinks): a namesake); Q127171417 German-Austrian Digital Media Observatory (first dated 2022, after 1898)
+        c29-p35: … different dynasties, and intensified in the [German-Austrian] those German sympathies which have only been…
+  "German-Russian" (2): no candidate fits: Q116270189 German-Russian Friendship Group of the German Bundesrat (Federal Council) (first dated 1999, after 1898); Q1201847 German-Russian Forum (first dated 1993, after 1898); Q30296980 German-Russian Interdisciplinary Science Center (first dated 2010, after 1898)
+        c21-p22: …in the great armies, a great strength of the [German-Russian] combination, if it holds firmly together fro…
+  "Hanoverians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p33: …pect of succession in Brunswick, neither the [Hanoverians] and Hessians, nor the two Princes themselves…
+  "High Consistorial Court" (2): Wikidata has no item of that name
+        c24-p11: …pf than to the Minister’s relations with the [High Consistorial Court] and the Protestant Church; but in any case t…
+  "Highness" (2): no candidate fits: Q16215870 Highness Samson Kiwia (first dated 1976, after 1898)
+        c25-p13: …ry attainment and appreciation; ‘your serene [Highness]’ challenged criticisms. I can understand thi…
+  "Ibid" (2): no candidate fits: Q5984045 Ibid (first dated 1928, after 1898)
+        c24-n29: [4] [Ibid]. December 1891.
+  "Imperial Chancellor" (2): no candidate fits: Q63518897 Imperial chancellor (undated and little known (0 sitelinks): a namesake)
+        c26-p36: …orm of a board, where the solely responsible [Imperial Chancellor] should be replaced by independent offices an…
+  "Imperial Treasury" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p36: … Stauffenberg must be put at the head of the [Imperial Treasury], in order to work together with him.
+  "Janus" (2): no candidate fits: Q26902484 Janusz Rybakowski (first dated 1946, after 1898)
+        c23-p05: …e time has arrived for closing the temple of [Janus], surely the double face of Janus conveys the…
+  "La Prusse" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p07: …with the hand on the sword hilt. The phrase, [La Prusse] cane (Prussia climbs down), served in the pr…
+  "Majesties" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p25: … an exposition, and that hitherto only their [Majesties], the two Emperors, are acquainted with the d…
+  "Majesty the Queen" (2): Wikidata has no item of that name
+        c19-p31: …enburg. I believe with your Majesty that her [Majesty the Queen] will keep these communications secret, but i…
+  "March of Brandenburg" (2): Wikidata has no item of that name
+        c23-p47: …ynasty had, at the time that it ruled in the [March of Brandenburg] (in the person of the Emperor Lewis), borne …
+  "Minister of Education" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c27-p02: … unsuccessfully combated the theory that the [Minister of Education], without any law and without being limited b…
+  "Minister of Finance" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p03: …incident. Charles von Bodelschwingh, who was [Minister of Finance] during the Conflict time, and had in 1866 de…
+  "Minister of Public Worship" (2): Wikidata has no item of that name
+        c24-p10: …Minister-President, fulfil the duties of the [Minister of Public Worship] at the same time, even if I had been in perf…
+  "Ministry of Finance" (2): no candidate fits: Q16831368 Ministry of Finance (first dated 1946, after 1898); Q65554946 Ministry of Finance (first dated 1960, after 1898)
+        c26-p36: … city of Berlin; he himself would choose the [Ministry of Finance]; Stauffenberg must be put at the head of the…
+  "Ministry of Public Worship" (2): Wikidata has no item of that name
+        c24-p07: …tablishment of the ‘Catholic section’ in the [Ministry of Public Worship], statistical data proved beyond doubt the ra…
+  "Neutral Powers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p15: …have arrived every peaceful influence of the [Neutral Powers] is lacking. But they cannot, in the manner r…
+  "Perglas" (2): no candidate fits: Q41655034 Chlumek (undated and little known (2 sitelinks): a namesake)
+        c24-p18: …ts value to his neighbour, Baron Pergler von [Perglas], the Bavarian Ambassador, who was on terms o…
+  "Powers of Europe" (2): Wikidata has no item of that name
+        c21-p41: …ary men, who saw only Austria, not the other [Powers of Europe], before them, and again with the King respec…
+  "Prussian Conservatives" (2): Wikidata has no item of that name
+        c25-p13: …cism to which my policy was subjected by the [Prussian Conservatives] under the leadership of my kinsman, Herr von…
+  "Prussian Crown" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p23: …nd to the contempt which both showed for the [Prussian Crown]. If he agreed to the Russian demand we shoul…
+  "Prussian Government" (2): Wikidata has no item of that name
+        c26-p08: …ally, than the suggested renunciation by the [Prussian Government] of its relations to the Roman Church. The nu…
+  "Prussians" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p43: …ho will undertake to besiege Düppel when the [Prussians] are inside it. . . .
+  "Prusso-Russian" (2): Wikidata has no item of that name
+        c21-p23: … to a war between France and Prussia; that a [Prusso-Russian] initiative of the war would render our posit…
+  "Roumanians" (2): Wikidata has no item of that name
+        c30-p12: …rkish yoke and thereby binding to Russia the [Roumanians], the Bulgarians, the Greeks, occasionally al…
+  "Russian Court" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p21: … Black Sea. Just as the sensibilities of the [Russian Court], which, owing to the Russian relationship of…
+  "Ruthenes" (2): no candidate fits: Q131215573 Q131215573 (first dated 2020, after 1898)
+        c29-p10: …, Austria could place her relations with the [Ruthenes] in the foreground of her policy; as soon as …
+  "Saxons" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p12: … blood shed in common, from the day when the [Saxons] came over at Leipzig down to their participa…
+  "Schaffranek" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p07: …nt of the ‘Wasserpolacken’ became Polonised; [Schaffranek] was elected there to the Diet, and it was he…
+  "School Inspection Bill" (2): Wikidata has no item of that name
+        c25-p13: …, Herr von Kleist-Retzow, at the time of the [School Inspection Bill] of 1872, and on several other occasions.
+  "Treasurer of the Household" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p45: …e influence of the ‘Reichsglocke’ and of the [Treasurer of the Household], von Schleinitz, into the very palace of the…
+  "Ultramontanes" (2): Wikidata has no item of that name
+        c24-p12: …e with Poles, Guelfs, friends of France, and [Ultramontanes]. The consolidation of our new imperial unity…
+  "Viertel-Jahrhunderten" (2): Wikidata has no item of that name
+        c23-n12: [4] Aus drei [Viertel-Jahrhunderten]. Stuttgart, 1887. Part ii. pp. 361, 395 &c.
+  "War Minister" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p16: …nister there is at present in Russia, is the [War Minister], Milutin. At his demand the peace, in which …
+  "Wochenblatt" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p18: …nserting the last sign of life given by the ‘[Wochenblatt] party,’ in the shape of the letter of Herr v…
+  "Achivi" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c30-p10: …ovocation of this kind; otherwise plectuntur [Achivi].
+  "Affezionatissimo Cugino" (1): Wikidata has no item of that name
+        c24-p23: [Affezionatissimo Cugino]
+  "Al Principe Bismarck" (1): Wikidata has no item of that name
+        c24-p21: [Al Principe Bismarck]
+  "Almighty" (1): no candidate fits: Q127362 Chief Keef (first dated 1995, after 1898); Q2453974 Don Republic (first dated 1918, after 1898); Q96476080 Almighty (first dated 1995, after 1898)
+        c32-p52: …celebrate a happy family festival, which the [Almighty] in His grace grants to you. Therefore I can …
+  "Alsatians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p14: …ssives, the Social Democrats, the Poles, the [Alsatians], and the Guelfs, the policy of Falk had no c…
+  "Anspach-Baireuth" (1): Wikidata has no item of that name
+        c21-p38: …ia to recover the dynastic family domains of [Anspach-Baireuth], including the absorption of Wurtemberg, wer…
+  "Appropriation Act" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p31: … of the administration carried on without an [Appropriation Act]. In verbis simus faciles!
+  "As Emperor of Germany" (1): Wikidata has no item of that name
+        c23-p54: …te the new Emperor. The Grand Duke replied, ‘[As Emperor of Germany], according to his Majesty’s orders.’ Among t…
+  "Asiatic Powers" (1): Wikidata has no item of that name
+        c33-p04: …the differences of interests between the two [Asiatic Powers], England and Russia, she wished to see the G…
+  "Attorney-General" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p12: …tor of the ‘Reichsglocke,’ January 1877, the [Attorney-General] said:
+  "Austrian Fatherland" (1): Wikidata has no item of that name
+        c29-p35: …lation by which the true German stock of the [Austrian Fatherland] is separate from the people of the north-wes…
+  "Austro-Frankfort-Augustenburg" (1): Wikidata has no item of that name
+        c19-p18: …g to the contradictory attitude in which the [Austro-Frankfort-Augustenburg] programme stood towards the Prussian efforts…
+  "Austro-French" (1): no candidate fits: Q108281152 Austro-French Centre for Rapprochement in Europe (undated and little known (0 sitelinks): a namesake)
+        c26-p15: …e been in the power of Russia by joining the [Austro-French] alliance, to develop it into a preponderatin…
+  "Austro-Russian" (1): no candidate fits: Q134385901 Austro-Russian invasion of Switzerland (undated and little known (1 sitelinks): a namesake)
+        c29-p05: …sal to promise neutrality in the event of an [Austro-Russian] war. That the Russian cabinet should have th…
+  "Balabin" (1): no candidate fits: Q42851750 Roman Balabin (first dated 1985, after 1898); Q55294063 Halil Balabin (first dated 1987, after 1898)
+        c28-p41: …udberg and Oubril sent home from Berlin, and [Balabin] from Vienna, under the calculation that they…
+  "Balkanward" (1): Wikidata has no item of that name
+        c29-p16: …er, and the Russian warcloud drew for a time [Balkanward]. The great results which, even after the con…
+  "Baron Pergler" (1): Wikidata has no item of that name
+        c24-p18: …an intimation of its value to his neighbour, [Baron Pergler] von Perglas, the Bavarian Ambassador, who wa…
+  "Baron Prokesch" (1): Wikidata has no item of that name
+        c20-p37: …urtesy towards the Austrian envoy-president, [Baron Prokesch], at a time when Louis Napoleon still cherish…
+  "Battenbergian" (1): Wikidata has no item of that name
+        c19-p18: …a later period the artificial enthusiasm for [Battenbergian] Bulgaria. The press was, in these two somewh…
+  "Bavarian Ambassador" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p18: …is neighbour, Baron Pergler von Perglas, the [Bavarian Ambassador], who was on terms of very close friendship w…
+  "Bavarian Crown" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p47: …nk.[11] In this I set forth my idea that the [Bavarian Crown] would not, without wounding Bavarian self-es…
+  "Bavarian Protestants" (1): Wikidata has no item of that name
+        c20-p20: …ng. Even if occasionally the feelings of the [Bavarian Protestants] were offended, their sensibility on the poin…
+  "Bavarians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p38: …is, that if the undersigned could not remain [Bavarians] they would rather become Prussians, but disl…
+  "Berlin Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p40: …ducing a witty sarcasm on the affairs of the [Berlin Court] or ministry. His dispatches were naturally l…
+  "Bishop Ketteler" (1): no candidate fits: Q32064805 Ketteler Horst (undated and little known (1 sitelinks): a namesake)
+        c24-p06: …dinal Antonelli’s letter of June 5, 1871, to [Bishop Ketteler], from the mission entrusted to Prince Löwens…
+  "Bismarck Register" (1): Wikidata has no item of that name
+        c19-n19: …aiser Wilhelms I. i. 334 &c., also in Kohl’s [Bismarck Register], i. 287 &c.
+  "Bismarck-Portefeuille" (1): Wikidata has no item of that name
+        c23-n02: …r to Roon of August 10, 1870, in Poschinger, [Bismarck-Portefeuille], ii. 189 &c.
+  "Blue Book" (1): no candidate fits: Q46993562 Blue Book (undated and little known (0 sitelinks): a namesake); Q4142278 Blue Book (dated 1935, after 1898); Q882429 Blue Book (dated 2002, after 1898)
+        c28-p06: …t a high position in the Foreign Office. The [Blue Book] on Kars, the castrated dispatches of Sir Ale…
+  "Borussiae" (1): Wikidata has no item of that name
+        c23-p51: …II the thalers were inscribed Borussorum not [Borussiae] rex; that the title Emperor of Germany invol…
+  "Borussorum" (1): Wikidata has no item of that name
+        c23-p51: …derick William II the thalers were inscribed [Borussorum] not Borussiae rex; that the title Emperor of…
+  "Bosnian" (1): no candidate fits: Q181533 War in Bosnia and Herzegovina (first dated 1992, after 1898)
+        c29-p46: …es. Not only Panslavism and the Bulgarian or [Bosnian], but also the Servian, the Roumanian, the Po…
+  "Brandenburg Margraves" (1): Wikidata has no item of that name
+        c20-p20: The old original seat of the [Brandenburg Margraves] to the south and east of Nuremberg, if forme…
+  "Brest Litewsk" (1): Wikidata has no item of that name
+        c32-p01: …ptember 1886 had paid a visit to the Czar at [Brest Litewsk], was sitting in my place at his bedside, and…
+  "Budget" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p82: … addressed to his Majesty a letter about the [Budget] dispute, in the same sense in which Lieutena…
+  "Budget of the Foreign Minister" (1): Wikidata has no item of that name
+        c26-p23: … a lump sum was allowed for telegrams in the [Budget of the Foreign Minister], and Gortchakoff therefore preferred to make…
+  "Cæsarism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p13: …er to purchase order from a dictatorship and [Cæsarism] they cheerfully sacrifice that justifiable a…
+  "Cardinal Archbishop of Rouen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p01: …ki, and, within narrower limits, Bonnechose, [Cardinal Archbishop of Rouen], tried to induce several members of the high…
+  "Catholic Court" (1): no candidate fits: Q3349694 Officiality (undated and little known (3 sitelinks): a namesake)
+        c26-p79: …ons of the generic concept ‘Windthorst’ with [Catholic Court] influence, the question whether it could hav…
+  "Catholic Great Power" (1): Wikidata has no item of that name
+        c29-p11: … Catholics an alliance with the preponderant [Catholic Great Power] came nearer home. In a league, having the fo…
+  "Catholic West" (1): no candidate fits: Q29881300 catholic west town church of St. Mary (undated and little known (2 sitelinks): a namesake)
+        c29-p35: …s yet more than among the opposition, in the [Catholic West] more than in the Evangelical East. The nomin…
+  "Catholicising" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p13: …al clergy was at that time stronger than the [Catholicising] influence of the Empress, the latter, moreov…
+  "Charakter-Major" (1): Wikidata has no item of that name
+        c23-n43: [9] [[Charakter-Major]. Or, possibly, ‘brevet-major.’]
+  "Church of Rome" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p17: …on its defensive attitude with regard to the [Church of Rome], for all treaties of peace in this world are…
+  "Colonel Mertens" (1): Wikidata has no item of that name
+        c20-n14: …aff we read under the date July 14 (p. 484): [Colonel Mertens] was telegraphed to at Dresden to have in rea…
+  "Committee of National Defence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p89: …sons were that relaxed the resistance of the [Committee of National Defence] in the year 1885, I do not know. Perhaps Cou…
+  "Constitution of the Confederation" (1): Wikidata has no item of that name
+        c21-p32: …and have sought compensation for them in the [Constitution of the Confederation]. But his Majesty had no stronger faith in th…
+  "Continued Levy of Customs" (1): Wikidata has no item of that name
+        c26-p39: …ng article 109 of the Prussian Constitution ([Continued Levy of Customs]).
+  "Council of War Roon" (1): Wikidata has no item of that name
+        c23-p10: In the [Council of War Roon] was the only supporter of my opinion that we…
+  "Count Bernstorff" (1): no candidate fits: Q568975 Bernstorff (undated and little known (14 sitelinks): a namesake)
+        c19-p20: …rds to be declared the rightful candidate by [Count Bernstorff] at the London Conference. Then at the Peace …
+  "Count Bismarck-Bohlen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p41: …t first of all on September 26 to my cousin, [Count Bismarck-Bohlen] at Karlsburg, and then on October 6 to Putbu…
+  "Count Chotek of October" (1): Wikidata has no item of that name
+        c23-n17: [6] Dispatch to [Count Chotek of October] 12, Beust, op. cit. ii. 397.
+  "Count Eberhard Stolberg" (1): Wikidata has no item of that name
+        c23-p04: …dent injury to the conduct of business, that [Count Eberhard Stolberg], a patriot who, alas, perished all too soon,…
+  "Count Frederick Eulenburg" (1): Wikidata has no item of that name
+        c26-p34: In the summer of 1877, [Count Frederick Eulenburg] declared that his health was bankrupt; and i…
+  "Count Ledochowski" (1): no candidate fits: Q467465 House of Ledóchowski (undated and little known (7 sitelinks): a namesake)
+        c24-p01: …ovember 5 to 9, carried on negotiations with [Count Ledochowski], Archbishop of Posen and Gnesen, mainly refe…
+  "Count Lehndorff" (1): no candidate fits: Q878421 Lehndorff (undated and little known (6 sitelinks): a namesake)
+        c32-p52: …s, and I am glad to hear from your letter to [Count Lehndorff] and from himself that you will now think mor…
+  "Count Vitzthum" (1): no candidate fits: Q1688902 Vitzthum family (undated and little known (2 sitelinks): a namesake); Q133268694 Q133268694 (undated and little known (0 sitelinks): a namesake)
+        c21-p04: …ccurate which was made by Drouyn de Lhuys to [Count Vitzthum] von Eckstädt,[1] then in July 1866 Gortchako…
+  "Czech" (1): no candidate fits: Q213 Czech Republic (first dated 1993, after 1898); Q33946 Czechoslovakia (first dated 1918, after 1898)
+        c29-p35: …gner. It is possible that the wedge of Slav ([Czech]) population by which the true German stock o…
+  "Czechish" (1): Wikidata has no item of that name
+        c29-p46: … the Servian, the Roumanian, the Polish, the [Czechish] questions, nay even to-day the Italian quest…
+  "Democratic Jesuitism" (1): Wikidata has no item of that name
+        c24-p27: …il marriages is one of the inventions of the [Democratic Jesuitism] which the ‘Germania’ represents. The Emperor…
+  "Department of Public Worship" (1): Wikidata has no item of that name
+        c24-p10: …lf responsible for the administration of the [Department of Public Worship], or for a new appointment to it, by encroach…
+  "Der Deutsche" (1): no candidate fits: Q102208163 Der deutsche Krieg im Osten 1941. Facetten einer Grenzüberschreitung (undated and little known (0 sitelinks): a namesake); Q139120532 Der deutsche Macer (undated and little known (0 sitelinks): a namesake)
+        c29-p08: …ll get the gypsies to play to him the song, ‘[Der Deutsche] ist ein Hundsfott’ (‘The German is a blackgu…
+  "Diocletian-like" (1): Wikidata has no item of that name
+        c24-p04: …oes not rule, is justified in complaining of [Diocletian-like] persecution.
+  "Diplomatic Service" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p11: …tly, and his pity for the Chancellor and the [Diplomatic Service], who were obliged to carry on business with …
+  "Discovery of Europe" (1): Wikidata has no item of that name
+        c23-p18: …battle on the Lisaine, or from the ultimate ‘[Discovery of Europe],’ or from the halo which, in German natures,…
+  "Duchy of Lauenburg" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p51: ‘To-day full possession is taken of the [Duchy of Lauenburg], an act resulting from the great and admirab…
+  "Eckstädt" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p04: …ade by Drouyn de Lhuys to Count Vitzthum von [Eckstädt],[1] then in July 1866 Gortchakoff invited Fr…
+  "Economic Board" (1): Wikidata has no item of that name
+        c31-p06: …e question—that is the Council of State, the [Economic Board], and, under circumstances, the provincial Di…
+  "Economics" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c31-p06: …in the Council of State and in the Board for [Economics] has not been made sufficiently powerful agai…
+  "Embankment" (1): no candidate fits: Q27988724 Embankment (first dated 1914, after 1898); Q22101897 Embankment Films (first dated 2012, after 1898)
+        c27-p01: … also the plan of macadamising the Elector’s [Embankment] only for the usual width of the chaussées, a…
+  "Emperors Alexander" (1): Wikidata has no item of that name
+        c28-p03: … settlement come to at Reichstadt, where the [Emperors Alexander] and Francis Joseph had met on July 8, 1876, …
+  "Enclosed I" (1): no candidate fits: Q17677096 Enclosed Iron Age farmstead 700m west of Horderley Farm (undated and little known (1 sitelinks): a namesake); Q17645873 Enclosed Iron Age farmstead and part of an associated field system 215m west of New Barn (undated and little known (0 sitelinks): a namesake); Q17648754 Enclosed Iron Age farmstead on Wilderley Hill, 470m north west of Sallins Cottage (undated and little known (0 sitelinks): a namesake)
+        c32-p90: ‘[Enclosed I] send you the appointment of your son to be a…
+  "Enfin" (1): no candidate fits: Q115312342 Enfin (first dated 2018, after 1898)
+        c26-p70: ‘[Enfin], I really had to tell you this curiosity.
+  "English Prime Minister" (1): Wikidata has no item of that name
+        c23-p27: …required, by energetic representation to the [English Prime Minister], notwithstanding that the latter was ill and…
+  "Englishwomen" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p39: …he staff officer next in influence, were all [Englishwomen].
+  "European Great Powers" (1): Wikidata has no item of that name
+        c29-p06: …had waged victorious wars against two of the [European Great Powers]; everything depended on inducing at least on…
+  "European Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c30-p03: …ultan could believe that the jealousy of the [European Powers] would give him guarantees against Russia. Fo…
+  "Evangelical East" (1): Wikidata has no item of that name
+        c29-p35: …ition, in the Catholic West more than in the [Evangelical East]. The nominally religious struggles of the Th…
+  "Experiences of Major-General Dammer" (1): Wikidata has no item of that name
+        c19-n61: [17] Recollections and [Experiences of Major-General Dammer] (Hanover, 1890) p. 94 &c.
+  "Extreme Left" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p35: … as strong as, perhaps stronger than, on the [Extreme Left]. The aversion to rupture is probably greater…
+  "Feburary" (1): Wikidata has no item of that name
+        c19-p80: In a memorandum of [Feburary] 26, 1864, the Crown Prince indicated, as jus…
+  "Federal Ambassador" (1): Wikidata has no item of that name
+        c26-p82: …Herr von Thile. Ever since my appointment as [Federal Ambassador] he had been among the number of my enemies, …
+  "Feuerkopf" (1): no candidate fits: Q17048446 Feuerköpfl (undated and little known (4 sitelinks): a namesake); Q21878470 Feuerköpfe (undated and little known (1 sitelinks): a namesake)
+        c32-p27: …ct, and goodwill, he used to speak of her as [Feuerkopf], and accompanied this expression with a moti…
+  "Flottwells" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p07: …. Since the abandonment of the policy of the [Flottwells] and Grolmanns, since the solidification of t…
+  "Foreign Affairs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p09: … and views than the responsible Minister for [Foreign Affairs], and gave me many a very valuable piece of i…
+  "Franco-Anglo-Austrian" (1): Wikidata has no item of that name
+        c29-p04: … questionable when one remembers that in the [Franco-Anglo-Austrian] agreement of January 3, 1815, France, althou…
+  "French Alsatians" (1): Wikidata has no item of that name
+        c33-p12: …fs (not merely from Hanover), the Poles, the [French Alsatians], the people’s party, the Social Democrats, t…
+  "French Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p02: …e grandson of the Murats, a favourite at the [French Court], would secure the goodwill of France towards…
+  "Frenchmen" (1): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c20-p07: … of them good and brave soldiers, and 60,000 [Frenchmen], we should have been brought face to face wi…
+  "Gallicanism" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p02: …he Pope in our internal affairs is doubtful. [Gallicanism] came to seem to me stronger in regard to inf…
+  "Garde Jäger" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c33-p15: …d the army, and I am genuinely glad that the [Garde Jäger] of that time can look back with so much sati…
+  "Gastein Convention of August" (1): Wikidata has no item of that name
+        c19-p29: …ent of the arguments repeated therein by the [Gastein Convention of August] 14 to 20,1865. The difficulties I had still …
+  "Gastein I" (1): Wikidata has no item of that name
+        c29-p14: Before my departure from [Gastein I] addressed (Sept. 10) the following letter to…
+  "Geheimrath Costenoble" (1): Wikidata has no item of that name
+        c19-p12: …t of mine did not appear in the protocol. As [Geheimrath Costenoble], who had drawn up the protocol, explained to…
+  "German Chancellor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p27: …hagrin and envy at his former colleague, the [German Chancellor], exercised in Russia with the support of Fre…
+  "German Court" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p41: …ador, but also every German diplomatist at a [German Court] ought to avoid writing dispatches like those…
+  "German Courts" (1): Wikidata has no item of that name
+        c28-p41: …shown dispatches from our representatives at [German Courts] in the highest quarters, because they had a …
+  "German Embassy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p25: …ce;[4] we might also set up a theatre in the [German Embassy], where he could appear before a French audie…
+  "German Federal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p05: …s, and being first of all a Great Power, and [German Federal] state afterwards. That is what Austria, to o…
+  "German Federation" (1): no candidate fits: Q1204887 German Federation of the Deaf (first dated 1950, after 1898); Q1204654 German Federation of the Blind and Partially Sighted (first dated 1912, after 1898); Q105774954 German Federation for Biological Data e.V. (first dated 2016, after 1898)
+        c19-p05: …ether we are a Great Power or a state in the [German Federation]; and whether we are, conformably to the form…
+  "German Powers" (1): Wikidata has no item of that name
+        c19-p82: …28, 1864, delivered the declaration that the [German Powers] desired the constitution of Schleswig-Holste…
+  "German Protestants" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p01: …to pay the price for the displeasure felt by [German Protestants] and the Italian National party at the result…
+  "German Unity" (1): no candidate fits: Q47512628 German Unity (first dated 1990, after 1898); Q47512855 German Unity (first dated 1990, after 1898)
+        c21-p10: … and other foreign countries, in the war for [German Unity], as well as a threat to use the last weapons…
+  "German-Prussia" (1): Wikidata has no item of that name
+        c21-p07: …and is, indeed, ready to accept the stronger [German-Prussia] in place of Austria; and during the situatio…
+  "Germano-patriotic" (1): Wikidata has no item of that name
+        c19-p54: …flict with Prussia partly gave way before a ‘[Germano-patriotic]’ feeling; in Schleswig-Holstein, those whose…
+  "Gesammelte Werke" (1): no candidate fits: Q3281370 The Collected Works of C. G. Jung (undated and little known (8 sitelinks): a namesake); Q16968990 complete edition (undated and little known (1 sitelinks): a namesake); Q120180546 Gesammelte Werke. Bd. 5: Die Gedichte (dated 1985, after 1898)
+        c23-n11: …s at Creisau by the end of October. (Moltke, [Gesammelte Werke], iv. 198.)
+  "Glaces" (1): no candidate fits: Q105993306 Glaver (first dated 1931, after 1898); Q112202767 Q112202767 (first dated 2007, after 1898); Q112202883 Q112202883 (first dated 2008, after 1898)
+        c23-p54: …ing, before the solemnity in the Galerie des [Glaces], and to ask him how he, as the first of the …
+  "Gladstone Ministry" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p15: …pes which found expression in the so-called ‘[Gladstone Ministry]’ (Stosch, Rickert, and others)—that is, in t…
+  "God-given" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c21-p12: …ractical life of man brings in its train are [God-given] realities which we cannot and must not ignor…
+  "Gontaut-Gortchakoff" (1): Wikidata has no item of that name
+        c26-p30: The wide ramifications of the [Gontaut-Gortchakoff] intrigue are evident from the following lett…
+  "Grand Cross of the Red Eagle" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p59: …sceptre, and sword—and had them added to the [Grand Cross of the Red Eagle] which you always wear; and I now send you th…
+  "Greek Christian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p25: …ection also, a very important advance of the [Greek Christian] element, and still more a considerable retre…
+  "Grolmanns" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p07: …ndonment of the policy of the Flottwells and [Grolmanns], since the solidification of the Radziwill i…
+  "Guelfic" (1): Wikidata has no item of that name
+        c21-p40: … that we might find it necessary, in view of [Guelfic] enterprises, to proceed to reprisals which, …
+  "Gymnasium of Neustettin" (1): Wikidata has no item of that name
+        c26-p01: …elop this versatility, for as a pupil at the [Gymnasium of Neustettin], he had served his apprenticeship to the lad…
+  "Hanoverian Provincial Fund" (1): Wikidata has no item of that name
+        c25-p01: …foreshadowed in 1868 in the debates upon the [Hanoverian Provincial Fund]. The draft of the bill, submitted to the Die…
+  "Hanseatic Guelf" (1): Wikidata has no item of that name
+        c23-p45: …looked for in the direction of Geffcken, the [Hanseatic Guelf], whose enmity to Prussia had not prevented h…
+  "Hellenising Eastern" (1): Wikidata has no item of that name
+        c30-p12: …lar also in the West, was the outcome of the [Hellenising Eastern] policy of which the Fanariots were the inter…
+  "Hence" (1): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c29-p10: … abandonment by Prussia would be impossible. [Hence] among the preconditions of an offensive alli…
+  "Hereditary Prince Frederick of February" (1): Wikidata has no item of that name
+        c19-n81: [27] It is based on the letter of the [Hereditary Prince Frederick of February] 19, 1864; Jansen-Samwer, p. 705 &c.
+  "Herr Oppert" (1): Wikidata has no item of that name
+        c28-n11: [3] The correspondent, [Herr Oppert] from Blowitz in Bohemia, doubtless undertook…
+  "Herr Samwer" (1): Wikidata has no item of that name
+        c19-p71: …uld receive a letter from him by the hand of [Herr Samwer], and to ask if in order to do this I would n…
+  "Hessian" (1): no candidate fits: Q23565 Hessischer Rundfunk (first dated 1948, after 1898)
+        c19-p58: …al, the Electorate would cease to exist. The [Hessian] throne was surely worth a special train. The…
+  "Hessians" (1): no candidate fits: Q135874314 Hessians jaeger; Uniforms of the American Revolution: Hesse-Cassel Corps (first dated 1910, after 1898)
+        c21-p33: …on in Brunswick, neither the Hanoverians and [Hessians], nor the two Princes themselves, would have …
+  "Hohenzollern Prince" (1): Wikidata has no item of that name
+        c22-p01: …Sedan was natural for a German officer and a [Hohenzollern Prince], and I could only answer that the Prince, as…
+  "Holsteiners" (1): Wikidata has no item of that name
+        c22-p13: … after a lapse of twenty years, not only the [Holsteiners], but likewise the people of the Hanse towns …
+  "Hotel de l’Europe" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p10: … a lady in Berlin society, whose room in the [Hotel de l’Europe] at Baden-Baden was next Gortchakoff’s, heard…
+  "House of Commons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p06: …ston did indeed on April 4, 1856, say in the [House of Commons], with an irony which was probably not unders…
+  "Hundsfott" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p08: … play to him the song, ‘Der Deutsche ist ein [Hundsfott]’ (‘The German is a blackguard’).
+  "Hungarian Chauvinism" (1): Wikidata has no item of that name
+        c30-p06: …lso to withdraw itself from the influence of [Hungarian Chauvinism], until Russia had taken up a position on the…
+  "Hungarians" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c20-p31: …e the latter were split up by risings of the [Hungarians] and Slavs or made permanently dependent on t…
+  "If I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p99: ‘Dear Prince,—[If I] write these lines to you it is simply in ord…
+  "Ill-informed" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p31: ‘[Ill-informed] as I am (and for good reasons) of what they …
+  "Imperial Constitution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p03: …tations to me amounting to a demand that the [Imperial Constitution] should include the articles in that of Pruss…
+  "Indicative" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p23: [Indicative] of the morbid vanity of Gortchakoff were som…
+  "Italian Jesuits" (1): Wikidata has no item of that name
+        c26-p01: …cussions quoted Machiavelli and the works of [Italian Jesuits] and biographers. At that time he posed in th…
+  "Italian National" (1): no candidate fits: Q214195 Italian National Institute of Statistics (first dated 1926, after 1898); Q902464 Consiglio Nazionale delle Ricerche (first dated 1923, after 1898); Q1649486 Agenzia nazionale per le nuove tecnologie, l'energia e lo sviluppo economico sostenibile (first dated 1952, after 1898)
+        c24-p01: …spleasure felt by German Protestants and the [Italian National] party at the result of an open championship …
+  "Kalenburg" (1): Wikidata has no item of that name
+        c21-p33: …r had retained Fulda and Hanau, and George V [Kalenburg] and Lüneburg with the prospect of succession…
+  "Kissingen I" (1): Wikidata has no item of that name
+        c24-p17: …stered by the priests. In the country around [Kissingen I] have come across German peasants who had had…
+  "Latinity" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p08: …ht to have known that Orator in the clerical [Latinity] of that day is the expression for ambassador…
+  "Lebbin" (1): no candidate fits: Q14907068 Lebbiner See (undated and little known (3 sitelinks): a namesake); Q31516616 Lebbinjespakte (undated and little known (1 sitelinks): a namesake); Q32090625 Lebbiner Bodden (undated and little known (1 sitelinks): a namesake)
+        c25-p23: …f of the ‘Reichsglocke,’ e.g. Geheimrath von [Lebbin], an official in the Ministry of the Interior…
+  "Leben Kaiser Wilhelms I" (1): Wikidata has no item of that name
+        c19-n19: … Published in full in L. Schneider’s Aus dem [Leben Kaiser Wilhelms I]. i. 334 &c., also in Kohl’s Bismarck Registe…
+  "Liberal-Catholic" (1): no candidate fits: Q116288874 Liberal Catholic Church of St Francis (undated and little known (1 sitelinks): a namesake); Q138749638 Liberal Catholic Church of St Alban (undated and little known (1 sitelinks): a namesake); Q6540599 Liberal Catholic movement (undated and little known (1 sitelinks): a namesake)
+        c24-p15: …Stosch, Rickert, and others)—that is, in the [Liberal-Catholic] coalition.
+  "Liberalising" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p17: …which the King, with the co-operation of the [Liberalising] influence of his consort, remained attached …
+  "Liberalist" (1): no candidate fits: Q18908141 Liberalist Party (first dated 2014, after 1898); Q1257276 Liberal Party of Andorra (first dated 1992, after 1898); Q11983913 Liberalistisk Ungdom (first dated 2004, after 1898)
+        c24-p14: …e after the desertion of the Freethought or ‘[Liberalist]’ party to the Ultramontane opposition camp. …
+  "Local Administration" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p34: …our rural affairs, and along with it the new [Local Administration]. The district presidency had formerly been a…
+  "Long Bridge" (1): no candidate fits: Q125413411 Long Bridge (first dated 1954, after 1898)
+        c32-p68: …stor, the Great Elector, as he stands on the [Long Bridge], as a memorial of the present day, which wil…
+  "Lower Seine" (1): no candidate fits: Q22589577 Lower Seine Bay (undated and little known (1 sitelinks): a namesake)
+        c23-p10: …any, or would appear by the sea route on the [Lower Seine]. We lost about two thousand men before Paris…
+  "Maintenant" (1): no candidate fits: Q114313828 Maintenant et plus tard (undated and little known (0 sitelinks): a namesake); Q88559216 Now (dated 2017, after 1898)
+        c26-p24: … for publication, beginning with the words, ‘[Maintenant],’ i.e. under Russian pressure, ‘la paix est …
+  "Master of the Horse" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p47: …ood in close relations to the monarch as his [Master of the Horse]. It was he who, at a moment when the questio…
+  "Mémorial Diplomatique" (1): Wikidata has no item of that name
+        c32-p22: …he name of Siegfeld, wrote articles for the ‘[Mémorial Diplomatique],’ which among other things supported the occ…
+  "Military Plenipotentiary" (1): Wikidata has no item of that name
+        c23-p29: … army under Alexander II, and finally became [Military Plenipotentiary] at Berlin, where his honest bonhomie won him…
+  "Minister Count Eulenburg" (1): Wikidata has no item of that name
+        c26-p48: …ar Sir,—I must request you to express to the [Minister Count Eulenburg] and to Geheimrath Hahn my regret that the dr…
+  "Minister of Agriculture" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p27: …er. The first time that I put him forward as [Minister of Agriculture], the proposal fell through owing to the oppo…
+  "Minister of Justice" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p25: …of our highest legal authorities, and to the [Minister of Justice], to ask whether, if I brought a penal action…
+  "Minister of Religion" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c31-p07: …ler, afterwards chief President in Posen and [Minister of Religion] and Education, and von Minnigerode, made suc…
+  "Minister of the Household" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p88: … been the refusal of the request made by the [Minister of the Household] to insert the nomination in the official par…
+  "Minister of War" (1): no candidate fits: Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c22-p08: …esty. In the same sense I conversed with the [Minister of War], von Roon: we had got our slap in the face f…
+  "Ministers of Foreign Affairs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p04: …s not possible that the King should have two [Ministers of Foreign Affairs]; I mean that the post most important in the …
+  "Ministry of Foreign Affairs" (1): no candidate fits: Q6867005 Ministry of Foreign Affairs (first dated 1993, after 1898)
+        c26-p82: … the new era had been Under-Secretary in the [Ministry of Foreign Affairs], was pensioned off soon after I took over th…
+  "Mischief-making" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p51: …t to accede to the Franco-Austrian alliance. [Mischief-making] intrigues, such as then served to irritate R…
+  "Misgivings" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p09: …d inherited from its historical development. [Misgivings] as to the future of an Austro-German confede…
+  "Monsieur de Bismarck" (1): Wikidata has no item of that name
+        c26-p11: …mal, beaucoup plus même que ne sait ni pense [Monsieur de Bismarck].” ’
+  "Mulert" (1): no candidate fits: Q14853437 Q14853437 (undated and little known (2 sitelinks): a namesake); Q108705073 Seino Mulert (undated and little known (0 sitelinks): a namesake); Q36576670 Hugo Mulertt (undated and little known (0 sitelinks): a namesake)
+        c22-p08: …sation. As I passed through Wussow my friend [Mulert], the old clergyman, stood before the parsona…
+  "National Unity" (1): no candidate fits: Q4314932 National Unity (undated and little known (3 sitelinks): a namesake); Q1809278 National Unity Party (first dated 1975, after 1898); Q2199044 National Unity (first dated 2000, after 1898)
+        c19-p18: …mme stood towards the Prussian efforts after [National Unity]. This policy could not have recommended itse…
+  "Naval Budget" (1): Wikidata has no item of that name
+        c19-p46: The [Naval Budget] was rejected.
+  "Navy Bill" (1): no candidate fits: Q18154917 Navy Bill (first dated 1956, after 1898)
+        c19-p41: …on for my vote, and a motive for rejecting a [Navy Bill]. I cannot therefore occupy myself in refutin…
+  "Navy Budget" (1): Wikidata has no item of that name
+        c19-p36: …une 1, 1865, in support of the extraordinary [Navy Budget]:[13]
+  "Neo-Catholicism" (1): Wikidata has no item of that name
+        c26-p08: …the stability of the Pope’s adherents and of [Neo-Catholicism]. Still less promising seemed to me the propo…
+  "New Provinces" (1): no candidate fits: Q7011107 New Provinces (dated 1936, after 1898)
+        c21-p09: …o introduce the Prussian Constitution in the [New Provinces]. An evasive answer would have aroused, or wo…
+  "No Kiel" (1): Wikidata has no item of that name
+        c19-p44: …actually possess Kiel, and say if you like, “[No Kiel], no money!” I believe that you would not ref…
+  "Norderney I" (1): Wikidata has no item of that name
+        c32-p17: …d the offer with pleasure, and afterwards in [Norderney I] devoted my spare hours to explaining to the …
+  "Oratores Cæsareæ Majestatis" (1): Wikidata has no item of that name
+        c26-p08: …nates two persons seated at a table apart as [Oratores Cæsareæ Majestatis]. If my assumption is right, Count Arnim ough…
+  "Orleanist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p10: …th Louis Peyramont, the correspondent of the [Orleanist] ‘Soleil,’ had also had a share in that lette…
+  "Orleanists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p11: …s’ fall, he had dined with several prominent [Orleanists]. The bulletins from Versailles reached him d…
+  "Panslavist" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p18: …urkey, nevertheless waged it under stress of [Panslavist] influence, and if, meanwhile, the same party…
+  "Panslavistic Chauvinism" (1): Wikidata has no item of that name
+        c29-p16: …sian policy has remained unquiet, unpacific; [Panslavistic Chauvinism] has gained increasing influence over the min…
+  "Peace of Vienna" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p20: …storff at the London Conference. Then at the [Peace of Vienna] he pledges Prussia to dispose f definitely o…
+  "Pietism" (1): Wikidata has no item of that name
+        c32-p02: …t intellect of the King, Frederick William. ‘[Pietism]’ was a word and an idea which were easily co…
+  "Poland I" (1): no candidate fits: Q113332673 ice hockey in Poland (undated and little known (0 sitelinks): a namesake); Q139734915 Poland in a Colonial World Order (undated and little known (0 sitelinks): a namesake)
+        c24-p17: …ve him for your political friend as well. In [Poland I] presume it is at least as bad or worse, for …
+  "Poles of Galicia" (1): Wikidata has no item of that name
+        c29-p49: …ay acquire fresh influences. The love of the [Poles of Galicia], of the Ultramontane clergy, for the German …
+  "Polonised" (1): Wikidata has no item of that name
+        c24-p07: …ssian element of the ‘Wasserpolacken’ became [Polonised]; Schaffranek was elected there to the Diet, …
+  "Polskaja" (1): no candidate fits: Q97459159 Polish Rus' (undated and little known (2 sitelinks): a namesake)
+        c23-p26: …of his cousin simply by his Polish descent: ‘[Polskaja] mat’ was his first exclamation in his disapp…
+  "Pomeranian-Lutheran" (1): Wikidata has no item of that name
+        c24-p27: …he Prussian-Particularistic or even from the [Pomeranian-Lutheran] standpoint. His thoroughly sound common sens…
+  "Pompous" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p23: …ong presidential address I wrote in pencil: ‘[Pompous], pompo, pomp, pom, po.’ My neighbour, Lord O…
+  "Präsidium" (1): no candidate fits: Q844944 Presidency of Bosnia and Herzegovina (first dated 1996, after 1898); Q1643162 Presidium of the Supreme Soviet (first dated 1937, after 1898)
+        c23-p42: … does not desire always to remain neuter—das [Präsidium]? In the expression “presidency” lies an abst…
+  "Premising" (1): Wikidata has no item of that name
+        c23-p15: ‘[Premising] this,’ he continues, ‘I cannot help expressi…
+  "Presidency of the Cabinet" (1): Wikidata has no item of that name
+        c26-p78: … was giving way, and therefore made over the [Presidency of the Cabinet] to Count Roon, the only one of my colleagues…
+  "President Ludwig" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p14: …ad developed in this direction, and even the [President Ludwig] von Gerlach, had a childlike confidence in t…
+  "President of the Imperial Chancery" (1): Wikidata has no item of that name
+        c26-p56: …al treatment, and I had been informed by the [President of the Imperial Chancery] that, under these circumstances, the publica…
+  "President of the Ministry" (1): Wikidata has no item of that name
+        c26-p82: …puties, a new minister, or at any rate a new [President of the Ministry] and Minister of Foreign Affairs, would be ap…
+  "Protestant Emperor" (1): Wikidata has no item of that name
+        c33-p11: …sagreeable edifice of a German Empire with a [Protestant Emperor]; at elections and divisions it accepts the a…
+  "Pruski Fligel-adjutant" (1): Wikidata has no item of that name
+        c28-p02: …e than Gortchakoff told the ambassador. The ‘[Pruski Fligel-adjutant],’ as he was called at Court, saw the Emperor…
+  "Prussia-Germany" (1): Wikidata has no item of that name
+        c29-p11: …omplete unification, not only of Austria and [Prussia-Germany], but also of the several constituents of the…
+  "Prussian Catholics" (1): Wikidata has no item of that name
+        c24-p07: …ended to be an institution by means of which [Prussian Catholics] might defend the rights of their state in th…
+  "Prussian Crown Prince" (1): Wikidata has no item of that name
+        c23-p45: …ing for years past to gain the favour of the [Prussian Crown Prince] in order more successfully to injure him, hi…
+  "Prussian Hohenzollern" (1): Wikidata has no item of that name
+        c21-p35: …ether, as Wurtemberg had taken possession of [Prussian Hohenzollern], we should now, as the King desired, turn th…
+  "Prussian Lithuania" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p29: …he King’s presence that his family came from [Prussian Lithuania], and had arrived in Russia under the name of…
+  "Prussian Order of Princes" (1): Wikidata has no item of that name
+        c32-p44: …d and myself. I therefore raise you into the [Prussian Order of Princes], and decree that the rank shall always be he…
+  "Prussian Royal House" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p03: …te correspondence with the Emperor, that the [Prussian Royal House] was at that time the oldest in Europe which …
+  "Prussian-Particularistic" (1): Wikidata has no item of that name
+        c24-p27: …tical judgement to tear itself away from the [Prussian-Particularistic] or even from the Pomeranian-Lutheran standpo…
+  "Prusso-Austrian" (1): Wikidata has no item of that name
+        c21-p42: …ons—-that is to say, as long as the existing [Prusso-Austrian] friendship can be maintained. It is upon gro…
+  "Prusso-German" (1): Wikidata has no item of that name
+        c33-p04: … itself in the attempt to turn the weight of [Prusso-German] influence in the groupings of European power…
+  "Public Worship" (1): no candidate fits: Q7257675 Public Worship Regulation Act 1874 (undated and little known (3 sitelinks): a namesake)
+        c24-p07: …at Court, and unnaturally by my colleague of [Public Worship], his wife, and her Majesty the Queen. The ch…
+  "Puttkamer I" (1): Wikidata has no item of that name
+        c24-p12: …al career. In order to combine with Herr von [Puttkamer I] should have had to gain the support of the o…
+  "Radical Crypto-Republicans" (1): Wikidata has no item of that name
+        c33-p09: …les, Guelfs, the French party in Alsace, the [Radical Crypto-Republicans], and occasionally also the discontented Cons…
+  "Radicals" (1): no candidate fits: Q1765651 Radicals for Capitalism (dated 2007, after 1898); Q139727816 Radicals and the Republic (undated and little known (0 sitelinks): a namesake); Q3416486 Radicals of the Left (first dated 2004, after 1898)
+        c33-p11: …e Poles, Guelfs, and French, but also of the [Radicals]. The leaders alone would be able to judge ho…
+  "Reichenspergers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p17: …n. Long before 1871 the group led by the two [Reichenspergers] was already permanently attached to the oppo…
+  "Report No" (1): no candidate fits: Q77191845 Report no.1 (undated and little known (0 sitelinks): a namesake); Q77211825 Report no.4 (undated and little known (0 sitelinks): a namesake); Q104423950 Q104423950 (first dated 1978, after 1898)
+        c19-p08: …aking my stand on the proposals made in your [Report No]. With some difficulty I have determined Aust…
+  "Reproaches" (1): Wikidata has no item of that name
+        c19-p39: …on of comparatively quite considerable sums. [Reproaches] were brought against the government and agai…
+  "Réservoirs" (1): no candidate fits: Q4114181 reservoirs in Crimea (undated and little known (2 sitelinks): a namesake); Q100163552 Reservoirs Act 1975 (undated and little known (0 sitelinks): a namesake); Q100271209 Reservoirs Act (Northern Ireland) 2015 (undated and little known (0 sitelinks): a namesake)
+        c23-p09: …t the headquarters, and met at the Hotel des [Réservoirs]; for these princely gentlemen learnt conside…
+  "Rheinbündelei" (1): Wikidata has no item of that name
+        c21-p33: …contented confederation, with a tendency to ‘[Rheinbündelei]’ for the sake of winning back their lost ter…
+  "Roman Catholic Servians" (1): Wikidata has no item of that name
+        c30-p12: …ulgarians, the Greeks, occasionally also the [Roman Catholic Servians] who under various names are to be found on e…
+  "Romish-clerical" (1): Wikidata has no item of that name
+        c24-p07: … was cultivated on the basis that Polish and [Romish-clerical] interests were concurrent—the only basis pra…
+  "Roon of April" (1): Wikidata has no item of that name
+        c24-p27: …] Want of lucidity is shown in his letter to [Roon of April] 1874,[4] in which he speaks at the same time…
+  "Roon of August" (1): Wikidata has no item of that name
+        c23-n02: [1] Cf. Bismarck’s official letter to [Roon of August] 10, 1870, in Poschinger, Bismarck-Portefeuil…
+  "Royal Highness the Crown Princess" (1): Wikidata has no item of that name
+        c27-p05: … of this order referred to the wishes of her [Royal Highness the Crown Princess]. How far he was justified in that I do not k…
+  "Royal Household" (1): no candidate fits: Q105842586 Royal Household, etc. Act 1812 (undated and little known (0 sitelinks): a namesake)
+        c26-p88: …ngdom of Prussia,” and bear the designation “[Royal Household],” separated from the two other headings by c…
+  "Royal Household Gazette" (1): Wikidata has no item of that name
+        c26-p88: …azette.” Even if the latter is also to be a “[Royal Household Gazette],” the orders of the Household Minister have,…
+  "Russian Emperor" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c30-p03: …financial relations of that statesman to the [Russian Emperor], but rather had been intensified by the inju…
+  "Russian Empress" (1): Wikidata has no item of that name
+        c23-p26: …bestowing Bulgaria on the nephew of the then [Russian Empress], the Prince of Battenberg, gave it into inse…
+  "Russian Military Plenipotentiary" (1): Wikidata has no item of that name
+        c23-p22: …and always friendly co-operation of the then [Russian Military Plenipotentiary], Count Kutusoff. I shall hardly do injustice…
+  "Russo-Austrian" (1): Wikidata has no item of that name
+        c29-p44: … Austria are exposed by tentatives towards a [Russo-Austrian] understanding, such as was made in the days …
+  "Russo-French" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p13: …rew therefrom the following conclusion: To a [Russo-French] alliance the natural counterpoise is an Aust…
+  "Russo-Oriental" (1): Wikidata has no item of that name
+        c30-p09: …with the question of the German frontier. In [Russo-Oriental] crises France would not be able to entangle …
+  "Russo-Prussian" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p39: …the maintenance of the old traditions of the [Russo-Prussian] alliance after all rests on a single pair of…
+  "Saul-like" (1): Wikidata has no item of that name
+        c32-p32: …at he was never accessible to any feeling of [Saul-like] jealousy of me. He had the true kingly feeli…
+  "Scherff" (1): no candidate fits: Q132801388 Q132801388 (undated and little known (0 sitelinks): a namesake)
+        c20-p37: …ed favour at the house of her envoy Herr von [Scherff], and not without discourtesy towards the Aus…
+  "Schleinitz Camarilla" (1): Wikidata has no item of that name
+        c26-p94: …to counted on him as a safe ally against the [Schleinitz Camarilla]; but I do not understand his action in this …
+  "Schleinitz Minister of the Royal House" (1): Wikidata has no item of that name
+        c32-p22: …me Minister of Foreign Affairs, and Herr von [Schleinitz Minister of the Royal House], he held the position of a kind of oppositio…
+  "School Budget" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c27-p02: …inister of Education, von Raumer, making the [School Budget] dependent on the disposition of the governme…
+  "Scriptures" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p05: …against the Holy Ghost,” and the text of the [Scriptures] is against him.’ The Bishop smilingly replie…
+  "Seceders" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p15: …position of the Progressive party and of the [Seceders] was a matter of decisive weight in determini…
+  "Secretary of Legation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-n18: … a time director of the official press, then [Secretary of Legation] at Madrid, Chargé d’Affaires in Rome, and in…
+  "Secretary of State" (1): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1898)
+        c26-p10: …oofs, by the following letter written by the [Secretary of State], von Bülow, on October 23, 1874:
+  "Sep" (1): no candidate fits: Q11893052 Seppo Ylä-Herttuala (first dated 1957, after 1898)
+        c23-n46: [10] [Sep]. 23, 1888.
+  "Servians" (1): no candidate fits: Q123874855 Serviansyah Al Faroza (first dated 1985, after 1898)
+        c30-p12: … Greeks repeated itself with the Roumanians, [Servians], and Bulgarians. All these races have gladly…
+  "Settembre" (1): no candidate fits: Q131675443 Settembre (singer) (first dated 2001, after 1898); Q2045594 Pacifico Settembre (first dated 1971, after 1898)
+        c24-p22: Berlino 26 [Settembre], 1873
+  "Siegfeld" (1): Wikidata has no item of that name
+        c32-p22: …y of Drouyn de Lhuys, and, under the name of [Siegfeld], wrote articles for the ‘Mémorial Diplomatiq…
+  "Slovenes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p45: …among the Czechs in Bohemia and Moravia, the [Slovenes] of the countries comprised within the earlie…
+  "Socialist" (1): no candidate fits: Q881 Vietnam (first dated 1976, after 1898); Q16957 East Germany (first dated 1949, after 1898); Q83286 Socialist Federal Republic of Yugoslavia (first dated 1946, after 1898)
+        c26-p50: …ficials, to the effect that participation in [Socialist] politics will bring upon them dismissal with…
+  "South Germans" (1): no candidate fits: Q22657889 South Germansen River (undated and little known (1 sitelinks): a namesake)
+        c21-p01: …time from the observation I had made, to the [South Germans]. I considered a war with France, having rega…
+  "Southern-Slav" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p10: …e shape of the transference of Roumanian and [Southern-Slav] populations to Austria in exchange for Galic…
+  "Spanish King of German" (1): Wikidata has no item of that name
+        c22-p02: …c than of the political relations in which a [Spanish King of German] extraction could be serviceable. For Spain I…
+  "Spanish-German" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c22-p01: …owns than in hoping for the restoration of a [Spanish-German] anti-French constellation after the analogy …
+  "Spasmodic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c29-p49: …esulted in a war between Russia and Prussia. [Spasmodic] symptoms of a tendency towards a similar pol…
+  "Staats-Anzeiger of July" (1): Wikidata has no item of that name
+        c19-n83: …smarck’s account of this conversation in the [Staats-Anzeiger of July] 2, 1865; also the expressions in the speeche…
+  "Stadtholder of Galicia" (1): Wikidata has no item of that name
+        c26-p44: …e following: The former minister, afterwards [Stadtholder of Galicia], Count Goluchowski, used to converse with me…
+  "State Ministry" (1): no candidate fits: Q2378820 State Ministry of Science and Cultural Affairs of Saxony (first dated 1990, after 1898)
+        c24-p11: … any case to bring his grievances before the [State Ministry], whose suggestions, if unanimous, the King w…
+  "State-Secretary Cardinal Franchi" (1): Wikidata has no item of that name
+        c24-p06: …ed, without entering into the subject of the [State-Secretary Cardinal Franchi]’s sudden death. It has been said of Russia: …
+  "Suabian" (1): no candidate fits: Q1691613 Suabian Volcano (undated and little known (2 sitelinks): a namesake)
+        c29-p49: …h which the Magyar of full blood regards the [Suabian].
+  "Substitutes Bill" (1): Wikidata has no item of that name
+        c26-p36: …the zeal with which the party had urged the ‘[Substitutes Bill],’ expecting by these means to pave the way f…
+  "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1898); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake)
+        c29-p32: …stein to-morrow, and hope to enter Vienna on [Sunday]. With humblest thanks for your Majesty’s gra…
+  "Tausend" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c32-p24: … the discussion with the expression: ‘Ei der [Tausend], da muss ich doch sehr bitten’ (‘Oh, come, I…
+  "Territorially" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c23-p10: …r ignorance of the commissariat of Paris.[3] [Territorially] the siege gained no ground; sometimes it eve…
+  "Under-Secretary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p82: … von Gruner, who during the new era had been [Under-Secretary] in the Ministry of Foreign Affairs, was pens…
+  "Valdegamas" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c26-p14: …pinion of Catholic writers (Donoso Cortes de [Valdegamas]), must eventually be fought out ‘on the sand…
+  "Vestigia" (1): no candidate fits: Q24720764 Vestigial familiy (undated and little known (0 sitelinks): a namesake)
+        c21-p23: …rt, Olmütz and other historic memories said: [Vestigia] terrent. In short, I had not confidence enou…
+  "Votre" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c28-p07: …made to appear dishonest and untrustworthy. ‘[Votre] amitié est trop platonique,’ said reproachfu…
+  "War Ministry" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c25-p23: …i, at that time chief of a department in the [War Ministry]. I will not determine to which of the catego…
+  "Wasserpolacken" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c24-p07: …a the so far sturdy Prussian element of the ‘[Wasserpolacken]’ became Polonised; Schaffranek was elected t…
+  "West German" (1): no candidate fits: Q713750 West Germany (first dated 1949, after 1898)
+        c22-p06: … Rhine, supported by the attitude of certain [West German] ministers; also by Ultramontane influences, …
+  "Wishing" (1): no candidate fits: Q8027613 Wishing Well (dated 2007, after 1898)
+        c32-p91: … therefore, for your opinion in this matter. [Wishing] you all a pleasant festival,
+  "With God" (1): no candidate fits: Q8027996 With God on Our Side: One Man's War Against an Evangelical Coup in America's Military (dated 2006, after 1898); Q8027991 With God, all things are possible (first dated 1959, after 1898)
+        c25-p30: …hristian symbol of the Cross, and the motto ‘[With God] for King and Fatherland,’ had for years repr…
+  "Wurtemburg" (1): no candidate fits: Q985 Baden-Württemberg (first dated 1952, after 1898); Q123206719 Wurtemburg (undated and little known (0 sitelinks): a namesake); Q7591159 St. Paul's Lutheran Church, Parsonage and Cemetery (undated and little known (2 sitelinks): a namesake)
+        c23-p44: …istence of the Kings of Bavaria, Saxony, and [Wurtemburg] with the proposed King in Germany or King of…
+  "Würzburger" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c19-p06: …y would vote in the Bund against Prussia—one [Würzburger] more, in fact; or on the other hand we shoul…
+  "Würzburgers" (1): Wikidata has no item of that name
+        c19-p06: …sity of overcoming Europe in league with the [Würzburgers], and thrown upon them for support. Hither th…
+  "Wussow" (1): no candidate fits: Q33699469 James R. Wussow (undated and little known (1 sitelinks): a namesake); Q77586 Klausjürgen Wussow (first dated 1929, after 1898); Q128767 Osowo (undated and little known (10 sitelinks): a namesake)
+        c22-p08: …ose of the mobilisation. As I passed through [Wussow] my friend Mulert, the old clergyman, stood b…
+  "Your Majesty" (1): no candidate fits: Q100374973 Your Majesty (undated and little known (0 sitelinks): a namesake)
+        c23-p42: …[9]?’ To this I replied among other things, ‘[Your Majesty] surely does not desire always to remain neut…

@@ -1,0 +1,442 @@
+{
+ "slug": "bismarck-the-man-and-the-statesman-2",
+ "built": "2026-12-31",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "bismarck-lenbach-1884",
+   "place": "front",
+   "file": "File:Franz von Lenbach - Bildnis Otto von Bismarck, 1884 (Alte Nationalgalerie).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Franz_von_Lenbach_-_Bildnis_Otto_von_Bismarck,_1884_(Alte_Nationalgalerie).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Franz_von_Lenbach_-_Bildnis_Otto_von_Bismarck%2C_1884_%28Alte_Nationalgalerie%29.jpg/500px-Franz_von_Lenbach_-_Bildnis_Otto_von_Bismarck%2C_1884_%28Alte_Nationalgalerie%29.jpg",
+   "width": 500,
+   "height": 707,
+   "title": "Otto von Bismarck",
+   "author": "Franz von Lenbach",
+   "date": "1884",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Franz von Lenbach",
+     "year": 1904,
+     "source": "https://www.wikidata.org/wiki/Q585323"
+    }
+   ],
+   "bytes": 51456,
+   "read": "2026-12-31",
+   "alt": "Franz von Lenbach’s portrait of Bismarck in 1884, when he was Chancellor of the Empire: a tall, stout man with a white moustache, in a long black coat and white neckcloth, looks to the left and holds a paper and his gloves",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     45,
+     25,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "duppel-sell-1866",
+   "place": {
+    "chapters": [
+     19,
+     19
+    ]
+   },
+   "file": "File:1866 Sell Auf dem Schachtfeld bei Düppel 1864 anagoria.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:1866_Sell_Auf_dem_Schachtfeld_bei_D%C3%BCppel_1864_anagoria.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/1866_Sell_Auf_dem_Schachtfeld_bei_D%C3%BCppel_1864_anagoria.JPG/500px-1866_Sell_Auf_dem_Schachtfeld_bei_D%C3%BCppel_1864_anagoria.JPG",
+   "width": 500,
+   "height": 370,
+   "title": "On the battlefield at Düppel",
+   "author": "Christian Sell",
+   "date": "1866",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Christian Sell",
+     "year": 1883,
+     "source": "https://www.wikidata.org/wiki/Q1081889"
+    }
+   ],
+   "bytes": 62088,
+   "read": "2026-12-31",
+   "alt": "Christian Sell’s painting of 1866, on the battlefield at Düppel in 1864: three Prussian officers stand in a shot-torn earthwork, one looking through a telescope and one in a red hussar’s jacket pointing to the water beyond",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     60,
+     1.06
+    ],
+    "to": [
+     70,
+     40,
+     1.16
+    ],
+    "seconds": 28
+   }
+  },
+  {
+   "id": "koniggratz-hunten-1883",
+   "place": {
+    "chapters": [
+     20,
+     20
+    ]
+   },
+   "file": "File:Emil Hünten - Die Schlacht bei Königgrätz (1883).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emil_H%C3%BCnten_-_Die_Schlacht_bei_K%C3%B6niggr%C3%A4tz_(1883).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Emil_H%C3%BCnten_-_Die_Schlacht_bei_K%C3%B6niggr%C3%A4tz_%281883%29.jpg/500px-Emil_H%C3%BCnten_-_Die_Schlacht_bei_K%C3%B6niggr%C3%A4tz_%281883%29.jpg",
+   "width": 500,
+   "height": 412,
+   "title": "Die Schlacht bei Königgrätz",
+   "author": "Emil Hünten",
+   "date": "1883",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Emil Hünten",
+     "year": 1902,
+     "source": "https://www.wikidata.org/wiki/Q177950"
+    }
+   ],
+   "bytes": 75131,
+   "read": "2026-12-31",
+   "alt": "Emil Hünten’s painting of 1883 of the battle of Königgrätz: King William sits on a dark horse at the head of his staff in spiked helmets, while an officer rides up waving his cap and soldiers cheer beside the fallen",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     70,
+     60,
+     1.06
+    ],
+    "to": [
+     30,
+     40,
+     1.16
+    ],
+    "seconds": 28
+   }
+  },
+  {
+   "id": "benedetti-brendamour-1895",
+   "place": {
+    "chapters": [
+     22,
+     22
+    ]
+   },
+   "file": "File:Graf Benedetti.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Graf_Benedetti.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Graf_Benedetti.JPG/500px-Graf_Benedetti.JPG",
+   "width": 500,
+   "height": 592,
+   "title": "Graf Benedetti",
+   "author": "Franz Robert Richard Brendámour",
+   "date": "between 1895 and 1896",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Franz Robert Richard Brendámour",
+     "year": 1915,
+     "source": "https://www.wikidata.org/wiki/Q2149127"
+    }
+   ],
+   "bytes": 77929,
+   "read": "2026-12-31",
+   "alt": "Count Benedetti, the French ambassador who spoke to the King at Ems in July 1870, in a wood engraving by Richard Brend’amour: a bald man with side whiskers, in a dark coat, reads a book",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     60,
+     60,
+     1.04
+    ],
+    "to": [
+     48,
+     28,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "versailles-werner-1885",
+   "place": {
+    "chapters": [
+     23,
+     23
+    ]
+   },
+   "file": "File:Anton von Werner - Kaiserproklamation am 18. Januar 1871 (3. Fassung 1885).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anton_von_Werner_-_Kaiserproklamation_am_18._Januar_1871_(3._Fassung_1885).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Anton_von_Werner_-_Kaiserproklamation_am_18._Januar_1871_%283._Fassung_1885%29.jpg/500px-Anton_von_Werner_-_Kaiserproklamation_am_18._Januar_1871_%283._Fassung_1885%29.jpg",
+   "width": 500,
+   "height": 370,
+   "title": "The proclamation of the German Empire",
+   "author": "Anton von Werner",
+   "date": "1885",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Anton von Werner",
+     "year": 1915,
+     "source": "https://www.wikidata.org/wiki/Q77324"
+    }
+   ],
+   "bytes": 80577,
+   "read": "2026-12-31",
+   "alt": "Anton von Werner’s painting of 1885 of the proclamation of the German Empire at Versailles on 18 January 1871: King William stands on a dais before the flags, Bismarck in a white uniform at its foot, and officers raise their helmets and swords",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     55,
+     1.06
+    ],
+    "to": [
+     65,
+     50,
+     1.16
+    ],
+    "seconds": 30
+   }
+  },
+  {
+   "id": "pius-ix-healy-1871",
+   "place": {
+    "chapters": [
+     24,
+     24
+    ]
+   },
+   "file": "File:G.P.A.Healy, Portrait of Pope Pius IX (1871).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G.P.A.Healy,_Portrait_of_Pope_Pius_IX_(1871).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/G.P.A.Healy%2C_Portrait_of_Pope_Pius_IX_%281871%29.jpg/500px-G.P.A.Healy%2C_Portrait_of_Pope_Pius_IX_%281871%29.jpg",
+   "width": 500,
+   "height": 705,
+   "title": "Portrait of Pope Pius IX",
+   "author": "George Peter Alexander Healy",
+   "date": "1871",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "George Peter Alexander Healy",
+     "year": 1894,
+     "source": "https://www.wikidata.org/wiki/Q64633"
+    }
+   ],
+   "bytes": 89910,
+   "read": "2026-12-31",
+   "alt": "George Peter Alexander Healy’s portrait of Pope Pius IX in 1871: a white-haired man in a white cap and robe, red cape and embroidered stole lifts one hand in blessing",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     22,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "berlin-congress-werner-1892",
+   "place": {
+    "chapters": [
+     28,
+     28
+    ]
+   },
+   "file": "File:Congress of Berlin, 13 July 1878, by Anton von Werner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Congress_of_Berlin,_13_July_1878,_by_Anton_von_Werner.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Congress_of_Berlin%2C_13_July_1878%2C_by_Anton_von_Werner.jpg/500px-Congress_of_Berlin%2C_13_July_1878%2C_by_Anton_von_Werner.jpg",
+   "width": 500,
+   "height": 303,
+   "title": "Congress of Berlin, 13. Juli 1878",
+   "author": "Anton von Werner",
+   "date": "1892",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Anton von Werner",
+     "year": 1915,
+     "source": "https://www.wikidata.org/wiki/Q77324"
+    }
+   ],
+   "bytes": 44331,
+   "read": "2026-12-31",
+   "alt": "Anton von Werner’s painting of the congress of Berlin at its last sitting on 13 July 1878: Bismarck, in a dark uniform, shakes the hand of an old officer in the middle of the hall, and the envoys of the Powers stand and sit around the table",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     20,
+     55,
+     1.06
+    ],
+    "to": [
+     75,
+     50,
+     1.16
+    ],
+    "seconds": 30
+   }
+  },
+  {
+   "id": "andrassy-benczur-1884",
+   "place": {
+    "chapters": [
+     29,
+     29
+    ]
+   },
+   "file": "File:Benczur-andrassy gyula.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benczur-andrassy_gyula.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Benczur-andrassy_gyula.jpg/500px-Benczur-andrassy_gyula.jpg",
+   "width": 500,
+   "height": 756,
+   "title": "Portrait of Count Gyula Andrássy",
+   "author": "Gyula Benczúr",
+   "date": "1884",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Gyula Benczúr",
+     "year": 1920,
+     "source": "https://www.wikidata.org/wiki/Q632046"
+    }
+   ],
+   "bytes": 67156,
+   "read": "2026-12-31",
+   "alt": "Gyula Benczúr’s portrait of Count Gyula Andrássy in 1884: he stands in the red gold-laced dress of a Hungarian noble with a white fur-edged cloak on one shoulder, one hand on a table",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     52,
+     18,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "william-i-bulow-1883",
+   "place": {
+    "chapters": [
+     32,
+     32
+    ]
+   },
+   "file": "File:Wilhelm I. in seinem Arbeitszimmer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilhelm_I._in_seinem_Arbeitszimmer.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Wilhelm_I._in_seinem_Arbeitszimmer.jpg/500px-Wilhelm_I._in_seinem_Arbeitszimmer.jpg",
+   "width": 500,
+   "height": 644,
+   "title": "Wilhelm I. in seinem Arbeitszimmer",
+   "author": "Paul Bülow",
+   "date": "1883-11-29",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Paul Bülow",
+     "year": 1889,
+     "source": "https://www.wikidata.org/wiki/Q47006252"
+    }
+   ],
+   "bytes": 96810,
+   "read": "2026-12-31",
+   "alt": "Paul Bülow’s portrait of the Emperor William I in his study in 1883: an old man with white side whiskers, in an open dark uniform coat with red lapels, stands beside a crowded desk with his eyeglass in one hand and papers in the other",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     22,
+     1.14
+    ],
+    "seconds": 26
+   }
+  },
+  {
+   "id": "frederick-iii-pfuller-1888",
+   "place": {
+    "chapters": [
+     33,
+     33
+    ]
+   },
+   "file": "File:Kaiser Friedrich III Porträt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaiser_Friedrich_III_Portr%C3%A4t.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Kaiser_Friedrich_III_Portr%C3%A4t.jpg/500px-Kaiser_Friedrich_III_Portr%C3%A4t.jpg",
+   "width": 500,
+   "height": 622,
+   "title": "Kaiser Friedrich III Porträt",
+   "author": "Minna Pfüller",
+   "date": "circa 1888",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Minna Pfüller",
+     "year": 1907,
+     "source": "https://www.wikidata.org/wiki/Q41784568"
+    }
+   ],
+   "bytes": 119250,
+   "read": "2026-12-31",
+   "alt": "Minna Pfüller’s portrait of the Emperor Frederick III, of about 1888: a man with a full fair beard, in a dark uniform with an orange sash, gold cords and many orders",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     60,
+     1.04
+    ],
+    "to": [
+     50,
+     28,
+     1.14
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

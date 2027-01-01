@@ -149,7 +149,8 @@ describe('narrate: the units', () => {
     // to p178, the Présidial to the Burghers), each a unit of its own: 21 in a minute (24 December 2026). Held the same way.
     // Hind Swaraj's appendix I lists twenty books, one a line, each a unit of its own: 27 in a minute (25 December 2026). Held
     // the same way. Sun Yat-sen's Chapter VII sets out his plan in numbered lines (c07-p08 to c07-p35): 21 in a minute (the same day).
-    const KNOWN_OVER = { 'hind-swaraj 21': 27, 'memoirs-of-a-chinese-revolutionary 7': 21, 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22, 'leviathan 9': 27, 'old-regime-and-the-revolution 400': 21 };
+    // The People's Charter's address ends in the list of its sixteen signers, one a line (chapter 3): 22 in a minute (1 January 2027).
+    const KNOWN_OVER = { 'the-peoples-charter 3': 22, 'hind-swaraj 21': 27, 'memoirs-of-a-chinese-revolutionary 7': 21, 'what-is-property 2': 23, 'ten-days-that-shook-the-world 9': 22, 'leviathan 9': 27, 'old-regime-and-the-revolution 400': 21 };
     for (const b of BOOKS) for (const c of b.chapters) {
       let worst = 0;
       const starts = [];
@@ -622,6 +623,10 @@ describe('Screens only: pictures and screens in turn', () => {
       'bill-of-rights-1689': 'no Kino film has its scenes yet',
       'magna-carta': 'no Kino film has its scenes yet',
       'kellogg-briand-pact': 'no Kino film has its scenes yet',
+      'the-peoples-charter': 'no Kino film has its scenes yet',
+      'edict-of-nantes': 'no Kino film has its scenes yet',
+      'slavery-abolition-act-1833': 'no Kino film has its scenes yet',
+      'representation-of-the-people-act-1832': 'no Kino film has its scenes yet',
       'ten-days-that-shook-the-world': 'no Kino film has its scenes yet', 'white-mans-burden': 'no Kino film has its scenes yet',
       'washington-farewell-address': 'no Kino film has its scenes yet', 'common-sense': 'no Kino film has its scenes yet',
       'rights-of-man': 'no Kino film has its scenes yet',

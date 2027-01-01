@@ -81,6 +81,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { at: { anarchy: 'c302-p07' } },
     'wealth-of-nations-2': { at: { anarchy: 'c502-p174' } },
     'what-is-property': { words: ['anarchy'] },
+    'the-peoples-charter': { words: ['anarchy'] },
   } },
   { q: 'Q1194032', idea: 'Anomoeanism', books: {
     'decline-and-fall-2': { at: { Eunomians: 'c23-p43', Eunomian: 'c25-p01' } },
@@ -221,6 +222,7 @@ export const IDEAS = [
     'decline-and-fall-5': { words: ['baptism'] },
     'decline-and-fall-6': { words: ['baptism'] },
     'leviathan': { words: ['baptisme'] },
+    'edict-of-nantes': { words: ['baptism'] },
   } },
   { q: 'Q484830', idea: 'barter', books: {
     'british-expedition-to-the-crimea': { at: { barter: 'c905-p06' } },
@@ -421,6 +423,7 @@ export const IDEAS = [
     'the-federalist': { words: ['citizenship'] },
     'wealth-of-nations-2': { at: { citizenship: 'c407-p166' } },
     'what-is-property': { at: { citizenship: 'c06-p194' } },
+    'the-peoples-charter': { words: ['citizenship'] },
   } },
   { q: 'Q8465', idea: 'civil war', books: {
     'comintern-theses-and-statutes': { words: ['civil war'] },
@@ -436,6 +439,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { words: ['civil war'] },
     'eighteenth-brumaire': { at: { 'civil war': 'c01-p03', 'civil wars': 'c01-p23' } },
     'iraq-inquiry-executive-summary': { words: ['civil war'] },
+    'edict-of-nantes': { words: ['civil war'] },
     'leviathan': { words: ['civill warres', 'civill warre', 'civill war'], as: { Q80330: { 'civill warre': 'c03-p04', 'Civill Warre': 'c18-p32', 'Civill warre': 'c48-p04', 'Civill warres': 'c48-p06' }, Q2577772: { 'Civill warres': 'c19-p32' } } },
     'moral-and-intellectual-diversity-of-races': { words: ['civil wars'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['civil war'] },
@@ -581,6 +585,7 @@ export const IDEAS = [
     'the-federalist': { at: { confiscation: 'c69-p10' } },
     'treaty-of-sevres': { at: { confiscation: 'c03-p278' } },
     'what-is-property': { words: ['confiscation'] },
+    'edict-of-nantes': { words: ['confiscation', 'confiscations'] },
   } },
   { q: 'Q580750', idea: 'conscription', books: {
     'conquest-of-bread': { at: { conscription: 'c02-p04' } },
@@ -685,6 +690,7 @@ export const IDEAS = [
     'washington-farewell-address': { words: ['despotism'] },
     'wealth-of-nations-2': { words: ['despotism'] },
     'what-is-property': { words: ['despotism'] },
+    'the-peoples-charter': { words: ['despotism'] },
   } },
   { q: 'Q863946', idea: 'diminishing returns', books: {
     'economic-consequences-of-the-peace': { at: { 'diminishing returns': 'c02-p39' } },
@@ -905,6 +911,7 @@ export const IDEAS = [
     'the-federalist': { off: ['equality'], at: { equality: 'c10-p17' } },
     'wealth-of-nations-2': { off: ['equality'], at: { equality: 'c409-p03 c409-p17' } },
     'what-is-property': { words: ['equality'], not: { equality: 'c03-p19 c04-p317' } },
+    'the-peoples-charter': { words: ['equality'] },
   } },
   { q: 'Q4590543', idea: 'Eutychianism', books: {
     'decline-and-fall-3': { at: { Eutychian: 'c37-p175' } },
@@ -1149,6 +1156,7 @@ export const IDEAS = [
     'treaty-of-neuilly': { at: { 'freedom of conscience': 'c01-p96' } },
     'treaty-of-sevres': { at: { 'freedom of conscience': 'c01-p96' } },
     'what-is-property': { words: ['liberty of thought'], at: { 'freedom of thought': 'c05-p140', 'free thought': 'c05-n235' } },
+    'edict-of-nantes': { words: ['Liberty of Conscience', 'Liberty of their Consciences'] },
   } },
   { q: 'Q495430', idea: 'general staff', books: {
     'my-life-trotsky': { words: ['general staff'] },
@@ -1190,6 +1198,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { at: { 'public debts': 'c109-p08' } },
     'wealth-of-nations-2': { words: ['national debt', 'public debts', 'public debt'], at: { 'national debts': 'c503-p63' } },
     'what-is-property': { at: { 'NATIONAL DEBT': 'c04-p221' } },
+    'slavery-abolition-act-1833': { words: ['national debt'] },
   } },
   { q: 'Q170161', idea: 'guild', books: {
     'communist-manifesto': { words: ['guilds', 'guild'] },
@@ -1382,6 +1391,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { words: ['rate of interest'] },
     'wealth-of-nations-2': { words: ['rate of interest'] },
     'what-is-property': { words: ['rates of interest', 'rate of interest'] },
+    'slavery-abolition-act-1833': { words: ['rate of interest'] },
   } },
   { q: 'Q3884056', idea: 'interior lines', books: {
     'on-war': { words: ['interior lines'] },
@@ -1522,6 +1532,7 @@ export const IDEAS = [
     'decline-and-fall-3': { words: ['manumission'] },
     'decline-and-fall-4': { words: ['manumission'], at: { manumissions: 'c44-p133' } },
     'spirit-of-laws-2': { words: ['manumission', 'manumissions'] },
+    'slavery-abolition-act-1833': { words: ['manumission'] },
   } },
   { q: 'Q842271', idea: 'marginal utility', books: {
     'fabian-essays-in-socialism': { words: ['marginal utility', 'final utility'] },
@@ -1628,6 +1639,7 @@ export const IDEAS = [
     'reflections-on-violence': { words: ['middle classes', 'middle class'] },
     'the-federalist': { at: { 'middle class': 'c09-p21' } },
     'what-is-property': { words: ['middle class'] },
+    'the-peoples-charter': { words: ['middle classes'] },
   } },
   // The Junius Pamphlet (20 December 2026): militarism, named 25 times.
   { q: 'Q177266', idea: 'militarism', books: {
@@ -1811,6 +1823,7 @@ export const IDEAS = [
   { q: 'Q841440', idea: 'naturalization', books: {
     'the-federalist': { words: ['naturalization'] },
     'treaty-of-neuilly': { at: { naturalization: 'c09-p39' } },
+    'edict-of-nantes': { words: ['naturalization'] },
   } },
   { q: 'Q318785', idea: 'Navigation Acts', books: {
     'wealth-of-nations-2': { words: ['act of navigation'] },
@@ -2064,6 +2077,7 @@ export const IDEAS = [
     'peloponnesian-war': { words: ['factions', 'faction'] },
     'the-federalist': { words: ['factions', 'faction'] },
     'washington-farewell-address': { words: ['factions', 'faction'] },
+    'edict-of-nantes': { words: ['factions'] },
   } },
   { q: 'Q2145286', idea: 'political representation', books: {
     'common-sense': { words: ['representation'] },
@@ -2072,6 +2086,7 @@ export const IDEAS = [
     'the-federalist': { words: ['representation of the people', 'principle of representation', 'scheme of representation', 'representation'], not: { 'representation of the people': 'c58-p03' } },
     'what-is-property': { at: { representation: 'c04-p251' } },
     'bismarck-the-man-and-the-statesman-1': { at: { representation: 'c01-p22 c02-p67 c07-p03' } },
+    'the-peoples-charter': { words: ['representation'] },
   } },
   { q: 'Q721368', idea: 'poll tax', books: {
     'british-expedition-to-the-crimea': { at: { 'capitation-tax': 'c908-p19' } },
@@ -2133,6 +2148,7 @@ export const IDEAS = [
   { q: 'Q179742', idea: 'prejudice', books: {
     'eastern-question': { at: { prejudices: 'c11-p28 c21-p12 c95-p06 c104-p04' } },
     'reflections-on-the-revolution-in-france': { words: ['prejudices', 'prejudice'], not: { prejudice: 'c02-p37 c10-p28 c10-p45 c10-p52', 'préjudice': 'c12-n20' } },
+    'the-peoples-charter': { words: ['prejudice'] },
   } },
   { q: 'Q1497716', idea: 'prices of production', books: {
     'karl-marx-and-the-close-of-his-system': { words: ['prices of production', 'price of production'] },
@@ -2258,6 +2274,7 @@ export const IDEAS = [
   { q: 'Q23540', idea: 'Protestantism', books: {
     'autobiography-of-benjamin-franklin': { words: ['Protestants'] },
     'bill-of-rights-1689': { words: ['protestant religion', 'protestants'] }, // the religion the Act settles (c01-p03, c01-p09, c01-p18, c01-p26, c01-p36)
+    'slavery-abolition-act-1833': { words: ['protestant religion'] },
   } },
   { q: 'Q17946', idea: 'public opinion', books: {
     'autobiography-of-benjamin-franklin': { words: ['public opinion'] },
@@ -2274,6 +2291,7 @@ export const IDEAS = [
     'english-constitution': { words: ['public opinion'] },
     'fabian-essays-in-socialism': { words: ['public opinion'] },
     'iraq-inquiry-executive-summary': { words: ['public opinion'] },
+    'the-peoples-charter': { words: ['public opinion'] },
     'memoirs-of-a-chinese-revolutionary': { words: ['public opinion'] },
     'my-life-trotsky': { words: ['public opinion'] },
     'imperialism-a-study': { words: ['public opinion'] },
@@ -2347,6 +2365,7 @@ export const IDEAS = [
     'the-jewish-state': { words: ['toleration'] },
     'what-is-property': { off: ['toleration'] },
     'bismarck-the-man-and-the-statesman-2': { at: { toleration: 'c24-p04' } },
+    'slavery-abolition-act-1833': { words: ['toleration'] },
   } },
   { q: 'Q188759', idea: 'representative democracy', books: {
     'communist-manifesto': { at: { 'representative government': 'c03-p34' } },
@@ -2497,6 +2516,7 @@ export const IDEAS = [
     'reflections-on-the-revolution-in-france': { words: ['sedition'] },
     'some-principles-of-maritime-strategy': { words: ['sedition'] },
     'the-federalist': { words: ['seditions', 'sedition'] },
+    'edict-of-nantes': { words: ['sedition'] },
   } },
   { q: 'Q478641', idea: 'seigniorage', books: {
     'principles-of-political-economy-and-taxation': { words: ['seignorage'] },
@@ -2608,6 +2628,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { words: ['slavery'], not: { slavery: 'c110-p77' } },
     'wealth-of-nations-2': { words: ['slavery'] },
     'what-is-property': { words: ['slavery'], not: { slavery: 'c03-p41 c05-p131 c05-p139 c05-n233 c06-p420' } },
+    'slavery-abolition-act-1833': { words: ['slavery', 'slaves'] },
   } },
   { q: 'Q184840', idea: 'smuggling', books: {
     'eastern-question': { words: ['smuggling'] },
@@ -2732,6 +2753,7 @@ export const IDEAS = [
     'the-federalist': { words: ['equality of suffrage', 'right of suffrage'], at: { 'right of equal suffrage': 'c22-p13', suffrage: 'c43-p08#1' } },
     'what-is-property': { words: ['suffrage'], at: { 'right of suffrage': 'c04-p248' } },
     'bismarck-the-man-and-the-statesman-2': { at: { suffrage: 'c21-p10#2' } },
+    'representation-of-the-people-act-1832': { words: ['elective franchise', 'right of voting', 'right to vote'] },
   } },
   { q: 'Q760113', idea: 'sumptuary law', books: {
     'on-liberty': { at: { 'sumptuary law': 'c04-p18' } },
@@ -2848,6 +2870,9 @@ export const IDEAS = [
     'wealth-of-nations-1': { words: ['taxation'], off: ['tax'] },
     'wealth-of-nations-2': { words: ['taxation'], off: ['tax'] },
     'what-is-property': { words: ['taxation'], off: ['tax'] },
+    'edict-of-nantes': { words: ['taxes'] },
+    'slavery-abolition-act-1833': { words: ['tax'] },
+    'representation-of-the-people-act-1832': { words: ['tax', 'taxes'] },
   } },
   { q: 'Q34178', idea: 'theology', books: {
     'capital-and-interest': { at: { theology: 'c102-p172' } },
@@ -3047,6 +3072,7 @@ export const IDEAS = [
     'what-is-property': { words: ['universal suffrage'] },
     'bismarck-the-man-and-the-statesman-1': { words: ['universal suffrage'] },
     'bismarck-the-man-and-the-statesman-2': { words: ['universal suffrage'] },
+    'the-peoples-charter': { words: ['universal suffrage'] },
   } },
   { q: 'Q1497178', idea: 'use value', books: {
     'capital-and-interest': { words: ['use values', 'use value'], at: { 'value in use': 'c603-p04' } },
@@ -3123,6 +3149,7 @@ export const IDEAS = [
     'hind-swaraj': { words: ['violence'] },
     'reflections-on-violence': { words: ['violence'], at: { Violence: 'c105-p04' }, not: { Violence: 'c00-p03 c01-p18' } },
     'some-principles-of-maritime-strategy': { words: ['violence'] },
+    'the-peoples-charter': { at: { violence: 'c02-p02' } },
   } },
   { q: 'Q6821213', idea: 'wage', books: {
     'autobiography-of-benjamin-franklin': { words: ['wages'] },

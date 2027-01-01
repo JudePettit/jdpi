@@ -888,6 +888,10 @@ const STATED = {
   'treaty-of-neuilly': { n: range(0, 13), notes: 0, verse: 10, words: [48200, 48800] },
   'treaty-of-sevres': { n: range(0, 13), notes: 0, verse: 11, words: [52700, 53400] },
   'iraq-inquiry-executive-summary': { n: range(1, 14), notes: 283, verse: 11, words: [59600, 60300] },
+  'the-peoples-charter': { n: [1, 2, 3, 4], notes: 4, verse: 1, words: [9850, 9950] },
+  'edict-of-nantes': { n: [1, 2, 3, 4], notes: 3, verse: 0, words: [20700, 20800] },
+  'slavery-abolition-act-1833': { n: [1, 2, 3, 4], notes: 0, verse: 0, words: [14380, 14480] },
+  'representation-of-the-people-act-1832': { n: [1, 2, 3, 4, 5, 6], notes: 0, verse: 28, words: [26630, 26730] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -1215,7 +1219,7 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
   // And Trotsky's My Life and Hobson's Imperialism (26 December 2026).
   // And step 8's card 13.1 (31 December 2026): Bismarck, the Man and the Statesman in its two volumes.
-  assert.equal(files.length, 137);
+  assert.equal(files.length, 141);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1316,6 +1320,15 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('treaty-of-sevres', 13, /^Article 415\.$/, /Dr\. Riza Tewfik\.\n\(L\.S\.\) Réchad Haliss\.$/);
   ends('iraq-inquiry-executive-summary', 1, /^1\. In 2003, for the first time since the Second World War, the United Kingdom took part in /, /some of the most important issues considered by the Inquiry\.$/);
   ends('iraq-inquiry-executive-summary', 14, /^Before 2001$/, /Departure of the last UK naval training team from Iraq$/);
+  ends('the-peoples-charter', 1, /^Schedule A, the Balloting Place\.—1\. The space separated off/, /at a time by any voter\.$/);
+  ends('the-peoples-charter', 4, /^THE PEOPLE’S CHARTER;$/, /sitting of Members, are hereby repealed\.$/);
+  ends('edict-of-nantes', 1, /^The King’s Edict about the Pacification of the Troubles of this Kingdom/, /^Sign’d, Bernard\.$/);
+  ends('edict-of-nantes', 4, /^This last day of April 1598, the King being at Nantes/, /^And lower, Forget\.$/);
+  ends('slavery-abolition-act-1833', 1, /^CAP\. LXXIII\.$/, /\.$/);
+  ends('slavery-abolition-act-1833', 4, /^LXI\. ‘And whereas/, /be taken to be Parts of such respective Colonies\.$/);
+  ends('representation-of-the-people-act-1832', 1, /^CAP\. XLV\.$/, /in the First Column of the said Schedule \(G\.\)$/);
+  ends('representation-of-the-people-act-1832', 4, /^LVIII\. And be it enacted/, /\.$/);
+  ends('representation-of-the-people-act-1832', 6, /^SCHEDULE \(H\.\)$/, /and Parish of Sedgeley\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);
@@ -1524,9 +1537,14 @@ test('built: every term is of its text’s time: first dated by the time the tex
   // - Bashkiria in the Comintern's Theses and Statutes of 1920: the republic within the Russian federation the congress names, whose
   //   item Wikidata dates from 1922; and Huizhou ("Huchow") in Sun Yat-sen's Memoirs, the city of the rising of 1900, which
   //   Wikidata dates from 1988, the prefecture's year (the overrides marked "late" in their casts, 25 December 2026).
+  // - The Edict of Nantes (1 January 2027): Chauvigny, Montcornet, Sancerre and Sens, towns of 1598 whose items Wikidata dates as communes
+  //   (1973, 1989, 1794 and 2008).
+  // - Honduras in the Slavery Abolition Act 1833: the British settlement, which its item calls a British possession from 1798
+  //   and dates from 1862, the year it was made a colony (the override marked "late" in the Act's cast, 1 January 2027).
   const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112', 'Q760', 'Q45797', 'Q26180', 'Q1183', 'Q1216', 'Q26253', 'Q639421',
     'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946', 'Q753646', 'Q30', 'Q1140152',
-    'Q759', 'Q771', 'Q779', 'Q1384', 'Q1408', 'Q1400', 'Q1393', 'Q1391', 'Q1370', 'Q1456', 'Q1428', 'Q664', 'Q8646', 'Q809806', 'Q59173']);
+    'Q759', 'Q771', 'Q779', 'Q1384', 'Q1408', 'Q1400', 'Q1393', 'Q1391', 'Q1370', 'Q1456', 'Q1428', 'Q664', 'Q8646', 'Q809806', 'Q59173',
+    'Q688473', 'Q1158414', 'Q459683', 'Q212420', 'Q1643555']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
     const book = readBookFile(join(BOOKS, `${row.slug}.json`));

@@ -127,7 +127,7 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
 // And, the same day, Trotsky's My Life and Hobson's Imperialism: A Study.
 // And, since step 8's card 13.1 (31 December 2026), both volumes of Bismarck, the Man and the Statesman.
-const ON_BOOKS = 122;
+const ON_BOOKS = 126;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -249,6 +249,8 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     'treaty-of-sevres': 'a 1920 treaty signed between some of the Allies of World War I and the Ottoman Empire, but not ratified',
     // The Executive Summary of the Report of the Iraq Inquiry (1 January 2027), in the words of its own title page.
     'iraq-inquiry-executive-summary': 'Report of a Committee of Privy Counsellors',
+    // The Slavery Abolition Act 1833 (1 January 2027), in the words of English Wikipedia’s article on the Act.
+    'slavery-abolition-act-1833': 'an act of the Parliament of the United Kingdom which abolished slavery in the British Empire by way of compensated emancipation',
     'brown-v-board-of-education': 'racial segregation in public schools', 'dred-scott-v-sandford': 'the denial of citizenship to Black Americans',
     'plessy-v-ferguson': 'racial segregation', 'dawes-act': 'the allotment of Native American tribal land' };
   for (const r of INDEX.books) {
@@ -335,6 +337,10 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['treaty-of-neuilly', 'applies-none'],
     ['treaty-of-sevres', 'applies-none'],
     ['iraq-inquiry-executive-summary', 'applies-none'],
+    ['the-peoples-charter', 'applies-none'],
+    ['edict-of-nantes', 'applies-none'],
+    ['slavery-abolition-act-1833', 'applies-none'],
+    ['representation-of-the-people-act-1832', 'applies-none'],
     ['free-trade', 'applies-none'],
     ['j-accuse', 'applies-none'],
     ['junius-pamphlet', 'applies-none'],

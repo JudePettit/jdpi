@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:21:04.620Z",
+ "generated": "2027-01-01T14:44:27.195Z",
  "books": [
   {
    "slug": "the-prince",
@@ -2313,6 +2313,142 @@
    },
    "positionNone": "applies-none",
    "licence": "OGL v3.0"
+  },
+  {
+   "slug": "the-peoples-charter",
+   "title": "The People’s Charter, with the Address to the Radical Reformers and a Brief Sketch of its Origin (1838; printing of 1848)",
+   "shelf": "books",
+   "author": "The London Working Men’s Association",
+   "translator": null,
+   "year": 1838,
+   "era": [
+    1780,
+    1848
+   ],
+   "words": 9900,
+   "chapters": 4,
+   "paragraphs": 203,
+   "terms": 155,
+   "generated": "2027-01-01T14:44:13.214Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "edict-of-nantes",
+   "title": "The Edict of Nantes, with the Particular Articles and the Two Briefs (1598; English of 1694)",
+   "shelf": "books",
+   "author": "Henry IV, King of France",
+   "translator": null,
+   "year": 1599,
+   "era": [
+    1559,
+    1599
+   ],
+   "words": 20736,
+   "chapters": 4,
+   "paragraphs": 182,
+   "terms": 334,
+   "generated": "2027-01-01T14:44:17.906Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "slavery-abolition-act-1833",
+   "title": "The Slavery Abolition Act 1833 (28 August 1833)",
+   "shelf": "books",
+   "author": "The Parliament of the United Kingdom",
+   "translator": null,
+   "year": 1833,
+   "era": [
+    1662,
+    1840
+   ],
+   "words": 14427,
+   "chapters": 4,
+   "paragraphs": 70,
+   "terms": 160,
+   "generated": "2027-01-01T14:44:21.931Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "an act of the Parliament of the United Kingdom which abolished slavery in the British Empire by way of compensated emancipation",
+     "source": {
+      "name": "English Wikipedia, Slavery Abolition Act 1833",
+      "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+      "read": "2027-01-01",
+      "locator": "the lead (revision 1391161235)"
+     }
+    },
+    "facts": [
+     {
+      "text": "The Act declares slavery abolished and unlawful throughout the British Colonies, Plantations, and Possessions Abroad from 1 August 1834, and every person then held in slavery there free from that day, subject to the obligations it imposes on apprenticed Labourers (section XII).",
+      "source": {
+       "name": "the Act itself (Internet Archive scan acollectionpubl16britgoog)",
+       "url": "https://archive.org/details/acollectionpubl16britgoog",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "Registered slaves of six years of age or upwards became apprenticed Labourers on that day, and whoever would have been entitled to their services as slaves stayed entitled to them (sections I and II): at the longest to 1 August 1840 for a prædial Labourer, usually employed in agriculture or the manufacture of colonial produce, and to 1 August 1838 for a non-prædial one (sections IV to VI).",
+      "source": {
+       "name": "the Act itself (Internet Archive scan acollectionpubl16britgoog)",
+       "url": "https://archive.org/details/acollectionpubl16britgoog",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "It grants twenty millions pounds sterling towards compensating “the Persons at present entitled to the Services of the Slaves” for the loss of those services (section XXIV), in nineteen shares, one for each of the colonies it names (section XLV).",
+      "source": {
+       "name": "the Act itself (Internet Archive scan acollectionpubl16britgoog)",
+       "url": "https://archive.org/details/acollectionpubl16britgoog",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "That compensation was for the owners of slaves; the Act provided none for the slaves.",
+      "source": {
+       "name": "English Wikipedia, Slavery Abolition Act 1833",
+       "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "Nothing in it extends to the territories in the possession of the East India Company, to the Island of Ceylon or to the Island of Saint Helena (section LXIV).",
+      "source": {
+       "name": "the Act itself (Internet Archive scan acollectionpubl16britgoog)",
+       "url": "https://archive.org/details/acollectionpubl16britgoog",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The whole Act was repealed by the Statute Law (Repeals) Act 1998, in force from 19 November 1998.",
+      "source": {
+       "name": "English Wikipedia, Slavery Abolition Act 1833",
+       "url": "https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833",
+       "read": "2027-01-01"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "representation-of-the-people-act-1832",
+   "title": "The Representation of the People Act 1832 (the Reform Act, 7 June 1832)",
+   "shelf": "books",
+   "author": "The Parliament of the United Kingdom",
+   "translator": null,
+   "year": 1832,
+   "era": [
+    1825,
+    1833
+   ],
+   "words": 26680,
+   "chapters": 6,
+   "paragraphs": 209,
+   "terms": 936,
+   "generated": "2027-01-01T14:44:26.087Z",
+   "positionNone": "applies-none"
   },
   {
    "slug": "free-trade",

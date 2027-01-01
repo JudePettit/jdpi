@@ -1,0 +1,41 @@
+{
+ "slug": "representation-of-the-people-act-1832",
+ "built": "2027-01-01",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "sheffield-printers-reform-bill-1832",
+   "place": "front",
+   "file": "File:Sheffield Typographical Society - Reform Act.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sheffield_Typographical_Society_-_Reform_Act.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Sheffield_Typographical_Society_-_Reform_Act.jpg/500px-Sheffield_Typographical_Society_-_Reform_Act.jpg",
+   "width": 500,
+   "height": 750,
+   "title": "Sheffield Typographical Society - Reform Act",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1832",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [],
+   "bytes": 138533,
+   "read": "2027-01-01",
+   "alt": "A printed sheet with torn edges, its text set between two columns under an arch that holds a printing press: “In commemoration of the passing of the English Reform Bill, which received the Royal Assent on the 7th of June, 1832”; it gives the order of the procession that the printers of Sheffield held that month, and a poem on the press",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     26,
+     1.06
+    ],
+    "to": [
+     50,
+     62,
+     1.06
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

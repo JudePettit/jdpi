@@ -1,0 +1,46 @@
+{
+ "slug": "the-peoples-charter",
+ "built": "2027-01-01",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "chartist-meeting-kennington-1848",
+   "place": "front",
+   "file": "File:Chartist meeting, Kennington Common.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chartist_meeting,_Kennington_Common.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Chartist_meeting%2C_Kennington_Common.jpg/500px-Chartist_meeting%2C_Kennington_Common.jpg",
+   "width": 500,
+   "height": 358,
+   "title": "Chartist meeting, Kennington Common",
+   "author": "William Edward Kilburn",
+   "date": "Taken on 10 April 1848",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "William Edward Kilburn",
+     "year": 1891,
+     "source": "https://commons.wikimedia.org/wiki/File:William_Edward_Kilburn_-_View_of_the_Great_Chartist_Meeting_on_Kennington_Common_-_Google_Art_Project.jpg"
+    }
+   ],
+   "bytes": 66702,
+   "read": "2027-01-01",
+   "alt": "William Edward Kilburn’s daguerreotype of the Chartist meeting on Kennington Common, 10 April 1848, the month in which this printing’s Brief Sketch is dated: a dense crowd in hats and caps around a platform with banners, a horse and cart in front, a tall chimney and factory buildings behind",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     30,
+     55,
+     1.04
+    ],
+    "to": [
+     65,
+     50,
+     1.14
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

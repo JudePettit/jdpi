@@ -17284,6 +17284,446 @@ export const SHELF = [
     },
   },
   {
+    // The People's Charter in its printing of 1848 (batch 11 of the ready list, 1 January 2027), whole and in the print's order:
+    // the two Schedules and the note on the ballot box that stand under the plate (page 2), the Brief Sketch of its origin
+    // (pages 3 and 4), the Address of the London Working Men's Association with its date and its signatures (pages 5 to 10) and the
+    // Bill (pages 11 to 28). Every page was read against its image; the scan's text layer and that of a second scan
+    // (peoplescharterw00lovegoog, Google's scan of the same printing and, by the two records, of the same library's copy) were
+    // compared word by word. The typed text's readings are listed at the end of this entry's comment on its layout.
+    slug: 'the-peoples-charter',
+    title: 'The People’s Charter, with the Address to the Radical Reformers and a Brief Sketch of its Origin (1838; printing of 1848)',
+    author: { name: 'The London Working Men’s Association', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: English Wikipedia leads "People's Charter of 1838" to its article on Chartism; no item of the document's own was found.
+    work: { qid: null, written: 1838, published: 1838 },
+    // The years it speaks of in its own words: from the Duke of Richmond's Bill of 1780 to the printing of 1848.
+    era: [1780, 1848],
+    scan: {
+      id: 'peoplescharterwi00workrich', typed: 'the-peoples-charter.txt', read: '2027-01-01',
+      from: /Schedule\s+A,\s+the\s+Ballot/, to: /RETURN\s+TO\s+the\s+circulation/, agree: 0.97,
+      words: ['bill-of-rights-1689', 'english-constitution', 'on-liberty', 'parliament-act-1911', 'representative-government'],
+      pages: '2-28',
+      licence: 'Internet Archive scan peoplescharterwi00workrich, the University of California’s copy of the pamphlet: London, C. H. Elt and Charles Fox, 1848, pages 2 to 28. Every page was read against its image, '
+        + 'and the text layer was compared word by word with that of a second scan of the same printing (peoplescharterw00lovegoog). The places the print leaves blank, for a number, a place or a name, are set as three '
+        + 'points; the notes, marked with a star in the print, are numbered here and follow the paragraph that cites them; the list of page 16 is a small table, as in the print. Two misprints are kept (“clases” on page 4, '
+        + '“scond” on page 26), and so is the number XI that the print gives to the ninth section on nominations. The print’s italics, the plate of the balloting place and the ballot box that the two Schedules describe (page 2), '
+        + 'the title page, its price and the library’s stamps are not carried. The Internet Archive marks the scan as not in copyright. The text is in the public domain.',
+    },
+    published: 1848,
+    edition: 'The People’s Charter; with the Address to the Radical Reformers of Great Britain and Ireland, and a Brief Sketch of its Origin (London: C. H. Elt, High Street, Islington; Charles Fox, 67, Paternoster Row, 1848)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // An association's text, issued in its own name: the term runs from its publication (officialTerms). Each rule on the page it names;
+      // legislation.gov.uk answered 503 on 1 January 2027 (10:45 UTC), so section 12 is as the Comintern entry read it on 25 December 2026.
+      official: [
+        { where: 'United Kingdom', ended: 1918, read: '2026-12-25', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'the title page names no author, a work of unknown authorship: 70 years from the end of the calendar year in which it was first made '
+            + 'available to the public (Copyright, Designs and Patents Act 1988, s.12(3)), so, for what was first printed in 1848, at the end of 1918' },
+        { where: 'Ireland', ended: 1918, read: '2027-01-01', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)), so, for what was first printed in 1848, in 1918' },
+      ],
+      basis: 'The London Working Men’s Association issued the Charter and its Address in its own name in 1838, and the title page of 1848 names no author; the Brief Sketch, dated “London, April, 1848.”, is unsigned. A '
+        + 'work of unknown authorship is protected for 70 years from its publication, so what was new in 1848 was free at the end of 1918. A life would give no later end that matters today. The Sketch says that the first draft of the Bill “was written by '
+        + 'Mr. Lovett”, and that he and Mr. Roebuck were appointed to prepare it: William Lovett, the Association’s secretary, died on 8 August 1877 and John Arthur Roebuck on 30 November 1879. Of the other fourteen who signed the Address, '
+        + 'three could be dated: Henry Hetherington, its treasurer, died on 24 August 1849, John Jaffray, bookbinder, on 25 July 1869, and John Skelton, shoemaker, in 1880 (English Wikipedia: William Lovett, revision 1386168624; John Arthur Roebuck, '
+        + 'revision 1391886302; Henry Hetherington, revision 1369330406; John Jaffray (bookbinder), revision 1369028237; John Skelton (herbalist), revision 1388152418; all read 1 January 2027). No page was found for the other eleven '
+        + '(William Savage, Henry Mitchell, Daniel Binyon, Richard Cameron, James Lawrance, William Moore, Arthur Dyson, John Rogers, William Isaacs, James Jenkinson and Edward Thomas): a term of life plus 70 years could still run '
+        + 'only for one who, having signed in 1838, was alive in 1957. The pamphlet was published in 1848, and every work published before 1931 is in the public domain in the United States.',
+      checked: '2027-01-01',
+    },
+    // No position: an association's Bill and address, no single author's argument; the site's courses do not name the Charter or the
+    // Chartists (fe/learning, searched 1 January 2027), and no source read for this entry places the document on the line from left to
+    // right (English Wikipedia's box gives the Association a place, not the Charter).
+    positionNone: 'applies-none',
+    // Four chapters, in the print's order. The Bill's own headings ("ELECTORAL DISTRICTS.", "PENALTIES.") stand in its text, and each
+    // of its numbered sections is a paragraph. Kept as printed: "clases" (page 4), "apostacy", "ancestoral" (page 8), "judgement", "the
+    // possession of the franchise" (page 9), "scond" (page 26), "authorized" beside "authorised", "herein-after" beside "hereinafter", section
+    // XI for IX (page 21). Not taken: nothing; a line-end's lost hyphen ("mem bers", page 6) is closed.
+    layout: {
+      opens: /^Schedule A, the Balloting Place\./,
+      sections: [
+        { heading: /^Schedule A, the Balloting Place\./, n: 1, title: 'Schedules A and B: The Balloting Place and the Ballot Box', keep: true },
+        { heading: /^A BRIEF SKETCH OF THE ORIGIN OF THE PEOPLE[’']S CHARTER\.$/, n: 2, title: 'A Brief Sketch of the Origin of the People’s Charter' },
+        { heading: /^THE WORKING MEN[’']S ASSOCIATION TO THE RADICAL REFORMERS OF GREAT BRITAIN AND IRELAND\.$/, n: 3, title: 'The Working Men’s Association to the Radical Reformers of Great Britain and Ireland' },
+        { heading: /^THE PEOPLE[’']S CHARTER;$/, n: 4, title: 'The People’s Charter', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'bracket', verse: false, tables: 'rows',
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The Parliament the index holds, named as the shelf's Acts name it; "the Speaker" is an office and stays plain.
+      Parliament: 'Q11010', parliament: 'Q11010', 'House of Commons': 'Q11005', 'House of Lords': 'Q11007', 'Commons’ House of Parliament': 'Q11005', 'Home Department': 'Q763388', Treasury: 'Q578269',
+      // The Association, and the men its Sketch names beside it, each plainly himself by his office, his seat or his year (the
+      // cast's records, each read on its description and dates); those the index holds already are named here alone.
+      'London Working Men’s Association': 'Q16931179', ...at('Working Men’s Association', 'Q16931179', 'c02-p02', 'c03-p27'),
+      'W. Lovett': 'Q345932', Lovett: 'Q345932', 'WILLIAM LOVETT': 'Q345932', Hetherington: 'Q5722945', 'HENRY HETHERINGTON': 'Q5722945', 'JOHN JAFFRAY': 'Q6241448', 'JOHN SKELTON': 'Q123685014',
+      'J. A. Roebuck': 'Q6219504', Roebuck: 'Q6219504', 'Daniel O’Connell': 'Q314917', 'O’Connell': 'Q314917', 'Charles Hindley': 'Q5079056', Hindley: 'Q5079056', 'W. S. Crawford': 'Q8018324', Crawford: 'Q8018324',
+      'John Fielden': 'Q4484367', 'T. Wakley': 'Q334239', 'D. W. Harvey': 'Q5219087', 'T. P. Thompson': 'Q4670375', 'Colonel Thompson': 'Q4670375', 'Bowring': 'Q332508', ...at('Leader', 'Q18954358', 'c02-p02'),
+      Vincent: 'Q7940882', Cleave: 'Q6226307', Watson: 'Q16065434',
+      // The reformers of 1780 to 1792 whom the Address names.
+      'Duke of Richmond': 'Q1065334', 'Thomas Brand Hollis': 'Q7787832', 'Chas. Grey': 'Q294662', 'Earl Grey': 'Q294662', 'Thos. Erskine': 'Q332672', Mackintosh: 'Q333732', 'Society of Friends of the People': 'Q7552703',
+      // Places: the tavern and the coffee house of the two meetings, the Strand in London, Palace Yard at Westminster.
+      'Crown and Anchor': 'Q104834413', Strand: 'Q756819', 'British Coffee House': 'Q21592188', 'Cockspur Street': 'Q5139684', Westminster: 'Q189960', 'Palace Yard': 'Q3875347', 'Gray’s Inn Road': 'Q3115837', England: 'Q21',
+      // The Act of 1832, the movement, and the ballot by the Charter's own phrases for it.
+      'Reform Bill': 'Q1619120', Chartism: 'Q193974', 'Secret Voting': 'Q337987', 'Voting by Ballot': 'Q337987', 'VOTE BY BALLOT': 'Q337987', ...at('Radical', 'Q1687668', 'c03-p17'),
+      // "John Jones", "James Jones" and "William Smith" are the names in the Bill's sample forms, "Acts" are statutes, "Hon." is a title, "paper" a
+      // sessional paper; the index's Canada is the state of 1867, and the colony's own parliament of 1838 has no entry.
+      ...untag('William Smith', 'James Jones', 'John Jones', 'Acts', 'Hon', 'paper', 'Canada', 'Constable', 'Association'),
+    },
+  },
+  {
+    // The Edict of Nantes in the English of 1694 (batch 11 of the ready list, 1 January 2027): the last piece of the "Collection of
+    // Edicts" that closes the first volume of the English of Élie Benoist's History of the Famous Edict of Nantes, pages 526 to 567:
+    // the King's Edict with its registrations, the Particular Articles with the letters patent of 2 May 1598, and the two briefs of
+    // April 1598. Benoist's history and the earlier papers of the Collection (the Edict of Pacification of 1577, the articles of Nérac
+    // and of Flex, and the others) are not carried. The typed text started from the Text Creation Partnership's keyed transcription of
+    // the same printing (A27402, public domain by its CC0 mark); every page, 526 to 567, was then read against the scan's image, and
+    // the image decided. The readings put right are listed above the layout.
+    slug: 'edict-of-nantes',
+    title: 'The Edict of Nantes, with the Particular Articles and the Two Briefs (1598; English of 1694)',
+    author: { name: 'Henry IV, King of France', qid: 'Q936976', born: 1553, died: 1610 },
+    translator: null,
+    work: { qid: 'Q179788', written: 1598, published: 1599 },
+    // The years it speaks of in its own words: from the death of "the late King Henry the 2d." (1559) to the registration of 1599.
+    era: [1559, 1599],
+    scan: {
+      id: 'historyoffamouse01beno', typed: 'edict-of-nantes.txt', read: '2027-01-01',
+      from: /s\s+RdiB\s+about\s+the/, to: /The\s+End\s+of\s+the\s+firfl\s+yolumel/, agree: 0.7,
+      words: ['bill-of-rights-1689', 'magna-carta', 'the-social-contract'],
+      pages: '526-567',
+      licence: 'Internet Archive scan historyoffamouse01beno, Princeton Theological Seminary Library’s copy of The History of the Famous Edict of Nantes, volume I: London, printed for John Dunton, 1694, pages 526 to 567. '
+        + 'The text was first taken from the keyed transcription of the same printing by the Early English Books Online Text Creation Partnership (A27402), which places it in the public domain under the Creative Commons CC0 1.0 mark and is '
+        + 'credited here for its work; every page was then read against the scan’s image, and where the two differ the image decided. The spelling and the misprints of 1694 are kept. The long s is set as s; the three notes that the '
+        + 'print sets in its margin are numbered here and follow the paragraph that cites them. The print’s italics, page heads and catchwords are not carried. The text is in the public domain.',
+    },
+    published: 1694,
+    edition: 'In The History of the Famous Edict of Nantes: containing an Account of all the Persecutions, that have been in France from its First Publication to this Present Time, vol. I, “Printed first in French … And now Translated into English” (London: John Dunton, 1694), A Collection of Edicts, pp. 526–567',
+    rights: {
+      us: 'pd', uk: 'pd',
+      basis: 'King Henry IV, in whose name the Edict, the Particular Articles and the two briefs were given, died on 14 May 1610 (English Wikipedia, Henry IV of France, revision 1393343388, read 1 January 2027). The English was '
+        + 'printed in London in 1694; the royal licence printed with it is dated 30 June 1693. The title page names no translator; the dedication to the Queen, which speaks of “this Translation”, is signed “Cooke”, and nothing more of that person was '
+        + 'found. Whoever made the translation was at work by 1693 and cannot have been living seventy years ago, so no term of life plus 70 years can still run; and a work whose author is not named is protected for 70 years from its '
+        + 'publication (Copyright and Related Rights Act 2000, s.24(2), read 1 January 2027; Copyright, Designs and Patents Act 1988, s.12(3), read 25 December 2026), a term that ended with the year 1764. By its date, as every work published before 1931 is in the public domain in the United States, so is this one. '
+        + 'The keyed transcription carries the CC0 1.0 mark of the Text Creation Partnership (the header of its file A27402, read 1 January 2027).',
+      checked: '2027-01-01',
+    },
+    // No position: the site's courses do not name the Edict or Henry IV (fe/learning, searched 1 January 2027), and no source read for
+    // this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Four chapters: the Edict (its preamble, its ninety-two articles, the clauses of command, the signatures and the three
+    // registrations), the Particular Articles (fifty-six, with the letters patent of 2 May 1598 that send them to the Parliament of
+    // Paris, which the print sets under them without a heading), the first brief, whose heading is the print's, and the second, which has
+    // no heading in the print and begins a page of its own. Each article is a paragraph, numbered as the print numbers it.
+    // Put right from the image where the transcription had a gap or a slip: "him alone", "happen'd among", "Churches, Houses",
+    // "Attornies General, and", "Handicrafts-men", "Wasts, and", "Use-fruit", "they be", "Father-in-law" (XI), "for the future, We"
+    // (XXVII), "the whch Committees", "thought fit", "by the said Chamber, both" (XL), "Attorneys-General, and" (LIII), "Confiscations"
+    // (LVI), "Courts, as well", "Marks, Tracts" (LVIII), "esteem'd", "above-mention'd", "Realm, or" (LIX), "in number. Nevertheless",
+    // "Presidial-Tribunals" (LXV), "Catholicks, shall", "matter, an Assistant" (LXVII), "Dismantling" (LXXVI), "examin'd" (LXXIX), "Religon" (LXXXIV);
+    // in the Particular Articles "St. Disier", "Montesquieu", "Joyeuse", "Peronne", "contrary", "mortmain", "Legacies, Pious",
+    // "specify'd" (XLII), and in the letters patent and the second brief "causing", "April 1598,", "Sum", "from the".
+    // Kept as printed: "Remonstraces", "the the said" (X), "Ecclesistick" (XXXIV), "othe Presidents" (XXXV), "whch" (XL), "Party
+    // Cambers" (XLIX), "King Heury the 2d." (LVIII), "extraodinary" (LXXIV), "Brother-in-Law" of Henry II (LXXVI), "diliver", "pein",
+    // "Nulities", "Religon" (LXXXIV), "hear'd and approv'd", "nevertherless" (the Particular Articles' heading), the article numbered
+    // "3.", "Placs" (XII), "Aleneon" beside "Alencon" and "Barnard" beside "Bernard" (LII), "Pitou" beside "Poitou", and the two dates that do not
+    // agree: "the 15th of February, 1599" in the Edict's heading beside "the 25th of February" in the registration, and
+    // "the 30th of April, 1589" in the first brief's heading beside "This present 3d of April, 1598" in its text. A star at "Spear"
+    // (LXVIII), to which no note answers, is not set; the margin note on "Fief d'Haubert" (VII) has no star in the text and is set there.
+    layout: {
+      opens: /^The King[’']s Edict about the Pacification/,
+      sections: [
+        { heading: /^The King[’']s Edict about the Pacification/, n: 1, title: 'The King’s Edict about the Pacification of the Troubles of this Kingdom', keep: true },
+        { heading: /^Particular Articles, extracted from the General ones/, n: 2, title: 'Particular Articles', keep: true },
+        { heading: /^Brief granted by Henry the Great/, n: 3, title: 'The First Brief (3 April 1598)', keep: true },
+        { heading: /^This last day of April 1598/, n: 4, title: 'The Second Brief (30 April 1598)', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'bracket', verse: false, tables: false,
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The two kingdoms of the King's style, and France wherever the text names it: the kingdom of 1598.
+      France: 'Q70972', Navar: 'Q200262',
+      // The King of the Edict; the king he calls "Father-in-Law" (and once "Brother-in-Law") is Henry II, whose name the print once
+      // turns ("King Heury the 2d."); "the Late Queen Mother-in-Law to his Majesty" is Catherine de' Medici, Henry II's widow.
+      HENRY: 'Q936976', 'Henry the Great': 'Q936976', ...at('Henry', 'Q936976', 'c01-p101', 'c02-p59', 'c02-p62', 'c03-p03', 'c04-p02'),
+      'King Henry II': 'Q132545', 'King Heury': 'Q132545', ...at('King Henry', 'Q132545', 'c01-p14'), 'Queen Mother-in-Law': 'Q131552',
+      // The Edict itself; the earlier Edict of 1577, which confirmed the Peace of Bergerac; the wars it ends.
+      'Edict of Nantes': 'Q179788', 'Edict of Pacification': 'Q7836981', 'Edict of 1577': 'Q7836981', 'Edict of the year 1577': 'Q7836981', 'Edict in the year 1577': 'Q7836981', 'Edict of 77': 'Q7836981',
+      'Troubles of this Kingdom': 'Q673175',
+      // The two religions: "the pretended Reform'd Religion" of the text is the Reformed one, its "pretended" left outside the link.
+      'Reform’d Religion': 'Q101849', 'Reformed Religion': 'Q101849', 'Catholick Apostolick Roman Religion': 'Q9592', 'Catholick, Apostolick Roman Church': 'Q9592',
+      'Catholick, Apostolick and Roman Church': 'Q9592', 'Catholick, Apostolick and Roman Religon': 'Q9592', 'Roman Catholick Apostolick Church': 'Q9592',
+      // The courts: each Parliament the text names by its seat or its province is the Parlement (Paris and the three the cast gives);
+      // the Parliaments of Bordeaux and Grenoble have no record with an English name, so their cities are linked.
+      'Parliament of Paris': 'Q1242473', 'Parliament at Paris': 'Q1242473', 'Parliament of Thoulouse': 'Q3365529', 'Parliament of Provence': 'Q3365496', 'Parliament of Burgundy': 'Q3365504',
+      'Court of Aids': 'Q3001050', 'Courts of Aids': 'Q3001050', 'Chamber of Accounts': 'Q2948401', 'Chambers of Accounts': 'Q2948401', 'Grand Council': 'Q3113571', Tailles: 'Q1757650',
+      'Presidial Tribunals': 'Q3409253', 'Presidial-Tribunals': 'Q3409253', 'Presidial Tribunal': 'Q3409253',
+      // The places in the spelling of 1694. "Mentz", where the King's letters patent allowed the exercise, is the "Mets" of the second brief.
+      Bourdeaux: 'Q1479', Thoulouse: 'Q7880', Roan: 'Q30974', Britany: 'Q327', Guyenne: 'Q849324', Guienne: 'Q849324', Piccardy: 'Q1249603', Picardy: 'Q1249603', Lyons: 'Q456', Lyonnois: 'Q1142571', Rheims: 'Q41876',
+      Orleans: 'Q6548', Diepe: 'Q183557', 'Châlons': 'Q47135', Soissons: 'Q167152', Beauvais: 'Q174257', Mentz: 'Q22690', Mets: 'Q22690', Montpelier: 'Q6441', Avignon: 'Q6397', Agen: 'Q6625', Amiens: 'Q41604', Abbeville: 'Q28520',
+      Ardennes: 'Q151985', Flanders: 'Q157070', Rone: 'Q602', Marrennes: 'Q501910', Aleneon: 'Q181269', 'River Charante': 'Q123362',
+      ...at('Orleans', null, 'c02-p40'), ...untag('Blois'),
+      // The towns, the country and the persons the cast gives by their names of 1694, each read on its record (description, dates).
+      Sancerre: 'Q459683', Montagnac: 'Q1072128', Pimpoul: 'Q322453', Beaujolois: 'Q7179060', Perigueux: 'Q6588', Chauvigny: 'Q688473', Peronne: 'Q217768', Sens: 'Q212420', Rocroy: 'Q273702', 'St. Disier': 'Q208310', Fimes: 'Q1214970',
+      Moncornet: 'Q1158414', Morlais: 'Q202368', Quinpercorantin: 'Q342', Villemur: 'Q1371216', Carmain: 'Q1088723', 'Isle of Jourdan': 'Q735931', Alencon: 'Q181269', Vendome: 'Q214575', Chatelleraud: 'Q205576', Rovergue: 'Q590016', Loragais: 'Q1500011',
+      Flex: 'Q199409', Oleron: 'Q292568',
+      'Duke of Guise': 'Q1965530', 'Duke of Mayenne': 'Q524562', 'Duke of Joyeuse': 'Q1344917', 'Admiral de Villars': 'Q2848841', 'Marshal de la Chartres': 'Q1097246', 'Sieur de Lesdiguieres': 'Q1451233',
+      'Sieur de La Noue': 'Q1451253', 'Odet de la Noue': 'Q56180001', Forget: 'Q3385035', 'De Neufville': 'Q1741177',
+      // Words of the text that are no namesake's: offices, fees, holdings, a churchyard, and the town of Article XXIII whose name the
+      // philosopher shares; "Barcelona", in the second brief, is not the city of Spain, and its place is not certain.
+      ...untag('Council of State', 'Acts', 'Act', 'Fiefs', 'Fief', 'Judges', 'Fines', 'Paper', 'Papers', 'World', 'Office', 'Trinity', 'Faith', 'Government', 'Translation', 'Montesquieu', 'sovereignty', 'Liberty', 'Church', 'Burgundy', 'Barcelona', 'Barnard', 'Bernard', 'Poitou'),
+      // Left plain, no record read for them being certain or none being found: the Marshal of Bois-Dauphin, Francis Pitou (or Poitou), Mr. de Vierse,
+      // the Sieur de Candelay, Voysin, De la Fontaine, the parties of Articles LII and LV, Alet, Fiat, Auriac, Millant, Aubenay, Pontorson, du Paulet, Viennois.
+      // words with a capital that stand alone once the place after them is a link: offices, bounds and kin, which are no one entry's
+      ...untag('Isles', 'Jurisdiction of the Parliaments', 'Jurisdiction of the Court', 'Bailiwick', 'Bishoprick', 'Deputies of the Assembly', 'Expeditions of the Chancery of the Chamber',
+        'Extent of the Seneschalship', 'Pay-master of the Salaries of the Chamber', 'Province', 'Reduction of the City', 'Son', 'Vice-Comty', 'Vice-county'),
+    },
+  },
+  {
+    // The Act of 1833 that ended slavery in most of the British Empire (batch 11 of the ready list, 1 January 2027), whole and as enacted: the chapter number, the
+    // long title with the day of the Royal Assent, the recitals and the sixty-six sections. legislation.gov.uk keeps the original print
+    // only as a PDF and answered 503 on 1 January 2027 (10:45, 10:55 and 12:13 UTC), so the text was taken from the King's Printers' octavo of
+    // the year's Acts, every page read against its image, and compared letter by letter with their quarto (the Internet Archive's
+    // the-statutes-of-the-united-kingdom-of-great-britain-and-ireland.-3-4-william-iv.-1833).
+    slug: 'slavery-abolition-act-1833',
+    title: 'The Slavery Abolition Act 1833 (28 August 1833)',
+    author: { name: 'The Parliament of the United Kingdom', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q487420, Slavery Abolition Act 1833 ("Act of the Parliament of the United Kingdom abolishing slavery in the
+    // British Empire"), read 1 January 2027.
+    work: { qid: 'Q487420', written: 1833, published: 1833 },
+    // The years it speaks of in its own words: from the statute of the thirteenth and fourteenth years of Charles the Second (1662) to 1
+    // August 1840, the last day of the longer apprenticeship.
+    era: [1662, 1840],
+    scan: {
+      id: 'acollectionpubl16britgoog', typed: 'slavery-abolition-act-1833.txt', read: '2027-01-01',
+      from: /CAP\.\s+LXXIII\.\s+An\s+Act\s+for\s+the\s+Abolition/, to: /iNo\.\s+48\.\s+PHce/, agree: 0.95,
+      words: ['bill-of-rights-1689', 'importation-act-1846', 'parliament-act-1911', 'the-peoples-charter'],
+      pages: '729-753',
+      licence: 'Internet Archive scan acollectionpubl16britgoog, a copy digitised by Google (the record does not name its library) of A Collection of the Public General Statutes passed in the Third and Fourth Year of the Reign of His '
+        + 'Majesty King William the Fourth, 1833 (London: George Eyre and Andrew Spottiswoode, Printers to the King’s most Excellent Majesty), pages 729 to 753. Every page was read against its image, and the text was compared letter by '
+        + 'letter with the same printers’ other edition of the year’s statutes (the Internet Archive’s scan of The Statutes of the United Kingdom of Great Britain and Ireland, 3 & 4 William IV, 1833). The slips of the print are kept: '
+        + 'section IV has “Three distinct Clauses” where the other edition has “Classes”, and section XV “any Persons or Persons”. A recital that the print marks with a quotation mark at every line has one at its '
+        + 'start and one at its end. The side notes, running heads, page numbers, signatures, catchwords and prices of the print, and its italics, are not carried. The text is in the public domain.',
+    },
+    published: 1833,
+    edition: 'The Act as enacted, 3 & 4 Will. 4 c. 73, in A Collection of the Public General Statutes passed in the Third and Fourth Year of the Reign of His Majesty King William the Fourth (London: George Eyre and Andrew Spottiswoode, Printers to the King’s most Excellent Majesty, 1833), pp. 729–753',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: it runs from the Act (officialTerms), by the rules the Parliament Act 1911's entry read.
+      official: [
+        // (legislation.gov.uk answered 503 on 1 January 2027, so the rule is as it was read on that page on 23 December 2026)
+        { where: 'United Kingdom', ended: 1883, read: '2026-12-23', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/164',
+          rule: 'an Act of Parliament given the Royal Assent on 28 August 1833: under the Copyright, Designs and Patents Act 1988, section 164(2)(a), '
+            + 'which Schedule 1, paragraph 42(1), applies to existing Acts, a copyright in it could last no longer than the end of 50 years from the end of the year of '
+            + 'the Royal Assent, so to the end of 1883' },
+        { where: 'Ireland', ended: 1903, read: '2027-01-01', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an Act names no author, an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related '
+            + 'Rights Act 2000, s.24(2)), so, made and printed in 1833, to 1903' },
+      ],
+      basis: 'An Act of Parliament is an official act and names no author: no life measures its term. The Slavery Abolition Act 1833 was given the Royal Assent on 28 August 1833, the day its own title carries, and printed by the King’s '
+        + 'Printers that year. In the United Kingdom a copyright in it (the Copyright, Designs and Patents Act 1988, section 164(2)(a), which Schedule 1, paragraph 42(1), applies to existing Acts) could last no longer than the end of 50 years from '
+        + 'the end of the year of the Royal Assent, so to the end of 1883. In Ireland its term as an anonymous work (70 years after it was made available: Copyright and Related Rights Act 2000, s.24(2)) ended in 1903. The edition was published in 1833, '
+        + 'and every work published before 1931 is in the public domain in the United States. The page that Google puts before its scans asks for non-commercial use, a request and not a licence; that page is not carried.',
+      checked: '2027-01-01',
+    },
+    // The context mark (BI-32; the card asks for it, since the Act pays the owners of slaves): the class is English Wikipedia's lead; what the
+    // Act did is read in its own sections, in its own terms; its repeal, and that the compensation was not for the slaves, in the article.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'an act of the Parliament of the United Kingdom which abolished slavery in the British Empire by way of compensated emancipation', source: { name: 'English Wikipedia, Slavery Abolition Act 1833', url: 'https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833', read: '2027-01-01', locator: 'the lead (revision 1391161235)' } },
+      facts: [
+        { text: 'The Act declares slavery abolished and unlawful throughout the British Colonies, Plantations, and Possessions Abroad from 1 August 1834, and every person then held in slavery there free from that day, subject to the obligations it imposes on apprenticed Labourers (section XII).',
+          source: { name: 'the Act itself (Internet Archive scan acollectionpubl16britgoog)', url: 'https://archive.org/details/acollectionpubl16britgoog', read: '2027-01-01' } },
+        { text: 'Registered slaves of six years of age or upwards became apprenticed Labourers on that day, and whoever would have been entitled to their services as slaves stayed entitled to them (sections I and II): at the longest to 1 August 1840 for a prædial Labourer, usually employed in agriculture or the manufacture of colonial produce, and to 1 August 1838 for a non-prædial one (sections IV to VI).',
+          source: { name: 'the Act itself (Internet Archive scan acollectionpubl16britgoog)', url: 'https://archive.org/details/acollectionpubl16britgoog', read: '2027-01-01' } },
+        { text: 'It grants twenty millions pounds sterling towards compensating “the Persons at present entitled to the Services of the Slaves” for the loss of those services (section XXIV), in nineteen shares, one for each of the colonies it names (section XLV).',
+          source: { name: 'the Act itself (Internet Archive scan acollectionpubl16britgoog)', url: 'https://archive.org/details/acollectionpubl16britgoog', read: '2027-01-01' } },
+        { text: 'That compensation was for the owners of slaves; the Act provided none for the slaves.',
+          source: { name: 'English Wikipedia, Slavery Abolition Act 1833', url: 'https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833', read: '2027-01-01' } },
+        { text: 'Nothing in it extends to the territories in the possession of the East India Company, to the Island of Ceylon or to the Island of Saint Helena (section LXIV).',
+          source: { name: 'the Act itself (Internet Archive scan acollectionpubl16britgoog)', url: 'https://archive.org/details/acollectionpubl16britgoog', read: '2027-01-01' } },
+        { text: 'The whole Act was repealed by the Statute Law (Repeals) Act 1998, in force from 19 November 1998.',
+          source: { name: 'English Wikipedia, Slavery Abolition Act 1833', url: 'https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833', read: '2027-01-01' } },
+      ],
+    },
+    // No position: an Act is the act of its makers, not a work of argument by an author; the site's courses do not name it
+    // (fe/learning, searched 1 January 2027), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Four chapters, by what the sections do (the print has no divisions, and the chapters' titles are this shelf's): the end of slavery and
+    // the apprenticeship, the loan of twenty millions, the Commissioners and their awards, the last provisions. The print gives the first
+    // section no number. Kept as printed: "Three distinct Clauses" (IV), "any Persons or Persons" (XV), "the Purchase by any such apprenticed
+    // Labourer or his or her Discharge" (XVI), "Twenty Millions Pounds Sterling" (XXIV), "authorized so to do or execute" (XXXVI), "confirm and annul" (XLIX),
+    // "North Briton" (LXI), and the spellings "Expences", "inrolled", "seised". Not taken: nothing; specks and broken commas
+    // of the print are read as the letter or the stop they stand for.
+    layout: {
+      opens: /^CAP\. LXXIII\.$/,
+      sections: [
+        { heading: /^CAP\. LXXIII\.$/, n: 1, title: 'The Abolition of Slavery and the Apprenticeship (sections I to XXIII)', keep: true },
+        { heading: /^XXIV\. /, n: 2, title: 'The Twenty Millions (sections XXIV to XXXII)', keep: true },
+        { heading: /^XXXIII\. /, n: 3, title: 'The Commissioners of Compensation (sections XXXIII to LX)', keep: true },
+        { heading: /^LXI\. /, n: 4, title: 'Other Provisions (sections LXI to LXVI)', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      verse: false,
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Parliament and its two Houses, as the Importation Act's entry names them; the United Kingdom of 1801 to 1922 and the Ireland in it;
+      // Great Britain and England the island and the country the Act's provisions name beside Ireland and Scotland.
+      Parliament: 'Q11010', 'House of Parliament': 'Q11010', 'Houses of Parliament': 'Q11010', 'Lords Spiritual and Temporal': 'Q11007', Commons: 'Q11005',
+      'United Kingdom of Great Britain and Ireland': 'Q174193', 'United Kingdom': 'Q174193', 'Great Britain': 'Q23666', Ireland: 'Q57695350', England: 'Q21', Scotland: 'Q22',
+      ...at('Great Britain and Ireland', 'Q174193', 'c02-p01#1'), London: 'Q84', Dublin: 'Q1761', Westminster: 'Q189960', 'Bank of England': 'Q183231', 'Consolidated Fund': null,
+      'His Majesty’s Treasury': 'Q578269', 'British Colonies, Plantations, and Possessions Abroad': 'Q8680',
+      // The colonies of 1833 by the colony's own item where the index has one (Jamaica, British Guiana, the Cape, Ceylon), and by the island's
+      // where the name is the island's (Antigua, Montserrat, Nevis, Saint Christopher's, Grenada, Tobago, Trinidad, Mauritius, Bermuda, Saint Helena). The
+      // Bahama Islands, the Virgin Islands, Dominica, Barbadoes, Saint Vincent's and Saint Lucia are left plain: the index knows them only
+      // as states of today, or not at all.
+      Jamaica: 'Q2526023', 'British Guiana': 'Q918126', 'Cape of Good Hope': 'Q370736', Ceylon: 'Q918153', 'Bermuda Islands': 'Q23635', Antigua: 'Q316390', Montserrat: 'Q13353', Nevis: 'Q207794',
+      'Saint Christopher’s': 'Q204989', Grenada: 'Q3116419', Tobago: 'Q185111', Trinidad: 'Q128323', Mauritius: 'Q2656389', 'Saint Helena': 'Q34497', 'East India Company': 'Q83164',
+      'Abolition of Slavery': 'Q2966922',
+      ...untag('Bahama Islands', 'Virgin Islands', 'Dominica', 'Barbadoes', 'Saint Vincent’s', 'Saint Lucia'),
+      // The kings and queens whose statutes it recites, each fixed by the sentence; "His Majesty" is the Crown and stays plain.
+      'King William the Fourth': 'Q130822', 'King George the Fourth': 'Q130586', 'King George the Third': 'Q127318', 'King Charles the Second': 'Q122553', 'King William and': null,
+      'Queen Mary': 'Q130812', 'Queen Anne': 'Q119702', ...at('King William', 'Q129987', 'c04-p01'), 'Church of England': 'Q82708', Quakers: 'Q170208', 'Protestant Dissenters': 'Q1195178',
+      // The court and the Gazette; Honduras is the British settlement there, afterwards British Honduras.
+      'King’s Bench': 'Q5178387', 'London Gazette': 'Q1137581', Honduras: 'Q1643555',
+      // common words of an Act, which the index holds as something else
+      ...untag('Paper', 'Liberty', 'Council', 'Colony', 'Acts', 'Evidence', 'Ground', 'Fines', 'Tenth', 'Judges', 'King’s', 'Division', 'Parish', 'District', 'His Majesty', 'Labour', 'Action', 'Naval', 'High Court', 'North'),
+      // words with a capital that stand alone once the Privy Council and Parliament after them are links
+      ...untag('Advice of His', 'Session'),
+    },
+  },
+  {
+    // The Reform Act of 1832 (batch 11 of the ready list, 1 January 2027), whole and as enacted: the chapter number, the long title with the day of the Royal
+    // Assent, the recital, the eighty-two sections and the Schedules (A.) to (L.). legislation.gov.uk answered 503 on 1 January 2027, so the
+    // text was taken from the King's Printers' separate print of the Act, every page read against its image; their octavo of the year's Acts
+    // (the Internet Archive's statutesunitedk21britgoog) confirms its eighty-two sections and its Schedules from (A.) to (L.).
+    slug: 'representation-of-the-people-act-1832',
+    title: 'The Representation of the People Act 1832 (the Reform Act, 7 June 1832)',
+    author: { name: 'The Parliament of the United Kingdom', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q1619120, Representation of the People Act 1832 ("UK law reforming the electoral system of England and Wales"),
+    // read 1 January 2027.
+    work: { qid: 'Q1619120', written: 1832, published: 1832 },
+    // The years it speaks of in its own words: from the Act of the sixth year of George the Fourth for lighting Rochdale (1825) to 1 November
+    // 1833, the day before which the first register of voters was to be used (section LIV).
+    era: [1825, 1833],
+    scan: {
+      id: 'acttoamendrepres00grea', typed: 'representation-of-the-people-act-1832.txt', read: '2027-01-01',
+      from: /CAP,\s+XLV\.\s+An\s+Act\s+to\s+amend/, to: /LONDON :\s+Printed\s+by\s+George\s+Eyre/, agree: 0.9,
+      words: ['bill-of-rights-1689', 'slavery-abolition-act-1833', 'parliament-act-1911', 'the-peoples-charter'],
+      pages: '1-115',
+      licence: 'Internet Archive scan acttoamendrepres00grea, from a copy in the Harold B. Lee Library of Brigham Young University, of An Act to amend the Representation of the People in England and Wales. With an Abstract (London: '
+        + 'printed by George Eyre and Andrew Spottiswoode, Printers to the King’s most Excellent Majesty, 1835), pages 1 to 115. Every page was read against its image. The print is kept as it stands: it has Malmesbury in one place and '
+        + 'Malmsbury in others, Devenport in Schedule (L.) for Devonport, and brackets left open or never opened in section XXXIII and in three of the forms. The blanks that the forms leave for a name or a date are shown as '
+        + 'a long dash. In the tables the braces that join lines are dropped, and the lines they join follow one another. The abstract, the side notes, running heads, page numbers and signatures of the print, and its '
+        + 'italics, are not carried. The text is in the public domain.',
+    },
+    published: 1835,
+    edition: 'The Act as enacted, 2 & 3 Will. 4 c. 45, with its Schedules (A.) to (L.), in An Act to amend the Representation of the People in England and Wales. With an Abstract (London: George Eyre and Andrew Spottiswoode, Printers to the King’s most Excellent Majesty, 1835), pp. 1–115',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: it runs from the Act (officialTerms), by the rules the Parliament Act 1911's entry read.
+      official: [
+        // (legislation.gov.uk answered 503 on 1 January 2027, so the rule is as it was read on that page on 23 December 2026)
+        { where: 'United Kingdom', ended: 1882, read: '2026-12-23', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/164',
+          rule: 'an Act of Parliament given the Royal Assent on 7 June 1832: under the Copyright, Designs and Patents Act 1988, section 164(2)(a), '
+            + 'which Schedule 1, paragraph 42(1), applies to existing Acts, a copyright in it could last no longer than the end of 50 years from the end of the year of '
+            + 'the Royal Assent, so to the end of 1882' },
+        { where: 'Ireland', ended: 1902, read: '2027-01-01', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an Act names no author, an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related '
+            + 'Rights Act 2000, s.24(2)), so, made and printed in 1832, to 1902' },
+      ],
+      basis: 'An Act of Parliament is an official act and names no author: no life measures its term. The Representation of the People Act 1832 was given the Royal Assent on 7 June 1832, the day its own title carries. '
+        + 'In the United Kingdom a copyright in it (the Copyright, Designs and Patents Act 1988, section 164(2)(a), which Schedule 1, paragraph 42(1), applies to existing Acts) could last no longer than the end of 50 years from '
+        + 'the end of the year of the Royal Assent, so to the end of 1882. In Ireland its term as an anonymous work (70 years after it was made available: Copyright and Related Rights Act 2000, s.24(2)) ended in 1902. The edition was published in 1835 by the '
+        + 'King’s Printers, and every work published before 1931 is in the public domain in the United States.',
+      checked: '2027-01-01',
+    },
+    // No position: an Act is the act of its makers, not a work of argument by an author; the site's courses do not name it
+    // (fe/learning, searched 1 January 2027), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Six chapters, by what the sections do (the print has no divisions, and the chapters' titles are this shelf's). The print gives the
+    // first section no number. Kept as printed: "Malmsbury" (V, XXXIV) beside "Malmesbury" (II and Schedule B), "Beverly" (XII),
+    // the open bracket of XXXIII, "Three clear Days Notice" (L), "Newcastle upon Tyne" (XLIX) beside "Newcastle-upon-Tyne" (Schedule G),
+    // "Devenport" (Schedule L), and the brackets wanting in Schedule (H.) No. 6 and Schedule (I.) Nos. 1 and 4.
+    layout: {
+      opens: /^CAP\. XLV\.$/,
+      sections: [
+        { heading: /^CAP\. XLV\.$/, n: 1, title: 'The Boroughs and the Counties (sections I to XVII)', keep: true },
+        { heading: /^XVIII\. /, n: 2, title: 'The Right of Voting (sections XVIII to XXXVI)', keep: true },
+        { heading: /^XXXVII\. /, n: 3, title: 'The Lists and the Register of Voters (sections XXXVII to LVII)', keep: true },
+        { heading: /^LVIII\. /, n: 4, title: 'The Poll and Other Provisions (sections LVIII to LXXXII)', keep: true },
+        { heading: /^SCHEDULES to which/, n: 5, title: 'Schedules (A.) to (G.): the Boroughs and Counties', keep: true },
+        { heading: /^SCHEDULE \(H\.\)$/, n: 6, title: 'Schedules (H.) to (L.): the Forms and the New Boundaries', keep: true },
+      ],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      verse: false,
+      tables: 'gaps',
+    },
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Parliament and its Commons, the United Kingdom of 1801 to 1922 (section LXXV), England and Wales the countries.
+      Parliament: 'Q11010', 'House of Parliament': 'Q11010', 'Lords Spiritual and Temporal': 'Q11007', Commons: 'Q11005', 'House of Commons': 'Q11005', 'United Kingdom': 'Q174193', England: 'Q21', Wales: 'Q25',
+      'Representation of the People': 'Q1619120', 'King William the Fourth': 'Q130822', 'His Majesty’s Treasury': 'Q578269', 'King’s Bench': 'Q5178387', Quaker: 'Q170208', Moravian: 'Q159318',
+      // The two Universities beside the City of Oxford and the Town of Cambridge (section LXXVIII).
+      'City of Oxford': 'Q34217', 'Town of Cambridge': 'Q350', Oxford: 'Q34433', Cambridge: 'Q35794',
+      // London and what stands in it or by it.
+      'City of London': 'Q23311', London: 'Q84', Westminster: 'Q189960', Greenwich: 'Q179385', Lambeth: 'Q148349', 'Maryle-bone': 'Q123634', 'Mary-le-bone': 'Q123634', Marylebone: 'Q123634', Woolwich: 'Q1006232', Thames: 'Q19686',
+      'River Medway': 'Q1434222', Cheapside: 'Q1068693', 'Fleet Street': 'Q846686', 'Lincoln’s Inn': 'Q69482',
+      // The towns and counties the index holds, each fixed by the county the Act prints beside it. Bradford is the Yorkshire town; the township
+      // of that name in Schedule (L.) belongs to Manchester.
+      Manchester: 'Q18125', Birmingham: 'Q2256', Leeds: 'Q39121', Sheffield: 'Q42448', Sunderland: 'Q188304', Wolverhampton: 'Q126269', Bolton: 'Q184579', Blackburn: 'Q188313', Brighton: 'Q131491', Brighthelmstone: 'Q131491',
+      Halifax: 'Q826561', Oldham: 'Q202628', Huddersfield: 'Q201812', Rochdale: 'Q474605', Swansea: 'Q23051', Falmouth: 'Q478029', Sandwich: 'Q26163', 'Cinque Ports': 'Q748895', 'Berwick-upon-Tweed': 'Q504678',
+      Bradford: null, ...at('Bradford', 'Q22905', 'c01-p06', 'c05-v07', 'c06-v97#1'), 'City of York': 'Q42462', 'County of York': 'Q163', 'York and Ainsty': 'Q42462', York: null, Canterbury: 'Q29303', Chester: 'Q170263', Gloucester: 'Q170497',
+      'Newcastle upon Tyne': 'Q1425428', 'Newcastle-upon-Tyne': 'Q1425428', 'County of Southampton': 'Q23204', Southampton: 'Q79848', 'City of Bristol': 'Q23154', 'County of Nottingham': 'Q23092',
+      Yorkshire: 'Q163', Lancashire: 'Q23077', Middlesex: 'Q19186', 'Isle of Wight': 'Q9679', Westmoreland: 'Q23326', Cornwall: 'Q23148', Berkshire: 'Q23220', Devonshire: 'Q23156', Hampshire: 'Q23204', Hertfordshire: 'Q3410', Kent: 'Q23298',
+      Norfolk: 'Q67535211', Northamptonshire: 'Q23115', Northumberland: 'Q23079', Nottinghamshire: 'Q23092', Oxfordshire: 'Q23169', Shropshire: 'Q23103', Somersetshire: 'Q23157', Staffordshire: 'Q23105', Surrey: 'Q23276', Sussex: 'Q23346',
+      Anglesey: 'Q168159', 'West Riding': 'Q1934075',
+      // The boroughs and the towns this book brings in by its cast, in the Act's spellings (each read against the county or the neighbours the Act names).
+      'Old Sarum': 'Q782719', Midshall: 'Q11783583', Gatton: 'Q5527519', Dunwich: 'Q188020', Ludgershall: 'Q643318', 'St. Mawe’s': 'Q993884',
+      Beeralston: 'Q1241007', 'St. Germain’s': 'Q1322462', Blechingley: 'Q3476851', Aldborough: 'Q3362320', Camelford: 'Q1026561', Hindon: 'Q4354011',
+      'Corfe Castle': 'Q13341461', Bedwin: 'Q995623', Yarmouth: 'Q921984', Queenborough: 'Q587299', 'Castle Rising': 'Q4218940',
+      'East Grinstead': 'Q1277887', 'Higham Ferrers': 'Q2324875', Wendover: 'Q2569184', Weobly: 'Q1998959', Winchelsea: 'Q1026871', Tregony: 'Q7837872',
+      Haslemere: 'Q2449644', Saltash: 'Q1994597', Orford: 'Q2486348', Callington: 'Q2045500', Ilchester: 'Q1244536', Boroughbridge: 'Q2569056',
+      Stockbridge: 'Q547492', Hedon: 'Q2569160', Plympton: 'Q7205889', Seaford: 'Q1640242', Heytesbury: 'Q5749803', Steyning: 'Q610998',
+      Whitchurch: 'Q632258', 'Wootton Bassett': 'Q665001', Downton: 'Q2110657', Fowey: 'Q1025790', 'Milborne Port': 'Q2081145', Aldeburgh: 'Q2077402',
+      Minehead: 'Q1020217', 'Bishop’s Castle': 'Q2469037', Okehampton: 'Q1234883', Appleby: 'Q621540', Lostwithiel: 'Q723517', Brackley: 'Q671557',
+      Amersham: 'Q470188', Petersfield: 'Q1247815', Ashburton: 'Q724915', Eye: 'Q777509', Westbury: 'Q1234797', Wareham: 'Q387419', Midhurst: 'Q1700135',
+      Woodstock: 'Q752111', Wilton: 'Q1018668', Malmesbury: 'Q570153', Malmsbury: 'Q570153', Liskeard: 'Q2019908', Reigate: 'Q1018418', Hythe: 'Q967166',
+      Droitwich: 'Q1260116', 'Lyme Regis': 'Q82490', Launceston: 'Q287590', Shaftesbury: 'Q631444', Thirsk: 'Q641274', Christchurch: 'Q925424',
+      Horsham: 'Q177544', 'Great Grimsby': 'Q179406', Calne: 'Q1235307', Arundel: 'Q716658', 'St. Ives': 'Q724182', Rye: 'Q1020800', Clitheroe: 'Q1008765',
+      Morpeth: 'Q736785', Helston: 'Q1012535', 'North Allerton': 'Q920381', Wallingford: 'Q988100', Dartmouth: 'Q1007083', Devonport: 'Q1245018',
+      Finsbury: 'Q1817328', Macclesfield: 'Q868637', Stockport: 'Q18655', 'Stoke-upon-Trent': 'Q727839', Stroud: 'Q281749', 'Ashton-under-Lyne': 'Q659803',
+      Bury: 'Q47822', Chatham: 'Q729006', Cheltenham: 'Q206988', Dudley: 'Q213832', Frome: 'Q1242441', Gateshead: 'Q216372', Kidderminster: 'Q844062',
+      Kendal: 'Q994575', Salford: 'Q47952', 'South Shields': 'Q279000', Wakefield: 'Q216638', Walsall: 'Q504530', Warrington: 'Q215733', Whitby: 'Q852778',
+      Whitehaven: 'Q1012481', 'Merthyr Tydvil': 'Q752762', Aberystwith: 'Q213154', Lampeter: 'Q728477', Adpar: 'Q3400150', Caermarthen: 'Q835835',
+      Pwllheli: 'Q1025821', Nevin: 'Q1974260', Conway: 'Q634054', Criccieth: 'Q1139893', Ruthin: 'Q1013633', Holt: 'Q5884520', Denbigh: 'Q1186888',
+      Rhyddlan: 'Q1807193', Overton: 'Q7114024', Caerwis: 'Q3401109', Caergwrley: 'Q2483466', Cowbridge: 'Q2145305', Llantrissent: 'Q2330789',
+      Cardiff: 'Q10690', Tenby: 'Q558878', Wiston: 'Q384219', Knighton: 'Q2254730', Rhayder: 'Q1681386', Kevinleece: 'Q31061926', Knucklas: 'Q6423716',
+      Usk: 'Q573757', Monmouth: 'Q156990', Loughor: 'Q3359375', Neath: 'Q2003342', Aberavon: 'Q2588227', 'Ken-fig': 'Q6389161', 'New Shoreham': 'Q770599',
+      Cricklade: 'Q533456', Aylesbury: 'Q213474', 'East Retford': 'Q2462685', Penryn: 'Q1025788', Lindsey: 'Q441499', Kesteven: 'Q1739843',
+      Holland: 'Q1624738', 'Kingston-upon-Hull': 'Q128147', Brecon: 'Q904472', Durham: 'Q23082', Glamorganshire: 'Q870815', Pembrokeshire: 'Q85631787',
+      Rochester: 'Q507517', Guildhall: 'Q81279', 'Royal Exchange': 'Q1241240', Wiltshire: 'Q23183', Dorsetshire: 'Q23159', Worcestershire: 'Q23135',
+      Gloucestershire: 'Q23165', Warwickshire: 'Q23140', Herefordshire: 'Q23129', Cheshire: 'Q23064', Buckinghamshire: 'Q23229', Cumberland: 'Q23360',
+      Lincolnshire: 'Q23090', 'County of Lincoln': 'Q23090', Suffolk: 'Q23111',
+      Bramber: 'Q897542', 'Great Bedwin': 'Q995623', 'Rape of Bramber': null,
+      // Carmarthen and Denbigh are counties in section XV, and the Guildhall of Schedule (E. 2.) is that of Pwllheli, not of London.
+      Carmarthen: null, 'c01-p18: Denbigh': null, 'c05-v13: Guildhall': null,
+      // Left plain: the names the Act gives to more than one place (Newport, Newtown, Newton, Looe) or to a place and a county at once (Lincoln), the towns it
+      // names once that the index does not hold, and the parishes and townships of Schedule (L.).
+      ...untag('Newport', 'Newtown', 'Newton', 'Looe', 'West Looe', 'East Looe', 'Essex', 'Preston', 'Lancaster', 'Lincoln', 'Worcester', 'Nottingham', 'Bloomsbury', 'Trinity', 'Montgomery', 'Milford', 'Tynemouth'),
+      // words with a capital that stand alone once the place after them is a link
+      ...untag('Boroughreeve', 'Boundary of the City', 'County of the Town', 'Returning Officer of the Borough', 'Great'),
+      // the electors of the forms (John Adams, John Edwards and the rest) are examples, not the persons of those names whom the index holds
+      ...untag('John Adams', 'Adams', 'John Edwards', 'Edwards', 'William Ball', 'William Baker', 'Thomas Bates', 'Bates', 'John Allen', 'Allen', 'Alley', 'Ashton', 'Atkinson', 'Bull', 'Boyce'),
+      // common words of an Act, which the index holds as something else
+      ...untag('Paper', 'Liberty', 'Liberties', 'Council', 'Colony', 'Acts', 'Evidence', 'Ground', 'Fines', 'Judges', 'King’s', 'Division', 'Parish', 'District', 'His Majesty', 'Action', 'Naval', 'High Court', 'North', 'Tower', 'Rolls', 'Inn'),
+    },
+  },
+  {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
     // types them from a scan of that edition.
@@ -20578,6 +21018,8 @@ const DEATH_SOURCES = {
     + 'eBook #37115, gives 1804–1873; all read 26 December 2026',
   'Woodrow Wilson': `${wdLater('Q34296', 1924, '17 December 2026')}; Wikisource, Author:Thomas Woodrow Wilson, gives the same year, read the same day`,
   // Step 8, the D3 order's item 1, second batch (23 December 2026).
+  // Batch 11 (1 January 2027): in whose name the Edict of Nantes was given.
+  'Henry IV, King of France': `${wdLater('Q936976', 1610, '1 January 2027')} (14 May 1610, through the cast's Wikidata client); English Wikipedia, Henry IV of France (revision 1393343388), the infobox: 13 December 1553 – 14 May 1610, read the same day`,
   'John, King of England': `${wdLater('Q129308', 1216, '23 December 2026')} (19 October 1216, through the cast's Wikidata client); English Wikipedia, John, King of England (revision 1386781706), the lead and the infobox: Christmastide 1166/7 – 19 October 1216, read the same day`,
   'W. S. McKechnie': 'English Wikipedia, William Sharp McKechnie (revision 1390048734), the lead and the infobox: 2 September 1863 – 2 July 1930; '
     + 'Wikisource, Author:William Sharp McKechnie (revision 10804589), gives 1930; both read 23 December 2026',

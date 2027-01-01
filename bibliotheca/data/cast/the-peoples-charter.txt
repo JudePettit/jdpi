@@ -1,0 +1,255 @@
+The People’s Charter, with the Address to the Radical Reformers and a Brief Sketch of its Origin (1838; printing of 1848): the cast — 140 names the lake does not know, seen at least once (Wikidata: 0 requests, 973 answers from the cache)
+  resolved 35 into 35 records: 29 auto (fed to the lake), 6 review (fed once a human flips them); 72 unresolved; 33 skipped by the overrides
+  threshold 0.75; 71 overrides; era 1780–1848, names bound to 1848 (1838 for a name only a note uses)
+
+Auto: fed to the lake: 29
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.73  Q16931179  organisation             London Working Men’s Association (4)            London Working Men's Association — 19th-century British socialist organisation
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.81  Q22889     polity       43–         Bath (2)                                        Bath — city in Somerset, England, United Kingdom
+  0.79  Q2256      polity       601–        Birmingham (2)                                  Birmingham — large city in the West Midlands region of England; classed as the 'second city' of th
+  0.52  Q21592188  null                     British Coffee House (1)                        British Coffee House — Historical coffee house
+  0.73  Q5079056   person       1796–1857   Charles Hindley (1)                             Charles Hindley — British politician
+  0.81  Q438131    person       1749–1806   Charles James Fox (1)                           Charles James Fox — British Whig statesman (1749–1806)
+  0.56  Q6226307   person       1790–1847   Cleave (1)                                      John Cleave — British Chartist leader, printer and newspaper publisher
+  0.54  Q5139684   null                     Cockspur Street (1)                             Cockspur Street — short thoroughfare in the City of Westminster, London
+  0.30  Q104834413 null                     Crown and Anchor (1)                            Crown and Anchor, Strand — 18th- and 19th-century London pub known for political meetings
+  0.71  Q5219087   person       1786–1863   D. W. Harvey (1)                                Daniel Whittle Harvey — British politician
+  0.78  Q314917    person       1775–1847   Daniel O’Connell (1)                            Daniel O'Connell — Irish political leader (1775–1847)
+  0.55  Q3115837   null                     Gray’s Inn Road (1)                             Gray's Inn Road — important road in the Bloomsbury district of Central London
+  0.65  Q5722945   person       1792–1849   HENRY HETHERINGTON (1)                          Henry Hetherington — British blasphemer
+  0.57  Q6241448   person       1811–1869   JOHN JAFFRAY (1)                                John Jaffray — English bookbinder and Chartist
+  0.57  Q123685014 person       1805–1880   JOHN SKELTON (1)                                John Skelton — British herbal practitioner
+  0.49  Q333732    person       1765–1832   Mackintosh (1)                                  James Mackintosh — British politician (1765-1832)
+  0.51  Q18954358  person       1810–1903   Messrs. O’Connell, Roebuck, Leader (1)          John Temple Leader — English politician and connoisseur of the arts
+  0.55  Q345932    person       1800–1877   Mr. W. Lovett (1)                               William Lovett — British activist (1800-1877)
+  0.46  Q3875347   null                     Palace Yard (1)                                 New Palace Yard — enclosed square at the north of the Palace of Westminster in London, England
+  0.50  Q7552703   organisation 1792–       Society of Friends of the People (1)            Society of the Friends of the People — an association formed in Great Britain as far back as 1792 
+  0.65  Q4670375   person       1783–1869   T. P. Thompson (1)                              Thomas Perronet Thompson — British parliamentarian, Governor of Sierra Leone and radical reformer 
+  0.54  Q334239    person       1795–1862   T. Wakley (1)                                   Thomas Wakley — English surgeon and reformer (died 1862)
+  0.73  Q7787832   person       1719–1804   Thomas Brand Hollis (1)                         Thomas Brand Hollis — British political radical
+  0.54  Q332672    person       1750–1823   Thos. Erskine (1)                               Thomas Erskine, 1st Baron Erskine — British politician (1750-1823)
+  0.56  Q7940882   person       1813–1878   Vincent (1)                                     Henry Vincent — British chartist (1813-1878)
+  0.51  Q8018324   person       1780–1861   W. S. Crawford (1)                              William Sharman Crawford — British politician (1781-1861)
+  0.43  Q16065434  person       1799–1874   Watson (1)                                      James Watson — English radical publisher, activist and Chartist
+  0.75  Q130822    person       1765–1837   William IV (1)                                  William IV — King of the United Kingdom and Hanover from 1830 to 1837
+
+Review: not fed until a human flips them (overrides): 6
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.67  Q4670375   person       1783–1869   Colonel Thompson (1)                            Thomas Perronet Thompson — British parliamentarian, Governor of Sierra Leone and radical reformer 
+        the name’s words are in its name; 1783–1869, in the era 1780–1848; 6 sitelinks; 1 mention; no other candidate
+  0.59  Q5219087   person       1786–1863   Harvey (1)                                      Daniel Whittle Harvey — British politician
+        the name is one word of its name; 1786–1863, in the era 1780–1848; 4 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 4 sites
+  0.59  Q5722945   person       1792–1849   Hetherington (1)                                Henry Hetherington — British blasphemer
+        the name is one word of its name; 1792–1849, in the era 1780–1848; 4 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 4 sites
+  0.57  Q5079056   person       1796–1857   Hindley (1)                                     Charles Hindley — British politician
+        the name is one word of its name; 1796–1857, in the era 1780–1848; 2 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 2 sites
+  0.59  Q21676450  work         1706–       Six Members (1)                                 Six members of the Bruges Guild of Seamen before their Patron Saint Clement — painting by Joseph v
+        the name’s words are in its name; 1706, before the era; 0 sitelinks; 1 mention; no other candidate
+  0.73  Q345932    person       1800–1877   WILLIAM LOVETT (1)                              William Lovett — British activist (1800-1877)
+        the name is its label; 1800–1877, in the era 1780–1848; 16 sitelinks; 1 mention; next: Q98672529 William Lovett
+
+Book-only names: 21, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "London Working Men’s Association": 'Q16931179', // London Working Men's Association (in the shelf)
+  "British Coffee House": 'Q21592188', // British Coffee House (in the shelf)
+  "Charles Hindley": 'Q5079056', // Charles Hindley (in the shelf)
+  "Cleave": 'Q6226307', // John Cleave (in the shelf)
+  "Cockspur Street": 'Q5139684', // Cockspur Street (in the shelf)
+  "Gray’s Inn Road": 'Q3115837', // Gray's Inn Road (in the shelf)
+  "HENRY HETHERINGTON": 'Q5722945', // Henry Hetherington (in the shelf)
+  "JOHN JAFFRAY": 'Q6241448', // John Jaffray (in the shelf)
+  "JOHN SKELTON": 'Q123685014', // John Skelton (in the shelf)
+  "Mackintosh": 'Q333732', // James Mackintosh (in the shelf)
+  "Palace Yard": 'Q3875347', // New Palace Yard (in the shelf)
+  "Society of Friends of the People": 'Q7552703', // Society of the Friends of the People (in the shelf)
+  "T. Wakley": 'Q334239', // Thomas Wakley (in the shelf)
+  "Thomas Brand Hollis": 'Q7787832', // Thomas Brand Hollis (in the shelf)
+  "Thos. Erskine": 'Q332672', // Thomas Erskine, 1st Baron Erskine (in the shelf)
+  "Vincent": 'Q7940882', // Henry Vincent (in the shelf)
+  "W. S. Crawford": 'Q8018324', // William Sharman Crawford (in the shelf)
+  "Watson": 'Q16065434', // James Watson (in the shelf)
+  None proposed for 3, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Crown and Anchor" (Q104834413 Crown and Anchor, Strand): the tavern in the Strand; the shelf’s decision names a longer or a shorter form (1 January 2027)
+    "Messrs. O’Connell, Roebuck, Leader" (Q18954358 John Temple Leader): John Temple Leader, Member of Parliament in 1837; the shelf’s decision names a longer or a shorter form (1 January 2027)
+    "Mr. W. Lovett" (Q345932 William Lovett): William Lovett, 1800 to 1877, the Association’s secretary; the shelf’s decision names a longer or a shorter form (1 January 2027)
+
+Skipped by the overrides: 33
+  "Charter" (9) → Q1067870 Charterhouse School: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Lovett" (5) → Q345932 William Lovett: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "March" (4) → Q2569076 March: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Crawford" (2) → Q1013510 Crawford: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Esq" (2) → Q1000141 Esquéhéries: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Messrs" (2) → Q911673 Longman: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "August" (1) → Q84 London: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Board" (1) → Q269770 boarding school: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Carver" (1) → Q372315 Carver: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Compositor" (1) → Q50332990 António da Silva Leite: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Crown" (1) → Q204920 Crown of Aragon: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "EDWARD THOMAS" (1) → Q110941294 Edward Thomas: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Engraver" (1) → Q17793098 Engravers: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Erskine" (1) → Q2230909 Erskine: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Executive" (1) → Q35525 White House: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Gray" (1) → Q191963 John Edward Gray: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "HENRY MITCHELL" (1) → Q362732 Henry L. Mitchell: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "James" (1) → Q43999 Saint James the Elder: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "JAMES JENKINSON" (1) → Q21516990 James Jenkinson: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "JOHN ROGERS" (1) → Q3460881 John Rogers: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Labourer" (1) → Q23740428 Labourer: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Moore" (1) → Q176694 Antonis Mor: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "O’Connell" (1) → Q314917 Daniel O'Connell: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Painter" (1) → Q2073273 William Hunt Painter: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "RICHARD CAMERON" (1) → Q3430613 Richard Cameron: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Shoemaker" (1) → Q21725325 Shoemaker: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Thompson" (1) → Q4670375 Thomas Perronet Thompson: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Thos" (1) → Q326434 Thomas Couture: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Turner" (1) → Q3451014 Turner: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "Wakley" (1) → Q334239 Thomas Wakley: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "WILLIAM ISAACS" (1) → Q136288808 William Isaacs: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "WILLIAM MOORE" (1) → Q1403287 William Moore: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+  "WILLIAM SAVAGE" (1) → Q16859079 William Savage: not the item the search found: a word, a trade, a name the shelf gives, or a man with no item of his own (1 January 2027)
+
+Unresolved: 72
+  "Ballot Box" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …ses of Secret Voting. 2. The entrance to the [Ballot Box], where the voter gives his vote. 3. The door…
+  "Dated" (5): no candidate fits: Q126254418 Dated Atavito Barnabé-Akayi (first dated 1978, after 1848)
+        c04-p53: [Dated]
+  "June" (5): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c03-p05: In [June] last, we called a general meeting of our mem…
+  "See Penalties" (5): Wikidata has no item of that name
+        c04-p41: …inted, and be paid as hereinafter mentioned.—[See Penalties].
+  "Speaker" (5): no candidate fits: Q203966 Paul Ryan (first dated 1970, after 1848); Q2291295 Speaker for the Dead (dated 1986, after 1848)
+        c04-p37: … of this Act; he shall also receive from the [Speaker] of the House of Commons the orders for any n…
+  "Monday" (4): no candidate fits: Q93969529 Monday (first dated 2002, after 1848)
+        c04-p100: …f the United Kingdom take place on the first [Monday] in June in each year; and that all vacancies…
+  "Working Men" (4): no candidate fits: Q92386076 Working Men (first dated 1927, after 1848); Q25246571 Working Men's Party (undated and little known (1 sitelinks): a namesake); Q8034935 Working Men's Party (undated and little known (1 sitelinks): a namesake)
+        c02-p02: … and sent round for the consideration of the [Working Men]’s Associations and Radical Associations of t…
+  "District Board" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p115: …d out of an equitable district-rate, which a [District Board], composed of one parochial officer chosen by…
+  "Registration Clerk" (3): Wikidata has no item of that name
+        c01-p01: …Agents of the Candidates. 7. The desk of the [Registration Clerk] and his Assistant. 8. The Assistant, who del…
+  "Annual Parliaments" (2): Wikidata has no item of that name
+        c03-p08: …se of Lords, for the purpose of establishing [Annual Parliaments], and giving the right of voting to every man…
+  "April" (2): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1848); Q2858967 April (first dated 1996, after 1848)
+        c02-p03: London, [April], 1848.
+  "Assistant" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …. The desk of the Registration Clerk and his [Assistant]. 8. The Assistant, who delivers the ballotin…
+  "Associations" (2): no candidate fits: Q2782558 Testachats - Testaankoop (first dated 1957, after 1848); Q97172272 Associations for the Study of Quaternary of Europe (first dated 1928, after 1848)
+        c02-p02: …d for the consideration of the Working Men’s [Associations] and Radical Associations of the kingdom, man…
+  "February" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p01: …the Crown and Anchor, Strand, on the 28th of [February], 1837, a very important petition to the Hous…
+  "Radical Associations" (2): Wikidata has no item of that name
+        c02-p02: …ration of the Working Men’s Associations and [Radical Associations] of the kingdom, many of whom sent suggestion…
+  "Reformer" (2): no candidate fits: Q139709331 Reformers, Critics, and the Paths of German Modernity (undated and little known (0 sitelinks): a namesake)
+        c03-p04: …acy of the writers. We have seen one zealous [Reformer] after another desert us, as his party was tr…
+  "Schedule A" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: [Schedule A], the Balloting Place.—1. The space separated…
+  "Schedule B" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: [Schedule B], the Ballot Box.—1. The front of the Ballot …
+  "Secretary of State" (2): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1848)
+        c04-p20: VI. That the [Secretary of State], for the Home Department, shall appoint thre…
+  "Upper North Place" (2): Wikidata has no item of that name
+        c03-p44: 6, [Upper North Place], Gray’s Inn Road.
+  "Warehouseman" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p30: WILLIAM SAVAGE, [Warehouseman].
+  "Address" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-v54: Name.         [Address].                 Age.         Time of Reside…
+  "Agents of the Candidates" (1): Wikidata has no item of that name
+        c01-p01: …eputy returning officer. 6. The seats of the [Agents of the Candidates]. 7. The desk of the Registration Clerk and h…
+  "Although" (1): no candidate fits: Q19884659 Although the Negro was used to lynching he found this an opportune time for him to leave where one had occurred (undated and little known (0 sitelinks): a namesake); Q3684076 Although of Course You End Up Becoming Yourself (dated 2010, after 1848); Q119439252 Although Janis Joplin … (Idiot Board) (first dated 1997, after 1848)
+        c03-p08: [Although] this may be a new form of putting forward ou…
+  "Anchor" (1): no candidate fits: Q39450 Anchorage (first dated 1914, after 1848); Q100453584 ANCHOR (undated and little known (1 sitelinks): a namesake)
+        c02-p01: …called by this Association, at the Crown and [Anchor], Strand, on the 28th of February, 1837, a ve…
+  "AND HIS DUTIES" (1): Wikidata has no item of that name
+        c04-p48: REGISTRATION CLERK, [AND HIS DUTIES].
+  "ARRANGEMENT FOR NOMINATIONS" (1): Wikidata has no item of that name
+        c04-p84: [ARRANGEMENT FOR NOMINATIONS].
+  "ARRANGEMENT FOR REGISTRATION" (1): Wikidata has no item of that name
+        c04-p62: [ARRANGEMENT FOR REGISTRATION].
+  "ARTHUR DYSON" (1): no candidate fits: Q75270272 Arthur Dyson (undated and little known (0 sitelinks): a namesake); Q18685837 Arthur Dyson (first dated 1940, after 1848); Q75582061 Arthur Dyson Williams (first dated 1859, after 1848)
+        c03-p37: [ARTHUR DYSON], Compositor.
+  "Balloting Place" (1): Wikidata has no item of that name
+        c01-p01: Schedule A, the [Balloting Place].—1. The space separated off by a close parti…
+  "Benjamin Jolly" (1): no candidate fits: Q4885637 Ben Fine (first dated 1948, after 1848)
+        c01-p03: …f this description, has been invented by Mr. [Benjamin Jolly], 19, York Street, Bath, and it is so constru…
+  "Bookbinder" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p29: JOHN JAFFRAY, [Bookbinder].
+  "Bracemaker" (1): Wikidata has no item of that name
+        c03-p34: RICHARD CAMERON, [Bracemaker].
+  "Brass Ball" (1): Wikidata has no item of that name
+        c01-p02: …s opposite, through which each voter drops a [Brass Ball], which, falling in a zig-zag direction, touc…
+  "Cabinet Ministers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p98: …t, providing that no persons, (excepting the [Cabinet Ministers]), be eligible to serve in the Commons’ House…
+  "Colonel Sharman" (1): Wikidata has no item of that name
+        c03-p08: …ears after this, in his celebrated letter to [Colonel Sharman], he says, “The subject of parliamentary refo…
+  "Committee of Twelve Persons" (1): Wikidata has no item of that name
+        c04-p03: Prepared by a [Committee of Twelve Persons], Six Members of Parliament and Six Members o…
+  "DANIEL BINYON" (1): Wikidata has no item of that name
+        c03-p33: [DANIEL BINYON], Labourer.
+  "Declaration" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p16: …Commons. In 1795, they resolved to publish a [Declaration], in which the right of voting should be so m…
+  "EMBRACING THE PRINCIPLES" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p02: …Ireland IN THE COMMONS’ HOUSE OF PARLIAMENT, [EMBRACING THE PRINCIPLES] OF UNIVERSAL SUFFRAGE, NO PROPERTY QUALIFICA…
+  "FELLOW COUNTRYMEN" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p01: [FELLOW COUNTRYMEN],—Having frequently stated our reasons for ze…
+  "FOR ELECTIONS" (1): Wikidata has no item of that name
+        c04-p99: ARRANGEMENTS [FOR ELECTIONS].
+  "Hence" (1): no candidate fits: Q138569371 Hence (undated and little known (0 sitelinks): a namesake); Q5713089 Henceforward... (undated and little known (1 sitelinks): a namesake); Q114403004 Hence J M Verhagen (undated and little known (0 sitelinks): a namesake)
+        c03-p02: …o proscribe the enlightenment of the people.—[Hence] we are induced to believe that the enlighten…
+  "High Bailiff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p02: … Westminster, and holden in Palace Yard, the [High Bailiff] presiding. We regret, however, to state that…
+  "IN THE COMMONS" (1): Wikidata has no item of that name
+        c04-p02: …n of the People of Great Britain and Ireland [IN THE COMMONS]’ HOUSE OF PARLIAMENT, EMBRACING THE PRINCIPL…
+  "Inn Road" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p44: 6, Upper North Place, Gray’s [Inn Road].
+  "JAMES LAWRANCE" (1): no candidate fits: Q75750456 James Lawrance (undated and little known (0 sitelinks): a namesake)
+        c03-p35: [JAMES LAWRANCE], Painter.
+  "London Working Men" (1): no candidate fits: Q16931179 London Working Men's Association (undated and little known (2 sitelinks): a namesake)
+        c02-p01: …igin with a political society, entitled the “[London Working Men]’s Association,” a body well known to the rad…
+  "NATIONAL PETITION" (1): no candidate fits: Q56181722 National Petition on the Legal Status of the Welsh Language (undated and little known (0 sitelinks): a namesake)
+        c03-p21: …e next Session of Parliament, when the great [NATIONAL PETITION] is presented, individuals will be selected t…
+  "NO PROPERTY QUALIFICATION" (1): Wikidata has no item of that name
+        c04-p02: …RACING THE PRINCIPLES OF UNIVERSAL SUFFRAGE, [NO PROPERTY QUALIFICATION], ANNUAL PARLIAMENTS, EQUAL REPRESENTATION, P…
+  "OFFICER AND HIS DUTIES" (1): Wikidata has no item of that name
+        c04-p27: RETURNING [OFFICER AND HIS DUTIES].
+  "OUTLINE OF AN ACT TO PROVIDE FOR THE Just" (1): Wikidata has no item of that name
+        c04-p02: BEING THE [OUTLINE OF AN ACT TO PROVIDE FOR THE Just] Representation of the People of Great Britai…
+  "PAYMENT OF MEMBERS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p02: …N, ANNUAL PARLIAMENTS, EQUAL REPRESENTATION, [PAYMENT OF MEMBERS], AND VOTE BY BALLOT.
+  "PEOPLE’S CHARTER" (1): no candidate fits: Q17067382 People's Charter Movement (undated and little known (1 sitelinks): a namesake)
+        c04-p01: THE [PEOPLE’S CHARTER];
+  "PERSON OBJECTED TO" (1): Wikidata has no item of that name
+        c04-p71: TO THE [PERSON OBJECTED TO].
+  "Prepared" (1): no candidate fits: Q21550895 prepared paper (undated and little known (0 sitelinks): a namesake)
+        c04-p03: [Prepared] by a Committee of Twelve Persons, Six Member…
+  "Property Qualification" (1): no candidate fits: Q106363684 Property Qualification for Members of Parliament Act 1858 (undated and little known (0 sitelinks): a namesake)
+        c03-p13: 4. No [Property Qualification].
+  "Radicals" (1): no candidate fits: Q1765651 Radicals for Capitalism (dated 2007, after 1848); Q139727816 Radicals and the Republic (undated and little known (0 sitelinks): a namesake); Q3416486 Radicals of the Left (first dated 2004, after 1848)
+        c03-p19: …the drawing up of this Bill was to cause the [Radicals] of the kingdom to form, if possible, a conce…
+  "RESIGNATIONS AND DEATHS" (1): Wikidata has no item of that name
+        c04-p127: [RESIGNATIONS AND DEATHS].
+  "RESTORING" (1): no candidate fits: Q106149271 Restoring forest resilience in the Sierra Nevada mixed-conifer zone, with a focus on measuring spatial patterns of trees using airborne lidar (first dated 2019, after 1848); Q111436564 Restoring the Hydrologic Response to Pre-developed Conditions in an Urbanized Headwater Catchment: Reality or Utopia? (first dated 2013, after 1848)
+        c03-p08: … hour, I am more and more convinced that the [RESTORING] the right of voting to every man universally…
+  "RETURNING OFFICER AND HIS DUTIES" (1): Wikidata has no item of that name
+        c04-p42: DEPUTY [RETURNING OFFICER AND HIS DUTIES].
+  "Secretary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p43: WILLIAM LOVETT, [Secretary]
+  "Secretary of the Association" (1): Wikidata has no item of that name
+        c02-p01: …ned by 3,000 persons; it was drawn up by the [Secretary of the Association], Mr. W. Lovett, and the prayer of that petit…
+  "See Schedules A" (1): Wikidata has no item of that name
+        c04-p112: …e room by the door assigned for the purpose.—[See Schedules A] and B.
+  "Short Parliaments" (1): Wikidata has no item of that name
+        c03-p05: …or Universal Suffrage, Equal Representation, [Short Parliaments], the Ballot, &c.” They also passed another r…
+  "Six Members of the London Working Men" (1): Wikidata has no item of that name
+        c04-p03: …welve Persons, Six Members of Parliament and [Six Members of the London Working Men]’s Association, and addressed to the People o…
+  "Suffice" (1): Wikidata has no item of that name
+        c03-p01: …ften been stated and urged in their support. [Suffice] it to say, that we hold it to be an axiom in…
+  "Sundays" (1): no candidate fits: Q3357257 Sundays River (undated and little known (15 sitelinks): a namesake); Q124329480 Sundays (dated 2023, after 1848)
+        c04-p94: … any time between the 15th and 31st of May, ([Sundays] excepted), appoint such times and places (no…
+  "Tailor" (1): no candidate fits: Q15850028 Tailor (first dated 1986, after 1848); Q64577167 Tailor (first dated 1928, after 1848)
+        c03-p38: JOHN ROGERS, [Tailor].
+  "Typefounder" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p39: WILLIAM ISAACS, [Typefounder].
+  "Voting Districts" (1): Wikidata has no item of that name
+        c03-p12: 3. Equal [Voting Districts].
+  "York Street" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p03: …has been invented by Mr. Benjamin Jolly, 19, [York Street], Bath, and it is so constructed that not mor…

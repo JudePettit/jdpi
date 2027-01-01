@@ -10007,6 +10007,341 @@
    "entry": true
   },
   {
+   "work": "the-peoples-charter",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q193974",
+    "label": "Chartism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Bill itself (chapter 4) with the Address that argues for it (chapter 3); the Brief Sketch (chapter 2) tells how the Association drew it up and speaks of the ranks of Chartism.",
+   "source": [
+    {
+     "book": "the-peoples-charter",
+     "ch": 2
+    },
+    {
+     "book": "the-peoples-charter",
+     "ch": 3
+    },
+    {
+     "book": "the-peoples-charter",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "The document from which the movement took its name, issued by the Association that drew it up.",
+   "note": "The Charter has no single author: it was issued by the London Working Men’s Association.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "the-peoples-charter",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q16931179",
+    "label": "London Working Men’s Association",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Address is the Association’s, signed by its committee, treasurer and secretary and dated London, 8 May 1838, and the Bill’s heading says that a committee of six Members of Parliament and six members of the Association prepared it.",
+   "source": [
+    {
+     "book": "the-peoples-charter",
+     "ch": 3
+    },
+    {
+     "book": "the-peoples-charter",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "The Association’s own best-known act: its Bill and its address to the country’s reformers.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "the-peoples-charter",
+   "wq": null,
+   "part": null,
+   "subject": {
+    "q": "Q319891",
+    "label": "universal suffrage",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Bill gives the vote to every male inhabitant of twenty-one years and upwards, under stated conditions, and the Address argues for it as Universal Suffrage.",
+   "source": [
+    {
+     "book": "the-peoples-charter",
+     "ch": 3
+    },
+    {
+     "book": "the-peoples-charter",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "A Bill drawn up to give the vote to every man, with its reasons.",
+   "note": "The suffrage the Bill gives is men’s: the Address says that the vote for women was proposed, calls the proposal reasonable and leaves it out for fear of delay.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "edict-of-nantes",
+   "wq": "Q179788",
+   "part": null,
+   "subject": {
+    "q": "Q936976",
+    "label": "Henry IV of France",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Edict, the Particular Articles and the two briefs are given in the King’s name and signed by him; the Edict’s opening tells in his own voice why he makes it.",
+   "source": [
+    {
+     "book": "edict-of-nantes",
+     "ch": 1
+    },
+    {
+     "book": "edict-of-nantes",
+     "ch": 2
+    },
+    {
+     "book": "edict-of-nantes",
+     "ch": 3
+    },
+    {
+     "book": "edict-of-nantes",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "The King’s own law for his Protestant subjects, in the English of 1694.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "edict-of-nantes",
+   "wq": "Q179788",
+   "part": null,
+   "subject": {
+    "q": "Q673175",
+    "label": "French Wars of Religion",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Edict was given in April 1598 to end the troubles over religion: its first articles order that what had passed since March 1585 be forgotten, and the articles after them settle worship, offices, courts and claims between the two sides.",
+   "source": [
+    {
+     "book": "edict-of-nantes",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The settlement that closed the wars, in its own words.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "edict-of-nantes",
+   "wq": "Q179788",
+   "part": null,
+   "subject": {
+    "q": "Q2086472",
+    "label": "religious toleration",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The sixth article lets those of the Reformed religion live anywhere in the kingdom without being questioned for their conscience, and the articles after it say where their worship is allowed and where it is not.",
+   "source": [
+    {
+     "book": "edict-of-nantes",
+     "ch": 1
+    },
+    {
+     "book": "edict-of-nantes",
+     "ch": 2
+    }
+   ],
+   "confidence": "high",
+   "why": "The best-known law of toleration of its age, with its limits set out article by article.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "slavery-abolition-act-1833",
+   "wq": "Q487420",
+   "part": null,
+   "subject": {
+    "q": "Q11010",
+    "label": "Parliament of the United Kingdom",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Act is the Parliament’s own: it is enacted by the King with the advice and consent of the Lords and Commons, and it sets what becomes of the enslaved, of their former owners and of the public money in the colonies.",
+   "source": [
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 1
+    },
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 2
+    },
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 3
+    },
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "An Act of the Parliament of the United Kingdom, in its own words.",
+   "note": "The Act has no author: its makers are the Lords and Commons, with the King’s assent.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "slavery-abolition-act-1833",
+   "wq": "Q487420",
+   "part": null,
+   "subject": {
+    "q": "Q8463",
+    "label": "slavery",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The twelfth section abolishes slavery throughout the British colonies from 1 August 1834; the sections round it turn the enslaved into apprenticed labourers for a term, and the twenty-fourth and those after it pay twenty million pounds to the owners.",
+   "source": [
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 1
+    },
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 2
+    },
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 3
+    }
+   ],
+   "confidence": "high",
+   "why": "The law that ended slavery in the British colonies, with the apprenticeship and the payment to owners it set up.",
+   "note": "The Act has no author: its makers are the Lords and Commons, with the King’s assent.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "slavery-abolition-act-1833",
+   "wq": "Q487420",
+   "part": null,
+   "subject": {
+    "q": "Q169390",
+    "label": "abolitionism",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The preamble and the first section say on what terms those held in slavery are to be freed, and the sixty-fourth says where the Act does not reach: the East India Company’s territories, Ceylon and Saint Helena.",
+   "source": [
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 1
+    },
+    {
+     "book": "slavery-abolition-act-1833",
+     "ch": 4
+    }
+   ],
+   "confidence": "high",
+   "why": "What the British campaign against slavery obtained from Parliament in 1833, and what it did not.",
+   "note": "The Act has no author: its makers are the Lords and Commons, with the King’s assent.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "representation-of-the-people-act-1832",
+   "wq": "Q1619120",
+   "part": null,
+   "subject": {
+    "q": "Q11010",
+    "label": "Parliament of the United Kingdom",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Act is enacted by the King with the advice and consent of the Lords and Commons, and it remakes the House of Commons for England and Wales: the first section ends the members of fifty-six boroughs, the second leaves thirty with one, and the third and fourth give members to the towns of Schedules C and D.",
+   "source": [
+    {
+     "book": "representation-of-the-people-act-1832",
+     "ch": 1
+    },
+    {
+     "book": "representation-of-the-people-act-1832",
+     "ch": 5
+    }
+   ],
+   "confidence": "high",
+   "why": "An Act of the Parliament of the United Kingdom that changed who is represented in it, in its own words.",
+   "note": "The Act has no author: its makers are the Lords and Commons, with the King’s assent.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "representation-of-the-people-act-1832",
+   "wq": "Q1619120",
+   "part": null,
+   "subject": {
+    "q": "Q4445093",
+    "label": "suffrage",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The sections from the eighteenth to the thirty-sixth say who may vote: in the counties the freeholder, the copyholder and the tenant at set yearly values, in the boroughs every male person of full age who occupies premises worth ten pounds a year, if he is registered.",
+   "source": [
+    {
+     "book": "representation-of-the-people-act-1832",
+     "ch": 2
+    },
+    {
+     "book": "representation-of-the-people-act-1832",
+     "ch": 3
+    }
+   ],
+   "confidence": "high",
+   "why": "The law that set the right to vote in England and Wales from 1832, and the register of voters with it.",
+   "note": "The Act has no author: its makers are the Lords and Commons, with the King’s assent.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
    "work": "free-trade",
    "wq": null,
    "part": null,

@@ -1,0 +1,41 @@
+{
+ "slug": "slavery-abolition-act-1833",
+ "built": "2027-01-01",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "glorious-first-of-august-1838",
+   "place": "front",
+   "file": "File:Abolition of Slavery The Glorious 1st of August 1838.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abolition_of_Slavery_The_Glorious_1st_of_August_1838.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Abolition_of_Slavery_The_Glorious_1st_of_August_1838.jpg/500px-Abolition_of_Slavery_The_Glorious_1st_of_August_1838.jpg",
+   "width": 500,
+   "height": 353,
+   "title": "Abolition of Slavery The Glorious 1st of August 1838",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1838",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [],
+   "bytes": 77797,
+   "read": "2027-01-01",
+   "alt": "A printed handbill, dated at Carmarthen on 30 July 1838, in heavy black type: “Abolition of Slavery. The Glorious 1st of August, 1838”; it calls people to a thanksgiving service in the English Wesleyan Chapel for the 800,000 in the West India islands who were to pass from slavery to freedom that day",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.06
+    ],
+    "to": [
+     50,
+     66,
+     1.06
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

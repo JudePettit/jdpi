@@ -1,0 +1,46 @@
+{
+ "slug": "edict-of-nantes",
+ "built": "2027-01-01",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "edict-of-nantes-first-page-1598",
+   "place": "front",
+   "file": "File:Edit de Nantes Avril 1598.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edit_de_Nantes_Avril_1598.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Edit_de_Nantes_Avril_1598.jpg/500px-Edit_de_Nantes_Avril_1598.jpg",
+   "width": 500,
+   "height": 565,
+   "title": "Edit de Nantes Avril 1598",
+   "author": "Henri IV",
+   "date": "avril 1598",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-old",
+   "died": [
+    {
+     "name": "Henri IV",
+     "year": 1610,
+     "source": "https://www.wikidata.org/wiki/Q936976"
+    }
+   ],
+   "bytes": 108399,
+   "read": "2027-01-01",
+   "alt": "The first page of the Edict of Nantes, April 1598, in the French national archives: a sheet of brown parchment filled with close handwriting in French, its first line, “Henry par la grace de Dieu Roy de France et de Navarre”, in large letters, with a later note and a small stamp at the top left",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     18,
+     1.1
+    ],
+    "to": [
+     50,
+     62,
+     1.1
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

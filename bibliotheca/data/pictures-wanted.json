@@ -1731,6 +1731,38 @@
           "died": [{ "name": "MacDonald Gill", "year": 1947, "source": "https://www.wikidata.org/wiki/Q15997492" }],
           "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 60, 1.14], "seconds": 24 } }
       ]
+    },
+    "the-peoples-charter": {
+      "pictures": [
+        { "id": "chartist-meeting-kennington-1848", "place": "front", "file": "File:Chartist meeting, Kennington Common.jpg", "basis": "pd-old",
+          "alt": "William Edward Kilburn’s daguerreotype of the Chartist meeting on Kennington Common, 10 April 1848, the month in which this printing’s Brief Sketch is dated: a dense crowd in hats and caps around a platform with banners, a horse and cart in front, a tall chimney and factory buildings behind",
+          "died": [{ "name": "William Edward Kilburn", "year": 1891, "source": "https://commons.wikimedia.org/wiki/File:William_Edward_Kilburn_-_View_of_the_Great_Chartist_Meeting_on_Kennington_Common_-_Google_Art_Project.jpg" }],
+          "motion": { "kind": "pan", "from": [30, 55, 1.04], "to": [65, 50, 1.14], "seconds": 24 } }
+      ]
+    },
+    "edict-of-nantes": {
+      "pictures": [
+        { "id": "edict-of-nantes-first-page-1598", "place": "front", "file": "File:Edit de Nantes Avril 1598.jpg", "basis": "pd-old",
+          "alt": "The first page of the Edict of Nantes, April 1598, in the French national archives: a sheet of brown parchment filled with close handwriting in French, its first line, “Henry par la grace de Dieu Roy de France et de Navarre”, in large letters, with a later note and a small stamp at the top left",
+          "died": [{ "name": "Henri IV", "year": 1610, "source": "https://www.wikidata.org/wiki/Q936976" }],
+          "motion": { "kind": "pan", "from": [50, 18, 1.1], "to": [50, 62, 1.1], "seconds": 24 } }
+      ]
+    },
+    "slavery-abolition-act-1833": {
+      "pictures": [
+        { "id": "glorious-first-of-august-1838", "place": "front", "file": "File:Abolition of Slavery The Glorious 1st of August 1838.jpg", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "A printed handbill, dated at Carmarthen on 30 July 1838, in heavy black type: “Abolition of Slavery. The Glorious 1st of August, 1838”; it calls people to a thanksgiving service in the English Wesleyan Chapel for the 800,000 in the West India islands who were to pass from slavery to freedom that day",
+          "died": [],
+          "motion": { "kind": "pan", "from": [50, 30, 1.06], "to": [50, 66, 1.06], "seconds": 24 } }
+      ]
+    },
+    "representation-of-the-people-act-1832": {
+      "pictures": [
+        { "id": "sheffield-printers-reform-bill-1832", "place": "front", "file": "File:Sheffield Typographical Society - Reform Act.jpg", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "A printed sheet with torn edges, its text set between two columns under an arch that holds a printing press: “In commemoration of the passing of the English Reform Bill, which received the Royal Assent on the 7th of June, 1832”; it gives the order of the procession that the printers of Sheffield held that month, and a poem on the press",
+          "died": [],
+          "motion": { "kind": "pan", "from": [50, 26, 1.06], "to": [50, 62, 1.06], "seconds": 24 } }
+      ]
     }
   },
   "refused": [
@@ -1822,6 +1854,11 @@
     {"book": "treaty-of-sevres", "for": "the front (the four Ottoman signatories)", "file": "File:SevresSignatories.jpg", "read": "2027-01-01", "why": "its file page names no author, for a photograph of 1920: an unknown author is taken only for a work before 1900"},
     {"book": "treaty-of-sevres", "for": "the front (the French print’s first page)", "file": "File:Traitedepaix-sevres10081920-webaram.pdf", "read": "2027-01-01", "why": "the author given is “Collective”: no person with a year of death"},
     {"book": "importation-act-1846", "for": "the front", "file": "File:1846 - Anti-Corn Law League Meeting.jpg", "read": "2026-12-24", "why": "the meeting of the Anti-Corn Law League in Exeter Hall in 1846: its file page gives the author as unknown, so no death year can be shown"},
-    {"book": "importation-act-1846", "for": "the front", "file": "File:Robert Peel.jpg", "read": "2026-12-24", "why": "its file page names no artist and no date, so no death year can be shown; Linnell’s portrait of Peel is used"}
+    {"book": "importation-act-1846", "for": "the front", "file": "File:Robert Peel.jpg", "read": "2026-12-24", "why": "its file page names no artist and no date, so no death year can be shown; Linnell’s portrait of Peel is used"},
+    {"book": "the-peoples-charter", "for": "the front (William Lovett)", "file": "File:WilliamLovettYoung.jpg", "read": "2027-01-01", "why": "the author given is “Contemporary portrait”: no artist is named and no death year can be shown"},
+    {"book": "the-peoples-charter", "for": "the front (Henry Hetherington)", "file": "File:The Late Henry Hetherington.jpg", "read": "2027-01-01", "why": "the author given is the magazine’s editor, G. W. M. Reynolds; the artist is not named, so no death year can be shown"},
+    {"book": "edict-of-nantes", "for": "the front (the copy sent to the Parlement of Paris)", "file": "File:Édit de Nantes. Page 24 - Archives Nationales - AE-II-763.jpg", "read": "2027-01-01", "why": "its file page names no author; the photograph of the first page whose page names Henri IV is used"},
+    {"book": "slavery-abolition-act-1833", "for": "the front (To the Friends of Negro Emancipation)", "file": "File:FriendsOfNegroEmancipation.jpg", "read": "2027-01-01", "why": "only 400 pixels wide, so Commons makes no 500-pixel thumbnail of it; the handbill of 1838 is used"},
+    {"book": "representation-of-the-people-act-1832", "for": "the front (the first page of the Act)", "file": "File:Reform Act 1832 First Page.jpg", "read": "2027-01-01", "why": "only 499 pixels wide, so Commons makes no 500-pixel thumbnail of it; the Sheffield printers’ sheet of June 1832 is used"}
   ]
 }

@@ -1640,6 +1640,27 @@
    "asked": "File:Clausewitz.jpg",
    "at": "2026-12-06T01:42:09.743Z"
   },
+  "File:Code civil des Français.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Code_civil_des_Fran%C3%A7ais.jpg/500px-Code_civil_des_Fran%C3%A7ais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 660,
+   "width": 1061,
+   "height": 1400,
+   "mime": "image/jpeg",
+   "artist": "unknown graphic artist",
+   "credit": "expocujas.univ-paris1.fr",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1804",
+   "object": "Code civil des Français",
+   "description": "Code civil des Français. Edition originale et seule officielle",
+   "pdSelf": false,
+   "title": "File:Code civil des Français.jpg",
+   "asked": "File:Code civil des Français.jpg",
+   "at": "2027-01-01T18:09:04.881Z"
+  },
   "File:Colbert1666.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Colbert1666.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Colbert1666.jpg/500px-Colbert1666.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7894,6 +7915,12 @@
    "bytes": 64420,
    "type": "image/jpeg",
    "at": "2026-12-17T19:35:04.218Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Code_civil_des_Fran%C3%A7ais.jpg/500px-Code_civil_des_Fran%C3%A7ais.jpg": {
+   "status": 200,
+   "bytes": 89793,
+   "type": "image/jpeg",
+   "at": "2027-01-01T18:09:04.881Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Wilhelm_I._in_seinem_Arbeitszimmer.jpg/500px-Wilhelm_I._in_seinem_Arbeitszimmer.jpg": {
    "status": 200,

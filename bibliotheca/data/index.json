@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:44:27.195Z",
+ "generated": "2027-01-01T19:33:43.405Z",
  "books": [
   {
    "slug": "the-prince",
@@ -2448,6 +2448,24 @@
    "paragraphs": 209,
    "terms": 936,
    "generated": "2027-01-01T14:44:26.087Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "code-napoleon",
+   "title": "The Code Napoleon; or, the French Civil Code (1804; English of 1824)",
+   "shelf": "books",
+   "author": "The Legislative Body of the French Republic",
+   "translator": "a Barrister of the Inner Temple, named by later books as George Spence",
+   "year": 1804,
+   "era": [
+    1803,
+    1804
+   ],
+   "words": 114381,
+   "chapters": 37,
+   "paragraphs": 3657,
+   "terms": 446,
+   "generated": "2027-01-01T19:33:41.844Z",
    "positionNone": "applies-none"
   },
   {

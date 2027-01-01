@@ -10342,6 +10342,85 @@
    "entry": true
   },
   {
+   "work": "code-napoleon",
+   "wq": "Q151060",
+   "part": null,
+   "subject": {
+    "q": "Q58296",
+    "label": "French First Republic",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The preliminary Title makes the laws binding in every part of the republic from the day the First Consul’s promulgation can be known there, and the last Title closes with the signatures of Bonaparte, First Consul, of his Secretary of State and of his Minister of Justice.",
+   "source": [
+    {
+     "book": "code-napoleon",
+     "ch": 0
+    },
+    {
+     "book": "code-napoleon",
+     "ch": 320
+    }
+   ],
+   "confidence": "high",
+   "why": "The civil law that the First Republic gave itself in 1803 and 1804, in its own words.",
+   "note": "The Code has no author: it is an act of the legislature, signed by the First Consul, here in the English of 1824.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "code-napoleon",
+   "wq": "Q151060",
+   "part": null,
+   "subject": {
+    "q": "Q93190",
+    "label": "divorce",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The sixth Title of the first Book gives the grounds of divorce, which are not the same for a husband as for a wife, the forms of a suit for cause and of a divorce by mutual consent, and what each does to the parties, their goods and their children.",
+   "source": [
+    {
+     "book": "code-napoleon",
+     "ch": 106
+    }
+   ],
+   "confidence": "high",
+   "why": "A whole Title of the Code is the law of divorce as France had it from 1803.",
+   "note": "The Code has no author: it is an act of the legislature, signed by the First Consul, here in the English of 1824.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "code-napoleon",
+   "wq": "Q151060",
+   "part": null,
+   "subject": {
+    "q": "Q200303",
+    "label": "inheritance",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The first Title of the third Book says who succeeds to the dead and in what order: the children first, without distinction of sex or of eldest birth, then the other kin in two lines, and, where there are none, the surviving spouse and the state; it then says how heirs accept, renounce and divide.",
+   "source": [
+    {
+     "book": "code-napoleon",
+     "ch": 301
+    }
+   ],
+   "confidence": "high",
+   "why": "A whole Title of the Code is the law of succession to property at a death.",
+   "note": "The Code has no author: it is an act of the legislature, signed by the First Consul, here in the English of 1824.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
    "work": "free-trade",
    "wq": null,
    "part": null,

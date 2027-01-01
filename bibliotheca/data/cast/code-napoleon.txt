@@ -1,0 +1,71 @@
+The Code Napoleon; or, the French Civil Code (1804; English of 1824): the cast — 29 names the lake does not know, seen at least twice (Wikidata: 0 requests, 186 answers from the cache)
+  resolved 1 into 1 records: 1 auto (fed to the lake), 0 review (fed once a human flips them); 26 unresolved; 2 skipped by the overrides
+  threshold 0.75; 3 overrides; era 1803–1804, names bound to 1804 (1804 for a name only a note uses)
+
+Auto: fed to the lake: 1
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.49  Q2976873   person       1746–1814   Regnier (2)                                     Claude Ambroise Régnier — French politician (1746–1814)
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 1, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Regnier": 'Q2976873', // Claude Ambroise Régnier (in the shelf)
+
+Skipped by the overrides: 2
+  "March" (28) → Q2569076 March: the month of the date lines (1 January 2027)
+  "Pigeons" (2) → Q20354263 Pigeons: the birds of articles 524 and 564 (1 January 2027)
+
+Unresolved: 26
+  "Promulgated" (38): Wikidata has no item of that name
+        c00-p02: Decreed 5th of March, 1803. [Promulgated] 15th of the same Month.
+  "Frenchman" (15): no candidate fits: Q21890950 Frenchman (undated and little known (1 sitelinks): a namesake); Q3087497 Frenchman Bay (undated and little known (5 sitelinks): a namesake); Q77503469 Frenchman (undated and little known (0 sitelinks): a namesake)
+        c101-p04: 8. Every [Frenchman] shall enjoy civil rights.
+  "February" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p01: …7th of January, 1804. Promulgated the 6th of [February].
+  "April" (7): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1804); Q2858967 April (first dated 1996, after 1804)
+        c107-p01: …d 25th of March, 1803. Promulgated the 2d of [April].
+  "Frenchmen" (7): no candidate fits: Q122551250 Frenchmens Estates (undated and little known (0 sitelinks): a namesake)
+        c00-p09: …e condition and privileges of persons govern [Frenchmen], although residing in a foreign country.
+  "Contract of Marriage" (5): Wikidata has no item of that name
+        c203-p24: … property of a wife, under the title “Of the [Contract of Marriage] and of the respective Rights of married Pers…
+  "Effect of Security" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c314-p18: CHAPTER II. Of the [Effect of Security].
+  "Effects of Absence" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p12: CHAPTER III. Of the [Effects of Absence].
+  "January" (4): no candidate fits: Q223786 January Jones (first dated 1978, after 1804); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c201-p01: Decreed 25th of [January], 1804. Promulgated February 4th.
+  "Privation of Civil Rights" (4): Wikidata has no item of that name
+        c101-p13: CHAPTER II. Of the [Privation of Civil Rights].
+  "Right of Accession" (4): Wikidata has no item of that name
+        c202-p06: CHAPTER I. Of the [Right of Accession] over the Produce of any Thing.
+  "Compositions" (3): no candidate fits: Q79291507 Compositions (undated and little known (0 sitelinks): a namesake)
+        c315-p10: 2048. [Compositions] are bounded by their object: the renunciatio…
+  "Conventional Obligations" (2): Wikidata has no item of that name
+        c306-p96: …established under the title “Of Contracts or [Conventional Obligations] in general.”
+  "Course of Prescription" (2): Wikidata has no item of that name
+        c320-p30: …Causes which interrupt, or which suspend the [Course of Prescription].
+  "Engagements of Partners" (2): Wikidata has no item of that name
+        c309-p20: CHAPTER III. Of the [Engagements of Partners] among themselves, and with regard to third P…
+  "Engagements of the Borrower" (2): Wikidata has no item of that name
+        c310-p15: SECTION II. Of the [Engagements of the Borrower].
+  "Frenchwoman" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c101-p18: 19. A [Frenchwoman], who shall espouse a foreigner, shall follow…
+  "Funeral" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c109-p22: 4th. [Funeral] expenses, and those of the last sickness.
+  "Islands" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c202-p32: 560. [Islands], islets, and accumulations of mud formed in …
+  "Loans" (2): no candidate fits: Q6663494 Loans (undated and little known (8 sitelinks): a namesake); Q6663499 Loans to Ireland Act 2010 (undated and little known (2 sitelinks): a namesake); Q105784642 Loans or Exchequer Bills Act 1801 (undated and little known (0 sitelinks): a namesake)
+        c303-p326: [Loans] of grain or commodities not contested, and o…
+  "Minister of Justice" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c320-p112: Seen, the Chief Judge, [Minister of Justice], (Signed) Regnier.
+  "Natural Children" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c107-p34: CHAPTER III. Of [Natural Children].
+  "Portion of Goods" (2): Wikidata has no item of that name
+        c302-p34: CHAPTER III. Of the disposable [Portion of Goods], and of Reduction.
+  "Scrutiny" (2): no candidate fits: Q20774797 Scrutiny (first dated 1954, after 1804); Q77172992 Scrutiny of the Welsh Government First Supplementary Budget 2017-2018 : July 2017 (undated and little known (0 sitelinks): a namesake)
+        c107-p46: 340. [Scrutiny] as to paternity is forbidden. In the case of…
+  "Tallies" (2): Wikidata has no item of that name
+        c303-p395: § III. Of [Tallies].
+  "Whoever" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c104-p33: 135. [Whoever] shall claim a right fallen to an individual …

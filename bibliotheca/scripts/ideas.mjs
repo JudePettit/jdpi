@@ -244,6 +244,7 @@ export const IDEAS = [
     'the-federalist': { at: { bartering: 'c77-p10' } },
     'wealth-of-nations-1': { words: ['barter'] },
     'wealth-of-nations-2': { words: ['barter'] },
+    'code-napoleon': { words: ['barter'] },
   } },
   { q: 'Q189445', idea: 'bicameral legislature', books: {
     'the-federalist': { words: ['two branches of the legislature'] },
@@ -424,6 +425,7 @@ export const IDEAS = [
     'wealth-of-nations-2': { at: { citizenship: 'c407-p166' } },
     'what-is-property': { at: { citizenship: 'c06-p194' } },
     'the-peoples-charter': { words: ['citizenship'] },
+    'code-napoleon': { words: ['quality of Frenchwoman', 'quality of Frenchman', 'quality of citizen'] },
   } },
   { q: 'Q8465', idea: 'civil war', books: {
     'comintern-theses-and-statutes': { words: ['civil war'] },
@@ -784,6 +786,7 @@ export const IDEAS = [
     'spirit-of-laws-1': { words: ['divorce', 'divorces'] },
     'spirit-of-laws-2': { words: ['divorce', 'divorces'] },
     'bismarck-the-man-and-the-statesman-1': { words: ['divorce'], not: { Divorce: 'c01-p10' } },
+    'code-napoleon': { words: ['divorce'] },
   } },
   { q: 'Q207674', idea: 'Docetism', books: {
     'decline-and-fall-2': { words: ['docetes'] },
@@ -927,6 +930,7 @@ export const IDEAS = [
   } },
   { q: 'Q328293', idea: 'ex post facto law', books: {
     'the-federalist': { words: ['ex-post-facto laws', 'ex-post-facto law'] },
+    'code-napoleon': { words: ['retrospective operation'] },
   } },
   { q: 'Q1935127', idea: 'exchange value', books: {
     'capital-and-interest': { words: ['value in exchange', 'exchange values', 'exchange value'], at: { 'exchangeable value': 'c104-p15' } },
@@ -1356,6 +1360,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { at: { inheritance: 'c302-p03' } },
     'wealth-of-nations-2': { off: ['inheritance'], at: { inheritance: 'c407-p43' } },
     'what-is-property': { words: ['principle of heredity', 'right of heredity', 'inheritance', 'heredity'], at: { 'right of inheritance': 'c02-p148', 'law of succession': 'c06-p08' }, not: { inheritance: 'c05-p117' } },
+    'code-napoleon': { words: ['successions', 'succession', 'inheritance'], not: { succession: 'c102-p12 c102-p48 c305-p78', inheritance: 'c316-p08 c316-p15' } }, // what passes at a death; not "in succession", one after another, nor the land ("abandonment of inheritance") of articles 2060 and 2061
   } },
   { q: 'Q18237', idea: 'instinct', books: {
     'origin-of-species': { words: ['instincts', 'instinct'] },
@@ -1380,6 +1385,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { off: ['interest'], at: { interest: 'c106-p18#2 c106-p18#3 c109-p04#1 c109-p08#2 c109-p10#1 c109-p11#1 c109-p12#1 c109-p12#3 c109-p14#1 c109-p15#2 c109-p18#2 c109-p22#1 c109-p22#2 c111-p02#1 c202-p43#1 c202-p44 c202-p64#3 c202-p68#2 c202-p68#3 c202-p68#4 c202-p70 c202-p77#1 c202-p82#2 c202-p82#3 c202-p99 c203-p10#2 c204-p01#1 c204-p01#2 c204-p01#3 c204-p02#1 c204-p03 c204-p04 c204-p05#1 c204-p06#1 c204-p07#2 c204-p08#1 c204-p11 c204-p12 c204-p13 c204-p17#2 c204-p17#3 c204-p17#4 c302-p20 c304-p19#1 c304-p19#2 c304-p19#3' } },
     'wealth-of-nations-2': { off: ['interest'], at: { interest: 'c407-p127 c407-p153 c407-p162 c501-p69#1 c501-p69#2 c501-p118 c501-p239 c502-p06 c502-p10 c502-p12 c502-p13 c502-p18#1 c502-p18#3 c502-p18#6 c502-p70#3 c502-p70#6 c502-p89#1 c502-p89#2 c502-p90#2 c502-p90#4 c502-p90#6 c502-p91#1 c502-p91#2 c502-p91#4 c502-p91#5 c502-p91#6 c502-p92 c502-p102#1 c502-p116#1 c502-p116#3 c502-p116#4 c503-p01 c503-p11#2 c503-p11#3 c503-p11#4 c503-p12#1 c503-p12#2 c503-p13#2 c503-p14 c503-p21 c503-p22#1 c503-p22#2 c503-p22#5 c503-p26#1 c503-p27#2 c503-p32 c503-p38#1 c503-p38#2 c503-p39#1 c503-p39#2 c503-p39#3 c503-p80#2' } },
     'what-is-property': { off: ['interest'], at: { interest: 'c00-p43 c02-p33 c02-p34 c02-p147 c04-p41#1 c04-p41#3 c04-p41#4 c04-p133#2 c04-p136#1 c04-p141#1 c04-p141#2 c04-p143#2 c04-p157 c04-p158#2 c04-p158#3 c04-p167#2 c04-p170 c04-p181 c04-p182 c04-p183 c04-p184#1 c04-p184#2 c04-p185#1 c04-p276 c04-p282 c04-p283#2 c04-p285 c04-p287#2 c04-p298#1 c04-p298#2 c05-n156#1 c05-n156#3 c05-p157#2 c06-p14#1 c06-p15 c06-p25#1 c06-p26#1 c06-p37 c06-p58 c06-n128 c06-p134#3 c06-p507#1' } },
+    'code-napoleon': { words: ['interest'], not: { interest: 'c105-p51 c105-p54#1 c105-p54#2 c105-p58 c105-p66 c107-p27 c107-p45 c110-p44 c202-p21 c202-p23 c204-p14 c301-p96 c302-p75 c303-p64 c303-p76 c303-p78 c303-p79 c303-p80 c303-p81 c303-p82 c303-p83 c303-p85#1 c303-p86 c303-p133 c303-p230 c303-p254 c303-p261 c303-p382 c303-p383 c309-p04 c309-p49 c313-p44 c318-p153 c320-p09', Interest: 'c303-p77' } }, // not an interest in a matter, nor the "damages and interest" of an indemnity
   } },
   { q: 'Q179179', idea: 'interest rate', books: {
     'capital-and-interest': { words: ['rates of interest', 'rate of interest', 'interest rate'] },
@@ -1934,6 +1940,7 @@ export const IDEAS = [
     'economic-consequences-of-the-peace': { words: ['ownership'] },
     'positive-theory-of-capital': { words: ['ownership'] },
     'what-is-property': { words: ['ownership'] },
+    'code-napoleon': { words: ['ownership'], at: { Property: 'c202-p02 c202-p04 c202-p17 c300-p08' } }, // the right itself (articles 544, 546, 552 and 716), not the goods
   } },
   { q: 'Q29536', idea: 'paganism', books: {
     'decline-and-fall-1': { words: ['paganism'] },
@@ -3173,6 +3180,7 @@ export const IDEAS = [
     'wealth-of-nations-1': { words: ['wages of labour', 'wages', 'wage'], at: { 'rate of wages': 'c107-p34' } },
     'wealth-of-nations-2': { words: ['wages of labour', 'wages'] },
     'what-is-property': { words: ['wages', 'wage'], not: { wage: 'c03-p27' } },
+    'code-napoleon': { words: ['wages'], not: { wages: 'c311-p22' } },
   } },
   { q: 'Q949973', idea: 'wage labor', books: {
     'capital-and-interest': { at: { 'wage-labour': 'c105-p16' } },

@@ -1,0 +1,41 @@
+{
+ "slug": "code-napoleon",
+ "built": "2027-01-01",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "code-civil-des-francais-1804",
+   "place": "front",
+   "file": "File:Code civil des Français.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Code_civil_des_Fran%C3%A7ais.jpg/500px-Code_civil_des_Fran%C3%A7ais.jpg",
+   "width": 500,
+   "height": 660,
+   "title": "Code civil des Français",
+   "author": "Unknown author",
+   "unknownAuthor": true,
+   "date": "1804",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [],
+   "bytes": 89793,
+   "read": "2027-01-01",
+   "alt": "The title page of the official French edition of 1804: “Code civil des Français. Édition originale et seule officielle”, printed at Paris by the press of the Republic in the year XII; in the middle a small engraving of a seated woman who holds up a pair of scales, with a lion at her feet and a cock beside her, and the words “Grand juge et ministre de la justice”",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     28,
+     1.06
+    ],
+    "to": [
+     50,
+     62,
+     1.06
+    ],
+    "seconds": 24
+   }
+  }
+ ]
+}

@@ -892,6 +892,7 @@ const STATED = {
   'edict-of-nantes': { n: [1, 2, 3, 4], notes: 3, verse: 0, words: [20700, 20800] },
   'slavery-abolition-act-1833': { n: [1, 2, 3, 4], notes: 0, verse: 0, words: [14380, 14480] },
   'representation-of-the-people-act-1832': { n: [1, 2, 3, 4, 5, 6], notes: 0, verse: 28, words: [26630, 26730] },
+  'code-napoleon': { n: [0, ...range(101, 111), ...range(201, 204), ...range(300, 320)], notes: 0, verse: 0, words: [114330, 114430] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -1219,7 +1220,7 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
   // And Trotsky's My Life and Hobson's Imperialism (26 December 2026).
   // And step 8's card 13.1 (31 December 2026): Bismarck, the Man and the Statesman in its two volumes.
-  assert.equal(files.length, 141);
+  assert.equal(files.length, 142);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1329,6 +1330,9 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('representation-of-the-people-act-1832', 1, /^CAP\. XLV\.$/, /in the First Column of the said Schedule \(G\.\)$/);
   ends('representation-of-the-people-act-1832', 4, /^LVIII\. And be it enacted/, /\.$/);
   ends('representation-of-the-people-act-1832', 6, /^SCHEDULE \(H\.\)$/, /and Parish of Sedgeley\.$/);
+  ends('code-napoleon', 0, /^FRENCH CIVIL CODE\.$/, /contravene the laws which concern public order and good morals\.$/);
+  ends('code-napoleon', 300, /^Decreed the 19th of April, 1803\./, /whereof the owner does not appear\.$/);
+  ends('code-napoleon', 320, /^Decreed/, /^Certified, the Grand Judge, Minister of Justice, Regnier\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);

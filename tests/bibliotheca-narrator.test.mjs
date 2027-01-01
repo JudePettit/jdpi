@@ -627,6 +627,7 @@ describe('Screens only: pictures and screens in turn', () => {
       'edict-of-nantes': 'no Kino film has its scenes yet',
       'slavery-abolition-act-1833': 'no Kino film has its scenes yet',
       'representation-of-the-people-act-1832': 'no Kino film has its scenes yet',
+      'code-napoleon': 'no Kino film has its scenes yet',
       'ten-days-that-shook-the-world': 'no Kino film has its scenes yet', 'white-mans-burden': 'no Kino film has its scenes yet',
       'washington-farewell-address': 'no Kino film has its scenes yet', 'common-sense': 'no Kino film has its scenes yet',
       'rights-of-man': 'no Kino film has its scenes yet',

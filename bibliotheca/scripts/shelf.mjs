@@ -26,6 +26,7 @@ import NAMES_BISMARCK_2 from './bismarck-names-2.mjs';
 import { TROTSKY_MENDS, TROTSKY_TITLES } from './trotsky-my-life.mjs';
 import { NEUILLY_FIX } from './treaty-of-neuilly.mjs';
 import { SEVRES_FIX } from './treaty-of-sevres.mjs';
+import { CODE_LAYOUT } from './code-napoleon.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -17724,6 +17725,72 @@ export const SHELF = [
     },
   },
   {
+    // The Code Napoleon in the English of 1824 (card 11.5 of the ready list, 1 January 2027), whole: the Preliminary Title and the
+    // three Books, articles 1 to 2281, with the line that dates each Title's decree and promulgation, and the closing signatures
+    // (pages 1 to 627). How the text was made, its layout and the two lists (kept as printed, not taken) are in scripts/code-napoleon.mjs.
+    slug: 'code-napoleon',
+    title: 'The Code Napoleon; or, the French Civil Code (1804; English of 1824)',
+    // An act of the French legislature: English Wikipedia, Napoleonic Code (revision 1391527302, read 1 January 2027), says that the
+    // Corps législatif enacted it and that it came into force on 21 March 1804.
+    author: { name: 'The Legislative Body of the French Republic', qid: null, born: null, died: null, role: 'body' },
+    // The title page says "By a Barrister of the Inner Temple" and no more. The attribution to George Spence (Wikidata Q16741852) is that of
+    // later books: the Dictionary of National Biography (volume 53, 1898, page 335) lists the Code among his works, under 1827.
+    translator: { name: 'a Barrister of the Inner Temple, named by later books as George Spence', died: 1850 },
+    // The work: Wikidata Q151060, which the index holds and other books of the shelf already link.
+    work: { qid: 'Q151060', written: 1804, published: 1804 },
+    // The years it speaks of in its own words: its Titles were decreed from March 1803 to March 1804.
+    era: [1803, 1804],
+    scan: {
+      id: 'codenapoleonorf00statgoog', typed: 'code-napoleon.txt', read: '2027-01-01',
+      from: /FRENCH\s+CIVIL\s+CODE\.\s+PRELIMINARY\s+TITLE/, to: /THE\s+END\.\s/, agree: 0.95,
+      words: ['bill-of-rights-1689', 'slavery-abolition-act-1833', 'representation-of-the-people-act-1832', 'the-social-contract'],
+      pages: '1-627',
+      licence: 'Internet Archive scan codenapoleonorf00statgoog, a copy digitised by Google, of The Code Napoleon; or, the French Civil Code. Literally translated from the original and official edition, published at Paris, in '
+        + '1804. By a Barrister of the Inner Temple (London: printed for Charles Hunter, 1824), pages 1 to 627. Its text layer was compared word by word with that of a second scan, of the reissue of 1827 by William Benning '
+        + '(codenapoleonorf00spengoog), which is the same setting of type: where one of them gave a word and the other a garble of it, the word was taken, and every difference that this did not settle was read on the page’s image, as was every heading and date line; page 468, which the first scan lacks, was read from the '
+        + 'second. The print’s spelling and its misprints are kept, among them “1824” for 1804 in the date line before article 152. The text parts from the print in its setting only: the number that stands above each article is set at the head of '
+        + 'its first paragraph, a heading and its number are set on one line, the line that dates the first Title of a Book stands below that Title’s heading and not above it, and the italics, in which the print sets the titles of the Code that it '
+        + 'quotes, are not carried. The title page, the table of contents, the running heads and page numbers are left out, and so is the notice that Google set before its scan, which asks for non-commercial use (a '
+        + 'request, not a licence). The text is in the public domain.',
+    },
+    published: 1824,
+    edition: 'The Code Napoleon; or, the French Civil Code. Literally translated from the original and official edition, published at Paris, in 1804. By a Barrister of the Inner Temple (London: printed for Charles Hunter, Law Bookseller, Bell-Yard, Lincoln’s Inn, 1824), pp. 1–627',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // The Code is an official act (officialTerms): the term runs from its publication. The two rules are those the People's Charter's entry read.
+      official: [
+        { where: 'United Kingdom', ended: 1894, read: '2026-12-25', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/12',
+          rule: 'the Code names no author and its English of 1824 no translator, works of unknown authorship: 70 years from the end of the calendar year in which each was first made '
+            + 'available to the public (Copyright, Designs and Patents Act 1988, s.12(3)), so, for the French of 1804, at the end of 1874 and, for the English of 1824, at the end of 1894' },
+        { where: 'Ireland', ended: 1894, read: '2027-01-01', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)), so, for the English first printed in 1824, in 1894' },
+      ],
+      basis: 'The Code is an act of the French legislature of 1803 and 1804, signed by Bonaparte as First Consul, and names no author: no life measures its term. The English was published in London in 1824, and its title page names its maker only as “a Barrister of the '
+        + 'Inner Temple”. By its date, a text published without its writer’s name is protected for 70 years from its publication (Copyright, Designs and Patents Act 1988, s.12(3); Copyright and Related Rights Act 2000, s.24(2)), a '
+        + 'term that ended with the year 1894. By the life, a Barrister of the Inner Temple, named by later books as George Spence, died on 12 December 1850 if the attribution is right (the Dictionary of National Biography, volume 53, 1898, page 335, '
+        + 'which lists the Code under 1827 among his works, and English Wikipedia, George Spence (MP), revision 1274891040, both read 1 January 2027), and a term of 70 years from his death ended with 1920. No other hand was found in the '
+        + 'volume: nothing but a table of contents stands before the Code, and the text has no notes. The English came out in 1824, and every work published before 1931 is in the public domain in the United States.',
+      checked: '2027-01-01',
+    },
+    // No position: a code of law is the act of its makers, not a work of argument by an author; the site's courses do not name it, and no
+    // source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    layout: CODE_LAYOUT,
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // The state of the Code's own years is the First French Republic (1792 to 18 May 1804, the index's entry). "French" is the nationality, not
+      // the state, of the child in article 10.
+      France: 'Q58296', French: 'Q58296', republic: 'Q58296', Republic: 'Q58296', ...at('French', null, 'c101-p06'),
+      // The court founded in 1790, by its own entry (articles 263 and 427). The first consul, the council of a family, the courts of appeal and of
+      // first instance, the prefects and the mayors stay plain.
+      'court of cassation': 'Q1138599',
+      // The three who sign the Code on its last page.
+      Bonaparte: 'Q517', 'Hughes B. Maret': 'Q1277480', Regnier: 'Q2976873',
+      // Paper is the sheet an act is written on, never the subject; "the liberty of" doing a thing is a power left to a party.
+      paper: null, ...at('liberty', null, 'c302-p80', 'c302-p131', 'c302-p270'),
+    },
+  },
+  {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
     // types them from a scan of that edition.
@@ -21020,6 +21087,8 @@ const DEATH_SOURCES = {
   // Step 8, the D3 order's item 1, second batch (23 December 2026).
   // Batch 11 (1 January 2027): in whose name the Edict of Nantes was given.
   'Henry IV, King of France': `${wdLater('Q936976', 1610, '1 January 2027')} (14 May 1610, through the cast's Wikidata client); English Wikipedia, Henry IV of France (revision 1393343388), the infobox: 13 December 1553 – 14 May 1610, read the same day`,
+  // Card 11.5 (1 January 2027): the translator of the Code Napoleon, by the attribution of later books.
+  'a Barrister of the Inner Temple, named by later books as George Spence': 'Dictionary of National Biography, volume 53 (1898), page 335, George Spence, by J. M. Rigg: born 1787, died 12 December 1850 (Wikisource, page 341 of its scan); English Wikipedia, George Spence (MP) (revision 1274891040), gives the same; both read 1 January 2027',
   'John, King of England': `${wdLater('Q129308', 1216, '23 December 2026')} (19 October 1216, through the cast's Wikidata client); English Wikipedia, John, King of England (revision 1386781706), the lead and the infobox: Christmastide 1166/7 – 19 October 1216, read the same day`,
   'W. S. McKechnie': 'English Wikipedia, William Sharp McKechnie (revision 1390048734), the lead and the infobox: 2 September 1863 – 2 July 1930; '
     + 'Wikisource, Author:William Sharp McKechnie (revision 10804589), gives 1930; both read 23 December 2026',

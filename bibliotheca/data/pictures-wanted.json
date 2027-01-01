@@ -1763,6 +1763,14 @@
           "died": [],
           "motion": { "kind": "pan", "from": [50, 26, 1.06], "to": [50, 62, 1.06], "seconds": 24 } }
       ]
+    },
+    "code-napoleon": {
+      "pictures": [
+        { "id": "code-civil-des-francais-1804", "place": "front", "file": "File:Code civil des Français.jpg", "basis": "pd-art", "unknownAuthor": true,
+          "alt": "The title page of the official French edition of 1804: “Code civil des Français. Édition originale et seule officielle”, printed at Paris by the press of the Republic in the year XII; in the middle a small engraving of a seated woman who holds up a pair of scales, with a lion at her feet and a cock beside her, and the words “Grand juge et ministre de la justice”",
+          "died": [],
+          "motion": { "kind": "pan", "from": [50, 28, 1.06], "to": [50, 62, 1.06], "seconds": 24 } }
+      ]
     }
   },
   "refused": [

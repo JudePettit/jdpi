@@ -65,7 +65,8 @@ const LICENCE_OK = /^(pd|cc0|cc-by-\d(\.\d)?|cc-by-sa-\d(\.\d)?)$/;
 const LICENCE_BAD = /\b(nc|nd|gfdl|fal|lo|attribution only)\b/i;
 const isCc = code => /^cc-by(-sa)?-/.test(code || '');
 // (and, since 23 December 2026, "Unknown engraver": the file page's words for an engraving whose engraver is not known)
-const UNKNOWN = /^(anonymous\s*)?(unknown (author|engraver)\s*)+$|^anonymous$/i;
+// (and, since 1 January 2027, "unknown graphic artist": the file page's words for the title page of the Code civil of 1804)
+const UNKNOWN = /^(anonymous\s*)?(unknown (author|engraver|graphic artist)\s*)+$|^anonymous$/i;
 
 /* ---------- the network, polite ---------- */
 let last = 0;

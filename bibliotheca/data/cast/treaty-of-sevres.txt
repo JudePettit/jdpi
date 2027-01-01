@@ -1,0 +1,1178 @@
+The Treaty of Peace with Turkey (Treaty of Sèvres, 1920): the cast — 718 names the lake does not know, seen at least once (Wikidata: 0 requests, 3831 answers from the cache)
+  resolved 196 into 166 records: 165 auto (fed to the lake), 1 review (fed once a human flips them); 403 unresolved; 119 skipped by the overrides
+  threshold 0.75; 327 overrides; era 1914–1920, names bound to 1920 (1920 for a name only a note uses)
+
+Auto: fed to the lake: 165
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.86  Q35997     place        3000 BC–    Smyrna (21)                                     İzmir — city in İzmir Province, Turkey
+  0.44  Q1051401   null                     Straits (16)                                    Turkish straits — Bosporus and Dardanelles straits in Turkey
+  0.88  Q16869     place        330–1922    Constantinople (14)                             Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.90  Q2041453   organisation 1856–2001   Imperial Ottoman Bank (14) + Ottoman Bank       Ottoman Bank — former bank in Turkey
+  0.80  Q27481109  organisation             International Labour Office (14)                International Labour Office — permanent secretariat of the International Labour Organization (ILO)
+  0.90  Q90        place        300 BC–     Paris (14)                                      Paris — capital of France
+  0.72  Q838946    null         1922–1946   Permanent Court of International Justice (10)   Permanent Court of International Justice — international court from 1922 to 1946
+  0.89  Q166       place                    Black Sea (9)                                   Black Sea — sea between Europe and Asia
+  0.55  Q956357    polity       1916–1926   Hedjaz (9)                                      Kingdom of Hejaz — former country
+  0.68  Q207946    null                     arbitration (8)                                 arbitration — technique for the resolution of disputes
+  0.93  Q66048     organisation 1870–       Deutsche Bank (8)                               Deutsche Bank — German global banking and financial services company
+  0.48  Q17495     null         1874–       Postal Union (8) + International Bureau         Universal Postal Union — specialized agency of the United Nations focused on cooperation within th
+  0.83  Q35958     place                    Bosphorus (7)                                   Bosporus Strait — narrow strait in northwestern Turkey
+  0.88  Q46        place                    Europe (7)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.84  Q658437    polity                   Imbros (7)                                      Imbros — island off the northwestern coast of Turkey
+  0.41  Q426759    null         1919–1945   mandate (7)                                     League of Nations mandate — political territorial entity
+  0.84  Q203175    place                    Samothrace (7)                                  Samothrace — island in the north Aegean
+  0.80  Q211817    place                    Tenedos (7)                                     Bozcaada — island off the northwestern coast of Turkey
+  0.35  Q133156    null                     colonies (6)                                    colony — territory under the political control of an overseas state, generally with its own subord
+  0.84  Q192483    place                    Lemnos (6)                                      Lemnos — island of Greece
+  0.56  Q128087    place                    Mitylene (6) + Mytilene                         Lesbos — Greek island located in the northeastern Aegean Sea
+  0.58  Q1057961   place                    Djaihun Irmak (5)                               Ceyhan River — river in Adana, south-central Turkey
+  0.75  Q11767     polity                   Mesopotamia (5)                                 Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.33  Q194181    null                     reparation (5)                                  war reparations — compensation payments made after a war by the vanquished to the victors
+  0.80  Q2144947   organisation 1919–1930   Reparation Commission (5)                       Inter-Allied Reparations Commission — body established by the Treaty of Versailles
+  0.85  Q35591     place                    Tigris (5)                                      Tigris — river flowing from Turkey through Iraq and Syria
+  0.73  Q48        place                    Asia (4)                                        Asia — part of terrestrial continent, mainly in the northeastern quadrant
+  0.84  Q70        place        1191–       Berne (4)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.78  Q5538554   person       1873–1940   George Dixon Grahame (4) + George Grahame       George Dixon Grahame — British diplomat
+  0.81  Q48965152  organisation 1909–       National Bank of Turkey (4)                     National Bank of Turkey
+  0.78  Q182009    place                    Rodosto (4)                                     Tekirdağ — city in Turkey
+  0.82  Q274540    person       1859–1943   A. Millerand (3) + Alexandre Millerand, Miller  Alexandre Millerand — French lawyer and statesman (1859–1943)
+  0.40  Q358779    null         1881–       Administration of the Ottoman Public Debt (3)   Ottoman Public Debt Administration — Ottoman Public Debt Administration (1881-1922)
+  0.61  Q40738     place        202–        Brusa (3)                                       Bursa — city in Bursa province in western Turkey
+  0.83  Q1653      place                    Danube (3)                                      Danube — second-longest river in Europe
+  0.71  Q6514      place                    Dardanelles (3)                                 Dardanelles — strait in northwestern Turkey
+  0.40  Q2634867   null                     Haidar Pasha (3)                                Haydarpaşa — neighborhood in Istanbul, Marmara, Turkey
+  0.80  Q84        place        47–         London (3)                                      London — capital and largest city of England and the United Kingdom
+  0.71  Q4918      place                    Mediterranean (3) + Mediterranean Sea           Mediterranean Sea — sea between Europe, Africa and Asia
+  0.81  Q1665892   organisation 1919–       Military Inter-Allied Commission of Control (3  Military Inter-Allied Commission of Control — Post-World War 1 group responsible for monitoring th
+  0.57  Q751398    null         1912–       Opium Convention (3)                            International Opium Convention — 1912 document which became the first international drug control t
+  0.68  Q45301     place                    Trebizond (3)                                   Trabzon — city in Turkey
+  0.43  Q1062125   null         1323–1922   Turkish Navy (3)                                Ottoman Navy — navy of the Ottoman Empire
+  0.63  Q205545    person       1864–1936   Venisélos (3) + Eleftherios K. Venisélos        Eleftherios Venizelos — Greek politician, former Prime Minister of Greece (1864–1936)
+  0.59  Q1969497   null         1878–1918   vilayet of Mosul (3) + Mosul Vilayet            Mosul Vilayet — first-level administrative division of the Ottoman Empire
+  0.72  Q12872214  person       1858–1940   A. Romanos (2) + Athos Romanos                  Athos Romanos — Greek politician
+  0.73  Q34575     place                    Aegean Sea (2)                                  Aegean Sea — part of the Mediterranean Sea, between the Greek mainland, the Turkish mainland, Cret
+  0.56  Q383401    person       1871–1937   Affonso Costa (2) + Affonso da Costa            Afonso Costa — Portuguese politician (1871-1937)
+  0.76  Q790333    person       1866–1948   Aharonian (2) + Avetis Aharonian                Avedis Aharonyan — politician and writer (1866-1948)
+  0.55  Q209905    place                    Ak Hissar (2)                                   Akhisar — district seat in Manisa Province, Turkey
+  0.81  Q314016    person       1862–1928   Andrew Fisher (2) + Right Honourable Andrew Fi  Andrew Fisher — Australian politician, fifth Prime Minister of Australia (1862-1928)
+  0.76  Q4799084   person       1870–1937   Arthur Hirtzel (2)                              Arthur Hirtzel — British civil servant
+  0.50  Q216768    place                    Astropalia (2) + Stampalia                      Astypalaia — island in the Aegean Sea
+  0.77  Q23522     place                    Balkan Peninsula (2)                            Balkans — geopolitical and cultural region of Southeast Europe
+  0.57  Q25475     place                    Batum (2)                                       Batumi — city in Georgia and the capital of Adjara
+  0.35  Q917162    polity                   Calki (2) + Kharki                              Halki — island in Greece
+  0.73  Q527809    polity                   Calymnos (2) + Kalymnos                         Kalymnos — Greek island
+  0.50  Q533410    place                    Casos (2) + Casso                               Kasos — island of Greece
+  0.54  Q272681    place                    Chatalja (2)                                    Çatalca — district of İstanbul, northwestern Turkey
+  0.55  Q214655    place                    Chorlu (2)                                      Çorlu — district and city in Turkey
+  0.64  Q187027    place                    Cos (2) + Kos                                   Kos — Greek island
+  0.59  Q5277536   person       1875–1967   D. J. Ghika (2) + Dimitrie Ghika                Dimitrie I. G. Ghica — Romanian politician (1875–1967)
+  0.54  Q821363    place                    Djezire-ibn-Omar (2)                            Cizre — town and district of Şırnak Province in the Southeastern Anatolia Region of Turkey
+  0.55  Q4362850   person       1851–1929   Erasme Piltz (2)                                Erazm Piltz — (1851-1929)
+  0.79  Q459212    person       1874–1958   François-Marsal (2) + Frédéric François-Marsal  Frédéric François-Marsal — French politician, Prime Minister of France (1874-1958)
+  0.76  Q3101623   person       1857–1938   George H. Perley (2) + George Halsey Perley     George Halsey Perley — Canadian politician (1857-1938)
+  0.56  Q2164102   person       1859–1944   Georges Maurice Paléologue (2) + Paléologue     Maurice Paléologue — French diplomat, writer (1859-1944)
+  0.83  Q36600     place        1201–       Hague (2)                                       The Hague — city and municipality in South Holland, Netherlands, seat of the Dutch government
+  0.64  Q142627    person       1854–1926   Heuvel (2)                                      Jules Van den Heuvel — Belgian jurist and politician (1854-1926)
+  0.82  Q706123    person       1845–1935   Jules Cambon (2)                                Jules Cambon — French diplomat (1845–1935)
+  0.74  Q41470     place                    Kurdistan (2)                                   Kurdistan — geographic region in the Middle East
+  0.50  Q548524    place                    Lipso (2) + Lipsos                              Leipsoi — island in the Dodecanese, Greece
+  0.52  Q1891954   place                    Manias Geul (2)                                 Lake Kuş — lake in Turkey
+  0.68  Q204347    place                    Maritsa (2)                                     Maritsa — river in the Balkans
+  0.49  Q3246440   person       1868–1946   Matsui (2)                                      Matsui Keishirō — Japanese politician
+  0.73  Q767528    place                    Misiros (2) + Nisyros                           Nisyros — island in Greece
+  0.53  Q1921294   place                    Phocea (2)                                      Foça district — district of İzmir, western Turkey
+  0.73  Q898718    polity                   Pscopis (2) + Tilos                             Tilos — island in Greece
+  0.72  Q2137951   person       1876–1960   R. A. Blankenberg (2) + Reginald Andrew Blanke  Reginald Andrew Blankenberg — South African diplomat (1876–1960)
+  0.80  Q43048     polity       1600 BC–    Rhodes (2) + Rhodos                             Rhodes — island in Aegean sea, Greece
+  0.54  Q344232    person       1869–1949   Riza Tevfik (2) + Riza Tewfik                   Rıza Tevfik Bölükbaşı — Turkish philosopher and writer (1869–1949)
+  0.70  Q1287604   person       1863–1936   Rolin Jaequemyns (2)                            Edouard Rolin Jaequemyns — Belgian politician (1863-1936)
+  0.73  Q429430    polity                   Sini (2) + Symi                                 Symi — Greek island in Dodecanese
+  0.77  Q3508058   person       1899–1973   Stefan Osusky (2) + Stephen Osusky              Štefan Osuský — Czechoslovak diplomat, politician, lawyer and Slovak nation politician (1899–1973)
+  0.75  Q133118    place                    Urfa (2)                                        Şanlıurfa — city in Turkey
+  0.58  Q1550771   null         1867–1922   Vilayet of Smyrna (2)                           Aydin vilayet — Ottoman province
+  0.42  Q815509    null                     Wakfs (2)                                       waqf — Islamic charitable endowment
+  0.47  Q4809067   place                    Abulliont Geul (1)                              Lake Uluabat — lake near Bursa, Turkey
+  0.72  Q93338     place                    Aintab (1)                                      Gaziantep — city in Turkey
+  0.70  Q138280    place                    Alashehr (1)                                    Alaşehir — district seat in Manisa Province, Turkey
+  0.71  Q174341    place                    Alexandretta (1)                                İskenderun — district and city in Hatay, Turkey
+  0.57  Q460736    place        3000 BC–    Amadia (1)                                      Amedi — town in Iraqi Kurdistan
+  0.33  Q488238    null         1888–1924   Anatolian Railway Co (1)                        Chemins de Fer Ottomans d'Anatolie — railway company
+  0.79  Q571638    person       1864–1938   Ante Trumbic (1)                                Ante Trumbić — Croatian politician (1864-1938)
+  0.45  Q328499    null         1918–       Armistice (1)                                   Armistice of Mudros — armistice ending the war between Ottoman Turkey and the Allies of World War 
+  0.52  Q2871238   person       1849–1938   Auguste Paul-Louis Isaac (1)                    Auguste Isaac — French politician
+  0.81  Q28513     polity       1867–1918   Austria-Hungary (1)                             Austria–Hungary — 1867–1918 empire in Central Europe
+  0.50  Q876176    place                    Ayasoluk (1)                                    Selçuk — town and district in İzmir Province, Turkey
+  0.50  Q4595546   place                    Azekh (1)                                       İdil — district and town of Şırnak, Turkey
+  0.83  Q48195     place        638–        Basra (1)                                       Basra — capital of Basra Governorate, in southern Iraq
+  0.50  Q849497    place                    Biridjik (1)                                    Birecik — district and town of Şanlıurfa, Turkey
+  0.28  Q1587075   null         1875–1923   Bitlis (1)                                      Bitlis vilayet — Ottoman province
+  0.47  Q1021881   place                    Biyuk Chekmeje Geul (1)                         Lake Büyükçekmece — lake in Istanbul Province, Turkey
+  0.51  Q212096    place                    Castellorizzo (1)                               Kastellorizo — island of Dodecanese, Greece
+  0.60  Q723859    person       1857–1929   Chinda (1)                                      Chinda Sutemi — Japanese diplomat (1857-1929)
+  0.59  Q160483    polity                   Chios (1)                                       Chios — Greek island in the Aegean Sea
+  0.20  Q59491     null         1912–1913   Conference of Ambassadors (1)                   London Conference of 1912–1913 — International summit on the First Balkan War
+  0.37  Q761454    null         1888–       Convention of October 29, 1888 (1)              Convention of Constantinople — 1888 convention
+  0.32  Q6074262   null                     Dolma Bagtchi (1)                               Dolmabahçe — neighborhood in Beşiktaş and Beyoğlu districts of Instabul, Turkey
+  0.76  Q34589     place                    Euphrates (1)                                   Euphrates — river in Asia
+  0.82  Q188559    organisation 1831–       Foreign Legion (1)                              Foreign Legion — Corps of the French Army, which is partly made up of foreign nationals
+  0.51  Q192860    place                    Gallipoli Peninsula (1)                         Gallipoli — peninsula in northwestern Turkey
+  0.65  Q71        place                    Geneva (1)                                      Geneva — capital of the canton of Geneva, Switzerland
+  0.69  Q277114    place                    Gulf of Alexandretta (1)                        Gulf of İskenderun — gulf of the Mediterranean Sea
+  0.48  Q2474092   place                    Gulf of Xeros (1)                               Gulf of Saros — bay in Turkey
+  0.54  Q14907022  person       1861–1932   Haadi Pasha (1)                                 Bağdatlı Mehmed Hadi Paşa — Ottoman politician
+  0.84  Q41621     place        1761–       Haifa (1)                                       Haifa — third-largest city in Israel
+  0.49  Q1011282   place                    Hairobolu (1)                                   Hayrabolu — district and town of Tekirdağ,Turkey
+  0.73  Q1766099   organisation 1905–1945   International Agricultural Institute (1)        International Institute of Agriculture — Agriculture institution founded in Rome
+  0.74  Q7079125   organisation 1907–1946   International Office of Public Hygiene (1)      Office international d'hygiène publique — international medical organization
+  0.71  Q129649    place                    Ismid (1)                                       İzmit — central district and city of Kocaeli in Turkey
+  0.66  Q217125    place                    Iznik (1)                                       İznik — district and town in the Province of Bursa, Turkey
+  0.49  Q192369    place                    Iznik Geul (1)                                  Lake İznik — lake near İznik, Turkey
+  0.57  Q335120    person       1876–1951   James Eric Drummond (1)                         Eric Drummond, 16th Earl of Perth — Scottish diplomat, Secretary General of the League of Nations 
+  0.49  Q1012824   place                    Karsbazar (1)                                   Kadirli — town and district of Osmaniye Province in the Mediterranean region of Turkey
+  0.48  Q607977    place                    Khabur Su (1)                                   Khabur — tributary of the Tigris
+  0.49  Q1948452   place                    Kirkagach (1)                                   Kırkağaç — district seat in Manisa Province, Turkey
+  0.80  Q428       work         631–        Koran (1)                                       Qur’an — foundational Islamic religious text
+  0.73  Q3830072   person       1859–1933   Lelio Bonin Longare (1)                         Lelio Bonin Longare
+  0.73  Q426893    place                    Leros (1)                                       Leros — island in the Aegean Sea
+  0.65  Q597       place                    Lisbon (1)                                      Lisbon — municipality and capital city of Portugal
+  0.50  Q106914497 null         1882–       Liverpool Cotton Association (1)                Liverpool Cotton Association — organization
+  0.49  Q937499    place                    Malgara (1)                                     Malkara — district of Tekirdağ, northwestern Turkey
+  0.61  Q147089    place                    Manisa (1)                                      Manisa — city in Turkey
+  0.66  Q188022    place                    Mardin (1)                                      Mardin — city in Turkey
+  0.54  Q1911719   person       1871–1939   Maurice Zamoyski (1)                            Maurycy Klemens Zamoyski — Polish noble/diplomat (1871-1939)
+  0.71  Q5806      place                    Mecca (1)                                       Mecca — Saudi Arabian city and capital of the Makkah province
+  0.76  Q35484     place        900 BC–     Medina (1)                                      Medina — city in Medina Province, Saudi Arabia
+  0.49  Q856171    place                    Mudania (1)                                     Mudanya — district of Bursa, northwestern Turkey
+  0.62  Q48958     place                    Neuilly-sur-Seine (1)                           Neuilly-sur-Seine — commune in Hauts-de-Seine, France
+  0.66  Q781476    person       1882–1941   Nicolae Titulescu (1)                           Nicolae Titulescu — Romanian diplomat and politician (1882–1941)
+  0.51  Q209576    place                    Nikaria (1)                                     Icaria — Greek island in the Aegean Sea
+  0.49  Q293927    place                    Odemish (1)                                     Ödemiş district — district of İzmir, western Turkey
+  0.35  Q1121125   null         1879–1937   Oriental Railways (1)                           Oriental Railway of the Ottoman Empire — Paris-based company that built and operated the railway l
+  0.58  Q313843    person       1845–1926   Pachitch (1)                                    Nikola Pašić — Serbian and Yugoslav politician (1845-1926)
+  0.51  Q214651    place                    Panderma (1)                                    Bandırma — district and town in Balıkesir, Turkey
+  0.64  Q190053    place                    Patmos (1)                                      Patmos — island in the Aegean Sea
+  0.72  Q656       place        1703–       Petersburg (1)                                  Saint Petersburg — federal city and former capital of Russia
+  0.71  Q21526848  person       1883–1945   Réchad Haliss (1)                               Reşat Halis — Ottoman politician and diplomat
+  0.53  Q4400729   organisation 1894–1914   Russian Archæological Institute (1)             Russian Archaeological Institute of Constantinople
+  0.72  Q1012935   place                    Salihli (1)                                     Salihli — district seat in Manisa Province, Turkey
+  0.51  Q204757    place                    Scarpanto (1)                                   Karpathos — Greek island
+  0.74  Q37620     place                    Scheldt (1)                                     Scheldt — river in France, Belgium and the Netherlands
+  0.64  Q206493    place                    Sevres (1)                                      Sèvres — commune in Hauts-de-Seine, France
+  0.51  Q211952    place                    Skalanova (1)                                   Kuşadası — district and town of Aydın, Turkey
+  0.50  Q1012854   place                    Sokia (1)                                       Söke — district and town in Aydın, Turkey
+  0.21  Q1010949   null                     St. Stefano (1)                                 Yeşilköy — mahalle (administrative quarter) in Bakırköy, İstanbul–Europe, northwestern Turkey
+  0.78  Q2458024   organisation 1917–1920   Supreme War Council (1)                         Supreme War Council — central command created by British Prime Minister David Lloyd George to coor
+  0.49  Q1023133   place                    Susighirli (1)                                  Susurluk — district and town of Balıkesir, Turkey
+  0.57  Q7836972   null         1913–       Treaty of Athens (1)                            Treaty of Athens — 1913 treaty between the Ottoman Empire and Greece
+  0.58  Q1972326   null         1912–       Treaty of Lausanne (1)                          Treaty of Lausanne — 1912 peace treaty between the Kingdom of Italy and the Ottoman Empire
+  0.61  Q584617    null         1913–       Treaty of London (1)                            Treaty of London — signed on 30 May during the London Conference of 1913
+  0.28  Q3975923   null         1875–1922   Van (1)                                         Van vilayet — Ottoman province
+  0.78  Q1741      polity       100 BC–     Vienna (1)                                      Vienna — capital of and state in Austria
+  0.36  Q1366246   null         1867–1923   Vilayets of Erzerum (1)                         Erzurum vilayet — Ottoman province
+
+Review: not fed until a human flips them (overrides): 1
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.67  Q106391158 polity       1918–1919   Kurdish State (1)                               Kurdish state (1918–1919) — autonomous government in Southern Kurdistan that existed from October 
+        the name’s words are in its name; 1918–1919, in the era 1914–1920; 6 sitelinks; 1 mention; no other candidate
+
+Book-only names: 71, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Straits": 'Q1051401', // Turkish straits (in the shelf)
+  "Mitylene": 'Q128087', // Lesbos (in the shelf)
+  "Djaihun Irmak": 'Q1057961', // Ceyhan River (in the shelf)
+  "A. Millerand": 'Q274540', // Alexandre Millerand (in the shelf)
+  "Administration of the Ottoman Public Debt": 'Q358779', // Ottoman Public Debt Administration (in the shelf)
+  "Haidar Pasha": 'Q2634867', // Haydarpaşa (in the shelf)
+  "Opium Convention": 'Q751398', // International Opium Convention (in the shelf)
+  "Turkish Navy": 'Q1062125', // Ottoman Navy (in the shelf)
+  "Venisélos": 'Q205545', // Eleftherios Venizelos (in the shelf)
+  "Eleftherios K. Venisélos": 'Q205545', // Eleftherios Venizelos (in the shelf)
+  "vilayet of Mosul": 'Q1969497', // Mosul Vilayet (in the shelf)
+  "A. Romanos": 'Q12872214', // Athos Romanos (in the shelf)
+  "Affonso Costa": 'Q383401', // Afonso Costa (in the shelf)
+  "Affonso da Costa": 'Q383401', // Afonso Costa (in the shelf)
+  "Aharonian": 'Q790333', // Avedis Aharonyan (in the shelf)
+  "Ak Hissar": 'Q209905', // Akhisar (in the shelf)
+  "Batum": 'Q25475', // Batumi (in the shelf)
+  "Calki": 'Q917162', // Halki (in the shelf)
+  "Kharki": 'Q917162', // Halki (in the shelf)
+  "Casso": 'Q533410', // Kasos (in the shelf)
+  "Chatalja": 'Q272681', // Çatalca (in the shelf)
+  "Chorlu": 'Q214655', // Çorlu (in the shelf)
+  "D. J. Ghika": 'Q5277536', // Dimitrie I. G. Ghica (in the shelf)
+  "Djezire-ibn-Omar": 'Q821363', // Cizre (in the shelf)
+  "François-Marsal": 'Q459212', // Frédéric François-Marsal (in the shelf)
+  "Georges Maurice Paléologue": 'Q2164102', // Maurice Paléologue (in the shelf)
+  "Paléologue": 'Q2164102', // Maurice Paléologue (in the shelf)
+  "Heuvel": 'Q142627', // Jules Van den Heuvel (in the shelf)
+  "Lipso": 'Q548524', // Leipsoi (in the shelf)
+  "Manias Geul": 'Q1891954', // Lake Kuş (in the shelf)
+  "Misiros": 'Q767528', // Nisyros (in the shelf)
+  "Phocea": 'Q1921294', // Foça district (in the shelf)
+  "Pscopis": 'Q898718', // Tilos (in the shelf)
+  "R. A. Blankenberg": 'Q2137951', // Reginald Andrew Blankenberg (in the shelf)
+  "Riza Tevfik": 'Q344232', // Rıza Tevfik Bölükbaşı (in the shelf)
+  "Riza Tewfik": 'Q344232', // Rıza Tevfik Bölükbaşı (in the shelf)
+  "Sini": 'Q429430', // Symi (in the shelf)
+  "Wakfs": 'Q815509', // waqf (in the shelf)
+  "Abulliont Geul": 'Q4809067', // Lake Uluabat (in the shelf)
+  "Amadia": 'Q460736', // Amedi (in the shelf)
+  "Anatolian Railway Co": 'Q488238', // Chemins de Fer Ottomans d'Anatolie (in the shelf)
+  "Armistice": 'Q328499', // Armistice of Mudros (in the shelf)
+  "Auguste Paul-Louis Isaac": 'Q2871238', // Auguste Isaac (in the shelf)
+  "Azekh": 'Q4595546', // İdil (in the shelf)
+  "Biridjik": 'Q849497', // Birecik (in the shelf)
+  "Bitlis": 'Q1587075', // Bitlis vilayet (in the shelf)
+  "Biyuk Chekmeje Geul": 'Q1021881', // Lake Büyükçekmece (in the shelf)
+  "Chinda": 'Q723859', // Chinda Sutemi (in the shelf)
+  "Conference of Ambassadors": 'Q59491', // London Conference of 1912–1913 (in the shelf)
+  "Convention of October 29, 1888": 'Q761454', // Convention of Constantinople (in the shelf)
+  "Dolma Bagtchi": 'Q6074262', // Dolmabahçe (in the shelf)
+  "Gulf of Xeros": 'Q2474092', // Gulf of Saros (in the shelf)
+  "Haadi Pasha": 'Q14907022', // Bağdatlı Mehmed Hadi Paşa (in the shelf)
+  "Hairobolu": 'Q1011282', // Hayrabolu (in the shelf)
+  "Iznik Geul": 'Q192369', // Lake İznik (in the shelf)
+  "Karsbazar": 'Q1012824', // Kadirli (in the shelf)
+  "Khabur Su": 'Q607977', // Khabur (in the shelf)
+  "Kirkagach": 'Q1948452', // Kırkağaç (in the shelf)
+  "Malgara": 'Q937499', // Malkara (in the shelf)
+  "Maurice Zamoyski": 'Q1911719', // Maurycy Klemens Zamoyski (in the shelf)
+  "Odemish": 'Q293927', // Ödemiş district (in the shelf)
+  "Oriental Railways": 'Q1121125', // Oriental Railway of the Ottoman Empire (in the shelf)
+  "Panderma": 'Q214651', // Bandırma (in the shelf)
+  "Russian Archæological Institute": 'Q4400729', // Russian Archaeological Institute of Constantinople (in the shelf)
+  "Sevres": 'Q206493', // Sèvres (in the shelf)
+  "Skalanova": 'Q211952', // Kuşadası (in the shelf)
+  "Sokia": 'Q1012854', // Söke (in the shelf)
+  "St. Stefano": 'Q1010949', // Yeşilköy (in the shelf)
+  "Susighirli": 'Q1023133', // Susurluk (in the shelf)
+  "Van": 'Q3975923', // Van vilayet (in the shelf)
+  "Vilayets of Erzerum": 'Q1366246', // Erzurum vilayet (in the shelf)
+
+Skipped by the overrides: 119
+  "Turkish" (203) → Q12560 Ottoman Empire: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Council" (101) → Q28513 Austria–Hungary: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "August" (33) → Q84 London: a heading, a number, a month or a direction (1 January 2027)
+  "Allied" (31) → Q1665892 Military Inter-Allied Commission of Control: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "October" (30) → Q116476883 October: a heading, a number, a month or a direction (1 January 2027)
+  "Governing Body" (25) → Q457367 Governing Body of Jehovah's Witnesses: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "French" (21) → Q30971 French Polynesia: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "British" (15) → Q6373 British Museum: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Greek" (15) → Q9129 Greek: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Egyptian" (11) → Q173959 Al-Azhar University: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Sultan" (10) → Q34503 Mehmed II: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Nov" (6) → Q408 Australia: a heading, a number, a month or a direction (1 January 2027)
+  "President" (6) → Q34296 Woodrow Wilson: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Inter-Allied Commission" (5) → Q1665892 Military Inter-Allied Commission of Control: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "March" (5) → Q2569076 March: a heading, a number, a month or a direction (1 January 2027)
+  "German" (4) → Q66048 Deutsche Bank: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Mar" (4) → Q1279 Marche: a heading, a number, a month or a direction (1 January 2027)
+  "Moslems" (4) → Q1423103 Islam in Russia: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "National Bank" (4) → Q685918 National Bank of Belgium: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Oct" (4) → Q23441 Octave Mirbeau: a heading, a number, a month or a direction (1 January 2027)
+  "Sept" (4) → Q1442 Septimius Severus: a heading, a number, a month or a direction (1 January 2027)
+  "Austrian" (3) → Q131964 Austrian Empire: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Bagdad" (3) → Q1530 Baghdad: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "English" (3) → Q34640 English Channel: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Hungarian" (3) → Q28513 Austria–Hungary: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Kemer" (3) → Q217047 Kemer: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Minister" (3) → Q2602778 Ministry of the Ecological Transition: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Ambassador" (2) → Q157037 nuncio: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Balachik" (2) → Q104557 Balashikha: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Bulgarian" (2) → Q219 Bulgaria: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Cie" (2) → Q321197 Cieszyn: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Commissioners" (2) → Q3684800 Commissioners of Irish Lights: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Dec" (2) → Q146307 Děčín: a heading, a number, a month or a direction (1 January 2027)
+  "High Commissioner" (2) → Q2424466 Caucasus Viceroyalty: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Kurdish" (2) → Q106391158 Kurdish state (1918–1919): a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Mosul" (2) → Q83317 Mosul: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "St" (2) → Q656 Saint Petersburg: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Adrianople" (1) → Q43387 Edirne: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Aegean Islands" (1) → Q878481 Aegean Islands: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Babeli" (1) → Q5684 Babylon: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Baghche" (1) → Q5702102 Baghcheh Juq Palace: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Balkan States" (1) → Q23522 Balkans: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Banque" (1) → Q499707 BNP Paribas: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Berlin" (1) → Q64 Berlin: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Blankenberg" (1) → Q652992 Blankenberg: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Bonin" (1) → Q243634 Bonin Islands: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Central Africa" (1) → Q27433 Central Africa: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Chapters I" (1) → Q124092327 Chapters in the Life of Elsie Ellis: a heading, a number, a month or a direction (1 January 2027)
+  "Chili" (1) → Q298 Chile: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Christian" (1) → Q160422 Theo van Doesburg: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Christians" (1) → Q2415 Kristiansand Municipality: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Co" (1) → Q1261 Colorado: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Colony" (1) → Q1978 Prince Edward Island: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Commercial Association" (1) → Q16494847 Commercial Association of Porto: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Committee" (1) → Q5987345 International Committee of the Red Cross: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Count Lelio Bonin Longare" (1) → Q3830072 Lelio Bonin Longare: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Decauville" (1) → Q240681 Decauville: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Drach" (1) → Q900631 Drăguș: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Eastern Mediterranean" (1) → Q81483 Levant: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "EGYPT" (1) → Q11768 Ancient Egypt: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Eighth" (1) → Q209312 Eighth Russo-Turkish War: a heading, a number, a month or a direction (1 January 2027)
+  "Eleftherios K" (1) → Q205545 Eleftherios Venizelos: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Fener" (1) → Q1467399 Fénery: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "George H" (1) → Q289441 George Hendrik Breitner: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "German Government" (1) → Q159493 politics of Germany: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Ghika" (1) → Q3341835 Nikos Hadjikyriakos-Ghikas: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Grand Vizier" (1) → Q17326869 Grand Vizier: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Hadi" (1) → Q14907022 Bağdatlı Mehmed Hadi Paşa: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Hellenes" (1) → Q41 Greece: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "In Asia" (1) → Q119082646 In Asia Minor: a heading, a number, a month or a direction (1 January 2027)
+  "Inspectorate" (1) → Q2553699 Idflieg: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Inter-Allied" (1) → Q1665892 Military Inter-Allied Commission of Control: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "International Bank" (1) → Q2883404 International Bank in Luxembourg: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "International Commission" (1) → Q1071346 International Commission on Zoological Nomenclature: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "International Committee" (1) → Q5987345 International Committee of the Red Cross: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "International Union" (1) → Q1136032 International Union of Socialist Youth: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Jewish" (1) → Q666186 Jewish Telegraphic Agency: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Jules" (1) → Q33977 Jules Verne: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Kara Tepe" (1) → Q4213429 Kara Tepe: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Kemal Reis" (1) → Q732272 Kemal Reis: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Mesopotamian" (1) → Q18937 Mesopotamian campaign: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Military Inter-Allied Commission" (1) → Q1665892 Military Inter-Allied Commission of Control: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Millet" (1) → Q148458 Jean-François Millet: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Moussoul" (1) → Q1083503 Moussoulens: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Nicolas P" (1) → Q41554 Nicolas Poussin: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Ninth" (1) → Q287942 Ninth Russo-Turkish War: a heading, a number, a month or a direction (1 January 2027)
+  "None" (1) → Q9512 None: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "North East" (1) → Q571856 North East: a heading, a number, a month or a direction (1 January 2027)
+  "On the East" (1) → Q119142170 On the East Coast of Scotland: a heading, a number, a month or a direction (1 January 2027)
+  "On the West" (1) → Q119042337 On the West Coast of Inverness-shire: a heading, a number, a month or a direction (1 January 2027)
+  "Osmanié" (1) → Q12560 Ottoman Empire: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Osmanlar" (1) → Q3882332 Omurtag: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Ottoman" (1) → Q12560 Ottoman Empire: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Pembroke Castle" (1) → Q1422235 Pembroke Castle: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Périer" (1) → Q82566 François Perrier: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Perley" (1) → Q2228356 Perley: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Persian" (1) → Q9168 Persian: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Port Antonio" (1) → Q162782 Port Antonio: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Prince Dimitrie Ghika" (1) → Q107477175 Dimitrie Ghika: the envoy of 1920, not the man of the eighteenth century: linked as Dimitrie Ghika (1 January 2027)
+  "Principality" (1) → Q228 Andorra: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Red Cross" (1) → Q7178 International Red Cross and Red Crescent Movement: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Romanos" (1) → Q3441099 Romanos: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Sakiz" (1) → Q160483 Chios: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Seagull" (1) → Q700671 Polikarpov I-153 Chaika: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Seas" (1) → Q158607 marine art: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Series I" (1) → Q5660477 Series inconfecta plantarum indigenarum Aragoniae: a heading, a number, a month or a direction (1 January 2027)
+  "Seventh" (1) → Q104319 Seventh-day Adventist Church: a heading, a number, a month or a direction (1 January 2027)
+  "Sixth" (1) → Q2133 O'Higgins Region: a heading, a number, a month or a direction (1 January 2027)
+  "South-West Africa" (1) → Q953068 South-West Africa: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Stefano" (1) → Q108552425 Stefano: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Suakin" (1) → Q571215 Suakin: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Sultan Hissar" (1) → Q1772825 Hisar: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+  "Syrian" (1) → Q858 Syria: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Table" (1) → Q2542701 Table in a Cafe (Bottle of Pernod): a heading, a number, a month or a direction (1 January 2027)
+  "TABLE I" (1) → Q2542701 Table in a Cafe (Bottle of Pernod): a heading, a number, a month or a direction (1 January 2027)
+  "Tepe" (1) → Q79918 Durango: a common word, an office, a body the treaty itself names, or a small place which the candidate is not, read at each place (1 January 2027)
+  "Tunisian" (1) → Q794235 Tunisian Ligue Professionnelle 1: an adjective or a people’s name, as the shelf’s other treaties leave it, or given by the shelf’s decisions (1 January 2027)
+  "Viscount Chinda" (1) → Q723859 Chinda Sutemi: a piece of a longer name, a capitalised heading, or given by the shelf’s decisions (1 January 2027)
+  "Warwick Castle" (1) → Q941276 Warwick Castle: a ship of the Turkish fleet named in Article 181 or 183 (or a former name of one), not the man or the place it was named after (1 January 2027)
+
+Unresolved: 403
+  "Allied Powers" (154): no candidate fits: Q4732587 Allied Powers (Maritime Courts) Act 1941 (undated and little known (2 sitelinks): a namesake); Q117766286 Allied Powers (War Service) Act 1942 (undated and little known (0 sitelinks): a namesake)
+        c00-p05: …th the Principal Powers mentioned above, the [Allied Powers],
+  "Financial Commission" (46): Wikidata has no item of that name
+        c08-p05: …ey, agree with the Turkish Government that a [Financial Commission] shall be appointed consisting of one represe…
+  "Principal Allied Powers" (38): Wikidata has no item of that name
+        c00-p03: …being described in the present Treaty as the [Principal Allied Powers];
+  "Allied Power" (34): no candidate fits: Q4732587 Allied Powers (Maritime Courts) Act 1941 (undated and little known (2 sitelinks): a namesake); Q117766286 Allied Powers (War Service) Act 1942 (undated and little known (0 sitelinks): a namesake)
+        c09-p09: …ative thereto which may be formulated by any [Allied Power].
+  "Governments" (30): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: …onal law as the actual rule of conduct among [Governments], and by the maintenance of justice and a scr…
+  "High Contracting Parties" (27): Wikidata has no item of that name
+        c00-p11: For this purpose the [HIGH CONTRACTING PARTIES] have appointed as their Plenipotentiaries:
+  "Assembly" (24): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: … admission is agreed to by two-thirds of the [Assembly], provided that it shall give effective guara…
+  "Greek Government" (22): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p11: The [Greek Government], so far as it is concerned, delegates to the…
+  "Annex" (20): no candidate fits: Q131445298 Annex (dated 2018, after 1920)
+        c01-p04: …se of the Signatories which are named in the [Annex] to this Covenant and also such of those othe…
+  "November" (17): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c03-p154: …eaty of Peace signed at Neuilly-sur-Seine on [November] 27, 1919, Turkey renounces in favour of Gree…
+  "Secretary-General" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p54: …e shall be entitled to the assistance of the [Secretary-General] of the League of Nations in any matter in wh…
+  "Commission of Enquiry" (12): no candidate fits: Q105222106 Lytton Commission (undated and little known (5 sitelinks): a namesake)
+        c12-p99: … fit, before referring such a complaint to a [Commission of Enquiry], as hereinafter provided for, communicate wi…
+  "Arbitral Commission" (11): Wikidata has no item of that name
+        c09-p111: …h cases the conditions shall be fixed by the [Arbitral Commission] referred to in Article 287. The tribunal or …
+  "Council of the Debt" (11): Wikidata has no item of that name
+        c08-p52: …entrusting the administration thereof to the [Council of the Debt] for the account of the Turkish Government.
+  "Financial Clauses" (10): Wikidata has no item of that name
+        c03-p142: The provisions of Article 241, Part VIII ([Financial Clauses]) will apply in the case of the city of Smyrn…
+  "June" (10): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p125: …rs under the Treaty of Peace with Germany of [June] 28, 1919.
+  "Secretariat" (10): no candidate fits: Q587892 Secretariat of Health (first dated 1943, after 1920); Q750174 Secretariat of Infrastructure, Communications and Transportation (first dated 1967, after 1920)
+        c01-p04: …effected by a Declaration deposited with the [Secretariat] within two months of the coming into force o…
+  "Director" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p42: The [Director] or his deputy shall attend all meetings of t…
+  "Economic Clauses" (9): Wikidata has no item of that name
+        c03-p39: …onditions laid down in Article 311, Part IX ([Economic Clauses]) of the present Treaty, or itself to take up…
+  "Italian Governments" (9): Wikidata has no item of that name
+        c03-p86: …members appointed by the British, French and [Italian Governments] respectively shall draft within six months f…
+  "April" (8): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1920); Q2858967 April (first dated 1996, after 1920)
+        c08-v91: …       — Osmanié                       18/30 [April] 1890.        4           1           4,999,5…
+  "July" (8): no candidate fits: Q16183076 July (first dated 1980, after 1920)
+        c00-p10: … in the declaration of war against Serbia on [July] 28, 1914, by the former Imperial and Royal A…
+  "Ottoman Public Debt" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p19: …nceded or hypothecated to the service of the [Ottoman Public Debt] (see Annex 1), shall be placed at the dispos…
+  "Political Clauses" (8): Wikidata has no item of that name
+        c02-p15: …ection IV and Articles 84 and 122, Part III ([Political Clauses]).
+  "Secretary General" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p26: …the League. The Secretariat shall comprise a [Secretary General] and such secretaries and staff as may be req…
+  "Allied Governments" (7): Wikidata has no item of that name
+        c06-p17: …d may be excluded from repatriation; but the [Allied Governments] reserve to themselves the right either to re…
+  "Envoy Extraordinary" (6): no candidate fits: Q5381418 Envoy Extraordinary (first dated 1956, after 1920)
+        c00-p34: Mr. Jules van den Heuvel, [Envoy Extraordinary] and Minister Plenipotentiary, Minister of St…
+  "Naval Inter-Allied Commission of Control" (6): Wikidata has no item of that name
+        c05-p135: …he Turkish Marine, and will be chosen by the [Naval Inter-Allied Commission of Control] referred to in Article 201 from amongst the …
+  "Treaties of Peace" (6): no candidate fits: Q100164543 Treaties of Peace (Italy, Roumania, Bulgaria, Hungary and Finland) Act 1947 (undated and little known (0 sitelinks): a namesake); Q117799632 Treaties of Peace (Austria and Bulgaria) Act 1920 (undated and little known (0 sitelinks): a namesake)
+        c03-p274: … have under the present Treaty, or under the [Treaties of Peace] concluded with Germany, Austria, Bulgaria or…
+  "CHAPTER I" (5): no candidate fits: Q28749752 Chapter II: These Binds Will Set You Free (dated 2012, after 1920)
+        c05-p03: [CHAPTER I]. GENERAL CLAUSES.
+  "CHAPTER II" (5): no candidate fits: Q28749752 Chapter II: These Binds Will Set You Free (dated 2012, after 1920)
+        c05-p11: [CHAPTER II]. EFFECTIVES, ORGANISATION AND CADRES OF THE …
+  "CHAPTER III" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p46: [CHAPTER III]. RECRUITING.
+  "CHAPTER IV" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p61: [CHAPTER IV]. SCHOOLS, EDUCATIONAL ESTABLISHMENTS, MILITA…
+  "December" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p205: …te proclaimed over Egypt by Great Britain on [December] 18, 1914.
+  "Inter-Allied Commissions of Control" (5): Wikidata has no item of that name
+        c05-p199: SECTION IV. [Inter-Allied Commissions of Control] and Organization.
+  "January" (5): no candidate fits: Q223786 January Jones (first dated 1978, after 1920); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c03-p239: … the administration of the Soudan, signed on [January] 19, 1899, as amended by the supplementary Co…
+  "Turkish Marine" (5): no candidate fits: Q6006655 Turkish Marine Research Foundation (undated and little known (2 sitelinks): a namesake); Q131429915 Turkish Marine Environment Protection Association (first dated 1994, after 1920)
+        c05-p135: These vessels will constitute the [Turkish Marine], and will be chosen by the Naval Inter-Allie…
+  "Aerial Navigation" (4): no candidate fits: Q65082177 Aerial Navigation Act 1911 (undated and little known (1 sitelinks): a namesake); Q65082199 Aerial Navigation Act 1913 (undated and little known (1 sitelinks): a namesake)
+        c10-p16: …ed at Paris on October 13, 1919, relating to [Aerial Navigation].
+  "Aeronautical Inter-Allied Commission of Control" (4): Wikidata has no item of that name
+        c05-p184: …ed at such places as may be appointed by the [Aeronautical Inter-Allied Commission of Control]. The Governments of the Principal Allied Pow…
+  "Boundary Commissions" (4): no candidate fits: Q100161399 Boundary Commissions Act 1992 (undated and little known (0 sitelinks): a namesake)
+        c02-p37: The expenses of the [Boundary Commissions] will be borne in equal shares by the parties…
+  "Constantinople Superior Council of Health" (4): Wikidata has no item of that name
+        c03-p36: The functions previously exercised by the [Constantinople Superior Council of Health] and the Turkish Sanitary Administration whic…
+  "Decree of Mouharrem" (4): Wikidata has no item of that name
+        c08-p35: …nsist of the Debt heretofore governed by the [Decree of Mouharrem], together with such other loans as are enume…
+  "Feb" (4): no candidate fits: Q2291067 Brazilian Expeditionary Force (first dated 1943, after 1920); Q40137254 Febo Cincotti (undated and little known (0 sitelinks): a namesake)
+        c08-v91: …toman Bank. 5 per cent. 1896              29 [Feb]./12 Mar. 1893.    5           ·50         3,…
+  "Kemer Iskele" (4): Wikidata has no item of that name
+        c03-p113: …ected on the ground between Cape Dahlina and [Kemer Iskele], a line to be fixed on the ground passing so…
+  "Sandjak of Smyrna" (4): Wikidata has no item of that name
+        c03-p103: …to be chosen on the southern boundary of the [Sandjak of Smyrna], a line to be fixed on the ground;
+  "Turkish Department" (4): Wikidata has no item of that name
+        c13-p21: …rts the same to an official of the competent [Turkish Department], shall be rewarded according to the value of…
+  "Turkish Sanitary Administration" (4): Wikidata has no item of that name
+        c03-p36: …antinople Superior Council of Health and the [Turkish Sanitary Administration] which was directed by the said Council, and …
+  "Allied States" (3): Wikidata has no item of that name
+        c09-p52: …ry and artistic property of nationals of the [Allied States] or of any new State.
+  "Ambassador Extraordinary" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p28: …Lelio Bonin Longare, Senator of the Kingdom, [Ambassador Extraordinary] and Plenipotentiary of H.M. the King of Ital…
+  "Annex I" (3): no candidate fits: Q131399024 Annex I Expert Group on the United Nations Framework Convention on Climate Change (undated and little known (0 sitelinks): a namesake)
+        c08-p35: …r with such other loans as are enumerated in [Annex I] to this Part.
+  "Armistice of October" (3): Wikidata has no item of that name
+        c05-p131: …rned in Turkish ports in accordance with the [Armistice of October] 30, 1918, are declared to be finally surrend…
+  "British Government" (3): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c03-p189: … originally made on November 2, 1917, by the [British Government], and adopted by the other Allied Powers, in …
+  "Convention of July" (3): Wikidata has no item of that name
+        c09-p29: (2) [Convention of July] 5, 1890, regarding the publication of custom…
+  "Foreign Affairs" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p26: …rand, President of the Council, Minister for [Foreign Affairs]; Mr. Frédéric François-Marsal, Minister of F…
+  "Governments of the Allied Powers" (3): Wikidata has no item of that name
+        c09-p166: …roups or nationals) on the one hand, and the [Governments of the Allied Powers] or their nationals who were not on August 1,…
+  "Italian" (3): no candidate fits: Q38 Italy (first dated 1946, after 1920); Q214195 Italian National Institute of Statistics (first dated 1926, after 1920)
+        c03-p86: …ct a Commission composed of British, French, [Italian], Persian and Kurdish representatives shall v…
+  "Judgments" (3): no candidate fits: Q100164948 Judgments Act 1838 (undated and little known (0 sitelinks): a namesake); Q106237800 Judgments Act 1840 (undated and little known (0 sitelinks): a namesake); Q106255856 Judgments (Ireland) Act 1844 (undated and little known (0 sitelinks): a namesake)
+        c09-p173: SECTION V. Contracts, Prescriptions, [Judgments].
+  "Majesty the King" (3): Wikidata has no item of that name
+        c00-p12: His [Majesty the King] of the United Kingdom of Great Britain and I…
+  "Mandatories" (3): Wikidata has no item of that name
+        c01-p93: …this tutelage should be exercised by them as [Mandatories] on behalf of the League.
+  "Minister of Finance" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p26: …reign Affairs; Mr. Frédéric François-Marsal, [Minister of Finance]; Mr. Auguste Paul-Louis Isaac, Minister of C…
+  "Plenipotentiary of H" (3): Wikidata has no item of that name
+        c00-p28: …of the Kingdom, Ambassador Extraordinary and [Plenipotentiary of H].M. the King of Italy at Paris; General Giova…
+  "President of the Council of Ministers" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p36: Mr. Eleftherios K. Venisélos, [President of the Council of Ministers]; Mr. Athos Romanos, Envoy Extraordinary and …
+  "September" (3): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1920); Q150812 1939 Invasion of Poland (first dated 1939, after 1920)
+        c08-p97: …ns. (See Article 1 of the “Décret-Annexe” of [September], 1903, and Loan Contracts, passim.)
+  "Table III" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p78: …exceed the figures fixed per thousand men in [Table III] annexed to this Section.
+  "Abstention" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p76: … and the Chairman shall have a casting vote. [Abstention] shall be regarded as a vote against the prop…
+  "Aeronautical Inter-Allied Commissions of Control" (2): Wikidata has no item of that name
+        c05-p227: The Military, Naval and [Aeronautical Inter-Allied Commissions of Control] will appoint representatives who will be joi…
+  "Agreements of the Postal Union" (2): Wikidata has no item of that name
+        c09-p39: Conventions and [Agreements of the Postal Union] signed at Washington on June 15, 1897.
+  "Alexandria Sanitary" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p47: … was directed by the said Council, or by the [Alexandria Sanitary], Maritime and Quarantine Board.
+  "Armasha" (2): Wikidata has no item of that name
+        c05-p116: …thwards to a point on the road from Ismid to [Armasha], 8 kilometres southwest of Armasha, a line f…
+  "Bank of Issue" (2): no candidate fits: Q4855914 Bank of Issue in Poland (first dated 1939, after 1920)
+        c08-v91: …    Capital          Annuity     Period of   [Bank of Issue].                                            …
+  "Banque Périer" (2): Wikidata has no item of that name
+        c08-v91: …    1,094,500        60,500      ″           [Banque Périer] et Cie. Municipal 1913. Hodeïda-Sanaa 1911. …
+  "British Dominions" (2): no candidate fits: Q104876828 British Dominions Women's Suffrage Union (undated and little known (1 sitelinks): a namesake)
+        c00-p12: …gdom of Great Britain and Ireland and of the [British Dominions] beyond the Seas, Emperor of India:
+  "Cape Dahlina" (2): Wikidata has no item of that name
+        c03-p113: …a point to be selected on the ground between [Cape Dahlina] and Kemer Iskele, a line to be fixed on the …
+  "Caza of Soma" (2): Wikidata has no item of that name
+        c03-p108: …rds to its junction with the boundary of the [Caza of Soma], the southern boundary of the Caza of Kirkag…
+  "Commissioner" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p17: …ia and Turkey shall each have one vote. Each [Commissioner] shall be removable only by the Government wh…
+  "Consular Courts" (2): Wikidata has no item of that name
+        c03-p43: …itulatory Powers, shall be dealt with by the [Consular Courts] of the said Powers. The Allied Powers agree …
+  "Convention of December" (2): Wikidata has no item of that name
+        c09-p58: (3) [Convention of December] 31, 1913, regarding the unification of comme…
+  "Convention of June" (2): Wikidata has no item of that name
+        c09-p31: (4) [Convention of June] 7, 1905, regarding the creation of an Intern…
+  "Convention of October" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p34: (7) [Convention of October] 29, 1888, regarding the establishment of a d…
+  "Council of the Ottoman Public Debt" (2): Wikidata has no item of that name
+        c08-p12: …on shall, in addition, in agreement with the [Council of the Ottoman Public Debt] and the Imperial Ottoman Bank, undertake by …
+  "Diermen Dere" (2): Wikidata has no item of that name
+        c05-p116: …ilway from Osmanlar to Urchanlar crosses the [Diermen Dere], a straight line; thence north-eastwards to …
+  "Director of the International Labour Office" (2): Wikidata has no item of that name
+        c12-p41: There shall be a [Director of the International Labour Office], who shall be appointed by the Governing Bod…
+  "Dominion" (2): no candidate fits: Q664 New Zealand (first dated 1986, after 1920); Q1775277 Dominion of India (first dated 1947, after 1920)
+        c00-p15: for the [Dominion] of Canada:
+  "Duldul Dagh" (2): Wikidata has no item of that name
+        c02-p20: …e bend in the Djaihun Irmak situated west of [Duldul Dagh], the course of the Djaihun Irmak upstream;
+  "Furthermore" (2): no candidate fits: Q136769590 Furthermore (undated and little known (0 sitelinks): a namesake); Q124845790 FURTHERMORE grants in publishing (first dated 1945, after 1920)
+        c09-p91: [Furthermore], they agree that ratification of the present…
+  "General Conference of Representatives of the Members" (2): Wikidata has no item of that name
+        c12-p12: (1) a [General Conference of Representatives of the Members], and
+  "Government Delegates" (2): Wikidata has no item of that name
+        c12-p15: …of each of the Members, of whom two shall be [Government Delegates] and the two others shall be Delegates repres…
+  "Greek Governments" (2): Wikidata has no item of that name
+        c03-p12: … be exercised in the name of the Turkish and [Greek Governments] respectively, and in the manner provided in …
+  "Imperial Iradeh" (2): Wikidata has no item of that name
+        c04-p02: …t no civil or military law or regulation, no [Imperial Iradeh] nor official action shall conflict or interf…
+  "Istranja" (2): Wikidata has no item of that name
+        c02-p06: …tranja Dere (about 8 kilometres northwest of [Istranja]): a line to be fixed on the ground passing t…
+  "Istranja Dere" (2): Wikidata has no item of that name
+        c02-p06: …terly point of the limit of the basin of the [Istranja Dere] (about 8 kilometres northwest of Istranja): …
+  "Karatash Burun" (2): Wikidata has no item of that name
+        c02-p14: …ighbourhood of the Gulf of Alexandretta near [Karatash Burun], the Sea of Marmora, the Dardanelles, and th…
+  "Majesty the King of the Hedjaz" (2): Wikidata has no item of that name
+        c00-p37: His [Majesty the King of the Hedjaz]:
+  "Members of the Permanent Organisation" (2): Wikidata has no item of that name
+        c12-p65: … Director, who shall circulate it to all the [Members of the Permanent Organisation].
+  "Minister Plenipotentiary" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p34: …ules van den Heuvel, Envoy Extraordinary and [Minister Plenipotentiary], Minister of State; Mr. Rolin Jaequemyns, Me…
+  "Minister Plenipotentiary of H" (2): Wikidata has no item of that name
+        c00-p36: …; Mr. Athos Romanos, Envoy Extraordinary and [Minister Plenipotentiary of H].M. the King of the Hellenes at Paris;
+  "Minister Plenipotentiary of His Britannic Majesty" (2): Wikidata has no item of that name
+        c00-p13: Sir George Dixon Grahame, K.C.V.O., [Minister Plenipotentiary of His Britannic Majesty] at Paris;
+  "Nominal" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-v91: …                                 Fund.       [Nominal]       outstanding on   required    Amortisat…
+  "Plenipotentiaries" (2): Wikidata has no item of that name
+        c00-p11: … CONTRACTING PARTIES have appointed as their [Plenipotentiaries]:
+  "President of the Conference" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p18: …pany and by the special authorisation of the [President of the Conference], and may not vote,
+  "Quarantine Board" (2): Wikidata has no item of that name
+        c13-p47: … or by the Alexandria Sanitary, Maritime and [Quarantine Board].
+  "Senator" (2): no candidate fits: Q434706 Elizabeth Warren (first dated 1949, after 1920)
+        c00-p50: General Haadi Pasha, [Senator]; Riza Tevfik Bey, Senator; Rechad Haliss Bey…
+  "Sinekli" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p07: …t 1 kilometre west of the railway station of [Sinekli], a line following as far as possible the wes…
+  "Superior Council of Health" (2): Wikidata has no item of that name
+        c08-p73: …toman Sanitary Administration and the former [Superior Council of Health], and in respect of the claim of the Superior…
+  "Table II" (2): no candidate fits: Q106566834 Table II (first dated 1988, after 1920)
+        c05-p27: …on of these special elements is laid down in [Table II] annexed to this Section.
+  "Treasury Bonds" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-v93: …   Imperial Ottoman Bank. Ottoman Bank 1912. [Treasury Bonds], Périer and Co.     1913                   5…
+  "Treaty of Peace" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p09: … the Principal Allied Powers in order that a [Treaty of Peace] might be concluded, and
+  "Turkish Parliament" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p08: …d annually by the Minister of Finance to the [Turkish Parliament] shall be submitted, in the first instance, t…
+  "Turkish State" (2): no candidate fits: Q12809198 Turkish State Theatres (undated and little known (4 sitelinks): a namesake); Q7855314 Turkish State Meteorological Service (first dated 1937, after 1920)
+        c03-p03: …ere and to maintain there the capital of the [Turkish State].
+  "Ulfer Chai" (2): Wikidata has no item of that name
+        c05-p116: …he railway from Mudania to Brusa crosses the [Ulfer Chai], about 5 kilometres northwest of Brusa, a st…
+  "Yeni Keui" (2): Wikidata has no item of that name
+        c05-p114: …traight line; thence east-north-eastwards to [Yeni Keui], a straight line, modified however so as to …
+  "Abandoned Properties" (1): Wikidata has no item of that name
+        c04-p17: …the injustice of the law of 1915 relating to [Abandoned Properties] (Emval-i-Metroukeh), and of the supplementar…
+  "Ack Hissar" (1): Wikidata has no item of that name
+        c05-v137: …ivri Hissar. Sultan Hissar. Drach. Moussoul. [Ack Hissar]. Younnous.
+  "Acting High Commissioner" (1): Wikidata has no item of that name
+        c00-p22: Mr. Reginald Andrew Blankenberg, O.B.E., [Acting High Commissioner] for the Union of South Africa in the United …
+  "Additional Conventions" (1): Wikidata has no item of that name
+        c03-p290: … the full force of the Treaties of Peace and [Additional Conventions] concluded by the Allied Powers with the Powe…
+  "Additional Protocol" (1): no candidate fits: Q4681323 Additional Protocol to the Convention on Cybercrime (first dated 2003, after 1920); Q109042211 Additional Protocol to the Council of Europe Convention on the Prevention of Terrorism (first dated 2015, after 1920); Q109346825 Additional Protocol to the Convention on Human Rights and Biomedicine, concerning Biomedical Research (first dated 2005, after 1920)
+        c09-p92: … the Opium Convention and a signature of the [Additional Protocol] of 1914.
+  "Additional Protocol of Berne of March" (1): Wikidata has no item of that name
+        c09-p51: …ised at Berlin on November 13, 1908, and the [Additional Protocol of Berne of March] 20, 1914, relating to the protection of lite…
+  "Adramid" (1): Wikidata has no item of that name
+        c05-p116: …Cape Dahlina and Kemer Iskele on the gulf of [Adramid] east-north-eastwards, a line passing south o…
+  "Adranos Chai" (1): Wikidata has no item of that name
+        c05-p116: …upstream; thence eastwards to a point on the [Adranos Chai] about 3 kilometres from its mouth near Kara …
+  "Advance" (1): no candidate fits: Q128896 AMD (first dated 1969, after 1920); Q379222 Advance Publications (first dated 1924, after 1920); Q4686385 Advances in Experimental Medicine and Biology (undated and little known (2 sitelinks): a namesake)
+        c08-v93: …onal Bank of Turkey. (purchase of warships). [Advance] by the Tobacco Régie       …                …
+  "Ægean Seas" (1): Wikidata has no item of that name
+        c11-p74: … Turkey free access to the Mediterranean and [Ægean Seas], freedom of transit is accorded to Turkey ov…
+  "AGREED AS FOLLOWS" (1): Wikidata has no item of that name
+        c00-p51: …ull powers, found in good and due form, have [AGREED AS FOLLOWS]:
+  "Agreement of May" (1): Wikidata has no item of that name
+        c09-p57: (2) [Agreement of May] 15, 1886, regarding the sealing of railway t…
+  "Aidan Reis" (1): Wikidata has no item of that name
+        c05-v136: Sloops: [Aidan Reis]. Burack Reis. Sakiz. Prevesah. Hizir Reis. K…
+  "Ainarjik" (1): Wikidata has no item of that name
+        c05-p114: …from Rodosto to Malgara 3 kilometres west of [Ainarjik] and then passing 6 kilometres southeast of O…
+  "Air Clauses" (1): Wikidata has no item of that name
+        c03-p41: … in Article 178, Part V (Military, Naval and [Air Clauses]), excluding the islands of Lemnos, Imbros, S…
+  "Akabad R" (1): Wikidata has no item of that name
+        c05-p116: …k Sea, 2 kilometres east of the mouth of the [Akabad R], a straight line.
+  "Akche Ova" (1): Wikidata has no item of that name
+        c03-p100: …ground passing west of Chinar K, and east of [Akche Ova];
+  "Akdeniz" (1): no candidate fits: Q417000 Akdeniz (undated and little known (18 sitelinks): a namesake)
+        c05-v148: …late Warwick Castle). Millet (late Seagull). [Akdeniz]. Bosphorus ferry-boats Nos. 60, 61, 63 and 7…
+  "Akshalan" (1): Wikidata has no item of that name
+        c03-p106: …crossing the Kum Chai approximately south of [Akshalan], and then following the watershed west of Ka…
+  "Allied State" (1): Wikidata has no item of that name
+        c09-p22: …in conformity with such law, in force in any [Allied State] or new State and duly communicated to her by…
+  "ANNEX II" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p99: [ANNEX II].
+  "Arbitral Tribunal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p256: …ns or contracts may submit the dispute to an [Arbitral Tribunal] constituted as provided in Article 311.
+  "Arbitral Tribunals" (1): Wikidata has no item of that name
+        c09-p250: … such compensation, it will be determined by [Arbitral Tribunals] composed of three members, one designated by…
+  "Arrangement of December" (1): Wikidata has no item of that name
+        c09-p30: (3) [Arrangement of December] 9, 1907, regarding the creation of an Intern…
+  "Articles of the Treaties of Peace" (1): Wikidata has no item of that name
+        c08-p26: …8, 1919, with Germany, and the corresponding [Articles of the Treaties of Peace] with Austria, Bulgaria and Hungary. The Alli…
+  "As the Military Inter-Allied Commission of Control" (1): Wikidata has no item of that name
+        c05-p212: (1) [As the Military Inter-Allied Commission of Control] it will be its special duty:
+  "As the Military Inter-Allied Commission of Organization" (1): Wikidata has no item of that name
+        c05-p216: (2) [As the Military Inter-Allied Commission of Organization] it will be its special duty:
+  "Assistant Under Secretary of State" (1): Wikidata has no item of that name
+        c00-p24: Sir Arthur Hirtzel, K.C.B., [Assistant Under Secretary of State] for India;
+  "Assyro-Chaldeans" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p86: …in full safeguards for the protection of the [Assyro-Chaldeans] and other racial or religious minorities wit…
+  "AUTHORISED ARMAMENTS AND MUNITION SUPPLIES" (1): Wikidata has no item of that name
+        c05-p123: TABLE III. MAXIMUM [AUTHORISED ARMAMENTS AND MUNITION SUPPLIES].
+  "Automatic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p126: (2) [Automatic] rifles and carbines are counted as light mac…
+  "Ayu Tepe" (1): Wikidata has no item of that name
+        c05-p116: …Chesme, Sira Dagh, Elmali Dagh, Kalpak Dagh, [Ayu Tepe], Hekim Tepe; thence northwards to a point on…
+  "Bagdad Municipal" (1): Wikidata has no item of that name
+        c08-v93: …2,440     1952        Deutsche Bank. City of [Bagdad Municipal].          1912                   6          …
+  "Berne Convention" (1): no candidate fits: Q375083 Convention on the Conservation of European Wildlife and Natural Habitats (first dated 1979, after 1920)
+        c11-p94: …urkey shall conform to the provisions of the [Berne Convention] and the subsequent additions referred to abo…
+  "Berne Convention of May" (1): Wikidata has no item of that name
+        c11-p105: …h of the Allied Powers as are parties to the [Berne Convention of May] 15, 1886, as modified on May 18, 1907, witho…
+  "Berne Convention of October" (1): Wikidata has no item of that name
+        c11-p94: …ail shall have been concluded to replace the [Berne Convention of October] 14, 1890, and the subsequent additions refer…
+  "Beylik Dere" (1): no candidate fits: Q32485905 Beylik Creek (undated and little known (1 sitelinks): a namesake)
+        c05-p114: …ng the southern boundary of the basin of the [Beylik Dere] to the crest of the Kuru Dagh; then followin…
+  "Biyuk Dere" (1): Wikidata has no item of that name
+        c02-p06: …hosen on the Black Sea near the mouth of the [Biyuk Dere], situated about 7 kilometres northwest of Po…
+  "Bonds" (1): no candidate fits: Q183 Germany (first dated 1949, after 1920); Q9177307 Bonds (undated and little known (5 sitelinks): a namesake)
+        c08-p94: …as been realised upon the security for these [Bonds].
+  "Bos Dagh" (1): Wikidata has no item of that name
+        c03-p104: …a point to be chosen in the neighbourhood of [Bos Dagh] situated about 15 kilometres northeast of Od…
+  "Boundary Commission" (1): no candidate fits: Q100161399 Boundary Commissions Act 1992 (undated and little known (0 sitelinks): a namesake)
+        c03-p176: …n Article 89 being transferred to Armenia, a [Boundary Commission], whose composition will be determined subseq…
+  "Brussels of July" (1): Wikidata has no item of that name
+        c13-p02: … Acts of Berlin of February 26, 1885, and of [Brussels of July] 2, 1890, and the conventions completing or m…
+  "Bulgarian States" (1): Wikidata has no item of that name
+        c09-p146: …elongs to the German, Austrian, Hungarian or [Bulgarian States], in which event the proceeds shall be handed…
+  "Burack Reis" (1): Wikidata has no item of that name
+        c05-v136: Sloops: Aidan Reis. [Burack Reis]. Sakiz. Prevesah. Hizir Reis. Kemal Reis. Is…
+  "Caza of Kirkagach" (1): Wikidata has no item of that name
+        c03-p108: …e Caza of Soma, the southern boundary of the [Caza of Kirkagach],
+  "Cazas of Kirkagach" (1): Wikidata has no item of that name
+        c03-p107: …int to be chosen on the boundary between the [Cazas of Kirkagach] and Ak Hissar about 18 kilometres east of Ki…
+  "Central Land Registry" (1): Wikidata has no item of that name
+        c13-p39: …e any necessary copies of the entries in the [Central Land Registry] at Constantinople.
+  "Chairman of the Commission" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p190: …ts concerned will be taken into account. The [Chairman of the Commission] will be appointed by the Council of the Leag…
+  "Chairmanship" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p101: The [Chairmanship] shall be held annually by the French, Britis…
+  "Chairmanship of the Commission of the Straits" (1): Wikidata has no item of that name
+        c03-p75: 1. The [Chairmanship of the Commission of the Straits] shall be rotatory for the period of two year…
+  "CHAPTER V" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p69: [CHAPTER V]. CUSTOMS OFFICIALS, LOCAL URBAN AND RURAL PO…
+  "CHAPTER VI" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p76: [CHAPTER VI]. ARMAMENT, MUNITIONS AND MATERIAL.
+  "CHAPTER VII" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p96: [CHAPTER VII]. FORTIFICATIONS.
+  "CHAPTER VIII" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p100: [CHAPTER VIII]. MAINTENANCE OF THE FREEDOM OF THE STRAITS.
+  "Chapters VII" (1): Wikidata has no item of that name
+        c05-p211: …ament of the fortified regions prescribed in [Chapters VII] and VIII of that Section, and on the other h…
+  "Charpajik" (1): Wikidata has no item of that name
+        c03-p111: …a point to be chosen in the neighbourhood of [Charpajik] (Tepe). the northern boundary of the Vilayet…
+  "Chinar K" (1): no candidate fits: Q21771454 Q21771454 (undated and little known (1 sitelinks): a namesake); Q21772043 Q21772043 (undated and little known (1 sitelinks): a namesake); Q21818153 Q21818153 (undated and little known (1 sitelinks): a namesake)
+        c03-p100: …ne to be fixed on the ground passing west of [Chinar K], and east of Akche Ova;
+  "Chirchir Chesme" (1): Wikidata has no item of that name
+        c05-p116: …banaja Geul, a line following the crest line [Chirchir Chesme], Sira Dagh, Elmali Dagh, Kalpak Dagh, Ayu Te…
+  "Chojali Dere" (1): Wikidata has no item of that name
+        c05-p116: …ble the eastern boundary of the basin of the [Chojali Dere]; thence to a point on the Black Sea, 2 kilom…
+  "Civil List" (1): no candidate fits: Q5124515 Civil List Act 1837 (undated and little known (1 sitelinks): a namesake); Q100162042 Civil List Act 1972 (undated and little known (0 sitelinks): a namesake); Q100162046 Civil List Act 1975 (undated and little known (0 sitelinks): a namesake)
+        c08-p30: … in the name of the Turkish Empire or of the [Civil List].
+  "Commission of the Straits" (1): Wikidata has no item of that name
+        c03-p10: …concerned, to a Commission to be called the “[Commission of the Straits]”, and hereinafter referred to as “the Commis…
+  "Component" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p197: [Component] parts of any of the items under the precedin…
+  "Constantinople of the Allied Powers" (1): Wikidata has no item of that name
+        c03-p32: … with, it will inform the representatives at [Constantinople of the Allied Powers] providing the occupying forces provided for …
+  "Constantinople-Constanza" (1): Wikidata has no item of that name
+        c11-p141: …the landing rights at Constantinople for the [Constantinople-Constanza] cable to any administration or company which…
+  "Convention of April" (1): Wikidata has no item of that name
+        c09-p07: The [Convention of April] 25, 1907, so far as it relates to the rate o…
+  "Convention of Berne of October" (1): Wikidata has no item of that name
+        c11-p76: …ts and way-bills, and the application of the [Convention of Berne of October] 14, 1890, and its supplementary provisions, …
+  "Convention of March" (1): Wikidata has no item of that name
+        c09-p66: (11) [Convention of March] 19, 1902, regarding the protection of birds …
+  "Convention of May" (1): Wikidata has no item of that name
+        c09-p62: (7) [Convention of May] 4, 1910, regarding the suppression of obscen…
+  "Convention of November" (1): Wikidata has no item of that name
+        c09-p64: (9) [Convention of November] 29, 1906, regarding the unification of pharm…
+  "Convention of September" (1): Wikidata has no item of that name
+        c09-p59: (4) [Convention of September] 23, 1910, respecting the unification of cert…
+  "Conventions of March" (1): Wikidata has no item of that name
+        c09-p28: (1) [Conventions of March] 14, 1884, of December 1, 1886, and of March …
+  "Conventions of May" (1): Wikidata has no item of that name
+        c09-p61: (6) [Conventions of May] 18, 1904, and of May 4, 1910, regarding the …
+  "Conventions of November" (1): Wikidata has no item of that name
+        c09-p65: (10) [Conventions of November] 3, 1881, and April 15, 1889, regarding preca…
+  "Count Maurice Zamoyski" (1): Wikidata has no item of that name
+        c00-p40: [Count Maurice Zamoyski], Envoy Extraordinary and Minister Plenipoten…
+  "Courts of the Allied Power" (1): Wikidata has no item of that name
+        c09-p187: …cided by the national Courts or the consular [Courts of the Allied Power] or new State of which one of the parties to …
+  "Croats" (1): no candidate fits: Q262718 Croats (undated and little known (6 sitelinks): a namesake)
+        c00-p45: His Majesty the King of the Serbs, the [Croats] and the Slovenes:
+  "Cyprus-Latakia" (1): Wikidata has no item of that name
+        c11-p143: …r the whole or part of the Jeddah-Suakin and [Cyprus-Latakia] submarine cables.
+  "Décret-Annexe" (1): Wikidata has no item of that name
+        c08-p97: …t terms of the loans. (See Article 1 of the “[Décret-Annexe]” of September, 1903, and Loan Contracts, pas…
+  "Deirmendik" (1): Wikidata has no item of that name
+        c03-p102: …to be chosen on the railway from Ayasoluk to [Deirmendik] about 1 kilometre west of Balachik station, …
+  "Derelar" (1): Wikidata has no item of that name
+        c05-p114: …t line passing north of Emerli, and south of [Derelar], then curving north-north-eastwards and cutt…
+  "Director-General" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p53: …ministration of the Customs shall be under a [Director-General] appointed by and revocable by the Financial …
+  "Each Allied Power" (1): Wikidata has no item of that name
+        c13-p49: (a) [Each Allied Power] will be responsible for maintaining and cond…
+  "Each State" (1): Wikidata has no item of that name
+        c12-p169: Ninth.—[Each State] should make provision for a system of inspec…
+  "Eastern Mediterranean Sea" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p14: …the Sea of Marmora, the Dardanelles, and the [Eastern Mediterranean Sea];
+  "EDUCATIONAL ESTABLISHMENTS" (1): Wikidata has no item of that name
+        c05-p61: CHAPTER IV. SCHOOLS, [EDUCATIONAL ESTABLISHMENTS], MILITARY CLUBS AND SOCIETIES.
+  "Elmali Dagh" (1): Wikidata has no item of that name
+        c05-p116: …g the crest line Chirchir Chesme, Sira Dagh, [Elmali Dagh], Kalpak Dagh, Ayu Tepe, Hekim Tepe; thence n…
+  "Emerli" (1): no candidate fits: Q12909298 Omerli (undated and little known (2 sitelinks): a namesake); Q16137360 Emerlinda R. Roman (first dated 1949, after 1920)
+        c05-p114: … line, then a straight line passing north of [Emerli], and south of Derelar, then curving north-no…
+  "Emir Musi Dagh" (1): Wikidata has no item of that name
+        c02-p21: …asterly direction to a point to be chosen on [Emir Musi Dagh] about 15 kilometres south-south-west of Giao…
+  "Emval-i-Metroukeh" (1): Wikidata has no item of that name
+        c04-p17: …aw of 1915 relating to Abandoned Properties ([Emval-i-Metroukeh]), and of the supplementary provisions thereo…
+  "EXCHANGE AND COMMERCIAL EXCHANGE CONTRACTS" (1): Wikidata has no item of that name
+        c09-p200: STOCK [EXCHANGE AND COMMERCIAL EXCHANGE CONTRACTS].
+  "EXPLANATORY OF ANNEX I" (1): Wikidata has no item of that name
+        c08-p95: NOTE [EXPLANATORY OF ANNEX I].
+  "FAITH WHEREOF" (1): Wikidata has no item of that name
+        c13-p70: IN [FAITH WHEREOF] the above-named Plenipotentiaries have signe…
+  "February" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p156: …913, and notified to the Greek Government on [February] 13, 1914, relating to the sovereignty of Gre…
+  "Final Protocol of July" (1): Wikidata has no item of that name
+        c09-p28: …December 1, 1886, and of March 23, 1887, and [Final Protocol of July] 7, 1887, regarding the protection of submari…
+  "Financial Departments of the Government" (1): Wikidata has no item of that name
+        c08-p10: …h action against unsuitable officials in the [Financial Departments of the Government] as the Financial Commission may suggest.
+  "FOREST GUARDS" (1): Wikidata has no item of that name
+        c05-p69: …OMS OFFICIALS, LOCAL URBAN AND RURAL POLICE, [FOREST GUARDS].
+  "Forty" (1): no candidate fits: Q3790023 Forty Thousand in Gehenna (dated 1983, after 1920); Q64857857 Roger W Forty (undated and little known (0 sitelinks): a namesake)
+        c08-v91: …,250      1934        Imperial Ottoman Bank. [Forty] millions of francs      1/13 March 1894.    …
+  "Fourth Hague Convention" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p110: … laid down in the Regulations annexed to the [Fourth Hague Convention], 1907, or any other Convention replacing it …
+  "Free Zones" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p52: (4) [Free Zones].
+  "FREEDOM OF THE STRAITS" (1): Wikidata has no item of that name
+        c05-p100: CHAPTER VIII. MAINTENANCE OF THE [FREEDOM OF THE STRAITS].
+  "General Acts of Berlin of February" (1): Wikidata has no item of that name
+        c13-p02: …o as to the other subjects dealt with in the [General Acts of Berlin of February] 26, 1885, and of Brussels of July 2, 1890, a…
+  "General Convention" (1): no candidate fits: Q9872850 General Convention of the Assemblies of God in Brazil (undated and little known (4 sitelinks): a namesake); Q4135339 General Convention of the Episcopal Church in the United States of America (undated and little known (3 sitelinks): a namesake)
+        c11-p75: …defined in Article 328, until such time as a [General Convention] on the subject shall have been concluded, wh…
+  "General Conventions" (1): Wikidata has no item of that name
+        c11-p160: …d Powers, Turkey undertakes to adhere to any [General Conventions] regarding the international regime of transi…
+  "Geurenez Dagh" (1): Wikidata has no item of that name
+        c03-p106: thence northwards to [Geurenez Dagh], a line to be fixed on the ground passing ea…
+  "Giaour Geul" (1): Wikidata has no item of that name
+        c02-p21: …Dagh about 15 kilometres south-south-west of [Giaour Geul], a line to be fixed on the ground at a dista…
+  "Giovanni Marietti" (1): Wikidata has no item of that name
+        c00-p28: … of H.M. the King of Italy at Paris; General [Giovanni Marietti], Italian Military Representative on the Supr…
+  "GIVING TO CERTAIN STATES THE USE OF CERTAIN PORTS" (1): Wikidata has no item of that name
+        c11-p72: CHAPTER IV. CLAUSES [GIVING TO CERTAIN STATES THE USE OF CERTAIN PORTS].
+  "Governing Body of the International Labour Office" (1): Wikidata has no item of that name
+        c12-p32: The [Governing Body of the International Labour Office] shall be constituted as follows:
+  "Government Departments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p52: The [Government Departments] of any of the Members which deal with questi…
+  "Governments of the Allied" (1): Wikidata has no item of that name
+        c03-p299: …d by the Commission will be submitted to the [Governments of the Allied] and neutral Powers concerned. As soon as the…
+  "Governments of the Members" (1): Wikidata has no item of that name
+        c12-p65: Any of the [Governments of the Members] may formally object to the inclusion of any …
+  "Governments of the Principal Allied Powers" (1): Wikidata has no item of that name
+        c05-p184: …ical Inter-Allied Commission of Control. The [Governments of the Principal Allied Powers] will decide as to the disposal of this mater…
+  "Governments of the States" (1): Wikidata has no item of that name
+        c07-p11: …f Articles 226 to 228 apply similarly to the [Governments of the States] to which territory belonging to the former T…
+  "Governments of the States of the Balkan Peninsula" (1): Wikidata has no item of that name
+        c08-p33: The [Governments of the States of the Balkan Peninsula] and the newly-created States in Asia in favo…
+  "Greek Constitution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p128: …ion in accordance with the principles of the [Greek Constitution].
+  "Gumush Dagh" (1): Wikidata has no item of that name
+        c03-p100: …ds, to the western point of the crest of the [Gumush Dagh]; a line to be fixed on the ground passing we…
+  "Hassan Dede" (1): Wikidata has no item of that name
+        c02-p17: …sen on the eastern bank of the outlet of the [Hassan Dede], about 3 kilometres northwest of Karatash Bu…
+  "Hekim Tepe" (1): Wikidata has no item of that name
+        c05-p116: …ra Dagh, Elmali Dagh, Kalpak Dagh, Ayu Tepe, [Hekim Tepe]; thence northwards to a point on the road fr…
+  "High Contracting" (1): Wikidata has no item of that name
+        c06-p29: The [High Contracting] parties waive reciprocally all repayment of …
+  "His Imperial Majesty the Sultan" (1): Wikidata has no item of that name
+        c03-p223: …r of Great Britain the powers conferred upon [His Imperial Majesty the Sultan] by the Convention signed at Constantinople o…
+  "His Majesty the King of the Hedjaz" (1): Wikidata has no item of that name
+        c03-p199: …ies and the Holy Places of Mecca and Medina, [His Majesty the King of the Hedjaz] undertakes to assure free and easy access th…
+  "His Majesty the Sultan" (1): Wikidata has no item of that name
+        c03-p03: …e affected, and that the said Government and [His Majesty the Sultan] shall be entitled to reside there and to mai…
+  "His Serene Highness the Prince" (1): Wikidata has no item of that name
+        c13-p04: …f the French Republic on July 17, 1918, with [His Serene Highness the Prince] of Monaco, defining the relations between Fr…
+  "Hizir Reis" (1): no candidate fits: Q6044706 Hızır Reis (undated and little known (0 sitelinks): a namesake)
+        c05-v136: …s: Aidan Reis. Burack Reis. Sakiz. Prevesah. [Hizir Reis]. Kemal Reis. Issa Reis.
+  "Hodeïda-Sanaa" (1): Wikidata has no item of that name
+        c08-v91: …       Banque Périer et Cie. Municipal 1913. [Hodeïda-Sanaa] 1911.           24 Feb./9 Mar. 1911.     4  …
+  "Holy Places of Mecca" (1): Wikidata has no item of that name
+        c03-p199: …slems of all countries to the cities and the [Holy Places of Mecca] and Medina, His Majesty the King of the Hedj…
+  "Honourable Sir George Halsey Perley" (1): Wikidata has no item of that name
+        c00-p16: The [Honourable Sir George Halsey Perley], K.C.M.G., High Commissioner for Canada in t…
+  "Honourable Sir James Eric Drummond" (1): Wikidata has no item of that name
+        c01-p124: The [Honourable Sir James Eric Drummond], K.C.M.G., C.B.
+  "Imperial Ottoman Government" (1): Wikidata has no item of that name
+        c00-p09: Whereas on the request of the [Imperial Ottoman Government] an Armistice was granted to Turkey on Octobe…
+  "In Europe" (1): no candidate fits: Q140796044 In Europe (undated and little known (0 sitelinks): a namesake)
+        c05-p113: (1) [In Europe]:
+  "INSURANCES" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p232: OTHER [INSURANCES].
+  "Inter-Allied Command" (1): Wikidata has no item of that name
+        c05-p36: …rmerie, Greek and Turkish, will be under the [Inter-Allied Command] of the forces in occupation of that zone.
+  "Inter-Allied Commissions" (1): Wikidata has no item of that name
+        c05-p201: …rkey and at her expense under the control of [Inter-Allied Commissions] appointed for this purpose by the Principal …
+  "INTERNATIONAL CONCERN" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p25: CHAPTER II. PORTS OF [INTERNATIONAL CONCERN].
+  "International Convention of Berne of September" (1): Wikidata has no item of that name
+        c09-p51: …vised at Washington on June 2, 1911, and the [International Convention of Berne of September] 9, 1886, for the protection of literary and …
+  "International Convention of Paris of March" (1): Wikidata has no item of that name
+        c09-p51: …eaty to adhere in the prescribed form to the [International Convention of Paris of March] 20, 1883, for the protection of industrial p…
+  "International Conventions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p155: (5) Extension and application of the [International Conventions] adopted at Berne in 1906 on the prohibition …
+  "International Conventions of Paris" (1): Wikidata has no item of that name
+        c09-p95: …property, as such property is defined by the [International Conventions of Paris] and of Berne mentioned in Article 272, shall…
+  "International Organising Committee" (1): Wikidata has no item of that name
+        c12-p149: The [International Organising Committee] will consist of seven Members, appointed by …
+  "International Radio-Telegraphic Convention of July" (1): Wikidata has no item of that name
+        c09-p46: …shall apply, in so far as concerns them, the [International Radio-Telegraphic Convention of July] 5, 1912, on condition that Turkey fulfils th…
+  "International Telegraphic Conference" (1): Wikidata has no item of that name
+        c09-p43: Regulations and Tariffs drawn up by the [International Telegraphic Conference], Lisbon, June 11, 1908.
+  "International Telegraphic Union" (1): Wikidata has no item of that name
+        c09-p44: …ing to the Universal Postal Union and to the [International Telegraphic Union], to which the said new States have adhered o…
+  "Islamic" (1): no candidate fits: Q794 Iran (first dated 1979, after 1920); Q843 Pakistan (first dated 1947, after 1920); Q1025 Mauritania (first dated 1960, after 1920)
+        c04-p08: … the necessary formalities for embracing the [Islamic] faith.
+  "Islands of Lemnos" (1): Wikidata has no item of that name
+        c05-p103: … the coast of the Straits, also those in the [Islands of Lemnos], Imbros, Samothrace, Tenedos and Mitylene, s…
+  "Issa Reis" (1): Wikidata has no item of that name
+        c05-v136: …is. Sakiz. Prevesah. Hizir Reis. Kemal Reis. [Issa Reis].
+  "Italian Delegates" (1): Wikidata has no item of that name
+        c08-p101: … be held annually by the French, British and [Italian Delegates] in turn.
+  "Italian Military Representative" (1): Wikidata has no item of that name
+        c00-p28: …f Italy at Paris; General Giovanni Marietti, [Italian Military Representative] on the Supreme War Council;
+  "Japanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p178: …hereto shall apply to contracts made between [Japanese] nationals and Turkish nationals.
+  "Jeddah-Suakin" (1): Wikidata has no item of that name
+        c11-p143: …hatever nature over the whole or part of the [Jeddah-Suakin] and Cyprus-Latakia submarine cables.
+  "Kalikratia" (1): Wikidata has no item of that name
+        c02-p09: …ea of Marmora about 1 kilometre southwest of [Kalikratia], a line following as far as possible this wa…
+  "Kalpak Dagh" (1): Wikidata has no item of that name
+        c05-p116: …ine Chirchir Chesme, Sira Dagh, Elmali Dagh, [Kalpak Dagh], Ayu Tepe, Hekim Tepe; thence northwards to …
+  "Kapilja Dagh" (1): Wikidata has no item of that name
+        c02-p06: …ne to be fixed on the ground passing through [Kapilja Dagh] and Uchbunar Tepe;
+  "Kara Dere" (1): no candidate fits: Q4213436 Karadere Creek (undated and little known (10 sitelinks): a namesake)
+        c05-p116: …om Panderma to Susighirli, the course of the [Kara Dere] upstream; thence eastwards to a point on the…
+  "Kara Dere Suyu" (1): Wikidata has no item of that name
+        c05-p116: …wing the right bank of the Diermen Dere, and [Kara Dere Suyu]; thence eastwards, the southern shore of Man…
+  "Kara Oghlan" (1): Wikidata has no item of that name
+        c05-p116: … Chai about 3 kilometres from its mouth near [Kara Oghlan], a straight line; thence eastwards, the cour…
+  "Karachali" (1): no candidate fits: Q116751369 Karachali, Strumica (undated and little known (3 sitelinks): a namesake)
+        c05-p114: From [Karachali] on the Gulf of Xeros northeastwards, a line …
+  "Karatash" (1): no candidate fits: Q12830686 Kara-Tash (undated and little known (8 sitelinks): a namesake); Q17582433 Chong Taldysuu (undated and little known (8 sitelinks): a namesake); Q35327406 Karatash (undated and little known (1 sitelinks): a namesake)
+        c02-p17: …e to be fixed on the ground passing north of [Karatash];
+  "Kavakalan" (1): no candidate fits: Q6628303 Kavakalan (undated and little known (6 sitelinks): a namesake); Q10778104 Kavakalan (undated and little known (4 sitelinks): a namesake)
+        c03-p106: …an, and then following the watershed west of [Kavakalan];
+  "Kesik Kale" (1): Wikidata has no item of that name
+        c02-p18: thence to [Kesik Kale], the course of the Djaihun Irmak upstream;
+  "Keuiluje" (1): Wikidata has no item of that name
+        c03-p112: …n the ground about 4 kilometres southwest of [Keuiluje], a line to be fixed on the ground;
+  "Khedives" (1): Wikidata has no item of that name
+        c03-p235: The sums which the [Khedives] of Egypt have from time to time undertaken t…
+  "Kiresund" (1): Wikidata has no item of that name
+        c05-v148: …nio). Tir-i-Mujghian (late Pembroke Castle). [Kiresund] (late Warwick Castle). Millet (late Seagull)…
+  "Kum Chai" (1): Wikidata has no item of that name
+        c03-p106: …t of Mermer Geul west of Kemer, crossing the [Kum Chai] approximately south of Akshalan, and then fo…
+  "Kurfali" (1): no candidate fits: Q26194 Kurfalija (undated and little known (9 sitelinks): a namesake)
+        c02-p08: …ds to a point to be chosen between Fener and [Kurfali] on the watershed between the basins of those…
+  "Kuru Dagh" (1): Wikidata has no item of that name
+        c05-p114: …basin of the Beylik Dere to the crest of the [Kuru Dagh]; then following that crest line, then a stra…
+  "Library of the Russian Archæological Institute" (1): Wikidata has no item of that name
+        c13-p34: …he books, documents and manuscripts from the [Library of the Russian Archæological Institute] at Constantinople which are now in its posse…
+  "Lifeboat Service of the Black Sea" (1): Wikidata has no item of that name
+        c08-p73: …nment, as well as regarding the funds of the [Lifeboat Service of the Black Sea] and Bosphorus.
+  "Lists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p32: [Lists] of the objects to be restored under this Art…
+  "Loan Contracts" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p97: … the “Décret-Annexe” of September, 1903, and [Loan Contracts], passim.)
+  "LOCAL URBAN AND RURAL POLICE" (1): Wikidata has no item of that name
+        c05-p69: CHAPTER V. CUSTOMS OFFICIALS, [LOCAL URBAN AND RURAL POLICE], FOREST GUARDS.
+  "Lots" (1): no candidate fits: Q663910 Lötschenlücke (undated and little known (7 sitelinks): a namesake); Q3260040 Lots-Renversés (undated and little known (1 sitelinks): a namesake)
+        c08-v91: …  36,799,840       1,887,375   ″           — [Lots] turcs                    1870               …
+  "Lots Turcs" (1): Wikidata has no item of that name
+        c08-p59: …isation either of the Unified Debt or of the [Lots Turcs].
+  "Majesty the Emperor" (1): Wikidata has no item of that name
+        c00-p29: His [Majesty the Emperor] of Japan:
+  "Majesty the King of the Belgians" (1): Wikidata has no item of that name
+        c00-p33: His [Majesty the King of the Belgians]:
+  "Majesty the King of the Hellenes" (1): Wikidata has no item of that name
+        c00-p35: His [Majesty the King of the Hellenes]:
+  "Majesty the King of the Serbs" (1): Wikidata has no item of that name
+        c00-p45: His [Majesty the King of the Serbs], the Croats and the Slovenes:
+  "Marietti" (1): no candidate fits: Q117459181 Mariettina Spinola (undated and little known (0 sitelinks): a namesake)
+        c13-v72: …bon. (L.S.) Paléologue. (L.S.) Bonin. (L.S.) [Marietti]. (L.S.) K. Matsui. (L.S.) A. Aharonian. (L.S…
+  "Maximalist Government" (1): Wikidata has no item of that name
+        c03-p296: … and agreements entered into by her with the [Maximalist Government] in Russia.
+  "MEETING OF ANNUAL LABOUR CONFERENCE" (1): Wikidata has no item of that name
+        c12-p146: FIRST [MEETING OF ANNUAL LABOUR CONFERENCE], 1919.
+  "Member of the Institute of Private International Law" (1): Wikidata has no item of that name
+        c00-p34: …ry, Minister of State; Mr. Rolin Jaequemyns, [Member of the Institute of Private International Law], Secretary-General of the Belgian Delegation…
+  "Members of the Commission of Enquiry" (1): Wikidata has no item of that name
+        c12-p105: …o shall together form a panel from which the [Members of the Commission of Enquiry] shall be drawn.
+  "Members of the Governing Body" (1): Wikidata has no item of that name
+        c12-p38: The period of office of the [Members of the Governing Body] will be three years. The method of filling v…
+  "MEMBERS OF THE LEAGUE OF NATIONS" (1): Wikidata has no item of that name
+        c01-p119: I. ORIGINAL [MEMBERS OF THE LEAGUE OF NATIONS].
+  "Mermer Geul" (1): Wikidata has no item of that name
+        c03-p106: …ne to be fixed on the ground passing east of [Mermer Geul] west of Kemer, crossing the Kum Chai approxi…
+  "MILITARY CLUBS AND SOCIETIES" (1): Wikidata has no item of that name
+        c05-p61: …TER IV. SCHOOLS, EDUCATIONAL ESTABLISHMENTS, [MILITARY CLUBS AND SOCIETIES].
+  "Minister of Commerce" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p26: …er of Finance; Mr. Auguste Paul-Louis Isaac, [Minister of Commerce] and Industry; Mr. Jules Cambon, Ambassador o…
+  "Minister of State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p34: … Extraordinary and Minister Plenipotentiary, [Minister of State]; Mr. Rolin Jaequemyns, Member of the Institu…
+  "Minister Plenipotentiary of the Czecho-Slovak Republic" (1): Wikidata has no item of that name
+        c00-p48: … Mr. Stephen Osusky, Envoy Extraordinary and [Minister Plenipotentiary of the Czecho-Slovak Republic] at London;
+  "Minister Plenipotentiary of the Polish Republic" (1): Wikidata has no item of that name
+        c00-p40: …nt Maurice Zamoyski, Envoy Extraordinary and [Minister Plenipotentiary of the Polish Republic] at Paris; Mr. Erasme Piltz;
+  "Miscellaneous" (1): no candidate fits: Q86630688 Other (undated and little known (0 sitelinks): a namesake); Q24055187 Miscellaneous (first dated 1999, after 1920)
+        c11-p123: SECTION IV. [Miscellaneous].
+  "Moroccan" (1): no candidate fits: Q3116927 Moroccan Football Federation (first dated 1956, after 1920); Q23731014 Moroccanoil Inc. (first dated 2008, after 1920)
+        c03-p253: [Moroccan] goods entering Turkey shall be subject to th…
+  "Moslem" (1): no candidate fits: Q100738314 Moslem Cheraghifard (undated and little known (0 sitelinks): a namesake); Q104108919 Moslem Shahverdi (undated and little known (0 sitelinks): a namesake); Q125217822 Moslem Rashidi (undated and little known (0 sitelinks): a namesake)
+        c05-p50: …rinciple regional, and so regulated that the [Moslem] and non-Moslem elements of the population of…
+  "MUNITIONS AND MATERIAL" (1): Wikidata has no item of that name
+        c05-p76: CHAPTER VI. ARMAMENT, [MUNITIONS AND MATERIAL].
+  "Nacelles" (1): no candidate fits: Q131791193 Q131791193 (first dated 2008, after 1920)
+        c05-p192: [Nacelles] and fuselages.
+  "National Life-boat Service of the Bosphorus" (1): Wikidata has no item of that name
+        c03-p36: … Council, and the functions exercised by the [National Life-boat Service of the Bosphorus], will within the limits specified in Article…
+  "Nos" (1): no candidate fits: Q1515393 Nederlandse Omroep Stichting (first dated 1969, after 1920)
+        c05-v148: …ate Seagull). Akdeniz. Bosphorus ferry-boats [Nos]. 60, 61, 63 and 70.
+  "ORGANISATION AND CADRES OF THE TURKISH ARMED FORCE" (1): Wikidata has no item of that name
+        c05-p11: CHAPTER II. EFFECTIVES, [ORGANISATION AND CADRES OF THE TURKISH ARMED FORCE].
+  "Ortaja Keui" (1): Wikidata has no item of that name
+        c05-p114: …k and then passing 6 kilometres southeast of [Ortaja Keui], then curving north-eastwards and cutting th…
+  "OTTOMAN PRE-WAR PUBLIC DEBT" (1): Wikidata has no item of that name
+        c08-p89: THE [OTTOMAN PRE-WAR PUBLIC DEBT]. (November 5, 1914.)
+  "Ottoman Sanitary Administration" (1): Wikidata has no item of that name
+        c08-p73: …ith other Powers, regarding the funds of the [Ottoman Sanitary Administration] and the former Superior Council of Health, a…
+  "Parts I" (1): no candidate fits: Q131650419 Q131650419 (first dated 2022, after 1920)
+        c13-p62: …nce the French text shall prevail, except in [Parts I] (Covenant of the League of Nations) and XII …
+  "Plain of Koniah" (1): Wikidata has no item of that name
+        c08-v93: …  890,039          110,000     —           — [Plain of Koniah] irrigation.        …                      ″ …
+  "Podima" (1): no candidate fits: Q4368532 Podymalovo (undated and little known (15 sitelinks): a namesake); Q60783237 Podima (undated and little known (1 sitelinks): a namesake); Q566810 Ánni Podimatá (first dated 1962, after 1920)
+        c02-p06: …re, situated about 7 kilometres northwest of [Podima], southwestwards to the most northwesterly po…
+  "Preamble" (1): no candidate fits: Q130051739 Preamble (undated and little known (1 sitelinks): a namesake); Q122934402 Preamble (first dated 1987, after 1920)
+        c12-p08: …he promotion of the objects set forth in the [Preamble].
+  "President of the Commission" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p107: …uiry, and shall designate one of them as the [President of the Commission]. None of these three persons shall be a pers…
+  "President of the Council" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p26: Mr. Alexandre Millerand, [President of the Council], Minister for Foreign Affairs; Mr. Frédéric …
+  "President of the Czecho-Slovak Republic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p47: The [President of the Czecho-Slovak Republic]:
+  "President of the Delegation of the Armenian Republic" (1): Wikidata has no item of that name
+        c00-p32: Mr. Avetis Aharonian, [President of the Delegation of the Armenian Republic];
+  "President of the Polish Republic" (1): Wikidata has no item of that name
+        c00-p39: The [President of the Polish Republic]:
+  "Prevesah" (1): Wikidata has no item of that name
+        c05-v136: Sloops: Aidan Reis. Burack Reis. Sakiz. [Prevesah]. Hizir Reis. Kemal Reis. Issa Reis.
+  "Principal Powers" (1): no candidate fits: Q25933211 Principal Powers (undated and little known (0 sitelinks): a namesake)
+        c00-p05: These Powers constituting, with the [Principal Powers] mentioned above, the Allied Powers,
+  "Prize Court" (1): no candidate fits: Q100162840 Prize Courts (Procedure) Act 1914 (undated and little known (0 sitelinks): a namesake); Q100162843 Prize Courts Act 1894 (undated and little known (0 sitelinks): a namesake); Q100162848 Prize Courts Act 1915 (undated and little known (0 sitelinks): a namesake)
+        c13-p09: …relating to the payment of costs made by any [Prize Court] of any of the Allied Powers, and undertakes …
+  "Prizes" (1): no candidate fits: Q7246549 Prizes (dated 1995, after 1920); Q100355515 Prizes with a Printed Strip (undated and little known (0 sitelinks): a namesake)
+        c03-p67: [Prizes] shall in all respects be subjected to the sa…
+  "Protocol" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p92: …t of the Netherlands a certified copy of the [Protocol] of the deposit of ratifications of the prese…
+  "Protocol of May" (1): Wikidata has no item of that name
+        c09-p57: …ay trucks subject to customs inspection, and [Protocol of May] 18, 1907.
+  "Public Debt" (1): no candidate fits: Q19604949 Public Debt Act, 1944 (undated and little known (1 sitelinks): a namesake); Q25338956 Public Debt Management Agency (first dated 1999, after 1920)
+        c08-p78: …have been satisfied, and the Ottoman pre-war [Public Debt] has been liquidated, the Financial Commissio…
+  "Quantity" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v124: Material.                      [Quantity] for 1,000 men. (1)                          …
+  "Quantity of Ammunition" (1): Wikidata has no item of that name
+        c05-v124: …                                             [Quantity of Ammunition] per Weapon (rifle or gun).                  …
+  "Quarantine Committee" (1): Wikidata has no item of that name
+        c13-p50: …be represented on a co-ordinating Pilgrimage [Quarantine Committee] placed under the supervision of the Council …
+  "RAILWAY LINES" (1): no candidate fits: Q11757551 railway lines in Poland (undated and little known (3 sitelinks): a namesake); Q13642819 railway lines in Denmark (undated and little known (3 sitelinks): a namesake); Q7284250 railway lines in North Korea (undated and little known (3 sitelinks): a namesake)
+        c11-p108: CHAPTER III. TRANSFERS OF [RAILWAY LINES].
+  "Rechad Haliss Bey" (1): Wikidata has no item of that name
+        c00-p50: …di Pasha, Senator; Riza Tevfik Bey, Senator; [Rechad Haliss Bey], Envoy Extraordinary and Minister Plenipoten…
+  "Rechid Pasha" (1): Wikidata has no item of that name
+        c05-v148: [Rechid Pasha] (late Port Antonio). Tir-i-Mujghian (late Pe…
+  "RELATING TO CERTAIN CLASSES OF CONTRACTS" (1): Wikidata has no item of that name
+        c09-p199: II. PROVISIONS [RELATING TO CERTAIN CLASSES OF CONTRACTS].
+  "RELATING TO INTERNATIONAL TRANSPORT" (1): Wikidata has no item of that name
+        c11-p88: CHAPTER I. CLAUSES [RELATING TO INTERNATIONAL TRANSPORT].
+  "RELATING TO THE MARITSA AND THE DANUBE" (1): Wikidata has no item of that name
+        c11-p65: CHAPTER III. CLAUSES [RELATING TO THE MARITSA AND THE DANUBE].
+  "Remarks" (1): no candidate fits: Q93755428 Remarks on the Terminology Adopted (undated and little known (0 sitelinks): a namesake)
+        c05-v120: …     Maximum strength.                       [Remarks]. Staff                     100 (1)          …
+  "Representatives of the Members" (1): Wikidata has no item of that name
+        c01-p10: The Assembly shall consist of [Representatives of the Members] of the League.
+  "Requisitions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p110: …it to which all the said Powers are parties. [Requisitions] shall, however, only be made against payment…
+  "Reserve Funds" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p61: …e Financial Commission all its rights in the [Reserve Funds] and the Tripoli Indemnity Fund.
+  "Revision of Permanent Clauses" (1): Wikidata has no item of that name
+        c11-p150: SECTION V. Disputes and [Revision of Permanent Clauses].
+  "Revolvers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-v124: …               1,000        1,000      1,000 [Revolvers]                      1 revolver per officer …
+  "Riza Tevfik Bey" (1): Wikidata has no item of that name
+        c00-p50: General Haadi Pasha, Senator; [Riza Tevfik Bey], Senator; Rechad Haliss Bey, Envoy Extraordi…
+  "Royal Austro-Hungarian Government" (1): Wikidata has no item of that name
+        c00-p10: …on July 28, 1914, by the former Imperial and [Royal Austro-Hungarian Government], and in the hostilities opened by Turkey aga…
+  "Sanitary Conventions of January" (1): Wikidata has no item of that name
+        c09-p63: (8) [Sanitary Conventions of January] 30, 1892, April 15, 1893, April 3, 1894, Mar…
+  "Sbanaja Geul" (1): Wikidata has no item of that name
+        c05-p116: … north-eastwards to the westernmost point of [Sbanaja Geul], a line following the crest line Chirchir Ch…
+  "SECRETARY GENERAL OF THE LEAGUE OF NATIONS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p123: II. FIRST [SECRETARY GENERAL OF THE LEAGUE OF NATIONS].
+  "Secretary of the Conference" (1): Wikidata has no item of that name
+        c12-p63: The Director shall act as the [Secretary of the Conference], and shall transmit the agenda so as to reac…
+  "Secretary-General of the Belgian Delegation" (1): Wikidata has no item of that name
+        c00-p34: … the Institute of Private International Law, [Secretary-General of the Belgian Delegation];
+  "Secretary-General of the Ministry of Foreign Affairs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p26: …es Maurice Paléologue, Ambassador of France, [Secretary-General of the Ministry of Foreign Affairs];
+  "Senator of the Kingdom" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p28: Count Lelio Bonin Longare, [Senator of the Kingdom], Ambassador Extraordinary and Plenipotentiar…
+  "Series II" (1): no candidate fits: Q44229938 Series II, Untitled (first dated 1988, after 1920)
+        c08-v91: …9,097     1961        Deutsche Bank. Bagdad, [Series II]             20 May/2 June 1908.      4      …
+  "Series III" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-v91: …0,500     2006        Deutsche Bank. Bagdad, [Series III]            20 May/2 June 1908.      4       …
+  "Signatories" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p04: … the League of Nations shall be those of the [Signatories] which are named in the Annex to this Covenan…
+  "Signatory Powers" (1): Wikidata has no item of that name
+        c13-p71: …ed copies will be transmitted to each of the [Signatory Powers].
+  "Sira Dagh" (1): Wikidata has no item of that name
+        c05-p116: …ne following the crest line Chirchir Chesme, [Sira Dagh], Elmali Dagh, Kalpak Dagh, Ayu Tepe, Hekim T…
+  "Sivri Hissar" (1): Wikidata has no item of that name
+        c05-v137: Torpedo-boats: [Sivri Hissar]. Sultan Hissar. Drach. Moussoul. Ack Hissar.…
+  "Slovenes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p45: …ty the King of the Serbs, the Croats and the [Slovenes]:
+  "Soma-Panderma" (1): Wikidata has no item of that name
+        c08-v93: …  £. T. gold.   £. T. gold.      £. T. gold. [Soma-Panderma] 1910.                20 Nov./3 Dec. 1910.   …
+  "Soudanese" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p241: [Soudanese] shall be entitled when in foreign countries …
+  "South Pacific Islands" (1): no candidate fits: Q25275534 South Pacific Islands (undated and little known (1 sitelinks): a namesake)
+        c01-p97: …such as South-West Africa and certain of the [South Pacific Islands], which, owing to the sparseness of their pop…
+  "Special Protocol" (1): no candidate fits: Q140606820 Special Protocol Service Section (undated and little known (1 sitelinks): a namesake)
+        c09-p91: … that Convention and to the signature of the [Special Protocol] which was opened at The Hague in accordance …
+  "STATES INVITED TO ACCEDE TO THE COVENANT" (1): Wikidata has no item of that name
+        c01-p121: [STATES INVITED TO ACCEDE TO THE COVENANT].
+  "States Members" (1): Wikidata has no item of that name
+        c11-p40: …oncern the nationals, goods and flags of all [States Members] of the League of Nations shall enjoy complet…
+  "States of the Balkan Peninsula" (1): Wikidata has no item of that name
+        c08-p36: … the Ottoman Public Debt between Turkey, the [States of the Balkan Peninsula] and the new States set up in Asia.
+  "SULTAN’S BODYGUARD" (1): Wikidata has no item of that name
+        c05-p119: TABLE I. COMPOSITION OF THE [SULTAN’S BODYGUARD].
+  "Sultans" (1): no candidate fits: Q3624128 Sultanşah (undated and little known (10 sitelinks): a namesake); Q7636816 Sultans (dated 2000, after 1920)
+        c04-p40: …scholastic or judicial nature granted by the [Sultans] to non-Moslem races in virtue of special ord…
+  "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1920); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake)
+        c12-p165: …east twenty-four hours, which should include [Sunday] wherever practicable.
+  "Symrna" (1): Wikidata has no item of that name
+        c03-p145: … regulate and tax the consumption of salt at [Symrna] and within the territory defined in Article …
+  "Tedjhizat-Askerié" (1): Wikidata has no item of that name
+        c08-v91: …                        25 April/8 May 1905. [Tedjhizat-Askerié]             4/17 April 1905.         4      …
+  "Telegraphic Conventions" (1): Wikidata has no item of that name
+        c09-p42: International [Telegraphic Conventions] signed at St. Petersburg on July 10/22, 1875…
+  "TELEGRAPHS AND TELEPHONES" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p128: CHAPTER II. [TELEGRAPHS AND TELEPHONES].
+  "Third Opium Conference" (1): Wikidata has no item of that name
+        c09-p91: …cordance with the resolutions adopted by the [Third Opium Conference] in 1914 for bringing the said Convention int…
+  "Tir-i-Mujghian" (1): Wikidata has no item of that name
+        c05-v148: Rechid Pasha (late Port Antonio). [Tir-i-Mujghian] (late Pembroke Castle). Kiresund (late Warwi…
+  "Tobacco Régie" (1): Wikidata has no item of that name
+        c08-v93: …rkey. (purchase of warships). Advance by the [Tobacco Régie]       …                      ″           ″  …
+  "Tombac Priority" (1): Wikidata has no item of that name
+        c08-v91: …National Bank of Turkey. Naval Construction. [Tombac Priority]               26 April/8 May 1893.     4    …
+  "TRANSITORY PROVISIONS LAID DOWN IN THE TREATY OF PEACE CONCLUDED WITH GERMANY ON JUNE" (1): Wikidata has no item of that name
+        c12-p136: CHAPTER IV. [TRANSITORY PROVISIONS LAID DOWN IN THE TREATY OF PEACE CONCLUDED WITH GERMANY ON JUNE] 28, 1919.
+  "Treasury Bonds of the Imperial" (1): Wikidata has no item of that name
+        c08-v93: …0       —           National Bank of Turkey. [Treasury Bonds of the Imperial]     1912                   6           33·33…
+  "Treaty of Athens of November" (1): Wikidata has no item of that name
+        c03-p156: … of London of May 17/30, 1913, and 15 of the [Treaty of Athens of November] 1/14, 1913, and notified to the Greek Govern…
+  "Treaty of Lausanne of October" (1): Wikidata has no item of that name
+        c03-p259: …es all rights and privileges which under the [Treaty of Lausanne of October] 18, 1912, were left to the Sultan in Libya.
+  "Treaty of London of May" (1): Wikidata has no item of that name
+        c03-p156: … at London in execution of Articles 5 of the [Treaty of London of May] 17/30, 1913, and 15 of the Treaty of Athens …
+  "Treaty the British" (1): Wikidata has no item of that name
+        c06-p35: …hs from the coming into force of the present [Treaty the British], French and Italian Governments will respect…
+  "Treaty the Greek Government" (1): Wikidata has no item of that name
+        c03-p125: …hs from the coming into force of the present [Treaty the Greek Government] shall submit to the Council of the League of…
+  "Treaty the High Contracting Parties" (1): Wikidata has no item of that name
+        c09-p46: From the coming into force of the present [Treaty the High Contracting Parties] shall apply, in so far as concerns them, the…
+  "Treaty the Kurdish" (1): Wikidata has no item of that name
+        c03-p90: …ar from the coming into force of the present [Treaty the Kurdish] peoples within the areas defined in Article …
+  "Tripoli Indemnity Fund" (1): Wikidata has no item of that name
+        c08-p61: … all its rights in the Reserve Funds and the [Tripoli Indemnity Fund].
+  "Turkish Commissioner" (1): Wikidata has no item of that name
+        c08-p05: …Italy, with whom there shall be associated a [Turkish Commissioner] in a consultative capacity. The powers and d…
+  "Turkish Courts" (1): Wikidata has no item of that name
+        c09-p187: …tract is a national, to the exclusion of the [Turkish Courts].
+  "Turkish General Staff" (1): Wikidata has no item of that name
+        c05-p45: …ion of officers, in the War Ministry and the [Turkish General Staff], as well as in the administrations attached …
+  "Turkish Inspectorate of Finance" (1): Wikidata has no item of that name
+        c08-p09: …shall be exercised through the medium of the [Turkish Inspectorate of Finance], which shall be placed under the direct orde…
+  "Turkish Loan" (1): no candidate fits: Q106351720 Turkish Loan Act 1855 (undated and little known (0 sitelinks): a namesake)
+        c09-p32: …Convention of June 27, 1855, relating to the [Turkish Loan].
+  "Turkish Ministry of Finance" (1): Wikidata has no item of that name
+        c08-p51: …cil to give administrative assistance to the [Turkish Ministry of Finance], under such conditions as may be determined …
+  "Turkish Prize Courts" (1): Wikidata has no item of that name
+        c13-p10: …ey may determine all decisions and orders of [Turkish Prize Courts], whether affecting the property rights of na…
+  "Turks" (1): no candidate fits: Q18221 Turks and Caicos Islands (first dated 1973, after 1920); Q2590736 Ruud Feltkamp (first dated 1989, after 1920); Q2670634 Turks Fruit (dated 1969, after 1920)
+        c06-p25: …ties) of the present Treaty and committed by [Turks] against the persons of prisoners of war or A…
+  "Uchbunar Tepe" (1): Wikidata has no item of that name
+        c02-p06: … the ground passing through Kapilja Dagh and [Uchbunar Tepe];
+  "Unified Debt" (1): Wikidata has no item of that name
+        c08-p59: … of extraordinary amortisation either of the [Unified Debt] or of the Lots Turcs.
+  "Urchanlar" (1): Wikidata has no item of that name
+        c05-p116: …here the Decauville railway from Osmanlar to [Urchanlar] crosses the Diermen Dere, a straight line; t…
+  "VARIOUS ARMS AND SERVICES ENTERING INTO THE COMPOSITION OF THE SPECIAL ELEMENTS FOR REINFORCEMENT" (1): Wikidata has no item of that name
+        c05-p121: TABLE II. STRENGTH OF THE [VARIOUS ARMS AND SERVICES ENTERING INTO THE COMPOSITION OF THE SPECIAL ELEMENTS FOR REINFORCEMENT].
+  "War Ministry" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p45: … persons in the position of officers, in the [War Ministry] and the Turkish General Staff, as well as in…
+  "Weapon" (1): no candidate fits: Q7978044 Weapon (dated 1989, after 1920); Q15142889 weapon family (undated and little known (0 sitelinks): a namesake)
+        c05-v124: …                  Quantity of Ammunition per [Weapon] (rifle or gun).                             …
+  "White Slave Traffic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p61: …ay 4, 1910, regarding the suppression of the [White Slave Traffic].
+  "With Mesopotamia" (1): Wikidata has no item of that name
+        c02-p25: (3) [With Mesopotamia]:
+  "Younnous" (1): Wikidata has no item of that name
+        c05-v137: … Sultan Hissar. Drach. Moussoul. Ack Hissar. [Younnous].

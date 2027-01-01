@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T02:37:34.822Z",
+  "generated": "2027-01-01T09:35:01.713Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -1444,15 +1444,15 @@
           "description": "How the item can be read, where it is not free: signup (a free account), metered (a few free articles, then payment) or paid (design/prp-access.json)"
         }
       ],
-      "rows": 252,
+      "rows": 249,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 156626
+      "bytes": 155014
     },
     {
       "id": "econ-briefing-sources",
@@ -1585,10 +1585,10 @@
       "sources": [
         "RSS and Atom feeds of the journals, working-paper series, central banks, think tanks and economics desks listed in econ-briefing-sources"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "refresh": "6-hourly",
       "page": "econ/briefing/index.html",
-      "bytes": 156626
+      "bytes": 155014
     },
     {
       "id": "science-briefing-stories",
@@ -1676,15 +1676,15 @@
           "description": "How the item can be read, where it is not free: signup (a free account), metered (a few free articles, then payment) or paid (design/prp-access.json)"
         }
       ],
-      "rows": 492,
+      "rows": 509,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 319336
+      "bytes": 329385
     },
     {
       "id": "science-briefing-sources",
@@ -1807,10 +1807,10 @@
       "sources": [
         "RSS and Atom feeds of the journals and science desks listed in science-briefing-sources (Springer Nature, AAAS, Cell Press, PNAS, APS, Wiley, IOP, AAS, PLOS, NASA, ESA and others)"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "refresh": "6-hourly",
       "page": "science/briefing/index.html",
-      "bytes": 319336
+      "bytes": 329385
     },
     {
       "id": "digital-briefing-stories",
@@ -1908,15 +1908,15 @@
           "description": "The same item at the other outlets that carried it, each { source, url, title, access }"
         }
       ],
-      "rows": 525,
+      "rows": 479,
       "licence": "Titles, links and short summaries © their publishers, quoted for reference; classification and metadata © JDP-Iq.",
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 353507
+      "bytes": 321389
     },
     {
       "id": "digital-briefing-sources",
@@ -2059,10 +2059,10 @@
       "sources": [
         "RSS and Atom feeds of the journals, preprint servers, labs and technology desks listed in digital-briefing-sources"
       ],
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "refresh": "6-hourly",
       "page": "digital/briefing/index.html",
-      "bytes": 353507
+      "bytes": 321389
     },
     {
       "id": "political-calendar",
@@ -2256,7 +2256,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 28129,
+      "rows": 28482,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2269,7 +2269,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 8088667
+      "bytes": 8186944
     },
     {
       "id": "retrospective-wars",
@@ -3928,7 +3928,7 @@
           "description": "True when the subject has a Master Index entry today (read from the lake, not from the file)"
         }
       ],
-      "rows": 284,
+      "rows": 291,
       "licence": "Judgements, evidence sentences and wording © JDP-Iq; the Wikidata statements they cite are CC0.",
       "notes": [
         "Each judgement was made for Vitruvian Manager by an AI model (Claude), reading the evidence named beside it (the book’s own words, by chapter, or a statement on Wikidata, read on the day it was judged), and checked by Vitruvian Manager’s rules; no person checked it.",
@@ -3947,7 +3947,7 @@
         "bibliotheca/data/index.json",
         "lake/data/index.json"
       ],
-      "bytes": 381284
+      "bytes": 389210
     }
   ]
 }

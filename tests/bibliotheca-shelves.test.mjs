@@ -127,7 +127,7 @@ const ARTICLES = ['person-sitting-in-darkness', 'white-mans-burden', 'geographic
 // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
 // And, the same day, Trotsky's My Life and Hobson's Imperialism: A Study.
 // And, since step 8's card 13.1 (31 December 2026), both volumes of Bismarck, the Man and the Statesman.
-const ON_BOOKS = 118;
+const ON_BOOKS = 122;
 const shelfOfSlug = slug => (PAPERS.includes(slug) ? 'papers' : ARTICLES.includes(slug) ? 'articles' : 'books');
 test('shelf-on-every-row: every index row and book file stands on a shelf of the table, the row\'s the book\'s; all on Books today but the papers and the articles', () => {
   assert.equal(INDEX.books.length, ON_BOOKS + PAPERS.length + ARTICLES.length);
@@ -245,6 +245,10 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     'my-life-trotsky': 'a work of remarkable self-analysis, as well as imaginative history',
     // Hobson's Imperialism (26 December 2026), in the words of English Wikipedia's article on the book.
     'imperialism-a-study': 'a politico-economic discourse about the negative financial, economic, and moral aspects of imperialism as a nationalistic business enterprise',
+    // The Treaty of Sèvres (1 January 2027), in the words of English Wikipedia's article on the treaty.
+    'treaty-of-sevres': 'a 1920 treaty signed between some of the Allies of World War I and the Ottoman Empire, but not ratified',
+    // The Executive Summary of the Report of the Iraq Inquiry (1 January 2027), in the words of its own title page.
+    'iraq-inquiry-executive-summary': 'Report of a Committee of Privy Counsellors',
     'brown-v-board-of-education': 'racial segregation in public schools', 'dred-scott-v-sandford': 'the denial of citizenship to Black Americans',
     'plessy-v-ferguson': 'racial segregation', 'dawes-act': 'the allotment of Native American tribal land' };
   for (const r of INDEX.books) {
@@ -327,6 +331,10 @@ test('marks-context-same-words (c): the popover\'s lines from a made-up row, the
     ['imperialism-a-study', 'applies-none'],
     ['bismarck-the-man-and-the-statesman-1', 'applies-none'],
     ['bismarck-the-man-and-the-statesman-2', 'applies-none'],
+    ['parliament-act-1911', 'applies-none'],
+    ['treaty-of-neuilly', 'applies-none'],
+    ['treaty-of-sevres', 'applies-none'],
+    ['iraq-inquiry-executive-summary', 'applies-none'],
     ['free-trade', 'applies-none'],
     ['j-accuse', 'applies-none'],
     ['junius-pamphlet', 'applies-none'],

@@ -1,0 +1,70 @@
+Units.                                          Maximum Effectives of each Unit.
+                                                Officers.   Men.
+Headquarters of an Infantry Division            25          70
+Headquarters of Divisional Infantry             5           50
+Headquarters of Divisional Artillery            4           30
+3 Regiments of Infantry (1) (on the basis of
+65 officers and 2,000 men per regiment)         195         6,000
+1 Squadron                                      6           160
+1 Battalion of Trench Artillery (3 Companies)   14          500
+1 Battalion of Pioneers (2)                     14          500
+Regiment Field Artillery (3)                    80          1,200
+1 Battalion Cyclists (comprising 3 Companies)   18          450
+1 Signal Detachment (4)                         11          330
+Divisional Medical Corps                        28          550
+Divisional Parks and Trains                     14          940
+Total of an Infantry Division                   414         10,780
+
+Units.                                              Maximum Number authorized.   Maximum Effectives of each Unit.
+                                                                                 Officers.   Men.
+Headquarters of a Cavalry Division                  1                            15          50
+Regiment of Cavalry (1)                             6                            30          720
+Group of Field Artillery (3 Batteries)              1                            30          430
+Group of motor machine-guns and armoured cars (2)   1                            4           80
+Miscellaneous services                              …                            30          500
+Total for a Cavalry Division of six regiments       …                            259         5,380
+
+Units.                                              Maximum Effectives of each Unit.
+                                                    Officers.   Men.
+Headquarters of a Brigade                           10          50
+2 Regiments of Infantry (1)                         130         4,000
+1 Cyclist Battalion (3 Companies)                   18          450
+1 Cavalry Squadron                                  5           100
+1 Group Field or Mountain Artillery (3 Batteries)   20          400
+1 Trench Mortar Company                             5           150
+Miscellaneous services                              10          200
+Total for Mixed Brigade                             198         5,350
+
+Units.                                Maximum Effectives            Minimum Effectives.
+                                      (for reference).
+                                      Officers.            Men.     Officers.   Men.
+Infantry Division                     414                  10,780   300         8,000
+Cavalry Division                      259                  5,380    180         3,650
+Mixed Brigade                         198                  5,350    140         4,250
+Regiment of Infantry                  65                   2,000    52          1,600
+Battalion of Infantry                 16                   650      12          500
+Company of Infantry of Machine-guns   3                    160      2           120
+Cyclist Group                         18                   450      12          300
+Regiment of Cavalry                   30                   720      20          450
+Squadron of Cavalry                   6                    160      3           100
+Regiment of Artillery                 80                   1,200    60          1,000
+Battery of Field Artillery            4                    150      2           120
+Company of Trench Mortars             3                    150      2           100
+Battalion of Pioneers                 14                   500      8           300
+Battery of Mountain Artillery         5                    320      3           200
+
+Material.                               Quantity for   Amount of Munitions per arm
+                                        1,000 men.     (rifles, guns, etc.).
+Rifles or Carbines (1)                  1,150          500 rounds.
+Machine guns, heavy or light            15             10,000 rounds.
+Trench Mortars, light                   2              1,000 rounds.
+Trench Mortars, medium                                 500 rounds.
+Guns or howitzers (field or mountain)   3              1,000 rounds.
+
+                                  GREECE.   ROUMANIA.   SERB-CROAT-SLOVENE STATE.
+Bulls (18 months to 3 years)      15        60          50
+Milch Cows (2 to 6 years)         1,500     6,000       6,000
+Horses and Mares (3 to 7 years)   2,250     5,250       5,000
+Mules                             450       1,050       1,000
+Draught Oxen                      1,800     3,400       4,000
+Sheep                             6,000     15,000      12,000

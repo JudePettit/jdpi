@@ -52,6 +52,11 @@ const NO_FRONT_PICTURE_YET = { 'in-defence-of-new-wars': PAPER_REASON, 'regimes-
   // Batch 5 (23 December 2026): the conference documents of 1945, whose Commons files, as read, the rule refuses.
   'potsdam-protocol': 'the Commons files tied to the conference and its Protocol (pictures-wanted.json, refused, read 23 December 2026) give an institution or an unnamed official photographer as author',
   'yalta-agreements': 'the Commons files tied to the conference and its Agreement on Japan (pictures-wanted.json, refused, read 23 December 2026) give an institution or an unnamed official photographer as author',
+  // Step 8's four official documents (1 January 2027).
+  'parliament-act-1911': 'an Act needs none: the one Commons file of it found is the Queen’s Printer’s copy of its text (File:Parliament Act 1911 (UKPGA Geo5-1-2-13 qp).pdf, read 1 January 2027), whose file page names no author',
+  'treaty-of-neuilly': 'the Commons photograph of the signing (pictures-wanted.json, refused, read 1 January 2027) names no author',
+  'treaty-of-sevres': 'the Commons files tied to the signing and the French print (pictures-wanted.json, refused, read 1 January 2027) give a press agency, no author or “Collective”',
+  'iraq-inquiry-executive-summary': 'a report of 2016 by living authors: no portrait of a living person is carried, and its own pages have no picture',
   // Batch 5's two presidents' speeches (23 December 2026).
   'kennedy-inaugural-address': 'not yet looked for: Commons’ search answered “too busy” each time it was asked on 23 December 2026',
   'reagan-brandenburg-gate': 'the Commons files of the speech (pictures-wanted.json, refused, read 23 December 2026) give the White House’s photographic office or no author' };

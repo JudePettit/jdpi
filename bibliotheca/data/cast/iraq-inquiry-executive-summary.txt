@@ -1,0 +1,1302 @@
+The Report of the Iraq Inquiry: Executive Summary: the cast — 891 names the lake does not know, seen at least once (Wikidata: 0 requests, 5532 answers from the cache)
+  resolved 274 into 207 records: 196 auto (fed to the lake), 11 review (fed once a human flips them); 429 unresolved; 188 skipped by the overrides
+  threshold 0.75; 449 overrides; era 2001–2009, names bound to 2016 (2016 for a name only a note uses)
+
+Auto: fed to the lake: 196
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  1.00  Q1316      person       1937–2006   Saddam Hussein (140) + Saddam, Hussein          Saddam Hussein — Iraqi politician and revolutionary, autocratic president of Iraq from 1979 to 200
+  0.88  Q37470     organisation 1945–       Security Council (121)                          United Nations Security Council — one of the six principal organs of the UN, charged with the main
+  0.44  Q112014    null         1644–       Cabinet (78)                                    Cabinet of the United Kingdom — collective decision-making body of the British government
+  0.62  Q2059360   null         1936–       JIC (78) + Joint Intelligence Committee         Joint Intelligence Committee — British interagency intelligence organisation
+  0.77  Q1208235   organisation 2002–       resolution 1441 (75) + UNSCR 1441               United Nations Security Council Resolution 1441 — United Nations Security Council resolution
+  0.74  Q311278    person       1946–       Straw (74) + J Straw                            Jack Straw — British politician (born 1946)
+  0.73  Q177370    person       1950–       Lord Goldsmith (66)                             Peter Goldsmith, Baron Goldsmith — British barrister (born 1950)
+  0.66  Q49394     null                     WMD (54) + Weapons of Mass Destruction          weapon of mass destruction — weapon with the capacity to indiscriminately kill a very large number
+  0.76  Q1143261   polity       1964–       MOD (49) + Ministry of Defence                  Ministry of Defence — United Kingdom government department responsible for implementing the defenc
+  0.98  Q48195     place        638–        Basra (43) + Basrah                             Basra — capital of Basra Governorate, in southern Iraq
+  0.55  Q6934394   organisation 2003–       MND (43) + Multi-National Division              Multi-National Division (South-East) — military unit
+  0.74  Q3364689   person       1949–       Manning (35) + David Manning                    David Manning — British diplomat
+  0.85  Q965174    polity       2003–2004   CPA (34) + Coalition Provisional Authority      Coalition Provisional Authority — 2003–2004 transitional government of Iraq
+  0.69  Q16849914  null                     ISF (31) + Iraqi Security Forces                Iraqi security forces — term used by the United States Department of Defense
+  0.92  Q1530      place        762–        Baghdad (29)                                    Baghdad — capital city of Iraq
+  0.82  Q34490     organisation 1988–       Al Qaida (26)                                   Al-Qaeda — Salafi jihadist organization founded in 1988
+  0.79  Q332385    person       1953–       Hoon (24) + Geoff Hoon                          Geoff Hoon — British politician and Cabinet minister (born 1953)
+  0.76  Q6791184   person       1968–       Rycroft (23) + Matthew Rycroft                  Matthew Rycroft — British diplomat
+  0.85  Q297275    person       1928–       Blix (22) + Hans Blix                           Hans Blix — Swedish politician (born 1928)
+  0.86  Q11010     organisation 1801–       Parliament (22)                                 Parliament of the United Kingdom — supreme legislative body of the United Kingdom
+  0.92  Q358834    polity       1968–       FCO (20)                                        Foreign, Commonwealth and Development Office — Ministry of Foreign Affairs of the United Kingdom
+  0.69  Q334413    organisation 1999–2007   UNMOVIC (20)                                    United Nations Monitoring, Verification and Inspection Commission — organization established by th
+  0.59  Q16873055  person       1961–       McDonald (18)                                   Simon McDonald — British diplomat
+  0.49  Q524352    null                     Official Report (18)                            Hansard — transcript of parliamentary debate in Britain and many Commonwealth countries (for parli
+  0.87  Q6181400   person       1944–       Jeremy Greenstock (17)                          Jeremy Q. Greenstock — British diplomat
+  0.84  Q207       person       1946–       Bush (14)                                       George W. Bush — 43rd President of the United States (2001–2009)
+  0.85  Q5995      polity       1916–       Cabinet Office (14)                             Cabinet Office — United Kingdom government ministerial department
+  0.73  Q3488437   organisation             ISG (14) + Iraq Survey Group                    Iraq Survey Group — fact-finding mission
+  0.62  Q1673271   null                     regime change (14)                              regime change — replacement of one political regime (system) with another
+  0.62  Q333461    person       1947–       Reid (13) + John Reid                           John Reid, Baron Reid of Cardowan — British politician (born 1947)
+  0.44  Q5468214   null                     FAC (12) + Foreign Affairs Committee            Foreign Affairs Select Committee — select committee appointed by the British House of Commons
+  0.75  Q173821    place                    Helmand (12)                                    Helmand Province — province of Afghanistan
+  0.87  Q2748702   polity       1997–2020   DFID (11)                                       Department for International Development — United Kingdom government ministerial department
+  0.64  Q3183438   person       1956–       Powell (11) + Jonathan Powell                   Jonathan Powell — British political adviser
+  0.83  Q150851    person       1937–2021   Secretary Powell (11) + Colin Powell, Colin L   Colin Powell — American general and diplomat (1937–2021)
+  0.60  Q571595    null                     SSR (11) + Security Sector Reform               Security sector governance and reform — process in international development
+  0.63  Q8963018   organisation 2004–       MNF (10) + MNF-I                                Multi-National Force – Iraq — military command during much of the Iraq War
+  0.73  Q2598856   organisation 1999–       resolution 1284 (10) + UNSCR 1284               United Nations Security Council Resolution 1284 — United Nations Security Council resolution
+  0.74  Q1460058   organisation 1990–       resolution 678 (10)                             United Nations Security Council Resolution 678 — United Nations Security Council resolution
+  0.81  Q980347    place        1897–       Crawford (9)                                    Crawford — town in McLennan County, Texas, United States
+  0.67  Q716899    person       1944–2024   Jackson (9) + Mike Jackson                      Michael David Jackson — British Army officer (1944–2024)
+  0.85  Q613460    person       1948–       Baroness Manningham-Buller (8)                  Eliza Manningham-Buller — former Director General of MI5 (born 1948)
+  0.83  Q16986518  organisation 1994–       Intelligence and Security Committee (8) + ISC   Intelligence and Security Committee — UK Parliament committee overseeing intelligence matters
+  0.72  Q2607325   organisation 1483–       resolution 1483 (8)                             United Nations Security Council Resolution 1483 — United Nations Security Council resolution
+  0.68  Q2157733   person       1955–       Sawers (8) + John Sawers                        John Sawers — British intelligence officer, diplomat and civil servant
+  0.78  Q333550    person       1946–       Short (8) + Clare Short                         Clare Short — British politician (born 1946)
+  0.64  Q657112    organisation 1991–1999   UNSCOM (8)                                      United Nations Special Commission — inspection regime created by the United Nations to ensure Iraq
+  0.71  Q309202    null         1935–       Camp David (7)                                  Camp David — country retreat of the President of the United States
+  0.83  Q133308    person       1942–       ElBaradei (7) + Mohamed ElBaradei               Mohamed ElBaradei — Egyptian law scholar and diplomat, 4th Director General of the International A
+  0.58  Q15967923  person       1951–       Fry (7) + Robert Fry                            Robert Fry — Royal Marines general
+  0.90  Q897614    organisation 1921–       Iraqi Army (7)                                  Iraqi Army — ground force component of the Iraqi Armed Forces
+  0.85  Q84        place        47–         London (7)                                      London — capital and largest city of England and the United Kingdom
+  0.88  Q7204      place                    Middle East (7)                                 Middle East — geopolitical region encompassing Egypt and most of Western Asia, including Iran
+  0.85  Q35525     place        1800–       White House (7)                                 White House — official residence and office of the President of the United States
+  0.71  Q2478802   work         2010–       A Journey (6)                                   A Journey — 2010 memoir by Tony Blair
+  0.87  Q1254      person       1938–2018   Annan (6) + Kofi Annan                          Kofi Annan — 7th Secretary-General of the United Nations (1938-2018)
+  0.55  Q335407    person       1943–2022   Boyce (6) + Michael Boyce                       Michael Boyce, Baron Boyce — Royal Navy officer (born 1943)
+  0.49  Q471494    null         1992–       HQ ARRC (6) + Allied Rapid Reaction Corps, ARR  Headquarters Allied Rapid Reaction Corps — NATO unit
+  0.61  Q861979    organisation 2004–       JAM (6) + Jaysh al-Mahdi                        Mahdi Army — Iraqi Shia former armed group led by Muqtada al-Sadr
+  0.60  Q6688521   null                     Permanent Members of the Security Council (6)   permanent members of the United Nations Security Council — five countries influential in world aff
+  0.84  Q47216     person       1954–       Rice (6) + Condoleezza Rice                     Condoleezza Rice — American diplomat and political scientist (born 1954)
+  0.58  Q7621783   null                     SDR (6) + Strategic Defence Review              Strategic Defence Review — United Kingdom Ministry of Defence defence review
+  0.62  Q184560    null         1909–       SIS (6) + Secret Intelligence Service           Secret Intelligence Service — British foreign intelligence agency
+  0.94  Q42418     organisation 1994–       Taliban (6)                                     Taliban — Afghan islamist organization
+  0.67  Q311214    person       1946–2005   Cook (5) + Robin Cook                           Robin Cook — British Labour Party politician (1946-2005)
+  0.39  Q3394187   null         2003–       IPS (5) + Iraqi Police Service                  Iraqi Police — uniformed police force responsible for the enforcement of civil law in Iraq
+  0.85  Q578269    polity       1066–       Treasury (5)                                    HM Treasury — economic and finance ministry of the United Kingdom government, managing public spen
+  0.71  Q1317      person       1957–2011   Usama Bin Laden (5)                             Osama bin Laden — founder of al-Qaeda (1957–2011)
+  0.53  Q352160    null         1964–       DIS (4) + Defence Intelligence Staff            Defence Intelligence — intelligence agency of the United Kingdom
+  0.76  Q191170    place                    Fallujah (4)                                    Fallujah — city in the province of Al Anbar, Iraq
+  0.79  Q331       person       1938–       Lagos (4) + Ricardo Lagos                       Ricardo Lagos — Chilean politician, president of Chile from 2000 to 2006
+  0.59  Q16933985  null                     Ministerial Code (4)                            Ministerial Code — rules for UK government ministers
+  0.48  Q392703    null         2003–       National Archives (4)                           UK National Archives — repository of archival information for the United Kingdom
+  0.53  Q7097557   null         2006–2007   Op SINBAD (4) + Operation SINBAD                Operation Sinbad — 2006 military operation in Iraq
+  0.65  Q1072780   null                     Provincial Reconstruction Team (4)              Provincial Reconstruction Team — military unit
+  0.58  Q15968998  person       1948–       Reith (4) + John Reith                          John Reith — British Army general
+  0.83  Q3430698   person       1945–       Richard Dearlove (4)                            Richard Dearlove — British intelligence chief
+  0.68  Q1701687   person       1948–       Scarlett (4) + John Scarlett                    John Scarlett — former chief of the British Secret Intelligence Service (born 1948)
+  0.54  Q4029029   null         1999–       16 Air Assault Brigade (3)                      16 Air Assault Brigade Combat Team — formation of the British Army
+  0.53  Q2635841   null                     Al Samoud (3)                                   Al-Samoud 2 — type of single-stage ballistic missile
+  0.81  Q313816    person       1944–       Allawi (3) + Ayad Allawi                        Ayad Allawi — Prime Minister of Iraq from 2004 to 2005
+  0.67  Q340700    null         2002–       axis of evil (3)                                axis of evil — group of countries identified collectively as enemies by U.S. President George W. B
+  0.57  Q5002641   null                     Butler Review (3) + Butler Report               Butler Review — 2004 UK government review on intelligence on WMDs in Iraq
+  0.67  Q653236    person       1957–       Campbell (3) + Alastair Campbell                Alastair Campbell — British director of communications and strategy, journalist, author and broadc
+  0.60  Q5266693   null                     Development Fund for Iraq (3)                   Development Fund for Iraq — U.S. development fund post invasion of Iraq
+  0.73  Q46        place                    Europe (3)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.79  Q461823    person       1945–       Franks (3) + Tommy Franks                       Tommy Franks — United States Army general
+  0.52  Q47423     null         1945–       General Assembly (3)                            United Nations General Assembly — principal organ of the United Nations
+  0.58  Q14425000  person       1954–       Houghton (3) + Nicholas Houghton                Nick Houghton — British Army general
+  0.76  Q6397608   person       1946–       Kevin Tebbit (3) + Tebbit                       Kevin Tebbit — British civil servant
+  0.53  Q508131    person       1945–       Lord Turnbull (3)                               Andrew Turnbull — British civil servant (born 1945)
+  0.55  Q1310059   person       1942–       Lord Wilson of Dinton (3) + Lord Wilson         Richard Wilson, Baron Wilson of Dinton — British civil servant and crossbench peer (born 1942)
+  0.64  Q57673     person       1950–       Maliki (3)                                      Nouri al-Maliki — Prime Minister of Iraq from 2006 to 2014
+  0.37  Q213170    null                     Maysan (3)                                      Maysan Governorate — governorate of Iraq
+  0.69  Q1701012   person       1952–       McColl (3) + John McColl                        John McColl — former British Army General and Lieutenant Governor of the Bailiwick of Jersey
+  0.62  Q1327861   null         1998–1998   Operation Desert Fox (3)                        1998 bombing of Iraq — bombardment of Iraq by the USA and the UK in December 1998
+  0.76  Q11209     war          1949–       Pentagon (3)                                    United States Department of Defense — executive department of the United States federal government
+  0.75  Q4773285   person       1944–2020   Pigott (3) + Anthony Pigott                     Anthony Pigott — British Army officer
+  0.55  Q7169217   null         1996–       PJHQ (3) + Permanent Joint Headquarters         Permanent Joint Headquarters — British tri-service headquarters from where all overseas military o
+  0.66  Q4394632   person       1952–       Ricketts (3)                                    Peter Ricketts — British diplomat
+  0.77  Q7329025   person       1955–       Shirreff (3) + Richard Shirreff                 Richard Shirreff — British Army general
+  0.38  Q6503363   null                     Transitional Administrative Law (3)             Law of Administration for the State of Iraq for the Transitional Period — 2004–2006 provisional co
+  0.67  Q992668    person       1944–       Walker (3) + Michael Walker                     Michael Walker, Baron Walker of Aldringham — Army officer (born 1944)
+  0.41  Q334740    null         1955–2014   Abu Ghraib (2)                                  Baghdad Central Prison — former prison in Abu Ghraib, Iraq
+  0.52  Q137941    person       1936–2026   Baroness Ramsey (2) + Baroness Ramsey of Cartv  Meta Ramsay, Baroness Ramsay of Cartvale — British politician and diplomat (1936-2026)
+  0.60  Q2908391   null         1887–       Bodley Head (2)                                 The Bodley Head — British publishing company
+  0.57  Q217683    person       1941–       Bremer (2) + L Paul Bremer                      Paul Bremer — American diplomat
+  0.27  Q170907    null                     BW (2)                                          biological weapon — biological pathogen or toxin designed or used for warfare
+  0.74  Q1070192   polity                   Chequers (2)                                    Chequers — country house in Buckinghamshire, England, UK
+  0.60  Q5243806   null                     De-Ba’athification (2)                          De-Ba'athification — policy undertaken in Iraq by the Coalition Provisional Authority (CPA)
+  0.72  Q3087334   polity       2000–       Freedom of Information Act 2000 (2)             Freedom of Information Act 2000 — Public General Act of Parliament of the United Kingdom
+  0.75  Q5569156   person       1953–       Glenn Torpy (2) + Torpy                         Glenn Torpy — Royal Air Force air marshal
+  0.59  Q1672361   organisation 2003–       Governing Council (2)                           Iraqi Governing Council — 2003–2004 provisional government of Iraq
+  0.68  Q8964843   person       1901–       Graham Binns (2)                                Graham Binns — British military commander
+  0.67  Q11148     null         1821–       Guardian (2)                                    The Guardian — British national daily newspaper
+  0.59  Q1639325   null                     Hutton Inquiry (2)                              Hutton Inquiry — 2003 inquiry into death of David Kelly
+  0.57  Q316495    person       1947–       Ibrahim Ja’afari (2) + Ja’afari                 Ibrahim al-Jaafari — Prime Minister of Iraq from 2005 to 2006
+  0.57  Q1249453   null                     IEDs (2) + Improvised Explosive Devices         improvised explosive device — bomb constructed and deployed in ways other than in conventional mil
+  0.70  Q378027    person       1945–       Igor Ivanov (2) + Ivanov                        Igor Ivanov — Russian diplomat
+  0.25  Q1672358   null         2005–       Iraqi Constitution (2)                          Constitution of Iraq — the constitution of the Republic of Iraq since 2005
+  0.62  Q187332    null         2004–2005   Iraqi Interim Government (2)                    Iraqi Interim Government — Caretaker government of Iraq controlled by United States and allies (20
+  0.81  Q1413658   organisation 2005–2006   Iraqi Transitional Government (2)               Iraqi Transitional Government — Wikimedia list article
+  0.76  Q1691253   person       1949–       Jock Stirrup (2) + Stirrup                      Jock Stirrup — Retired senior Royal Air Force commander and now a Crossbench member of the House o
+  0.77  Q6308922   person       1950–2013   Juliet Wheldon (2)                              Juliet Wheldon — English barrister; British civil servant (1950-2013)
+  0.53  Q1707800   person       1938–       Lord Butler (2) + Lord Butler of Brockwell      Robin Butler, Baron Butler of Brockwell — British civil servant (born 1938)
+  0.41  Q212761    null                     Muthanna (2)                                    Al Muthanna Governorate — governorate of Iraq
+  0.74  Q4522462   person       1953–       Nigel Sheinwald (2) + Sheinwald                 Nigel Sheinwald — British diplomat
+  0.35  Q5137915   null                     Order No.2 (2)                                  Coalition Provisional Authority Order 2 — Order made by the Coalition Provisional Authority in Ira
+  0.79  Q90        place        300 BC–     Paris (2)                                       Paris — capital of France
+  0.65  Q2355527   organisation 1991–       resolution 687 (2)                              United Nations Security Council Resolution 687 — United Nations Security Council resolution
+  0.46  Q210175    null         1909–       Security Service (2)                            MI5 — British domestic security agency
+  0.74  Q14522524  place                    Sedgefield (2)                                  Sedgefield — town in County Durham, England, UK
+  0.19  Q285082    null                     Transitional National Assembly (2)              National Assembly of Iraq — parliament of Iraq during the Occupation of Iraq from c.2004
+  0.58  Q169101    null         1684–       10 Downing Street (1)                           10 Downing Street — headquarters of His Majesty's Government
+  0.46  Q279233    null                     3 Commando Brigade (1)                          3 Commando Brigade — commando formation of the British Armed Forces and the main manoeuvre formati
+  0.74  Q15        place                    Africa (1)                                      Africa — continent
+  0.58  Q337489    person       1930–       al-Sistani (1)                                  Ali Sistani — Iranian cleric
+  0.76  Q25263     place                    Azores (1)                                      Azores — Atlantic Ocean archipelago and autonomous region of Portugal
+  0.35  Q59202     null                     Babil (1)                                       Babylon Governorate — governorate in Iraq
+  0.64  Q335698    person       1954–       Baroness Amos (1)                               Valerie Amos, Baroness Amos — British diplomat (born 1954)
+  0.51  Q337075    person       1959–       Baroness Morgan (1)                             Sally Morgan, Baroness Morgan of Huyton — British politician (born 1959)
+  0.61  Q1160945   null         1922–       BBC News (1)                                    BBC News — news division of the publicly funded British Broadcasting Corporation
+  0.69  Q956       place                    Beijing (1)                                     Beijing — capital city of China
+  0.43  Q2568897   null         1881–       Black Watch (1)                                 Black Watch — infantry battalion of the Royal Regiment of Scotland
+  0.76  Q85        place        969–        Cairo (1)                                       Cairo — capital city of Egypt
+  0.48  Q4116108   null         2003–       Canal Hotel (1)                                 Canal Hotel bombing — 2003 hotel bombing in Baghdad
+  0.42  Q1476046   null         1983–       Central Command (1)                             United States Central Command — theater-level Unified Combatant Command of the U.S. Department of 
+  0.81  Q1297      place        1837–       Chicago (1)                                     Chicago — city and county seat of Cook County, and largest city in State of Illinois, United State
+  0.74  Q5112592   person       1946–       Christopher Hum (1)                             Christopher Hum — British diplomat
+  0.65  Q5112867   person       1944–2022   Christopher Meyer (1)                           Christopher Meyer — British diplomat
+  0.73  Q695511    place                    College Station (1)                             College Station — city in Brazos County, Texas, United States
+  0.44  Q3639228   null                     CW (1)                                          chemical weapon — device that uses chemicals to harm or kill people
+  0.63  Q713489    person       1944–2003   David Kelly (1)                                 David Kelly — British scientist and authority on biological warfare (1944-2003)
+  0.75  Q5238228   person       1947–       David Omand (1)                                 David Omand — British civil servant, Director of GCHQ
+  0.81  Q28591     person       1952–       David Petraeus (1)                              David Petraeus — U.S. Army general and public official (born 1952)
+  0.82  Q131660    person       1953–       Dominique de Villepin (1)                       Dominique de Villepin — French politician and diplomat; 95th Prime Minister of France
+  0.83  Q184650    person       1932–2021   Donald Rumsfeld (1)                             Donald Rumsfeld — American politician and diplomat (1932–2021)
+  0.53  Q188190    place        1722–       Élysée (1)                                      Élysée Palace — official residence of the President of France
+  0.53  Q5301642   person       1953–       Feith DJ (1)                                    Douglas J. Feith — American political official (born 1953)
+  0.67  Q1475599   organisation             Future Rapid Effect System (1)                  Future Rapid Effect System — programme to deliver armoured fighting vehicles for the British Army
+  0.68  Q1312431   place                    Green Zone (1)                                  Green Zone — area in Baghdad, Iraq
+  0.79  Q95149     work         1817–       HarperCollins (1)                               HarperCollins — Anglo-American publishing house
+  0.29  Q6539440   null                     House of Commons Liaison Committee (1)          Liaison Committee — Committee of the House of Commons
+  0.57  Q1206709   organisation 1958–       International Institute of Strategic Studies (  International Institute for Strategic Studies — British research institute (or think tank) in the 
+  0.81  Q155654    organisation 2001–2014   International Security Assistance Force (1)     International Security Assistance Force — NATO-led security mission in Afghanistan, 2001–14
+  0.60  Q6209922   person       1949–       Joe French (1)                                  Joe French — senior Royal Air Force officer
+  0.52  Q2156391   person       1927–2020   Lord Armstrong of Ilminster (1)                 Robert Armstrong, Baron Armstrong of Ilminster — British civil servant and peer (1927-2020)
+  0.68  Q4120217   place                    Majar al-Kabir (1)                              Majar al-Kabir — human settlement in Iraq
+  0.32  Q3316780   null         2003–       Mission Accomplished (1)                        Mission Accomplished speech — speech made by President George W. Bush concerning the Iraq war
+  0.64  Q649       place                    Moscow (1)                                      Moscow — capital and most populous city of Russia
+  0.76  Q4115698   person       1951–       Naji Sabri (1)                                  Naji Sabri — Iraqi politician
+  0.68  Q296745    organisation             Oil-for-Food (1)                                Oil-for-Food Programme — programme headed by the United Nations
+  0.30  Q22935592  null                     Order No.1 (1)                                  Coalition Provisional Authority Order 1 — Order made by the Coalition Provisional Authority in Ira
+  0.54  Q14472169  null                     Parliamentary Labour Party (1)                  Parliamentary Labour Party — United Kingdom Parliamentary Party
+  0.75  Q7167292   person       1923–2010   Percy Cradock (1)                               Percy Cradock — British diplomat (1923-2010)
+  0.61  Q2230344   organisation 2001–       resolution 1382 (1)                             United Nations Security Council Resolution 1382 — United Nations Security Council resolution
+  0.62  Q1325446   organisation 1546–       resolution 1546 (1)                             United Nations Security Council Resolution 1546 — United Nations Security Council resolution
+  0.61  Q2295613   organisation 2005–       resolution 1637 (1)                             United Nations Security Council Resolution 1637 — United Nations Security Council resolution
+  0.61  Q1788764   organisation 1723–       resolution 1723 (1)                             United Nations Security Council Resolution 1723 — United Nations Security Council resolution
+  0.62  Q734523    person       1953–       Ricardo Sanchez (1)                             Ricardo Sanchez — United States Army Lieutenant General
+  0.85  Q3692      place        1746–       Riyadh (1)                                      Riyadh — capital and largest city of Saudi Arabia
+  0.50  Q513753    null                     Road Map (1)                                    Road map for peace — proposal for a two-state solution in the Israeli−Palestinian peace process
+  0.53  Q3455445   organisation             Royal Highland Fusiliers (1)                    Royal Highland Fusiliers — Scottish infantry battalion
+  0.77  Q967329    person       1949–       Ryan Crocker (1)                                Ryan Crocker — American diplomat (born 1949)
+  0.75  Q2887      place        1541–       Santiago (1)                                    Santiago — capital city of Chile
+  0.53  Q7595715   null                     Stabilisation Unit (1)                          Stabilisation Unit — government unit in the United Kingdom
+  0.54  Q789915    null         1789–       State Department (1)                            United States Department of State — executive department of the U.S. federal government
+  0.67  Q1571260   organisation 2001–       Stop the War (1)                                Stop the War Coalition — UK peace advocacy group (2001-)
+  0.76  Q4096312   person       1950–       Tony Brenton (1)                                Tony Brenton — British diplomat
+  0.82  Q174240    organisation 1993–       Transparency International (1)                  Transparency International — international, non-governmental umbrella organization
+  0.78  Q842407    place        1903–       Umm Qasr (1)                                    Umm Qasr — city
+  0.78  Q1741      polity       100 BC–     Vienna (1)                                      Vienna — capital of and state in Austria
+  0.56  Q3138589   null         1979–       Virgin Books (1)                                Virgin Books — British book publisher
+  0.52  Q2543508   person       1941–       Walt Slocombe (1)                               Walter B. Slocombe — American department of defence official
+  0.35  Q4910699   person       1955–       William Rollo (1)                               Bill Rollo — British Army officer
+  0.51  Q11235     null         1966–2001   World Trade Center (1)                          World Trade Center — former skyscraper complex in Manhattan, New York (1968-2001)
+
+Review: not fed until a human flips them (overrides): 11
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.51  Q828       place                    American (2)                                    Americas — North America and South America taken together as a single continent or landmass
+        the name is one word of its name; undated; 267 sitelinks; 2 mentions; next: Q32396 American Airlines; held: Q32396 American Airlines is close behind
+  0.68  Q335407    person       1943–2022   Admiral Boyce (1)                               Michael Boyce, Baron Boyce — Royal Navy officer (born 1943)
+        the name’s words are in its name; 1943–2022, in the era 2001–2009; 11 sitelinks; 1 mention; no other candidate
+  0.66  Q5569156   person       1953–       Air Marshal Sir Glenn Torpy (1)                 Glenn Torpy — Royal Air Force air marshal
+        the name’s words are in its name; 1953–2043, in the era 2001–2009; 4 sitelinks; 1 mention; no other candidate
+  0.67  Q96758600  organisation 2001–       Downing Street (1)                              Prime Minister's Office — office supporting the Prime Minister of the United Kingdom
+        the name is one of its aliases; 2001–, in the era 2001–2009; 0 sitelinks; 1 mention; no other candidate; held: its name "10 Downing Street" is the book's for Q169101 10 Downing Street
+  0.57  Q461823    person       1945–       General Tommy Franks (1)                        Tommy Franks — United States Army general
+        only the start of its name matches; 1945–2035, in the era 2001–2009; 25 sitelinks; 1 mention; no other candidate; held: only the start of its name matches
+  0.66  Q4773285   person       1944–2020   Lieutenant General Sir Anthony Pigott (1)       Anthony Pigott — British Army officer
+        the name’s words are in its name; 1944–2020, in the era 2001–2009; 4 sitelinks; 1 mention; no other candidate
+  0.64  Q8963018   organisation 2004–       Multi-National Force (1)                        Multi-National Force – Iraq — military command during much of the Iraq War
+        the name’s words are in its name; 2004–, in the era 2001–2009; 18 sitelinks; 1 mention; next: Q6934395 Multi-National Force West
+  0.62  Q851756    organisation 1947–       National Security (1)                           United States National Security Council — U.S. federal executive national security and intelligenc
+        the name’s words are in its name; 1947–, in the era 2001–2009; 35 sitelinks; 1 mention; next: Q1093558 Home Guard
+  0.68  Q35525     place        1800–       Presidential (1)                                White House — official residence and office of the President of the United States
+        the name is one word of its name; 1800–, in the era 2001–2009; 143 sitelinks; 1 mention; no other candidate
+  0.66  Q16986518  organisation 1994–       Security Committee of Parliament (1)            Intelligence and Security Committee — UK Parliament committee overseeing intelligence matters
+        the name’s words are in its name; 1994–, in the era 2001–2009; 4 sitelinks; 1 mention; no other candidate
+  0.48  Q334413    organisation 1999–2007   Verification (1)                                United Nations Monitoring, Verification and Inspection Commission — organization established by th
+        the name is one word of its name; 1999–2007, in the era 2001–2009; 9 sitelinks; 1 mention; next: Q2912154 VeriFone; held: Q2912154 VeriFone is close behind; a one-word name for an item known to 9 sites
+
+Book-only names: 23, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Manning": 'Q3364689', // David Manning (in the shelf)
+  "Hoon": 'Q332385', // Geoff Hoon (in the shelf)
+  "Rycroft": 'Q6791184', // Matthew Rycroft (in the shelf)
+  "Blix": 'Q297275', // Hans Blix (in the shelf)
+  "McDonald": 'Q16873055', // Simon McDonald (in the shelf)
+  "Bush": 'Q207', // George W. Bush (in the shelf)
+  "Reid": 'Q333461', // John Reid, Baron Reid of Cardowan (in the shelf)
+  "Powell": 'Q3183438', // Jonathan Powell (in the shelf)
+  "Jackson": 'Q716899', // Michael David Jackson (in the shelf)
+  "Short": 'Q333550', // Clare Short (in the shelf)
+  "Boyce": 'Q335407', // Michael Boyce, Baron Boyce (in the shelf)
+  "Rice": 'Q47216', // Condoleezza Rice (in the shelf)
+  "Cook": 'Q311214', // Robin Cook (in the shelf)
+  "Lagos": 'Q331', // Ricardo Lagos (in the shelf)
+  "Scarlett": 'Q1701687', // John Scarlett (in the shelf)
+  "Campbell": 'Q653236', // Alastair Campbell (in the shelf)
+  "Franks": 'Q461823', // Tommy Franks (in the shelf)
+  "Houghton": 'Q14425000', // Nick Houghton (in the shelf)
+  "Maysan": 'Q213170', // Maysan Governorate (in the shelf)
+  "Walker": 'Q992668', // Michael Walker, Baron Walker of Aldringham (in the shelf)
+  "Bremer": 'Q217683', // Paul Bremer (in the shelf)
+  "Muthanna": 'Q212761', // Al Muthanna Governorate (in the shelf)
+  "Élysée": 'Q188190', // Élysée Palace (in the shelf)
+
+Skipped by the overrides: 188
+  "March" (306) → Q2569076 March: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "January" (108) → Q223786 January Jones: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "September" (94) → Q230066 Petra Marklund: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Iraqi" (66) → Q545449 Iraq War: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "July" (65) → Q16183076 July: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "October" (46) → Q124307785 October: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "SE" (46) → Q34 Sweden: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "April" (45) → Q35389 April Flowers: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Ministers" (39) → Q3564646 Ministry of Defence: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Telegram" (32) → Q15616276 Telegram (software): a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Minister" (27) → Q2602778 Ministry of the Ecological Transition: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "President" (17) → Q34296 Woodrow Wilson: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Chiefs of Staff" (16) → Q25450145 General Staff Presidency: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "August" (14) → Q84 London: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Council" (12) → Q8896 Council of the European Union: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "DOP" (12) → Q6067226 Paul Dop: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Parliamentary" (12) → Q939743 Parliamentary Assembly of the Council of Europe: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Brummell" (11) → Q561019 Beau Brummell: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "French" (11) → Q142 France: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Secretary of State" (11) → Q19889041 The Secretary of State: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Sections" (11) → Q57580904 Sections: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "British" (9) → Q6373 British Museum: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Sunni" (9) → Q14950 Sinsheim: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Hutchinson" (7) → Q958555 Hutchinson: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Iraqi Government" (7) → Q1413658 Iraqi Transitional Government: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "ISTAR" (6) → Q272523 Inanna: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Journey" (6) → Q2478802 A Journey: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Phase IV" (6) → Q1231669 The Speed Freak: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "PIC" (6) → Q1965 New Brunswick: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "SPG" (6) → Q868587 S&P Global: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "America" (5) → Q828 Americas: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Cannon" (5) → Q6016047 John Francis Michael Cannon: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Islamic" (5) → Q794 Iran: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Watkins" (5) → Q2206933 Watkins: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "British Ambassador" (4) → Q18115939 ambassador of the United Kingdom: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "CJO" (4) → Q2985745 Canadian Joint Operations Command: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Coalition Forces" (4) → Q8963018 Multi-National Force – Iraq: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "National Security Council" (4) → Q851756 United States National Security Council: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "PV" (4) → Q275441 Labour Party: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Secretary" (4) → Q19889041 The Secretary of State: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "SofS" (4) → Q6116255 Trenes Argentinos Operaciones: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "South-East" (4) → Q11708 Southeast Asia: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Whitehall" (4) → Q2089711 Whitehall: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Arab" (3) → Q1828555 Arabic script: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Committee" (3) → Q780116 Committee of Permanent Representatives: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "HC" (3) → Q1854 Ho Chi Minh City: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Jeremy" (3) → Q6181245 Jeremy Clyde: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "MOU" (3) → Q184883 Moulins: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Muslim" (3) → Q17410811 Muslim: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Plan B" (3) → Q552341 Plan B: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Security Committee" (3) → Q16986518 Intelligence and Security Committee: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Shia" (3) → Q134712 Šiauliai: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Spanish" (3) → Q10859 Spanish Civil War: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Americans" (2) → Q141817 German Americans: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "APS" (2) → Q466089 American Philosophical Society: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Bowen" (2) → Q699485 Liu Ji: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Breakfast" (2) → Q27970676 Breakfast: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "EA" (2) → Q173941 Electronic Arts: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Endgame" (2) → Q1235448 Endgame: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Freedom of Information Act" (2) → Q19286110 Freedom of Information Act: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Frost" (2) → Q114561381 Frost: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Goldsmith" (2) → Q982162 Goldsmith: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "In December" (2) → Q106360956 In December, Christiansö: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Iranian" (2) → Q33527 Iranian: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Islamist" (2) → Q1973503 Sarekat Islam: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Jameat" (2) → Q7896602 University of West Kordofan: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Jaysh" (2) → Q1193180 Jaishankar Prasad: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Kurdish" (2) → Q932728 Peshmerga: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Liaison Committee" (2) → Q14545694 Liaison Committee for the Presidential Majority: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "MA" (2) → Q1028 Morocco: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Manuscript" (2) → Q87167 manuscript: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "McKane" (2) → Q253520 Kathleen McKane Godfree: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Muslims" (2) → Q1674069 Islam in the United Kingdom: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "OPs" (2) → Q3523238 O. Panneerselvam: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "ORHA" (2) → Q133168 Orhan: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Palace" (2) → Q35525 White House: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "PM" (2) → Q34617 Saint Pierre and Miquelon: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Powell J" (2) → Q313540 John Powell: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "PSO" (2) → Q138198 Spanish Socialist Workers' Party: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Qs" (2) → Q2660011 Québec solidaire: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Rock Drill" (2) → Q13274870 Rock Drill: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Rules of Engagement" (2) → Q7379028 Rules Of Engagement: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "SU" (2) → Q15180 Soviet Union: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Summit" (2) → Q1000642 Summit: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "UBL" (2) → Q7887504 United Bank: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Western" (2) → Q3206 Western Australia: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Adams" (1) → Q19810 Victoria Beckham: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Afghan" (1) → Q42418 Taliban: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Al Hussein" (1) → Q22688637 Al-Hussein bin Ali Pasha: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Ambassador" (1) → Q157037 nuncio: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Ambassadors" (1) → Q29971416 ambassador of Turkey: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Amos" (1) → Q174677 Amos: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Apart" (1) → Q11686561 Apart: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Baker" (1) → Q4849228 Baker University: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Barrow" (1) → Q671892 Barrow-in-Furness: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Battalion" (1) → Q6382533 battalion: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Brian Jones" (1) → Q204943 Brian Jones: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "British-born" (1) → Q1147441 British North Borneo: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "C’s" (1) → Q410 Carl Sagan: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Cabinet Minister" (1) → Q134302744 Cabinet Minister Jørgen Herman Vogt: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Campbell A" (1) → Q1030379 Campbell Armstrong: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "CB" (1) → Q155700 Chris Brown: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Chief" (1) → Q1691253 Jock Stirrup: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Chinese" (1) → Q148 People's Republic of China: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Christmas" (1) → Q31063 Christmas Island: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Civil Defence Corps" (1) → Q5124460 Civil Defence Corps: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Commando Brigade" (1) → Q12803172 Special Service Brigade: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Cradock" (1) → Q1138465 Cradock: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Crossroads" (1) → Q6346 Indianapolis: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Data" (1) → Q9683 Tang dynasty: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "David" (1) → Q41370 David: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "David Richmond" (1) → Q3701575 David Gergen: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Dawn" (1) → Q124260302 Dawn: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Defense" (1) → Q11209 United States Department of Defense: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Dodds" (1) → Q498495 Johnny Dodds: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Dowse" (1) → Q131471794 Dowser: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Drummond" (1) → Q1261297 Drummond: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Dutch" (1) → Q730 Suriname: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "FOI" (1) → Q2445509 Swedish Defence Research Agency: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "From August" (1) → Q56053297 From Augustus to Augustine; Essays and Studies Dealing with the Contact and Conflict of Classic Paganism and Christianity. By Ernest G. Sihler, Ph.D. Cambridge: University Press. 1923. ix + 335 pp. 12s. 6d: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "George" (1) → Q48438 Saint George: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "German" (1) → Q16957 East Germany: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Grand Ayatollah" (1) → Q1075947 Naser Makarem Shirazi: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Guide" (1) → Q109061 Guido Reni: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Hayes" (1) → Q223725 Francesco Hayez: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Her Majesty" (1) → Q62378 Tower of London: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "House" (1) → Q35525 White House: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Hutton" (1) → Q729147 Frederick Wollaston Hutton: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Ideally" (1) → Q117578061 Ideally Reality: Alignment of Deaccession Policy and Emerging Practice in History Museums: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "In April" (1) → Q19134205 In April: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Information Commissioner" (1) → Q1662473 Information Commission's Office: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Inspection Commission" (1) → Q334413 United Nations Monitoring, Verification and Inspection Commission: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "International Development" (1) → Q827525 International Development Association: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "International Institute" (1) → Q1206709 International Institute for Strategic Studies: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "John" (1) → Q44015 John the Apostle: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "John Holmes" (1) → Q312688 John Holmes: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Jul" (1) → Q33977 Jules Verne: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Kyd" (1) → Q3184768 Joseph Clayton Clark: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Lamb" (1) → Q35886 Lamborghini: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Land Forces" (1) → Q682152 Ukrainian Ground Forces: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Last Cabinet" (1) → Q3023888 Last cabinet of the French Second Republic: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Leader" (1) → Q355384 Gary Glitter: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Majar" (1) → Q28 Hungary: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "MEPP" (1) → Q60425 Meppel: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Mexican" (1) → Q96 Mexico: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "Michael Wood" (1) → Q209394 Michael Wood: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "MPs" (1) → Q1139213 Metropolitan Police: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "National Assembly" (1) → Q193582 National Assembly: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "New Chapter" (1) → Q56086741 New Chapters in Greek Art. By Percy Gardner. Oxford: University Press, 1926. Pp. xii + 367, with 16 plates and 31 illustrations in the text. 21s: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Oct" (1) → Q23441 Octave Mirbeau: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "OD" (1) → Q22048 Odisha: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Op" (1) → Q131479 Dominican Order: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Organising" (1) → Q955338 Organising Bureau of European School Student Unions: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Percy" (1) → Q93343 Percy Bysshe Shelley: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Permanent Representatives" (1) → Q780116 Committee of Permanent Representatives: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Phillipson" (1) → Q18719879 Peter B. Phillipson: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Phone Call" (1) → Q126118266 Phone call: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Photos" (1) → Q3462942 Saint-Mathieu-du-Parc: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Portfolio" (1) → Q20201202 Portfolio: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Post" (1) → Q979752 Post: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Presidents" (1) → Q152004 War of the Pacific: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "PSSC" (1) → Q107012536 Public Service Satellite Consortium: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Referendum" (1) → Q278315 Referendum Party: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Reservists" (1) → Q106566529 Reservists: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Ricardo" (1) → Q492484 Ricardo: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Richards" (1) → Q954621 Richards: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Russians" (1) → Q19216930 Russians: an adjective, a people, or a piece of a longer name (1 January 2027)
+  "SC" (1) → Q1042 Seychelles: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "SCR" (1) → Q271395 Scranton: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Sec" (1) → Q362 World War II: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Second Phase" (1) → Q15925263 Second Phase Offensive: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Sep" (1) → Q11893052 Seppo Ylä-Herttuala: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Shaw" (1) → Q843999 Shawnee: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Simon Webb" (1) → Q2287898 Simon Webb: a person for whom no record was found in Wikidata, or a piece of a longer name, which is linked whole (1 January 2027)
+  "Special Commission" (1) → Q657112 United Nations Special Commission: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Special Forces" (1) → Q234497 special forces: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "SSC" (1) → Q7329259 Stockton University: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "State of the Union" (1) → Q385014 State of the Union: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Summary" (1) → Q20783960 Summary: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Taking Stock" (1) → Q48740064 Taking Stock: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Ten" (1) → Q668 India: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "TURNING POINT" (1) → Q27941549 Turning Point USA: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "U2" (1) → Q99697 U2: an abbreviation of a post, a paper or a series, which the candidate is not (1 January 2027)
+  "Unit" (1) → Q30 United States: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "Valedictory" (1) → Q141371413 Valedictory Address to the University of Oxford: a common word, a month, a piece of a title, or a term of the time which the candidate is not (1 January 2027)
+  "VTC" (1) → Q15178640 Vocational Training Council: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Webb" (1) → Q1113837 Philip Barker Webb: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+  "Williams" (1) → Q49166 Williams College: an office or a body named by a common word, which the candidate is not; read at every place (1 January 2027)
+
+Unresolved: 429
+  "February" (108): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p33: …0. The Key Judgements of a JIC Assessment in [February] 2001 included:
+  "December" (55): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p06: …imited. Following the Iraqi declaration of 7 [December] 2002, the UK perceived that President Bush h…
+  "Prime Minister" (51): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n45: …r Sawers to Cowper-Coles, 24 February 2001, ‘[Prime Minister]’s Talks with President Bush, Camp David, 23 …
+  "November" (35): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c02-p01: …fall of the Taliban regime in Afghanistan in [November], the US Administration turned its attention …
+  "FCO London" (31): Wikidata has no item of that name
+        c03-n261: [63] Telegram 268 UKMIS New York to [FCO London], 15 February 2003, ‘Foreign Secretary’s Meet…
+  "JIC Assessment" (31): Wikidata has no item of that name
+        c03-n23: [5] [JIC Assessment], 1 November 2000, ‘Iraq: Prospects for Co-op…
+  "June" (28): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c01-p02: 2. Until 28 [June] 2004, the UK was a joint Occupying Power in …
+  "ACM Stirrup" (22): Wikidata has no item of that name
+        c10-p192: …K’s continuing build-up in Afghanistan.[266] [ACM Stirrup] identified the risk that UK withdrawal from …
+  "JIC Assessments" (18): Wikidata has no item of that name
+        c04-p32: • [JIC Assessments], reflected in the September 2002 dossier, ha…
+  "Ministerial" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p132: 90. Mr Blair’s meeting with [Ministerial] colleagues and senior officials on 23 July w…
+  "UKMIS" (15): Wikidata has no item of that name
+        c03-n261: [63] Telegram 268 [UKMIS] New York to FCO London, 15 February 2003, ‘F…
+  "US-led" (13): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …raq. Cabinet decided on 17 March to join the [US-led] invasion of Iraq, assuming there was no last…
+  "Cabinet Committee" (12): no candidate fits: Q106075151 Cabinet Committee on Public Purchase (undated and little known (2 sitelinks): a namesake)
+        c06-p13: …C briefing.[180] Discussions in Cabinet or a [Cabinet Committee] would have been supported by the relevant pa…
+  "Gen Walker" (10): Wikidata has no item of that name
+        c10-p86: … was a serious omission and Lt Gen Reith and [Gen Walker] should have ensured that UK force levels in …
+  "Attorney General" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p191: 126. Lord Goldsmith, the [Attorney General], informed Mr Blair on 22 October that, altho…
+  "CGS" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-n24: [234] Minute [CGS] to CDS, 13 May 2003, ‘CGS Visit to Op. TELIC…
+  "Gen Jackson" (7): Wikidata has no item of that name
+        c10-p25: 652. [Gen Jackson] recognised that the UK’s ability to maintain…
+  "Op SALAMANCA" (7): Wikidata has no item of that name
+        c10-n198: …etary of State [MOD], 24 August 2006, ‘Iraq: [Op SALAMANCA]’.
+  "Secretary-General" (7): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p183: …ign Minister, wrote to Mr Kofi Annan, the UN [Secretary-General], on 16 September to inform him that, followi…
+  "Executive Summary" (6): no candidate fits: Q77129372 Executive summary : all Wales training needs analysis (undated and little known (0 sitelinks): a namesake)
+        c05-p42: … is addressed in the Lessons section of this [Executive Summary], under the heading “The decision to go to wa…
+  "Foreign Secretary" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n213: …nal Archives, 18 December 2002, Statement by [Foreign Secretary] on Iraq Declaration.
+  "International Terrorism" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n49: [147] JIC Assessment, 10 February 2003, ‘[International Terrorism]: War with Iraq’
+  "Iraqiisation" (6): Wikidata has no item of that name
+        c10-p114: …celeration of Security Sector Reform and the [Iraqiisation] of security, UN engagement, better outreach …
+  "President Lagos" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p334: 205. In his discussions with [President Lagos] on 6 March, Mr Blair stated that the US woul…
+  "Service Personnel" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p227: …Iraq inevitably increased the risk that more [Service Personnel] would be put in breach of the Harmony Guidel…
+  "Cabinet Conclusions" (5): Wikidata has no item of that name
+        c03-n332: [92] [Cabinet Conclusions], 6 March 2003.
+  "Cabinet Secretary" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p13: …t Fox in December 1998 (see Section 1.1), as [Cabinet Secretary], he had attended and noted 21 Ministerial di…
+  "Defence Secretary" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p314: …litary campaign; and that Mr Geoff Hoon, the [Defence Secretary], was concerned about the apparent disconnect…
+  "Foreword" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p53: …ence were presented, including in Mr Blair’s [Foreword] and in his statement to Parliament on 24 Sep…
+  "Lt Gen Fry" (5): Wikidata has no item of that name
+        c10-p91: …clearly for the Chiefs of Staff in December. [Lt Gen Fry] argued that a strategy of “early effect”[242…
+  "Military Action" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p118: …fice paper of 19 July, ‘Iraq: Conditions for [Military Action]’, identified the conditions which would be n…
+  "UNSCR" (5): no candidate fits: Q1828605 United Nations Security Council Resolution 849 (undated and little known (16 sitelinks): a namesake); Q2326718 United Nations Security Council Resolution 854 (undated and little known (15 sitelinks): a namesake)
+        c03-n23: …2000, ‘Iraq: Prospects for Co-operation with [UNSCR] 1284’.
+  "Area of Responsibility" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p122: … the establishment of the UK’s post-conflict [Area of Responsibility] (AOR) in southern Iraq (addressed in more de…
+  "Basra Palace" (4): Wikidata has no item of that name
+        c10-p226: …CO and MOD officials recognised that leaving [Basra Palace] would mean moving to PIC in fact if not in n…
+  "British Embassy" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p31: 39. In December 2000, the [British Embassy] Washington reported growing pressure to chan…
+  "Chief of the Defence Staff" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p135: …e we could take any firm decisions. CDS [the [Chief of the Defence Staff], Admiral Sir Michael Boyce] should tell the …
+  "Defence Planning Assumptions" (4): Wikidata has no item of that name
+        c10-p91: …sources in a way that was compliant with the [Defence Planning Assumptions] would require the withdrawal of resources fr…
+  "General Officer Commanding MND" (4): Wikidata has no item of that name
+        c10-p99: …sh al-Mahdi (JAM) in Basra, described by the [General Officer Commanding MND](SE) as “like a switch had been flicked”.[245…
+  "IraqRep" (4): Wikidata has no item of that name
+        c10-n21: [233] Telegram 359 [IraqRep] to FCO London, 28 June 2004, ‘Iraq: Valedict…
+  "Lt Gen McColl" (4): Wikidata has no item of that name
+        c10-p120: … received a well-argued piece of advice from [Lt Gen McColl] which made clear that the conditions on whic…
+  "Lt Gen Reith" (4): Wikidata has no item of that name
+        c10-p06: 641. Both before and during the invasion [Lt Gen Reith] made the absence of instructions to UK force…
+  "Ministerial Committee" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p05: …Iraq was formally reviewed and agreed by the [Ministerial Committee] on Defence and Overseas Policy (DOP) in May …
+  "Ms Short" (4): Wikidata has no item of that name
+        c07-p40: …rdon Brown (Chancellor of the Exchequer) and [Ms Short], and their senior officials, did not see the…
+  "Occupying Power" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p02: 2. Until 28 June 2004, the UK was a joint [Occupying Power] in Iraq. For the next five years, UK forces …
+  "President of the Security Council" (4): Wikidata has no item of that name
+        c03-n184: … from the Secretary-General addressed to the [President of the Security Council]’ (S/2002/1034).
+  "Session" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-n90: … Lords Select Committee on the Constitution, [Session] 2009–10, The Cabinet Office and the Centre o…
+  "Update" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n115: …03, ‘International Terrorism: War with Iraq: [Update]’.
+  "Written Answer" (4): Wikidata has no item of that name
+        c03-p470: 281. Mr Straw stated that Lord Goldsmith’s [Written Answer] “set out the legal basis for the use of forc…
+  "Adm Boyce" (3): Wikidata has no item of that name
+        c06-p22: …airman of the JIC), Sir Richard Dearlove and [Adm Boyce]. Some of those meetings were minuted; some w…
+  "Air Assault Brigade" (3): no candidate fits: Q47369692 airmobile brigade (undated and little known (0 sitelinks): a namesake)
+        c10-p27: …ed advice in favour of deploying the UK’s 16 [Air Assault Brigade] to Baghdad to support Coalition efforts to r…
+  "Ambassador Bremer" (3): Wikidata has no item of that name
+        c10-p53: …e Section 12). This was raised informally by [Ambassador Bremer] in his first meeting with Mr John Sawers, Mr…
+  "Assessments Staff" (3): Wikidata has no item of that name
+        c08-p49: …d have advised their senior managers and the [Assessments Staff].
+  "Attorney" (3): no candidate fits: Q2928396 Attorney General's Office (undated and little known (9 sitelinks): a namesake)
+        c07-p49: …s is a judgement for the Prime Minister, the [Attorney] would be grateful for confirmation that this…
+  "Cabinet Ministers" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p37: … but not (ahead of despatch) to the relevant [Cabinet Ministers].
+  "Cabinet Secretariat" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p13: …e been supported by the relevant part of the [Cabinet Secretariat], the Overseas and Defence Secretariat (OD Se…
+  "Interim Iraqi Administration" (3): Wikidata has no item of that name
+        c10-p34: 659. The UK considered that an [Interim Iraqi Administration] should have real powers, and not be subordin…
+  "Meeting Friday" (3): Wikidata has no item of that name
+        c03-n15: [3] UN Security Council, ‘4084th [Meeting Friday] 17 December 1999’ (S/PV.4084).
+  "Member States" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p201: …n. There were also differences about whether [Member States] should be entitled to report Iraqi non-compl…
+  "Middle East Peace Process" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p111: • The US should advance the [Middle East Peace Process] in order to improve the chances of gaining b…
+  "Ministerial Committees" (3): Wikidata has no item of that name
+        c06-p04: …cisions. Cabinet is supported by a system of [Ministerial Committees] whose role is to identify, test and develop …
+  "Occupying Powers" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p36: …3 formally designated the UK and US as joint [Occupying Powers] in Iraq. It also set the conditions for the …
+  "Planning Unit" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n21: [205] Paper Iraq [Planning Unit], 25 March 2003, ‘Iraq: Phase IV: Authorising…
+  "PPV" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p215: …ad begun before 2002 to source an additional [PPV], it was only ordered in July 2006 following …
+  "Private Secretary" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p48: …ers) wrote to Mr Matthew Rycroft (Mr Blair’s [Private Secretary] for Foreign Affairs) on 14 March:
+  "Provincial Iraqi Control" (3): Wikidata has no item of that name
+        c10-p159: …ility in assessing readiness for transfer to [Provincial Iraqi Control], on which UK plans to draw down were based, …
+  "Senior British Military Representative" (3): Wikidata has no item of that name
+        c10-p119: …n September, Lieutenant General John McColl ([Senior British Military Representative] – Iraq) judged that the Iraqi Security Force…
+  "Special Representative" (3): no candidate fits: Q7574705 Special Representative of the Secretary-General for Western Sahara (undated and little known (4 sitelinks): a namesake)
+        c10-p20: …004, Mr David Richmond, the Prime Minister’s [Special Representative] on Iraq from March to June 2004, judged that…
+  "Survey Group" (3): no candidate fits: Q3488437 Iraq Survey Group (undated and little known (6 sitelinks): a namesake)
+        c04-p88: …eading all the evidence detailed by the Iraq [Survey Group], it is still hard to believe that any regime…
+  "WMD-related" (3): Wikidata has no item of that name
+        c03-p64: …no “credible evidence of covert transfers of [WMD-related] technology and expertise to terrorist groups…
+  "AHMGIR" (2): Wikidata has no item of that name
+        c09-p45: …oc Ministerial Group on Iraq Rehabilitation ([AHMGIR]), chaired by Mr Straw, to oversee the UK con…
+  "AOR" (2): no candidate fits: Q123048079 AOR (undated and little known (0 sitelinks): a namesake)
+        c09-p122: …e UK’s post-conflict Area of Responsibility ([AOR]) in southern Iraq (addressed in more detail …
+  "Basra City" (2): Wikidata has no item of that name
+        c10-p03: …As described in Section 8, UK forces entered [Basra City] on the night of 6/7 April 2003 and rapidly g…
+  "Beginning of the End" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n120: [162] Note JIC, 19 March 2003, ‘Saddam: The [Beginning of the End]’.
+  "Cabinet Committees" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p38: …al meetings of Ministers and officials or by [Cabinet Committees] ... Unlike the full Cabinet, a Cabinet Commi…
+  "Chairman of the JIC" (2): Wikidata has no item of that name
+        c06-p22: …cials and, as appropriate, Mr John Scarlett ([Chairman of the JIC]), Sir Richard Dearlove and Adm Boyce. Some o…
+  "Chancellor of the Exchequer" (2): no candidate fits: Q106156722 Chancellor of the Exchequer (Ireland) Act 1823 (undated and little known (0 sitelinks): a namesake)
+        c06-p40: …e of Iraq, for example, the inclusion of the [Chancellor of the Exchequer] or Deputy Prime Minister, as senior members …
+  "Chief of Joint Operations" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p41: …ch 2003,[214] Lieutenant General John Reith, [Chief of Joint Operations], in his paper for the Chiefs of Staff on 21 …
+  "Chief of the General Staff" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p22: …in early May 2003, General Sir Mike Jackson, [Chief of the General Staff], observed:
+  "Civil Service" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p43: …icitor, Ms Juliet Wheldon, in respect of the [Civil Service], to give a clear-cut answer on whether milit…
+  "Coalition Provisional Authority Order No" (2): Wikidata has no item of that name
+        c14-v10: …“Mission Accomplished” 16 May                [Coalition Provisional Authority Order No].1 (de-Ba’athification of                    …
+  "Commonwealth Affairs" (2): Wikidata has no item of that name
+        c03-n07: …um by the Secretary of State for Foreign and [Commonwealth Affairs] and the Secretary of State for Defence, 17 M…
+  "COSSEC" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n43: [215] Minute Reith to [COSSEC], 21 March 2003, ‘Phase IV Planning – Taking …
+  "Countdown" (2): no candidate fits: Q5176844 Countdown (undated and little known (1 sitelinks): a namesake); Q64910027 Countdown (undated and little known (0 sitelinks): a namesake)
+        c03-n246: [59] Note [Blair to Bush], [undated], ‘[Countdown]’.
+  "Cowper-Coles" (2): Wikidata has no item of that name
+        c03-n30: [6] Letter Sawers to [Cowper-Coles], 27 November 2000, ‘Iraq’.
+  "DCDS" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-n92: [242] Minute [DCDS](C) to COSSEC, 5 December 2003, ‘Op TELIC – R…
+  "Defence Secretariat" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p13: …of the Cabinet Secretariat, the Overseas and [Defence Secretariat] (OD Sec).
+  "Deputy Chief of the Defence Staff" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p27: …) and Lieutenant General Sir Anthony Pigott ([Deputy Chief of the Defence Staff] (Commitments)) all offered advice in favour …
+  "End of Occupation" (2): Wikidata has no item of that name
+        c10-n21: …ondon, 28 June 2004, ‘Iraq: Valedictory: The [End of Occupation]’.
+  "Foreign Affairs" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n204: …dated 13 November 2002 from the Minister for [Foreign Affairs] of Iraq addressed to the Secretary-General’ …
+  "Foreign Policy Adviser" (2): Wikidata has no item of that name
+        c03-p150: 100. Sir David Manning, Mr Blair’s [Foreign Policy Adviser], told President Bush that it would be imposs…
+  "Government September" (2): Wikidata has no item of that name
+        c08-p80: …ember, the JIC made the judgements in the UK [Government September] dossier part of the test for Iraq.
+  "Harmony Guidelines" (2): Wikidata has no item of that name
+        c12-p226: …8 Strategic Defence Review. As a result, the [Harmony Guidelines] were being breached for some units and speci…
+  "House of Lords Select Committee" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p87: …ree former Cabinet Secretaries[197] told the [House of Lords Select Committee] on the Constitution:
+  "Humanitarian Assistance" (2): no candidate fits: Q142383888 Humanitarian Assistance And Disaster Relief Institute (undated and little known (0 sitelinks): a namesake)
+        c09-n82: …r: Rehearsal of Office of Reconstruction and [Humanitarian Assistance]’.
+  "International Development Secretary" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p28: … one possible exception [Ms Clare Short, the [International Development Secretary]], the right people in the room. It wasn’t th…
+  "Iraqi Weapons of Mass Destruction" (2): Wikidata has no item of that name
+        c04-n123: [163] Intelligence and Security Committee, [Iraqi Weapons of Mass Destruction] – Intelligence and Assessments, September 20…
+  "Iraqi WMD" (2): Wikidata has no item of that name
+        c01-p07: …curity Council, they are: the assessments of [Iraqi WMD] capabilities by the intelligence community p…
+  "Level Review" (2): Wikidata has no item of that name
+        c10-n170: …er Reid to Blair, 9 March 2006, ‘Iraq: Force [Level Review] and Announcement’.
+  "Maj Gen Shirreff" (2): Wikidata has no item of that name
+        c10-p212: …lair was that it was “too late” to implement [Maj Gen Shirreff]’s proposal. That may have been the right con…
+  "Memorandum of Understanding" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p47: 670. To manage that risk, the UK proposed a [Memorandum of Understanding] (MOU) with the US to establish procedures fo…
+  "Military Contribution" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n15: … to Prime Minister, 19 March 2003, ‘Iraq: UK [Military Contribution] to post-conflict Iraq’.
+  "Military Strategic Thinking" (2): Wikidata has no item of that name
+        c09-n11: [201] Paper [SPG], 13 December 2002, ‘UK [Military Strategic Thinking] on Iraq’.
+  "Ms Clare Short" (2): Wikidata has no item of that name
+        c06-p28: ….. they had ... with one possible exception [[Ms Clare Short], the International Development Secretary], t…
+  "Ms Juliet Wheldon" (2): Wikidata has no item of that name
+        c07-p43: …Armed Forces, and by the Treasury Solicitor, [Ms Juliet Wheldon], in respect of the Civil Service, to give a …
+  "National Security Advisor" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p378: …ed, to Dr Condoleezza Rice, President Bush’s [National Security Advisor], and to President Lagos.[107]
+  "New Machiavelli" (2): Wikidata has no item of that name
+        c06-n39: [189] Powell J. The [New Machiavelli]: How to wield power in the modern world. The…
+  "Ninth Report" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-n38: [281] [Ninth Report] from the Foreign Affairs Committee, Session …
+  "No-Fly Zones" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p20: … continued legal basis for operations in the [No-Fly Zones] (NFZs) and the conduct of individual operati…
+  "Office of Reconstruction" (2): Wikidata has no item of that name
+        c09-n82: …ebruary 2003, ‘Iraq: Day After: Rehearsal of [Office of Reconstruction] and Humanitarian Assistance’.
+  "Operation TELIC" (2): no candidate fits: Q7097620 Operation Telic order of battle (undated and little known (1 sitelinks): a namesake)
+        c09-n14: …Execute Directive to the Joint Commander for [Operation TELIC] (Phases 3 and 4)’.
+  "Overseas Policy" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p05: … by the Ministerial Committee on Defence and [Overseas Policy] (DOP) in May 1999, the objectives towards Ir…
+  "Overseas Policy Committee" (2): Wikidata has no item of that name
+        c07-p55: …etter of 14 March, either in the Defence and [Overseas Policy Committee] or a “War Cabinet”, on the basis of formal a…
+  "Permanent Members" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p52: …, the US, China, France and Russia, the five [Permanent Members] of the UN Security Council.
+  "Permanent Representative" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p197: … (described by Sir Jeremy Greenstock, the UK [Permanent Representative] to the UN in New York, as “irreconcilable”),…
+  "Phone Calls" (2): no candidate fits: Q112861489 Phone Calls (undated and little known (0 sitelinks): a namesake); Q135186003 Phone Calls (undated and little known (0 sitelinks): a namesake)
+        c03-n367: …nald, 10 March 2003, ‘Iraq: Prime Minister’s [Phone Calls] with Lagos, Bush and Aznar, 10 March’.
+  "President Saddam Hussein" (2): Wikidata has no item of that name
+        c06-p71: …e Process. Any military action taken against [President Saddam Hussein]’s regime had to be effective. On the other h…
+  "Private Office" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p72: … “net failure” (in the letter from Mr Hoon’s [Private Office] to Sir David Manning of 19 November 2002[219…
+  "Reconnaissance" (2): no candidate fits: Q3117772 Reconnaissance group, Infantry division (undated and little known (1 sitelinks): a namesake)
+        c10-p149: …igence, Surveillance, Target Acquisition and [Reconnaissance] (ISTAR) were essential to the successful con…
+  "Ref" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-n61: …rmation Commissioner dated 18 February 2008 ([Ref]: FS50165372) as upheld by the decision of th…
+  "Roulement" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-n13: …te Reith to SECCOS, 14 April 2003, ‘Phase 4: [Roulement]/Recovery of UK Forces’ attaching Paper CJO, …
+  "Russian Foreign Minister" (2): Wikidata has no item of that name
+        c03-p322: 198. Mr Igor Ivanov, the [Russian Foreign Minister], told Mr Straw on 4 March that Russia had fa…
+  "SECCOS" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-n13: [231] Minute Reith to [SECCOS], 14 April 2003, ‘Phase 4: Roulement/Recovery…
+  "Sector Reform" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p192: Security [Sector Reform]
+  "Similarly" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p15: 396. [Similarly], Lord Wilson stated that, between 11 Septemb…
+  "Status Report" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p115: …d to the content of the next ISG report, the [Status Report].
+  "Surveillance" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p149: …such as helicopter support and Intelligence, [Surveillance], Target Acquisition and Reconnaissance (ISTA…
+  "Target Acquisition" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p149: …pter support and Intelligence, Surveillance, [Target Acquisition] and Reconnaissance (ISTAR) were essential to…
+  "Telephone Conversation" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n265: …ruary 2003, ‘Iraq and MEPP: Prime Minister’s [Telephone Conversation] with Bush, 19 February’.
+  "TELIC" (2): no candidate fits: Q1647817 Telica (undated and little known (14 sitelinks): a namesake)
+        c10-n24: …e CGS to CDS, 13 May 2003, ‘CGS Visit to Op. [TELIC] 7–10 May 2003’.
+  "Terrorist Threat" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n65: …ovember 2001, ‘Iraq after September 11 – The [Terrorist Threat]’.
+  "Treasury Solicitor" (2): no candidate fits: Q47466752 Treasury Solicitor (undated and little known (1 sitelinks): a namesake); Q100164541 Treasury Solicitor Act 1876 (undated and little known (0 sitelinks): a namesake)
+        c07-p43: …ce on behalf of the Armed Forces, and by the [Treasury Solicitor], Ms Juliet Wheldon, in respect of the Civil …
+  "UN-authorised" (2): Wikidata has no item of that name
+        c09-p100: • after a short period of US-led, [UN-authorised] military occupation, the UN would administer…
+  "Unlike" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p38: …s and officials or by Cabinet Committees ... [Unlike] the full Cabinet, a Cabinet Committee has th…
+  "UNSCRs" (2): Wikidata has no item of that name
+        c03-p229: …hibited ballistic missiles ... as set out in [UNSCRs] [UN Security Council resolutions]. This woul…
+  "War Cabinet" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p55: … Defence and Overseas Policy Committee or a “[War Cabinet]”, on the basis of formal advice. Such a Comm…
+  "A New Chapter" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p137: 723. In 2002, [A New Chapter], an MOD review of the 1998 Strategic Defence…
+  "Achieving the Vision" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p57: …oduction of the CPA’s ‘Vision for Iraq’ and ‘[Achieving the Vision]’ (see Sections 9.2 and 10.1). Mr Sawers aler…
+  "Adelphi Paper" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p110: … the JIC Assessment of southern Iraq and the [Adelphi Paper] Iraq at the Crossroads);
+  "Admiral Sir Michael Boyce" (1): Wikidata has no item of that name
+        c03-p135: …isions. CDS [the Chief of the Defence Staff, [Admiral Sir Michael Boyce]] should tell the US military that we were co…
+  "Adopting Resolution" (1): Wikidata has no item of that name
+        c03-n10: …tablishes New Monitoring Commission For Iraq [Adopting Resolution] 1284 (1999) By Vote of 11–0–4 (SC/6775).
+  "Air Chief Marshal Sir Jock Stirrup" (1): Wikidata has no item of that name
+        c10-p192: 757. After visiting Iraq in early May, [Air Chief Marshal Sir Jock Stirrup], Chief of the Defence Staff, advised Dr Reid…
+  "Air Marshal Joe French" (1): Wikidata has no item of that name
+        c08-p50: …ation of the dossier. The text was agreed by [Air Marshal Joe French], Chief of Defence Intelligence, at the JIC m…
+  "Alastair Campbell Diaries" (1): Wikidata has no item of that name
+        c03-n375: [106] Campbell A & Hagerty B. The [Alastair Campbell Diaries]. Volume 4. The Burden of Power: Countdown to…
+  "Ambassador L Paul Bremer" (1): Wikidata has no item of that name
+        c10-p38: …dy operating in Iraq under the leadership of [Ambassador L Paul Bremer], reporting to Mr Donald Rumsfeld, the US Def…
+  "Ambassador Ryan Crocker" (1): Wikidata has no item of that name
+        c10-p227: …avid Petraeus, Commanding General MNF-I, and [Ambassador Ryan Crocker], US Ambassador to Iraq, remained “circumspec…
+  "An Initial Assessment" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n215: [47] JIC Assessment, 18 December 2002, ‘[An Initial Assessment] of Iraq’s WMD Declaration’.
+  "Armoured Brigade" (1): no candidate fits: Q9180725 armored brigade (undated and little known (3 sitelinks): a namesake); Q11832147 British Armoured Brigade (undated and little known (0 sitelinks): a namesake)
+        c10-p07: …do. Brigadier Graham Binns, commanding the 7 [Armoured Brigade] which had taken Basra City, told the Inquiry…
+  "Assessment of the British Government" (1): Wikidata has no item of that name
+        c03-n169: [37] Iraq’s Weapons of Mass Destruction. The [Assessment of the British Government], 24 September 2002.
+  "Assessment of the Iraqi" (1): Wikidata has no item of that name
+        c03-p214: 139. The JIC’s initial [Assessment of the Iraqi] declaration on 18 December stated that there…
+  "Assistant Chief of the General Staff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p27: …. Gen Jackson, Major General David Richards ([Assistant Chief of the General Staff]) and Lieutenant General Sir Anthony Pigott (…
+  "At Cabinet" (1): Wikidata has no item of that name
+        c12-p14: • [At Cabinet] on 7 March, Mr Blair and Mr Straw emphasised…
+  "At Crawford" (1): Wikidata has no item of that name
+        c12-p15: • [At Crawford], Mr Blair offered President Bush a partnersh…
+  "Attorneys General" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p34: … action on the basis of advice from previous [Attorneys General] that (paragraph 30) “the legality of the act…
+  "Avoiding" (1): no candidate fits: Q139722801 Avoiding Politics (undated and little known (0 sitelinks): a namesake)
+        c03-n321: …10 Paris to FCO London, 4 March 2003, ‘Iraq: [Avoiding] a French Veto’.
+  "Balancing Military Effort" (1): Wikidata has no item of that name
+        c10-n217: …ls, 13 February 2007, ‘Iraq and Afghanistan: [Balancing Military Effort] in 2007’.
+  "Basra Security Plan" (1): Wikidata has no item of that name
+        c10-p197: …ition to Iraqi control, the UK developed the [Basra Security Plan], “a plan to improve Basra through operations…
+  "Biological Weapons" (1): no candidate fits: Q4914971 Biological Weapons Act 1974 (undated and little known (2 sitelinks): a namesake)
+        c08-p48: …r JIC Assessment, ‘Iraqi Use of Chemical and [Biological Weapons] – Possible Scenarios’, which had been commis…
+  "Board of Inquiry" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p235: …The MOD made a number of improvements to the [Board of Inquiry] process, but some proposals for more substan…
+  "Brigadier Graham Binns" (1): Wikidata has no item of that name
+        c10-p07: … make their own judgements about what to do. [Brigadier Graham Binns], commanding the 7 Armoured Brigade which had…
+  "British Ambassadors" (1): Wikidata has no item of that name
+        c10-p51: …ct of successive Special Representatives and [British Ambassadors] to Iraq and the relationships they were able…
+  "British Government" (1): no candidate fits: Q60347735 British government and administration : studies presented to S. B. Chrimes (undated and little known (0 sitelinks): a namesake)
+        c04-p85: …nies sold Saddam anthrax agents and the then [British Government] approved chemical and munitions factories. W…
+  "Burden of Power" (1): Wikidata has no item of that name
+        c03-n375: …The Alastair Campbell Diaries. Volume 4. The [Burden of Power]: Countdown to Iraq. Hutchinson, 2012.
+  "Burke-Davies" (1): Wikidata has no item of that name
+        c10-n198: [267] Minute [Burke-Davies] to APS/Secretary of State [MOD], 24 August 2…
+  "Bush GW" (1): Wikidata has no item of that name
+        c03-n480: [138] [Bush GW]. Decision Points. Virgin Books, 2010.
+  "Butler Reports" (1): Wikidata has no item of that name
+        c08-p102: …ific conclusions of the ISC, FAC, Hutton and [Butler Reports], all of which were published before the with…
+  "By July" (1): Wikidata has no item of that name
+        c12-p20: • [By July] 2002, the UK Government had concluded that P…
+  "By Vote" (1): Wikidata has no item of that name
+        c03-n10: …ion For Iraq Adopting Resolution 1284 (1999) [By Vote] of 11–0–4 (SC/6775).
+  "Cabinet Office Overseas" (1): Wikidata has no item of that name
+        c08-p30: 512. No.10 decided that the [Cabinet Office Overseas] and Defence Secretariat should co-ordinate t…
+  "Cabinet Secretaries" (1): Wikidata has no item of that name
+        c06-p87: 428. In 2009, three former [Cabinet Secretaries][197] told the House of Lords Select Committe…
+  "Capture of Saddam Hussein" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v10: …             announced 13 December           [Capture of Saddam Hussein] by US forces
+  "CDS Visit" (1): Wikidata has no item of that name
+        c10-n193: …] Minute Stirrup to SofS [MOD], 8 May 2006, ‘[CDS Visit] to Iraq and Afghanistan – 5–7 May 06’.
+  "Centre of Government" (1): no candidate fits: Q142885593 Centre of Government Review of Brazil: Toward an Integrated and Structured Centre of Government (dated 2022, after 2016)
+        c06-n90: … Session 2009–10, The Cabinet Office and the [Centre of Government], HL Paper 30.
+  "Centre South" (1): no candidate fits: Q2339207 Southbank Centre (undated and little known (14 sitelinks): a namesake)
+        c10-p202: …ent of UK troops to Multi-National Division ([Centre South]):
+  "CGS Visit" (1): Wikidata has no item of that name
+        c10-n24: [234] Minute CGS to CDS, 13 May 2003, ‘[CGS Visit] to Op. TELIC 7–10 May 2003’.
+  "Chair" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p39: …(Minister without Portfolio and Labour Party [Chair]) and the Chiefs of Staff had all seen Lord G…
+  "Chancellor" (1): no candidate fits: Q102282904 Chancellor (undated and little known (0 sitelinks): a namesake)
+        c09-n44: [216] Minute Dodds to [Chancellor], 24 March 2003, ‘Iraq: UK Military Contribut…
+  "Chargé d’Affaires" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p450: 271. Mr Tony Brenton, [Chargé d’Affaires], British Embassy Washington, reported that P…
+  "Chief of Defence Intelligence" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p50: …e text was agreed by Air Marshal Joe French, [Chief of Defence Intelligence], at the JIC meeting on 19 September.
+  "Chief of Defence Staff Execute Directive" (1): Wikidata has no item of that name
+        c09-n14: …ry Operations in Iraq’ attaching Paper CDS, ‘[Chief of Defence Staff Execute Directive] to the Joint Commander for Operation TELIC (…
+  "Chief of Staff" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p34: 384. Mr Jonathan Powell, Mr Blair’s [Chief of Staff], told the Inquiry:
+  "Chief of the Secret Intelligence Service" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p87: … 26 February 2002, Sir Richard Dearlove, the [Chief of the Secret Intelligence Service], advised that the US Administration had conc…
+  "CIG Assessment" (1): Wikidata has no item of that name
+        c11-n19: [279] [CIG Assessment], 21 July 2009, ‘How Corrupt is Iraq?’
+  "Circulates Side-Statement" (1): Wikidata has no item of that name
+        c03-n428: …York to FCO London, 13 March 2003, ‘Iraq: UK [Circulates Side-Statement]’.
+  "Clear-Hold-Build" (1): Wikidata has no item of that name
+        c14-v14: …tion 19 October            US announces new “[Clear-Hold-Build]” strategy for Iraq 15 December           Par…
+  "Cm5972" (1): Wikidata has no item of that name
+        c04-n123: …ntelligence and Assessments, September 2003, [Cm5972], paragraph 128.
+  "Cm6062" (1): Wikidata has no item of that name
+        c13-n43: …ign and Commonwealth Affairs, November 2003, [Cm6062], paragraph 27.
+  "Cm6118" (1): Wikidata has no item of that name
+        c04-n126: …sessments, 11 September 2003, February 2004, [Cm6118], paragraph 22.
+  "Cm6492" (1): Wikidata has no item of that name
+        c06-n35: …plementation of its Conclusions, March 2005, [Cm6492].
+  "Coalition Phase IV" (1): Wikidata has no item of that name
+        c10-p19: …criminal justice system, and without a clear [Coalition Phase IV] plan, looting and score-settling became a se…
+  "Coalition-led" (1): Wikidata has no item of that name
+        c09-p20: …ading the US to accept UN authorisation of a [Coalition-led] interim administration and an international …
+  "Code" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p09: 394. The [Code] also said:
+  "Commander" (1): no candidate fits: Q766141 Chakotay (first dated 2329, after 2016)
+        c03-p78: …esident Bush had asked General Tommy Franks, [Commander] in Chief, US Central Command, to review the …
+  "Commander Combined Joint Task Force-7" (1): Wikidata has no item of that name
+        c10-p87: …ted that Lieutenant General Ricardo Sanchez, [Commander Combined Joint Task Force-7], had “come to recognise that Coalition opera…
+  "Commander Joint Operations" (1): Wikidata has no item of that name
+        c10-p163: …ns. But neither Air Marshal Sir Glenn Torpy, [Commander Joint Operations], nor Gen Walker reassessed UK force requirem…
+  "Commanding General MNF-I" (1): Wikidata has no item of that name
+        c10-p227: …fer had taken place. General David Petraeus, [Commanding General MNF-I], and Ambassador Ryan Crocker, US Ambassador …
+  "Commons" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p376: … a fighting chance of getting it through the [Commons]”. Subsequently, Mr Blair suggested that a ch…
+  "CPA Order No" (1): Wikidata has no item of that name
+        c10-p53: • The decision to issue [CPA Order No].2, which “dissolved” (or disbanded) a number…
+  "CPA Regulation No" (1): Wikidata has no item of that name
+        c10-p54: …olution 1483 gave the CPA the power to make. [CPA Regulation No].2 subsequently vested Ambassador Bremer with…
+  "CPA Senior Adviser" (1): Wikidata has no item of that name
+        c10-p53: …my had also been raised by Mr Walt Slocombe, [CPA Senior Adviser] on National Security and Defense, in discuss…
+  "Current Threat" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n113: …February 2003, ‘International Terrorism: The [Current Threat] from Islamic Extremists’.
+  "David Brummell" (1): no candidate fits: Q50864558 David A Brummell (undated and little known (0 sitelinks): a namesake)
+        c07-p48: 472. Mr [David Brummell] (Legal Secretary to the Law Officers) wrote …
+  "DCJO" (1): Wikidata has no item of that name
+        c09-n90: [226] Minute MA/[DCJO] to MA/CJO, 15 January 2003, ‘Briefing to Pri…
+  "DECLINE IN SECURITY" (1): Wikidata has no item of that name
+        c10-p69: A [DECLINE IN SECURITY]
+  "Defence Secretaries" (1): Wikidata has no item of that name
+        c06-p46: …sident of the United States. The Foreign and [Defence Secretaries] should certainly have been given an opportun…
+  "Defence Sub-Committee of the National Security" (1): Wikidata has no item of that name
+        c10-p237: … April, ACM Stirrup briefed the Overseas and [Defence Sub-Committee of the National Security], International Relations and Development Com…
+  "Defense Secretary" (1): no candidate fits: Q27335731 Defense Secretary (undated and little known (0 sitelinks): a namesake)
+        c10-p38: …mer, reporting to Mr Donald Rumsfeld, the US [Defense Secretary]. There was no reporting line from the CPA to…
+  "Delays" (1): no candidate fits: Q124661308 Delays and Blunders (undated and little known (1 sitelinks): a namesake)
+        c12-p214: • [Delays] in providing adequate medium weight Protecte…
+  "Department of State Press Release" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n220: [49] US [Department of State Press Release], Press Conference Secretary of State Colin L…
+  "Deputy Prime Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p40: …lusion of the Chancellor of the Exchequer or [Deputy Prime Minister], as senior members of the Cabinet, or of Mr …
+  "Development Committee" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p237: …tional Security, International Relations and [Development Committee] (NSID(OD)) that the UK military task would b…
+  "Did Mr" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p56: • [Did Mr] Blair’s statements in whole or in part go fu…
+  "Director General" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p257: • Dr Mohamed ElBaradei, [Director General] of the International Atomic Energy Agency (I…
+  "Director General of the Security Service" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p64: 322. Baroness Manningham-Buller, the [Director General of the Security Service] from 2002 to 2007, confirmed that position, …
+  "Director of Communications" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p374: 229. Mr Alastair Campbell, Mr Blair’s [Director of Communications] and Strategy, wrote that Mr Blair had done m…
+  "Director of Political" (1): Wikidata has no item of that name
+        c07-p16: …well, Sir David Manning and Baroness Morgan ([Director of Political] and Government Relations to the Prime Minist…
+  "Discuss Keeping the Peace" (1): Wikidata has no item of that name
+        c03-n161: …r 2002, President Bush, Prime Minister Blair [Discuss Keeping the Peace].
+  "Dissolution" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p53: …ity and Defense, in discussion with Mr Hoon. [Dissolution] was a key decision which was to have a signi…
+  "Donors Conference" (1): Wikidata has no item of that name
+        c14-v10: …otel in Baghdad 23/24 October         Madrid [Donors Conference] 15 November           Timetable for creation…
+  "Email Cabinet Office" (1): Wikidata has no item of that name
+        c06-n18: [182] [Email Cabinet Office] to Secretary Iraq Inquiry, 5 July 2011, ‘FOI…
+  "Embassy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p328: 201. The [Embassy] reported that the only event which might sig…
+  "End Game Options" (1): Wikidata has no item of that name
+        c03-n413: …rch 2003, ‘Personal Iraq: Side Statement and [End Game Options]’.
+  "Evidence Session" (1): Wikidata has no item of that name
+        c03-n312: …Committee (House of Commons), 4 March 2003, [[Evidence Session]], Qs 151 and 154.
+  "Executive Committee of the Army Board" (1): Wikidata has no item of that name
+        c12-p216: …it appears that the longer-term focus of the [Executive Committee of the Army Board] on the Future Rapid Effect System programme …
+  "Executive Summary the Inquiry" (1): Wikidata has no item of that name
+        c01-p07: 7. In this [Executive Summary the Inquiry] sets out its conclusions on a number of issu…
+  "Exercise of the Executive Override" (1): Wikidata has no item of that name
+        c06-n61: [191] Statement J Straw, 23 February 2009, ‘[Exercise of the Executive Override] under section 53 of the Freedom of Informati…
+  "Explanations of Vote" (1): Wikidata has no item of that name
+        c03-p201: 131. As the [Explanations of Vote] demonstrated, there were significant differe…
+  "Exploitation Task Force-75" (1): Wikidata has no item of that name
+        c12-p94: … was started during the military campaign by [Exploitation Task Force-75] and was carried forward from June 2003 by th…
+  "FCO Legal Adviser" (1): Wikidata has no item of that name
+        c10-p45: …escribed to the Inquiry by Sir Michael Wood, [FCO Legal Adviser] from 2001 to 2006, as “the UK being held joi…
+  "February Consultations" (1): Wikidata has no item of that name
+        c03-n289: …k to FCO London, 28 February 2003, ‘Iraq: 27 [February Consultations] and Missiles’.
+  "Final Months of Occupation" (1): Wikidata has no item of that name
+        c10-n94: …ep to FCO London, 1 January 2004, ‘Iraq: Six [Final Months of Occupation]’.
+  "FOR WITHDRAWAL" (1): Wikidata has no item of that name
+        c10-p115: PLANNING [FOR WITHDRAWAL]
+  "Force Level Review" (1): Wikidata has no item of that name
+        c10-n96: …Reith to PSO/CDS, 29 January 2004, ‘Op TELIC [Force Level Review] – Jan 04’.
+  "Foreign Affairs Adviser" (1): Wikidata has no item of that name
+        c05-p33: …e was also a very active channel between his [Foreign Affairs Adviser] and the President’s National Security Adviso…
+  "Foreseeable" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p155: • [Foreseeable] risks included post-conflict political disin…
+  "Formation of Maliki" (1): Wikidata has no item of that name
+        c14-v16: …nt to Helmand province April to June         [Formation of Maliki] government 1 May                 UK forces b…
+  "Freedom Message" (1): Wikidata has no item of that name
+        c14-v10: …pril              General Franks issues his “[Freedom Message] to the Iraqi                       People” 1…
+  "French Foreign Minister" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p444: …” Mr Straw and Mr Dominique de Villepin, the [French Foreign Minister], “discussing the situation to see if we coul…
+  "French President" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p475: 285. The [French President]’s office issued a statement early on 18 Marc…
+  "French TV" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n391: …acques Chirac, President of the Republic, to [French TV] (10 March 2003)’.
+  "From July" (1): Wikidata has no item of that name
+        c12-p172: • [From July] 2005 onwards, decisions in relation to resou…
+  "FS50165372" (1): Wikidata has no item of that name
+        c06-n61: …on Commissioner dated 18 February 2008 (Ref: [FS50165372]) as upheld by the decision of the Informatio…
+  "Future Strategy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n07: …ary of State for Defence, 17 May 1999, ‘Iraq [Future Strategy]’.
+  "General Franks" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-v10: … UK troops enter Basra 16 April              [General Franks] issues his “Freedom Message to the Iraqi    …
+  "General Office Commanding MND" (1): Wikidata has no item of that name
+        c10-p231: …p was briefed by Major General Graham Binns, [General Office Commanding MND](SE) from August 2007 to February 2008, that …
+  "General Sir Michael Walker" (1): Wikidata has no item of that name
+        c10-p79: …e, military planning under the leadership of [General Sir Michael Walker], Chief of the Defence Staff, proceeded on th…
+  "General Sir Mike Jackson" (1): Wikidata has no item of that name
+        c10-p22: 651. After visiting Iraq in early May 2003, [General Sir Mike Jackson], Chief of the General Staff, observed:
+  "GMT" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p484: … and US airstrikes would be launched at 0300 [GMT] on 20 March.[140]
+  "GOC MND" (1): Wikidata has no item of that name
+        c10-n208: [269] Minute Shirreff, 21 September 2006, ‘[GOC MND](SE) – Southern Iraq Update – 21 September 20…
+  "Goulty" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n21: [4] Letter [Goulty] to McKane, 20 October 2000, ‘Iraq’.
+  "Government Relations" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p16: …d Baroness Morgan (Director of Political and [Government Relations] to the Prime Minister) on 19 December, he wa…
+  "Hagerty B" (1): no candidate fits: Q49034490 Hagerty Butte (undated and little known (1 sitelinks): a namesake)
+        c03-n375: [106] Campbell A & [Hagerty B]. The Alastair Campbell Diaries. Volume 4. Th…
+  "Head of the SU" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p86: 879. The [Head of the SU] must be sufficiently senior and the SU enjoy…
+  "Heads of Mission" (1): Wikidata has no item of that name
+        c03-n423: …ndon to Riyadh, 12 March 2003, ‘Personal for [Heads of Mission]: Iraq: The Endgame’.
+  "HL Paper" (1): Wikidata has no item of that name
+        c06-n90: …Cabinet Office and the Centre of Government, [HL Paper] 30.
+  "HMG" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n391: …s Chirac, le 10 mars 2003. A translation for [HMG] was produced in a Note, [unattributed and un…
+  "Hoc Group" (1): Wikidata has no item of that name
+        c09-p38: 603. The creation of the Ad [Hoc Group] on Iraq in September 2002 and the Iraq Plann…
+  "Hoc Ministerial Group" (1): Wikidata has no item of that name
+        c09-p45: 607. In April 2003, Mr Blair set up the Ad [Hoc Ministerial Group] on Iraq Rehabilitation (AHMGIR), chaired by …
+  "Hold Press Conference" (1): Wikidata has no item of that name
+        c03-n101: …l 2002, President Bush, Prime Minister Blair [Hold Press Conference].
+  "Hotel" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p87: …”,[241] including an attack on the al-Rashid [Hotel] in Baghdad’s Green Zone, was sufficient to c…
+  "How Corrupt" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n19: [279] CIG Assessment, 21 July 2009, ‘[How Corrupt] is Iraq?’
+  "How the Joint Intelligence Committee" (1): Wikidata has no item of that name
+        c13-n35: [280] Cradock, Sir Percy. Know your enemy – [How the Joint Intelligence Committee] saw the World. John Murray, 2002.
+  "HQ" (1): no candidate fits: Q47272186 headquarters (undated and little known (6 sitelinks): a namesake)
+        c14-v10: …ncil 19 August             Bomb attack on UN [HQ] at the Canal Hotel in Baghdad 23/24 October …
+  "HQ Allied Rapid Reaction Corps" (1): Wikidata has no item of that name
+        c10-p105: …ad originally reached in November 2003, that [HQ Allied Rapid Reaction Corps] (ARRC) should not be actively considered for…
+  "Hydrocarbons Law" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-p18: …, and the continued absence of a much-needed [Hydrocarbons Law], representation did not translate into effec…
+  "IMPACT OF AFGHANISTAN" (1): Wikidata has no item of that name
+        c10-p133: THE [IMPACT OF AFGHANISTAN]
+  "IN BAGHDAD" (1): Wikidata has no item of that name
+        c10-p18: LOOTING [IN BAGHDAD]
+  "IN BASRA" (1): Wikidata has no item of that name
+        c10-p02: LOOTING [IN BASRA]
+  "Inauguration of the Governing Council" (1): Wikidata has no item of that name
+        c14-v10: …nd security structures 13 July               [Inauguration of the Governing Council] 19 August             Bomb attack on UN HQ a…
+  "Increases" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p86: …003 or at the latest by the end of the year. [Increases] in UK force levels in order to address the s…
+  "INFLUENCE ON" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p110: UK [INFLUENCE ON] US STRATEGY POST-CPA
+  "INFLUENCE ON POST-INVASION STRATEGY" (1): Wikidata has no item of that name
+        c10-p29: UK [INFLUENCE ON POST-INVASION STRATEGY]: RESOLUTION 1483
+  "INFLUENCE ON THE COALITION PROVISIONAL AUTHORITY" (1): Wikidata has no item of that name
+        c10-p37: UK [INFLUENCE ON THE COALITION PROVISIONAL AUTHORITY]
+  "Information Tribunal" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-n61: …FS50165372) as upheld by the decision of the [Information Tribunal] of 27 January 2009 (Ref: EA/2008/0024 and EA…
+  "Initial Landscape Post-Saddam" (1): Wikidata has no item of that name
+        c10-n15: …2] JIC Assessment, 16 April 2003, ‘Iraq: The [Initial Landscape Post-Saddam]’.
+  "Intelligence Capabilities" (1): Wikidata has no item of that name
+        c08-p103: …nt in March 2005 of the US Commission on the [Intelligence Capabilities] of the United States Regarding Weapons of Ma…
+  "Intelligence Co-ordinator" (1): Wikidata has no item of that name
+        c04-p62: 321. Sir David Omand, the Security and [Intelligence Co-ordinator] in the Cabinet Office from 2002 to 2005, tol…
+  "Intelligence Service" (1): no candidate fits: Q6043897 Intelligence Services Act 1994 (undated and little known (3 sitelinks): a namesake)
+        c10-p117: …olice, Civil Defence Corps, the Army and the [Intelligence Service]”.[247] This made sense in the long term but …
+  "Interim Administrations" (1): Wikidata has no item of that name
+        c09-n35: …r Middle East Department, 12 December 2002, ‘[Interim Administrations] in Iraq: Why a UN-led Interim Administration…
+  "International Relations" (1): no candidate fits: Q19366771 International Relations (undated and little known (2 sitelinks): a namesake)
+        c10-p237: …ence Sub-Committee of the National Security, [International Relations] and Development Committee (NSID(OD)) that th…
+  "Iranian-backed JAM Special Groups" (1): Wikidata has no item of that name
+        c11-p17: … The JIC assessed that threats remained from [Iranian-backed JAM Special Groups], and the Iraqi Security Forces remained reli…
+  "Iraq-wide" (1): Wikidata has no item of that name
+        c12-p196: …he US or engage it in a way that produced an [Iraq-wide] approach.
+  "Iraqi Central Bank" (1): Wikidata has no item of that name
+        c10-p55: • The creation of the [Iraqi Central Bank] as an independent body in July 2003 (see Sec…
+  "Iraqi Central Criminal Court" (1): Wikidata has no item of that name
+        c10-p56: • The creation of a new [Iraqi Central Criminal Court] (see Section 9.2), the announcement of which…
+  "Iraqi Foreign Minister" (1): Wikidata has no item of that name
+        c03-p183: 122. Dr Naji Sabri, the [Iraqi Foreign Minister], wrote to Mr Kofi Annan, the UN Secretary-Ge…
+  "Iraqi Governments" (1): Wikidata has no item of that name
+        c10-p235: …ndication of the distance between the UK and [Iraqi Governments] at this point.
+  "Iraqi Society" (1): Wikidata has no item of that name
+        c14-v10: …(de-Ba’athification of                       [Iraqi Society]) 22 May                Security Council adop…
+  "Iraqi Use of Chemical" (1): Wikidata has no item of that name
+        c08-p48: …ier drew on the 9 September JIC Assessment, ‘[Iraqi Use of Chemical] and Biological Weapons – Possible Scenarios’…
+  "Iraqis" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p224: “... the [Iraqis] are increasingly in a position to take on re…
+  "ISC Report" (1): Wikidata has no item of that name
+        c04-p124: 350. In its response to the [ISC Report], the Government drew:
+  "ISG Interim Report" (1): Wikidata has no item of that name
+        c08-p113: 583. After the publication of the [ISG Interim Report], the Government’s focus shifted from finding…
+  "Islamic Extremists" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-n113: …rnational Terrorism: The Current Threat from [Islamic Extremists]’.
+  "Israel-Palestine Crisis" (1): Wikidata has no item of that name
+        c03-p123: • the [Israel-Palestine Crisis] was quiescent, and
+  "IV Issues" (1): Wikidata has no item of that name
+        c09-n30: [209] Paper FCO, 25 March 2003, ‘Iraq: Phase [IV Issues]’.
+  "JAM1" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p236: …t of the tactical decision to negotiate with [JAM1] and the absence of situational awareness in …
+  "Jan" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-n96: …January 2004, ‘Op TELIC Force Level Review – [Jan] 04’.
+  "Joint Commander" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n14: …ef of Defence Staff Execute Directive to the [Joint Commander] for Operation TELIC (Phases 3 and 4)’.
+  "Joint Inter-Agency Task Force" (1): Wikidata has no item of that name
+        c10-p210: …e”[270] and proposed the establishment of a “[Joint Inter-Agency Task Force]” in Basra led by the General Officer Command…
+  "Joint Iraqi" (1): Wikidata has no item of that name
+        c10-p159: …ns for Provincial Transfer’ published by the [Joint Iraqi]/MNF Committee to Transfer Security Responsib…
+  "Key Judgements" (1): Wikidata has no item of that name
+        c03-p33: 40. The [Key Judgements] of a JIC Assessment in February 2001 include…
+  "Kuwaitis" (1): no candidate fits: Q40455744 ambassador of Kuwait (undated and little known (0 sitelinks): a namesake)
+        c03-p229: …q to renounce terrorism, and return captured [Kuwaitis] and property taken from Kuwait.”
+  "Land Contribution" (1): Wikidata has no item of that name
+        c03-n233: …nning to Watkins, 17 January 2003, ‘Iraq: UK [Land Contribution]’.
+  "Law Officers" (1): no candidate fits: Q55616642 Law Officers Act 1997 (undated and little known (2 sitelinks): a namesake); Q100165065 Law Officers Act 1944 (undated and little known (0 sitelinks): a namesake); Q100165066 Law Officers Fees Act 1872 (undated and little known (0 sitelinks): a namesake)
+        c07-p48: …2. Mr David Brummell (Legal Secretary to the [Law Officers]) wrote to Mr Matthew Rycroft (Mr Blair’s Pri…
+  "Legal Advisers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p24: …e House officials and the State Department’s [Legal Advisers]. They argued that resolution 1441 could be i…
+  "Legal Secretary" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p48: 472. Mr David Brummell ([Legal Secretary] to the Law Officers) wrote to Mr Matthew Ryc…
+  "Letter McDonald" (1): Wikidata has no item of that name
+        c09-n76: …220] Manuscript comment Powell to Manning on [Letter McDonald] to Manning, 26 September 2002, ‘Scenarios fo…
+  "Lieutenant General John McColl" (1): Wikidata has no item of that name
+        c10-p119: …eak in April of the same year. In September, [Lieutenant General John McColl] (Senior British Military Representative – Ir…
+  "Lieutenant General John Reith" (1): Wikidata has no item of that name
+        c09-p41: …s in advice to Mr Hoon on 6 March 2003,[214] [Lieutenant General John Reith], Chief of Joint Operations, in his paper for…
+  "Lieutenant General Nicholas Houghton" (1): Wikidata has no item of that name
+        c10-p200: …support if Op SALAMANCA was to be a success, [Lieutenant General Nicholas Houghton], the Senior British Military Representative …
+  "Lieutenant General Ricardo Sanchez" (1): Wikidata has no item of that name
+        c10-p87: …October, Sir Jeremy Greenstock reported that [Lieutenant General Ricardo Sanchez], Commander Combined Joint Task Force-7, had …
+  "Lieutenant General Robert Fry" (1): Wikidata has no item of that name
+        c10-p75: …onsent generated by reconstruction activity. [Lieutenant General Robert Fry], Deputy Chief of the Defence Staff (Commitme…
+  "Lieutenant General William Rollo" (1): Wikidata has no item of that name
+        c10-p229: …ing MND(SE) from January to August 2007, and [Lieutenant General William Rollo], Senior British Military Representative – Ir…
+  "Lobbying the Chinese" (1): Wikidata has no item of that name
+        c03-n319: … Beijing to FCO London, 4 March 2003, ‘Iraq: [Lobbying the Chinese]’.
+  "Long Term" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-n42: …, 6 March 2003, ‘Iraq: Aftermath – Medium to [Long Term] UK Military Commitment’.
+  "Lt Gen Pigott" (1): Wikidata has no item of that name
+        c10-p83: …vocated by Gen Jackson, Maj Gen Richards and [Lt Gen Pigott]).
+  "Main Effort" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p91: …ampaign success. Operation TELIC was the UK “[Main Effort]”, but deploying additional resources in a wa…
+  "Maj Gen Richards" (1): Wikidata has no item of that name
+        c10-p83: …ility (as had been advocated by Gen Jackson, [Maj Gen Richards] and Lt Gen Pigott).
+  "Maj Gen Shaw" (1): Wikidata has no item of that name
+        c10-p229: …n order to prioritise resources for Helmand. [Maj Gen Shaw] wrote: “We have been hamstrung for resources…
+  "MAJOR DIVERGENCE IN STRATEGY" (1): Wikidata has no item of that name
+        c10-p172: A [MAJOR DIVERGENCE IN STRATEGY]
+  "Major General David Richards" (1): Wikidata has no item of that name
+        c10-p27: 653. Gen Jackson, [Major General David Richards] (Assistant Chief of the General Staff) and L…
+  "Major General Graham Binns" (1): Wikidata has no item of that name
+        c10-p231: … in October 2007, ACM Stirrup was briefed by [Major General Graham Binns], General Office Commanding MND(SE) from Augu…
+  "Major General Jonathan Shaw" (1): Wikidata has no item of that name
+        c10-p229: … end of their respective tours of duty, both [Major General Jonathan Shaw], General Officer Commanding MND(SE) from Jan…
+  "Major General Richard Shirreff" (1): Wikidata has no item of that name
+        c10-p210: …E) became explicit. In a report to Mr Blair, [Major General Richard Shirreff], General Officer Commanding MND(SE), diagnos…
+  "Major Terrorist Attack" (1): Wikidata has no item of that name
+        c03-n62: …ent, 18 September 2001, ‘UK Vulnerability to [Major Terrorist Attack]’.
+  "Maritime Support Agreement" (1): Wikidata has no item of that name
+        c14-v22: …q 15 October 2009       UK/Iraq Training and [Maritime Support Agreement] ratified 22 May 2011           Departure of …
+  "Meeting Wednesday" (1): Wikidata has no item of that name
+        c03-n482: [139] UN Security Council, ‘4721st [Meeting Wednesday] 19 March 2003’ (S/PV.4721).
+  "Middle East Department" (1): Wikidata has no item of that name
+        c09-n35: [213] Paper [Middle East Department], 12 December 2002, ‘Interim Administrations …
+  "Military Commitment" (1): Wikidata has no item of that name
+        c09-n42: …3, ‘Iraq: Aftermath – Medium to Long Term UK [Military Commitment]’.
+  "Military Operations" (1): no candidate fits: Q941428 military operations in North Africa during World War I (undated and little known (12 sitelinks): a namesake); Q19042757 military operations of France in WW1 (undated and little known (1 sitelinks): a namesake); Q6852096 Military Operations Research Society (undated and little known (1 sitelinks): a namesake)
+        c09-n14: … 18 March 2003, ‘Op TELIC: Authorisation for [Military Operations] in Iraq’ attaching Paper CDS, ‘Chief of Defe…
+  "Minister Allawi" (1): Wikidata has no item of that name
+        c14-v12: …erim Government                       (Prime [Minister Allawi]) 29 June               Mr Blair announces HQ…
+  "Minister of Foreign Affairs" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n184: …er 2002, ‘Letter dated 16 September from the [Minister of Foreign Affairs] of Iraq addressed to the Secretary-General’,…
+  "Minister of State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p316: 195. Baroness Amos, [Minister of State], Department for International Development (D…
+  "Ministerial Meeting" (1): no candidate fits: Q137610003 Ministerial Meeting on the International Horticultural Expo 2027 (first dated 2023, after 2016)
+        c09-n32: …te Drummond to Rycroft, 19 March 2003, ‘Iraq [Ministerial Meeting]’.
+  "Minute McKane" (1): Wikidata has no item of that name
+        c03-n127: … Conditions for Military Action’ attached to [Minute McKane] to Bowen, 16 July 2002, ‘Iraq’.
+  "Minute Sheinwald" (1): Wikidata has no item of that name
+        c10-n222: [273] Manuscript comment Blair on [Minute Sheinwald] to Prime Minister, 3 May 2007, ‘Iraq’.
+  "Minute Taking" (1): Wikidata has no item of that name
+        c06-n24: [184] Cabinet Office, June 2001, Guide to [Minute Taking].
+  "Minutes of Evidence Taken Before the Liaison Committee Tuesday" (1): Wikidata has no item of that name
+        c09-n93: [227] Liaison Committee, Session 2002–2003, [Minutes of Evidence Taken Before the Liaison Committee Tuesday] 21 January 2003, Q 117.
+  "Mission Change" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c11-n16: …ary 2009, ‘Iraq: Threats to Stability and UK [Mission Change] in 2009’.
+  "MNF Committee" (1): Wikidata has no item of that name
+        c10-p159: …ncial Transfer’ published by the Joint Iraqi/[MNF Committee] to Transfer Security Responsibility, and by …
+  "MOD Permanent Under Secretary" (1): Wikidata has no item of that name
+        c05-p20: …xample, sought advice from Sir Kevin Tebbit, [MOD Permanent Under Secretary], on the implications for the alliance of the…
+  "MOD Policy Director" (1): Wikidata has no item of that name
+        c06-p19: …be addressed through DOP. Mr Simon Webb, the [MOD Policy Director], advised Mr Hoon that:
+  "MOD Strategic Planning Group" (1): Wikidata has no item of that name
+        c09-p39: … pieces of analysis, including the series of [MOD Strategic Planning Group] (SPG) papers on military strategic thinking,…
+  "Much of the MOD" (1): Wikidata has no item of that name
+        c12-p232: • [Much of the MOD]’s and the Government’s effort from 2006 was …
+  "Multi-National Forces" (1): Wikidata has no item of that name
+        c11-p17: …rity Forces remained reliant on support from [Multi-National Forces] to address weaknesses in leadership and tact…
+  "NFZ" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p346: …icking up some earlier ideas for an all-Iraq [NFZ]”.
+  "NFZs" (1): Wikidata has no item of that name
+        c03-p20: …al basis for operations in the No-Fly Zones ([NFZs]) and the conduct of individual operations.[4…
+  "No-one" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p49: … a remit to seek to influence CPA decisions. [No-one] formally represented the UK position within …
+  "Nobody" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p66: “[Nobody] in the Cabinet was unaware of ... what the w…
+  "Nonetheless I" (1): Wikidata has no item of that name
+        c03-p383: “[Nonetheless I] thought it was worth a try ...”
+  "North Babil" (1): Wikidata has no item of that name
+        c10-p123: …ed that the Black Watch would be deployed to [North Babil] for 30 days to backfill US forces needed for…
+  "November Agreement" (1): Wikidata has no item of that name
+        c10-p62: …on should be created. The plan led to the 15 [November Agreement] which set the timetable for transfer of sove…
+  "NSID" (1): no candidate fits: Q131343481 Nsidung (undated and little known (0 sitelinks): a namesake); Q142606431 Nsidibe Nduenie Umodioh (undated and little known (0 sitelinks): a namesake)
+        c10-p237: …ational Relations and Development Committee ([NSID](OD)) that the UK military task would be comp…
+  "OD Sec" (1): Wikidata has no item of that name
+        c06-p13: …ariat, the Overseas and Defence Secretariat ([OD Sec]).
+  "OP COS Paper" (1): Wikidata has no item of that name
+        c10-n71: …38] Minute SECCOS to PSO/CDS, 10 June 2003, ‘[OP COS Paper]: UK Contribution to Iraq: Strategic Intent a…
+  "OP4" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p117: …er material breach of its obligations, as in [OP4] [operative paragraph 4] of UNSCR 1441, becau…
+  "OP4 of UNSCR" (1): Wikidata has no item of that name
+        c07-p51: …er material breach of its obligations, as in [OP4 of UNSCR] 1441, because of ‘false statements or omissi…
+  "Operation SALAMANCA" (1): Wikidata has no item of that name
+        c10-p197: …military element of the plan became known as [Operation SALAMANCA] and included operations against militia grou…
+  "Overseas Policy Sub-Committee" (1): Wikidata has no item of that name
+        c10-p141: …rs. The Ministerial Committee on Defence and [Overseas Policy Sub-Committee] on Iraq (DOP(I)) recognised that future forc…
+  "Paper CDS" (1): Wikidata has no item of that name
+        c09-n14: …n for Military Operations in Iraq’ attaching [Paper CDS], ‘Chief of Defence Staff Execute Directive t…
+  "Paper CJO" (1): Wikidata has no item of that name
+        c10-n13: …: Roulement/Recovery of UK Forces’ attaching [Paper CJO], 14 April 2003, ‘Phase 4 - Roulement/Recover…
+  "Paper SPG" (1): Wikidata has no item of that name
+        c10-n71: …q: Strategic Intent and Direction’ attaching [Paper SPG], 9 June 2003, ‘UK contribution to Iraq: stra…
+  "Phase IV Planning" (1): Wikidata has no item of that name
+        c09-n43: …215] Minute Reith to COSSEC, 21 March 2003, ‘[Phase IV Planning] – Taking Stock’.
+  "Planning Update" (1): Wikidata has no item of that name
+        c09-n84: …tributed], 28 February 2003, ‘Iraq: Military [Planning Update] – 28 February 2003’.
+  "Poffley" (1): Wikidata has no item of that name
+        c10-n225: [274] Minute [Poffley] to PSSC/SofS [MOD], 17 May 2007, ‘CDS visit …
+  "Policy Unit" (1): Wikidata has no item of that name
+        c10-p04: …ding Mr Blair, Sir Kevin Tebbit and the Iraq [Policy Unit], had recognised the seriousness of that risk…
+  "Possible Scenarios" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p48: …aqi Use of Chemical and Biological Weapons – [Possible Scenarios]’, which had been commissioned to address sce…
+  "PPVs" (1): Wikidata has no item of that name
+        c12-p214: …ate medium weight Protected Patrol Vehicles ([PPVs]) and the failure to meet the needs of UK for…
+  "President of the Republic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n391: …Iraq – Interview given by M. Jacques Chirac, [President of the Republic], to French TV (10 March 2003)’.
+  "President Ricardo Lagos" (1): Wikidata has no item of that name
+        c03-p294: 183. During Sir David’s visit to Chile, [President Ricardo Lagos] repeated his concerns, including the difficu…
+  "President Welcomes Aid Workers Rescued" (1): Wikidata has no item of that name
+        c03-n70: [16] The White House, 26 November 2001, The [President Welcomes Aid Workers Rescued] from Afghanistan.
+  "Press Conference Secretary of State Colin L Powell" (1): Wikidata has no item of that name
+        c03-n220: [49] US Department of State Press Release, [Press Conference Secretary of State Colin L Powell], Washington, 19 December 2002.
+  "Press Release" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n10: [2] UN Security Council [Press Release], 17 December 1999, Security Council Establis…
+  "Prime Minister Ayad Allawi" (1): Wikidata has no item of that name
+        c10-p114: …nciliation”), provision of direct support to [Prime Minister Ayad Allawi] and better use of local media to transmit a …
+  "Prime Minister Ibrahim Ja’afari" (1): Wikidata has no item of that name
+        c10-p184: …e risk of civil war had been acknowledged by [Prime Minister Ibrahim Ja’afari] in the wake of the bombing of the al-Askari …
+  "Prime Minister Ja’afari" (1): Wikidata has no item of that name
+        c10-p186: …1637 (2005). The exchange of letters between [Prime Minister Ja’afari] and the President of the Security Council wh…
+  "Prime Minister Maliki" (1): Wikidata has no item of that name
+        c10-p235: 784. In March 2008, [Prime Minister Maliki] instigated the Charge of the Knights to tack…
+  "Prime Ministers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p38: …of the Prime Minister, and will vary between [Prime Ministers] and Presidents. In relation to Iraq, Mr Blai…
+  "Production of the CPA" (1): Wikidata has no item of that name
+        c10-p57: • [Production of the CPA]’s ‘Vision for Iraq’ and ‘Achieving the Visio…
+  "Protected Patrol Vehicles" (1): Wikidata has no item of that name
+        c12-p214: • Delays in providing adequate medium weight [Protected Patrol Vehicles] (PPVs) and the failure to meet the needs of …
+  "Provincial Assemblies" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p129: …s for the Transitional National Assembly and [Provincial Assemblies] took place across Iraq. Security arrangement…
+  "Provincial Transfer" (1): Wikidata has no item of that name
+        c10-p159: …based, was emphasised by the ‘Conditions for [Provincial Transfer]’ published by the Joint Iraqi/MNF Committee …
+  "Regarding Weapons of Mass Destruction" (1): Wikidata has no item of that name
+        c08-p103: …telligence Capabilities of the United States [Regarding Weapons of Mass Destruction]. Reporting to President Bush, the Commission…
+  "Rehabilitation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p45: … set up the Ad Hoc Ministerial Group on Iraq [Rehabilitation] (AHMGIR), chaired by Mr Straw, to oversee th…
+  "Response of the Secretary of State" (1): Wikidata has no item of that name
+        c13-n43: …mber 2003, The Decision to go to War in Iraq [Response of the Secretary of State] for Foreign and Commonwealth Affairs, Novemb…
+  "Saddam Under the Spotlight" (1): Wikidata has no item of that name
+        c03-n90: …20] JIC Assessment, 27 February 2002, ‘Iraq: [Saddam Under the Spotlight]’.
+  "Sanctions Eroding" (1): Wikidata has no item of that name
+        c03-n38: …ssessment, 14 February 2001, ‘Iraq: Economic [Sanctions Eroding]’.
+  "SBMR-I Hauldown Report" (1): Wikidata has no item of that name
+        c10-n124: …ort McColl to CDS and CJO, 20 October 2004, ‘[SBMR-I Hauldown Report] – Lt Gen McColl’.
+  "SBMR-I Weekly Report" (1): Wikidata has no item of that name
+        c10-n185: [263] Minute Houghton to CDS, 5 March 2006, ‘[SBMR-I Weekly Report] (201) 5 March 06’.
+  "Secretary of the Cabinet" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p89: “... each of us, as [Secretary of the Cabinet], has been constantly conscious of his respon…
+  "Secretary Rice" (1): Wikidata has no item of that name
+        c10-p179: … British Ambassador to the US, reported that [Secretary Rice] had asked him “to tell her honestly whether …
+  "Security Committee Report" (1): Wikidata has no item of that name
+        c04-n126: … Government Response to the Intelligence and [Security Committee Report] on Iraqi Weapons of Mass Destruction – Intel…
+  "Security Council Establishes New Monitoring Commission For" (1): Wikidata has no item of that name
+        c03-n10: …ity Council Press Release, 17 December 1999, [Security Council Establishes New Monitoring Commission For] Iraq Adopting Resolution 1284 (1999) By Vote…
+  "Security Council Member States" (1): Wikidata has no item of that name
+        c03-p355: …r support between London and the capitals of [Security Council Member States].
+  "Senior Ministers" (1): Wikidata has no item of that name
+        c12-p118: • [Senior Ministers] should have considered the question posed in…
+  "September Assessment" (1): Wikidata has no item of that name
+        c08-p95: …eassessment of the JIC judgements, and the 9 [September Assessment] and the 24 September dossier provided part o…
+  "September JIC Assessment" (1): Wikidata has no item of that name
+        c08-p48: 529. The dossier drew on the 9 [September JIC Assessment], ‘Iraqi Use of Chemical and Biological Weapo…
+  "Shawforce Jan-Aug" (1): Wikidata has no item of that name
+        c10-n230: …hton, 14 August 2007, ‘Post operation report [Shawforce Jan-Aug] 07’.
+  "Shia Area of Operations" (1): Wikidata has no item of that name
+        c10-p03: …e of law and order. Within its predominantly [Shia Area of Operations], the UK assumed that risks to Coalition Forc…
+  "Side-Statement" (1): Wikidata has no item of that name
+        c03-n425: …York to FCO London, 13 March 2003, ‘Iraq: UK [Side-Statement]’.
+  "Spanish Draft Resolution" (1): Wikidata has no item of that name
+        c03-n271: …n, 25 February 2003, ‘Iraq: Tabling of US/UK/[Spanish Draft Resolution]: Draft Resolution’.
+  "Special Representatives" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p51: …heavily on the personal impact of successive [Special Representatives] and British Ambassadors to Iraq and the rela…
+  "Standardisation" (1): no candidate fits: Q123144380 Standardisation Testing and Quality Certification (undated and little known (1 sitelinks): a namesake)
+        c13-p121: …to deploy civilian staff in different roles. [Standardisation] of all aspects of those deployments may not …
+  "Standardising" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p124: 907. [Standardising] tour lengths for civilians deployed by diffe…
+  "Start of Prime Minister Maliki" (1): Wikidata has no item of that name
+        c14-v20: 25 March              [Start of Prime Minister Maliki]’s Charge of the Knights 18 December         …
+  "State of the Insurgency" (1): Wikidata has no item of that name
+        c10-n132: …51] JIC Assessment, 6 April 2005, ‘Iraq: The [State of the Insurgency]’.
+  "State of the Union Address" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n81: …hite House, 29 January 2002, The President’s [State of the Union Address].
+  "Steady State Criteria" (1): Wikidata has no item of that name
+        c10-p125: …ing that “we are not on track to deliver the [Steady State Criteria] (SSC) before the UN mandate expires, or even…
+  "Stocktake" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n53: … McKane to Manning, 18 September 2001, ‘Iraq [Stocktake]’.
+  "Strategic Overwatch" (1): Wikidata has no item of that name
+        c10-p116: …awal in 2006, to be followed by a period of “[Strategic Overwatch]”.
+  "STRATEGY POST-CPA" (1): Wikidata has no item of that name
+        c10-p110: UK INFLUENCE ON US [STRATEGY POST-CPA]
+  "Summit Meeting" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n455: …r Manning to McDonald, 16 March 2013, ‘Iraq: [Summit Meeting] in the Azores: 16 March’.
+  "Technical Directorate of the Defence Intelligence Staff" (1): Wikidata has no item of that name
+        c08-p51: …l and chemical section in the Scientific and [Technical Directorate of the Defence Intelligence Staff]) of 19 September and that written by the che…
+  "Telephone Call" (1): no candidate fits: Q64527736 Telephone Call (undated and little known (0 sitelinks): a namesake)
+        c03-n211: …cDonald, 16 December 2002, ‘Prime Minister’s [Telephone Call] with President Bush, 16 December’.
+  "Throughout February" (1): Wikidata has no item of that name
+        c12-p52: • [Throughout February], the divisions in the Security Council widen…
+  "Transfer Security Responsibility" (1): Wikidata has no item of that name
+        c10-p159: …ublished by the Joint Iraqi/MNF Committee to [Transfer Security Responsibility], and by Dr Reid, who told DOP(I) that “succe…
+  "UK-based" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p223: …he Government recognised its duty of care to [UK-based] and locally engaged civilians in Iraq. A sig…
+  "UN-agreed" (1): Wikidata has no item of that name
+        c03-p26: • there is a [UN-agreed] timetable for the lifting of sanctions. Sadd…
+  "UN-led" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p20: …ed to persuade the US of the advantages of a [UN-led] interim administration, the UK had set the l…
+  "UN-led Interim Administration" (1): Wikidata has no item of that name
+        c09-n35: …002, ‘Interim Administrations in Iraq: Why a [UN-led Interim Administration] would be in the US interest’.
+  "Unfortunately" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p386: “[Unfortunately], the French position had, if anything, got h…
+  "Urgent Operational Requirements" (1): Wikidata has no item of that name
+        c12-p206: • The arrangements for funding military [Urgent Operational Requirements] and other military costs worked as intended,…
+  "US-led Coalition Provisional Authority" (1): Wikidata has no item of that name
+        c12-p182: • The [US-led Coalition Provisional Authority] excluded the UK from discussions on oil poli…
+  "We Cannot Win the Second Resolution" (1): Wikidata has no item of that name
+        c03-n400: …rime Minister, 11 March 2003, ‘Iraq: What if [We Cannot Win the Second Resolution]?’
+  "We’ve" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p218: “[We’ve] got what we need now, to show America that S…
+  "Weapons Inspections" (1): Wikidata has no item of that name
+        c12-p68: …ts on ‘Iraq’s Weapons of Mass Destruction’, ‘[Weapons Inspections]’ and ‘Abuse of Human Rights’ was postponed u…
+  "Wechsberg" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n194: [42] Letter [Wechsberg] to Watkins, 31 October 2002, ‘Iraq: Military…
+  "Why Saddam" (1): Wikidata has no item of that name
+        c03-p176: 117. On the question “[Why Saddam]?”, Mr Blair said that two things about Sadda…
+  "WMD Declaration" (1): Wikidata has no item of that name
+        c03-n215: …ember 2002, ‘An Initial Assessment of Iraq’s [WMD Declaration]’.
+  "Written Ministerial Statement" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p227: 145. The UK objectives were published in a [Written Ministerial Statement] by Mr Straw on 7 January.[53] The “prime obj…
+  "Your Visit" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-n163: …anning to Prime Minister, 8 September 2002, ‘[Your Visit] to Camp David on 7 September: Conversation w…

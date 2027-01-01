@@ -51,6 +51,13 @@
 //          page's divisions (<div class="courtopinion">) go, and a <blockquote> is a paragraph of its own, as {{quote|…}}
 //          is (wikisource.mjs). The Acts of Congress (the Homestead and Dawes Acts, the same day): {{PD-USGov}} goes,
 //          and so does the page's gallery of pictures of the enrolled sheets, with the heading over it.
+//          Since 1 January 2027 (the peace treaties of 1919 and 1920, a Part a page), four settings an entry switches on:
+//          `headingStops`, true: each wiki heading ("== Article 27 ==") a paragraph of its own, closed by a stop as the
+//          print closes it; an item of `more` may be { typed: '<file>' }, a Part the site does not give, typed in
+//          bibliotheca/scripts/typed in the shape the layouts read and set in its place among the pages; `typedFirst`,
+//          such a file set before the first page (the preamble and Part I); `typedTables`,
+//          the file there of the work's tables as the print sets them (a blank line between two), each put where the page
+//          has its own table, in the same order and number.
 //   marxists  the book's words, page by page in the order web.pages lists them (each kept as cache/web-<slug>-<page>.html,
 //          fetched one at a time, three seconds apart): the chapter's heading on two lines ("CHAPTER XX", its title), its
 //          paragraphs, a line of a quotation or a signature set apart by a line break a paragraph of its own; the book's
@@ -58,6 +65,9 @@
 //          "[n]" the site's (the print has asterisks); nothing of the site's: its headers, links, pictures and the notes
 //          web.notesOut names (a transcriber's own), each with its mark. The site's " – " is the print's "—".
 // A page whose shape is not the one expected stops the build.
+//   govuk-pdf  (1 January 2027: the Executive Summary of the Report of the Iraq Inquiry) a born-digital PDF on GOV.UK, its text
+//          taken from the PDF's own layer into bibliotheca/scripts/typed/<web.typed> and checked against it at every
+//          build as an Act's typing is (next).
 //   legislation-pdf  (24 December 2026: the Importation Act 1846) an Act of which legislation.gov.uk gives no text,
 //          only the original print PDF of the Act as enacted, four scanned pages whose text layer is the scanner's OCR
 //          (the duties' figures missing from it, the side notes run into the lines, "Bm An DOco'"). Its words are
@@ -192,7 +202,7 @@ export function reaganText(html) {
 }
 
 /** A Wikisource page's text (see the header) from its wikitext. */
-export function wikisourcePageText(wikitext, { marks = null } = {}) {
+export function wikisourcePageText(wikitext, { marks = null, headingStops = false, tables = null } = {}) {
   let s = String(wikitext);
   if (marks) s = s.replace(new RegExp(marks.source, 'g'), ' ');
   // the templates round the text, each a balanced {{…}} (the header runs over lines)
@@ -217,8 +227,14 @@ export function wikisourcePageText(wikitext, { marks = null } = {}) {
   s = s.replace(/^:*\{\|[^\n]*\n([\s\S]*?)\n\|\}[^\n]*$/gm, (m, body) => {
     const rows = [];
     for (const l of body.split('\n')) { if (/^\|-/.test(l)) rows.push([]); else if (/^\|/.test(l)) (rows.at(-1) || rows[rows.push([]) - 1]).push(decode(plain(l.slice(1))).trim()); }
+    if (tables) { // (`typedTables`: the print's own table in the place of the page's)
+      if (!tables.length) throw new Error('Wikisource: the pages have more tables than `typedTables` holds');
+      kept.push(tables.shift());
+      return `\n\n\u0003${kept.length - 1}\u0003\n\n`;
+    }
     return keep(rows);
   });
+  if (headingStops) s = s.replace(/^(={2,})[ \t]*([^\n]*?)[ \t]*\1[ \t]*$/gm, (m, e, h) => `\n\n${h.replace(/\.$/, '')}.\n\n`);
   // a run of lines each an {{rh|…}} (see the header): a table of their rows, the empty places left out
   s = s.replace(/(?:^\{\{rh\|[^{}\n]*\}\}[ \t]*\n(?:[ \t]*\n)*)+/gm, run => keep(run.split('\n').filter(l => l.trim())
     .map(l => l.trim().slice(5, -2).split('|').map(c => decode(plain(c)).trim()).filter(Boolean))));
@@ -273,7 +289,7 @@ async function fetched(web, file, refresh) {
       return { title, revision, text: page.revisions[0].slots.main.content };
     };
     const first = await read(web), more = [];
-    for (const p of web.more || []) { await new Promise(r => setTimeout(r, 1000)); more.push(await read(p)); }
+    for (const p of (web.more || []).filter(x => !x.typed)) { await new Promise(r => setTimeout(r, 1000)); more.push(await read(p)); }
     writeFileSync(file, JSON.stringify({ ...first, ...(more.length ? { more } : {}) }));
     return readFileSync(file, 'utf8');
   }
@@ -292,10 +308,13 @@ export function textOf(web, raw) {
   if (web.site === 'wikisource') {
     const page = JSON.parse(raw), more = page.more || [];
     // (the pages kept must be the entry's, first and after it, each at its revision)
-    const want = [{ title: web.title, revision: web.revision }, ...(web.more || [])];
+    const list = [...(web.typedFirst ? [{ typed: web.typedFirst }] : []), { title: web.title, revision: web.revision }, ...(web.more || [])], want = list.filter(w => !w.typed);
     const got = [page, ...more];
     if (got.length !== want.length || want.some((w, i) => got[i].title !== w.title || got[i].revision !== w.revision)) throw new Error('Wikisource: the pages kept are not the entry’s (read them again: --refresh)');
-    const texts = got.map(p => wikisourcePageText(p.text, { marks: web.marks }).text.trim());
+    const typed = name => readFileSync(join(TYPED, name), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').trim();
+    const tables = web.typedTables ? typed(web.typedTables).split(/\n\s*\n/) : null;
+    const texts = list.map(w => (w.typed ? typed(w.typed) : wikisourcePageText(got.shift().text, { marks: web.marks, headingStops: web.headingStops, tables }).text.trim()));
+    if (tables?.length) throw new Error(`Wikisource: ${tables.length} of the tables of ${web.typedTables} have no table on the pages`);
     return { text: `${texts.join('\n\n')}\n`, left: [] };
   }
   if (web.site === 'legislation') return legislationText(raw);
@@ -350,7 +369,7 @@ export async function sourceOf(entry, file, { refresh = false } = {}) {
     writeFileSync(file, `${texts.join('\n\n')}\n`);
     return readFileSync(file, 'utf8');
   }
-  if (entry.web.site === 'legislation-pdf') {
+  if (entry.web.site === 'legislation-pdf' || entry.web.site === 'govuk-pdf') {
     const text = await typedActText(entry.web, file.replace(/\.txt$/, '.pdf'), refresh);
     writeFileSync(file, text);
     return text;

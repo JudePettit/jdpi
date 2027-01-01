@@ -24,6 +24,8 @@ import { bismarckEntry } from './bismarck-memoirs.mjs';
 import NAMES_BISMARCK_1 from './bismarck-names-1.mjs';
 import NAMES_BISMARCK_2 from './bismarck-names-2.mjs';
 import { TROTSKY_MENDS, TROTSKY_TITLES } from './trotsky-my-life.mjs';
+import { NEUILLY_FIX } from './treaty-of-neuilly.mjs';
+import { SEVRES_FIX } from './treaty-of-sevres.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -670,6 +672,43 @@ function licensedPaper({ slug, title, author, coauthors = [], work, era, publish
     decisions,
   };
 }
+/* The licence route's second licence (1 January 2027: the Executive Summary of the Report of the Iraq Inquiry): the United
+   Kingdom's Open Government Licence, version 3.0, which the imprint of a Crown publication states. Its own page (read 1 January
+   2027, its address below) lets anyone copy, publish, adapt and exploit the information, commercially too, provided its source is
+   acknowledged and, where possible, the licence linked; where the publisher gives no attribution statement of its own the words are
+   "Contains public sector information licensed under the Open Government Licence v3.0."; and it does not cover "third party rights
+   the Information Provider is not authorised to license", nor personal data, crests or any suggestion of official status. An entry
+   of this kind stands on the Books shelf (it is no journal's paper, and has no DOI); its record has the shape a paper's has, its
+   attribution with the publication's page (url) where a paper's has its DOI, and the licence's own sentence (statement). */
+export const OGL = { name: 'OGL v3.0', version: '3.0', url: 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/',
+  attribution: 'Contains public sector information licensed under the Open Government Licence v3.0.' };
+function crownLicence({ title, authors, citation, year, url, copyright, page, read, statement, also, thirdParty, changes }) {
+  const day = new Date(`${read}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return {
+    licence: { name: OGL.name, version: OGL.version, url: OGL.url, statement, page, read, also },
+    attribution: { authors, title, citation, year, url, copyright, statement: OGL.attribution, licence: OGL.url, changes },
+    basis: `Used under the United Kingdom’s Open Government Licence, version 3.0 (${OGL.url}), which the publication’s own imprint states (${page}, read ${day}): “${statement}” “${also}” `
+      + `${thirdParty} The licence lets anyone copy, publish and adapt the work, commercially too, provided its source is acknowledged and the licence linked; it covers no `
+      + 'personal data, crests or third party’s rights, and gives no official status: neither the Inquiry nor the Crown endorses Vitruvian Manager or this use. The work is in copyright; no term is claimed to have run.',
+    checked: read,
+  };
+}
+/** The reasons for a work under the Open Government Licence, or a throw: the licence of version 3.0 at its own address, the
+    statement as the publication's imprint gives it, the page and the day; the attribution whole, and the entry's own. */
+function oglReasons(entry) {
+  const r = entry.rights, l = r.licence, a = r.attribution;
+  const fail = why => { throw new Error(`${entry.slug}: ${why}`); };
+  if (entry.paper || shelfFor(entry) !== 'books') fail('a work under the Open Government Licence stands on the Books shelf, and is no journal’s paper');
+  if (l.version !== OGL.version || l.url !== OGL.url) fail(`the licence's address must be ${OGL.url}`);
+  if (!/Open Government Licence v3\.0/.test(l.statement || '')) fail('the statement as read must name the Open Government Licence v3.0');
+  if (!/^https:\/\/([\w-]+\.)*gov\.uk\//.test(l.page || '') || !/^\d{4}-\d{2}-\d{2}$/.test(l.read || '')) fail('the licence needs the page it was read on, the government’s own, and the day');
+  if (!a || typeof a !== 'object') fail('no attribution (rights.attribution)');
+  for (const k of ['authors', 'title', 'citation', 'year', 'url', 'copyright', 'statement', 'licence', 'changes']) if (a[k] == null || a[k] === '' || (Array.isArray(a[k]) && !a[k].length)) fail(`the attribution has no ${k}`);
+  if (JSON.stringify(a.authors) !== JSON.stringify([entry.author?.name])) fail(`the attribution’s authors (${a.authors.join(', ')}) are not the entry’s (${entry.author?.name})`);
+  if (a.title !== entry.title || a.year !== entry.published || a.url !== entry.web?.url || a.licence !== l.url || a.statement !== OGL.attribution) fail('the attribution’s title, year, page, licence and statement must be the entry’s');
+  if (!r.basis || !r.checked) fail('the rights finding needs a basis in words and the date it was checked');
+  return [`${l.name} (${l.url}), stated on ${l.page}, read ${l.read}`, `credited to ${a.authors.join(', ')}, ${a.citation}, ${a.url}`];
+}
 const NOT_CC_BY = /non-?commercial|no-?deriv|share-?alike|\bBY-(?:NC|ND|SA)\b|\/by-(?:nc|nd|sa)\b/i;
 /** The licence route's reasons, or a throw: the licence is CC BY of a version, at its own address, its statement as read
     names the Creative Commons Attribution licence and no other term, with the page and the day; the attribution has
@@ -679,6 +718,7 @@ export function licenceReasons(entry) {
   const fail = why => { throw new Error(`${entry.slug}: ${why}`); };
   if (!l || typeof l !== 'object') fail('no licence (rights.licence)');
   if (['us', 'uk', 'eu', 'usGovernment'].some(k => k in r)) fail('a work under a licence states no public-domain finding (rights.us, uk, eu or usGovernment): it passes by one route, not both');
+  if (l.name === OGL.name) return oglReasons(entry);
   const v = String(l.name || '').match(/^CC BY (\d\.\d)$/)?.[1];
   if (!v || l.version !== v) fail(`the licence "${l.name}" is not CC BY of a version (only CC BY qualifies; its version must be given)`);
   if (l.url !== ccBy(v)) fail(`the licence's address must be ${ccBy(v)}`);
@@ -16750,6 +16790,500 @@ export const SHELF = [
     },
   }),
   {
+    // The Parliament Act 1911 (1 & 2 Geo. 5 c. 13), "An Act to make provision with respect to the powers of the House of
+    // Lords in relation to those of the House of Commons, and to limit the duration of Parliament", given the Royal Assent
+    // on 18 August 1911 (the date the Act prints after its title), as enacted: not the text as the Parliament Act 1949 and
+    // later Acts amended it. English Wikisource types it from the King's Printer's copy (Eyre and Spottiswoode, Ltd., for
+    // Rowland Bailey, the King's Printer of Acts of Parliament), the PDF legislation.gov.uk keeps, whose pages 3 to 5 are
+    // the Act. That PDF has no text layer, so the typing was read whole against its three page images by eye (at 960 px,
+    // the two doubtful words at 1,920; 1 January 2027): two slips, put right below (`fix`).
+    // Its maker is the Parliament of the United Kingdom, as a body (author.role "body"), and its term is the Act's own
+    // (rights.official), as the Importation Act 1846's.
+    slug: 'parliament-act-1911',
+    title: 'The Parliament Act 1911 (18 August 1911)',
+    author: { name: 'The Parliament of the United Kingdom', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q15080258, Parliament Act 1911 ("United Kingdom legislation", published 1911), read through the
+    // cast's client, 1 January 2027.
+    work: { qid: 'Q15080258', written: 1911, published: 1911 },
+    era: [1911, 1911],
+    wikisource: {
+      work: 'Parliament Act 1911',
+      index: 'Parliament Act 1911 (UKPGA Geo5-1-2-13 qp).pdf',
+      pages: '3-5',
+      read: '2027-01-01',
+      licence: 'English Wikisource, typed from the King’s Printer’s copy of the Act (1 & 2 Geo. 5 c. 13; Eyre and Spottiswoode, Ltd., for Rowland '
+        + 'Bailey, the King’s Printer of Acts of Parliament; its index page at Wikisource, revision 15268585), pages 3 to 5 of the scan, each marked '
+        + 'there as validated, and read here against the page images. The Act is in the public domain; the scan is legislation.gov.uk’s, which offers '
+        + 'it under the Open Government Licence v3.0; Wikisource and its contributors, whose own additions are under CC BY-SA 4.0, are credited for '
+        + 'the typing. The arrangement of sections, the side notes, the running heads and the printers’ imprint are left out, and so is Wikisource’s '
+        + 'own note on the Act of 1949.',
+    },
+    published: 1911,
+    edition: 'The Act as enacted, 1 & 2 Geo. 5 c. 13, in the King’s Printer’s copy (Eyre and Spottiswoode, Ltd., 1911)',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // No person's life measures the term: it runs from the Act (officialTerms).
+      official: [
+        // The Copyright, Designs and Patents Act 1988, s.164, with Schedule 1, paragraph 42(1). legislation.gov.uk answered
+        // "503: undergoing scheduled maintenance" on 1 January 2027 (04:36 to 05:00 UTC), so the rule is as the Bill of
+        // Rights' entry read it on that page on 23 December 2026.
+        { where: 'United Kingdom', ended: 1961, read: '2026-12-23', url: 'https://www.legislation.gov.uk/ukpga/1988/48/section/164',
+          rule: 'an Act of Parliament given the Royal Assent on 18 August 1911: under the Copyright, Designs and Patents Act 1988, section 164(2)(a), '
+            + 'which Schedule 1, paragraph 42(1), applies to existing Acts, its copyright subsisted until the end of 50 years from the end of the year of '
+            + 'the Royal Assent, so to the end of 1961' },
+        { where: 'Ireland', ended: 1981, read: '2027-01-01', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an Act names no author, an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related '
+            + 'Rights Act 2000, s.24(2)), so, made and printed in 1911, to 1981' },
+      ],
+      basis: 'An Act of Parliament is an official act and names no author: no life measures its term. The Parliament Act 1911 was given the Royal '
+        + 'Assent on 18 August 1911 and printed by the King’s Printer. In the United Kingdom its copyright (the Copyright, Designs and Patents Act '
+        + '1988, section 164(2)(a), which Schedule 1, paragraph 42(1), applies to existing Acts) lasted until the end of 50 years from the end of the '
+        + 'year of the Royal Assent, so to the end of 1961. In Ireland its term as an anonymous work (70 years after it was made available: Copyright '
+        + 'and Related Rights Act 2000, s.24(2)) ended in 1981. legislation.gov.uk offers the print under the Open Government Licence v3.0; and every work '
+        + 'published before 1931 is in the public domain in the United States (17 U.S.C. § 304).',
+      checked: '2027-01-01',
+    },
+    // No position: an Act is the act of its makers, not a work of argument by an author; the site's course does not name it
+    // (fe/learning, searched 1 January 2027), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // One chapter: the chapter number, the long title with the day of the Royal Assent, the recitals, the enacting words and
+    // the eight sections. Two slips of the typing are put right from the print: "Chairmen's Panel" (section 1(3), p. 4 of
+    // the print; typed "Chairman's") and "shall not be questioned" (section 3, p. 5; typed "he"). Section 4's words of
+    // enactment, set in from the margin in the print, are a paragraph.
+    layout: {
+      fix: [
+        ['from the Chairman’s Panel', 'from the Chairmen’s Panel'],
+        ['shall not he questioned', 'shall not be questioned'],
+        ['    “Be it enacted', '“Be it enacted'],
+      ],
+      opens: /^CHAPTER 13\.$/,
+      sections: [{ heading: /^CHAPTER 13\.$/, n: 1, title: 'The Parliament Act 1911', keep: true }],
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+    },
+    decisions: {
+      // ("the King’s most Excellent Majesty" of section 4’s formula is no College)
+      'King’s': null,
+      // The Act's two Houses and its Parliament, which the index holds, named as the Importation Act's are; "the King's
+      // most Excellent Majesty" who enacts it (c01-p06) is George V, King from 1910; the formula that section 4 sets for
+      // later Bills (c01-p17) means the King of their day, and stays plain.
+      'House of Lords': 'Q11007', 'House of Commons': 'Q11005', Parliament: 'Q11010', 'Houses of Parliament': 'Q11010',
+      'Lords Spiritual and Temporal': 'Q11007', Commons: 'Q11005',
+      ...at('King', 'Q269412', 'c01-p06'),
+      // "the Septennial Act, 1715", as the Act cites it, is the Act's own name for the Septennial Act 1715; "the Parliament
+      // Act, 1911" this Act's. The names the cast gives this book alone ("local": Wikidata does not give them the items).
+      'Septennial Act, 1715': 'Q7452260', 'Parliament Act, 1911': 'Q15080258', Speaker: 'Q464103', 'Chairmen’s Panel': 'Q7130822',
+    },
+  },
+  {
+    // The treaty that ended the war with Bulgaria (step 8, 1 January 2027), whole: the preamble, the thirteen parts with their
+    // annexes and tables, the signatures and the Protocol; its map is not in the text. Its makers are named as the Treaty of
+    // Versailles' are (role "parties"). Its articles run from 1 to 296 with none missing.
+    slug: 'treaty-of-neuilly',
+    title: 'The Treaty of Peace with Bulgaria (Treaty of Neuilly-sur-Seine, 1919)',
+    author: { name: 'The Allied and Associated Powers and Bulgaria', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // Wikidata Q269267, Treaty of Neuilly-sur-Seine ("1919 peace treaty between Bulgarian and the Allies after World War I",
+    // 27 November 1919), read through the cast's client, 1 January 2027.
+    work: { qid: 'Q269267', written: 1919, published: 1920 },
+    era: [1914, 1919],
+    // English Wikisource types Parts II to XI, Part XIII and the Protocol on a page each, with no scan. It gives no text
+    // of its own for Part I (the Covenant) and Part XII (Labour): each is a link to the Treaty of Versailles. Those two were made from
+    // the Treaty of Versailles' text (this shelf's treaty-of-versailles, chapters 1 and 13), read article by article against
+    // this treaty's print and put as the print has them, its article numbers with it; they, the preamble and the six tables
+    // were typed to scripts/typed (webtext.mjs, `typed`, `typedFirst`, `typedTables`).
+    web: {
+      site: 'wikisource', title: 'Treaty of Neuilly/Part II', revision: 13906648,
+      url: 'https://en.wikisource.org/w/index.php?oldid=13906648', read: '2027-01-01',
+      source: 'Wikisource', id: 'Treaty of Neuilly',
+      typedFirst: 'treaty-of-neuilly-1.txt', typedTables: 'treaty-of-neuilly-tables.txt', headingStops: true,
+      more: [
+        { title: 'Treaty of Neuilly/Part III', revision: 13897447 }, { title: 'Treaty of Neuilly/Part IV', revision: 13897069 },
+        { title: 'Treaty of Neuilly/Part V', revision: 13899375 }, { title: 'Treaty of Neuilly/Part VI', revision: 13894979 },
+        { title: 'Treaty of Neuilly/Part VII', revision: 13898543 }, { title: 'Treaty of Neuilly/Part VIII', revision: 13895090 },
+        { title: 'Treaty of Neuilly/Part IX', revision: 13894973 }, { title: 'Treaty of Neuilly/Part X', revision: 13899309 },
+        { title: 'Treaty of Neuilly/Part XI', revision: 13906945 }, { typed: 'treaty-of-neuilly-12.txt' },
+        { title: 'Treaty of Neuilly/Part XIII', revision: 13907498 }, { title: 'Treaty of Neuilly/Protocol', revision: 13906550 },
+      ],
+      licence: 'English Wikisource, Treaty of Neuilly, a text with no scan, one page to each Part (Part II, revision 13906648; III, 13897447; IV, '
+        + '13897069; V, 13899375; VI, 13894979; VII, 13898543; VIII, 13895090; IX, 13894973; X, 13899309; XI, 13906945; XIII, 13907498; the '
+        + 'Protocol, 13906550), put here as the print has it: the treaty as printed for the Parliament of Canada (Ottawa: J. de Labroquerie '
+        + 'Taché, 1920; Sessional Paper No. 42), read word by word from two copies; where the transcription and the reprint in the Carnegie Endowment’s '
+        + 'The Treaties of Peace 1919–1923, volume II (New York, 1924), agree against that print, their word stands. Parts I and XII, which the site gives only as links to the '
+        + 'Treaty of Versailles, were typed from that treaty’s text and read article by article against this print; the preamble, the tables and '
+        + 'the signatures were typed from the print. The treaty is in the public domain; Wikisource and its contributors, whose own additions are '
+        + 'under CC BY-SA 4.0, are credited for the typing. The headers, notes and links of their pages have been removed.',
+    },
+    published: 1920,
+    edition: 'the English text as printed for the Parliament of Canada, Ottawa, 1920; Parts I and XII from the text of the Treaty of Versailles, checked article by article against this print',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // An official act (rights.official; officialTerms): no person's life measures the term.
+      official: [
+        // The rules as the Treaty of Versailles' entry read them on 17 December 2026: legislation.gov.uk answered "503:
+        // undergoing scheduled maintenance" on 1 January 2027.
+        { where: 'United Kingdom', ended: 1970, read: '2026-12-17', url: 'https://www.legislation.gov.uk/ukpga/1988/48/schedule/1/paragraph/41',
+          rule: 'a work of the Crown published in 1920: under the Copyright, Designs and Patents Act 1988, Schedule 1, paragraph 41(2)(a), the Crown '
+            + 'copyright in a published literary work lasted until it would have expired under the Copyright Act 1956, section 39, fifty years from '
+            + 'the end of the year of first publication, so to the end of 1970 (were it a work of unknown authorship instead, its longest term, 70 years '
+            + 'from the end of the year in which it was made available, s.12(3) of the 1988 Act, ended in 1990)' },
+        { where: 'Ireland', ended: 1990, read: '2027-01-01', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)); as a '
+            + 'work of a Government its term was shorter, 50 years from the end of the year in which it was made (s.191)' },
+      ],
+      basis: 'A treaty is an official act and names no author: no life measures its term. It was signed on 27 November 1919, and this English text was '
+        + 'published in 1920. In the United Kingdom, as a work of the Crown published before the Copyright, Designs and Patents Act 1988, its copyright '
+        + 'lasted, by that Act’s Schedule 1, paragraph 41(2)(a), only until it would have expired under the Copyright Act 1956, section 39: fifty years '
+        + 'from the end of the year of first publication, so to the end of 1970 (and the longest term the 1988 Act gives a work of unknown authorship, '
+        + '70 years from the end of the year in which it was made available, s.12(3), would have ended in 1990). In Ireland its term (70 years after it '
+        + 'was made available: Copyright and Related Rights Act 2000, s.24(2)) ended in 1990; as a work of a Government (s.191) it ended sooner; and every '
+        + 'work published before 1931 is in the public domain in the United States (17 U.S.C. § 304).',
+      checked: '2027-01-01',
+    },
+    // No position: a treaty is an act of its parties, not a work of argument by an author; the site's course does not name
+    // it (fe/learning, searched 1 January 2027), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The thirteen parts are its chapters; the title, the Powers and their plenipotentiaries before Part I are chapter 0, as in the Treaty
+    // of Versailles. The Protocol closes Part XIII, after the signatures, as the print has it. The mends are the work's own file's.
+    layout: {
+      fix: NEUILLY_FIX,
+      opens: /^PART [IVX]+\b/,
+      front: { title: 'The Powers and their plenipotentiaries', pieces: [] },
+      chapter: { heading: /^PART ([IVX]+)\.? (.+)$/, title: 'line', label: 'Part', count: 13 },
+      tables: 'gaps',
+      lower: ['clauses', 'navigation'],
+      proper: ['League', 'Nations', 'Bulgaria'],
+    },
+    decisions: {
+      // The states of 1919 by the items of their day, as the Treaty of Versailles' entry sends them (its comments give the
+      // reasons): Bulgaria the kingdom, Germany the republic the treaty of 28 June 1919 binds, but the Empire where the
+      // preamble speaks of the war.
+      Japan: 'Q188712', 'Great Britain': 'Q174193', India: 'Q129286', Turkey: 'Q12560', Poland: 'Q207272', France: 'Q70802', 'French Republic': 'Q70802',
+      Hungary: 'Q171150', Bulgaria: 'Q147909', 'Bulgarian Monarchy': 'Q147909', Greece: 'Q209065', Serbia: 'Q241748', Egypt: 'Q370173', Morocco: 'Q907234',
+      Roumania: 'Q203493', Persia: 'Q63158027', 'South Africa': 'Q193619', Rome: 'Q220', Washington: 'Q61', Austria: 'Q518101', China: 'Q13426199',
+      Siam: 'Q869', 'Czecho-Slovak State': 'Q33946', 'Serb-Croat-Slovene State': 'Q15102440',
+      ...at('Germany', 'Q43287', 'c00-p10'),
+      'Bulgarian Government': 'Q147909', 'French Government': 'Q70802', 'Turkish Government': 'Q12560',
+      ...untag(...LIBERTY_IDIOMS, 'paper', 'States', 'Republic', 'Labour', 'Kosovo', 'Athens'), // Kosovo: the village by Bregovo (c02-p05); Athens: in the treaty of 1913's name
+      ...at('Russia', 'Q34266', 'c09-p108#2', 'c09-p110#2'), ...at('liberty', null, 'c10-p02', 'c11-p19'), ...at('Balkan War', 'Q177918', 'c08-p32'), 'Monroe doctrine': 'Q181026', Geneva: 'Q71', 'European Commission': 'Q1377293',
+      // The treaty's own bodies and sides, as in the Treaty of Versailles; the armistice is Bulgaria's own, of 29 September
+      // 1918 (the Armistice of Salonica), and the League's Covenant Part I.
+      'Allied and Associated Powers': 'Q215669', 'Principal Allied and Associated Powers': 'Q215669', League: 'Q38130', Covenant: 'Q1769635',
+      Armistice: 'Q2540011',
+      // Its ideas, by the items the Treaty of Versailles' entry read: reparation is war reparations, but not the Covenant's
+      // reparation for a breach of an obligation (c01-p56), nor the restitution and reparation of Russia's rights (c03-p77);
+      // the mandate that of Article 22, not the Danube's of 1878; the customs tariff, not the tariffs of the railways and ports.
+      reparation: 'Q194181', reparations: 'Q194181', ...at('reparation', null, 'c01-p56', 'c03-p77', 'c11-p55'), ...at('reparations', null, 'c11-p83'),
+      arbitration: 'Q207946', ...at('mandate', 'Q426759', 'c01-p94', 'c01-p98'), ...at('mandates', 'Q426759', 'c01-p100'),
+      ...at('tariff', 'Q52389', 'c09-p07'), ...at('tariffs', 'Q52389', 'c09-p54#1', 'c09-p54#2'),
+      'most favoured nation': 'Q827518', colonies: 'Q133156', ...at('Colony', 'Q133156', 'c01-p05', 'c09-p134'), 'international law': 'Q4394526',
+      ...at('Protectorate', 'Q164142', 'c09-p134'), ...at('Protectorate', null, 'c03-p85', 'c03-p88'),
+      // The treaties it names, each by its year: of Constantinople, 1913 (Articles 141 and 142); of Bucharest and Brest-Litovsk,
+      // 1918 (Article 143); of Berlin, 1878; of Paris, 20 November 1815. The Treaty of Peace with Germany, of 28 June 1919, is the
+      // Treaty of Versailles; with Austria, of 10 September 1919, the Treaty of Saint-Germain.
+      'Treaty of Constantinople': 'Q269606', ...at('Treaties of Bucharest', 'Q165755', 'c08-p37'), ...at('Brest-Litovsk', 'Q122371', 'c08-p37'),
+      ...at('Brest-Litovsk Treaties', 'Q122371', 'c03-p76'), 'Treaty of Berlin': 'Q1048169', 'Treaty of Paris': 'Q233688', 'Treaty of Peace with Germany': 'Q8736', 'Treaty with Austria': 'Q192924',
+      // Names the cast feeds (bibliotheca/data/cast/treaty-of-neuilly.json), and those it keeps to this book ("local": the forms the
+      // preamble, the signatures and the frontier's article give, which Wikidata does not give their items).
+      'Opium Convention': 'Q751398', 'New York': 'Q60',
+      Klotz: 'Q179586', 'L.-L. Klotz': 'Q179586', 'Venisélos': 'Q205545', 'Elefthérios Venisélos': 'Q205545', 'Elefthérios Venizelos': 'Q205545', Coanda: 'Q515187',
+      Heuvel: 'Q142627', 'J. van den Heuvel': 'Q142627', 'Affonso Costa': 'Q383401', 'Affonso da Costa': 'Q383401', 'Abdul Hadi Aouni': 'Q2874705', 'Aouni Abdul-Hadi': 'Q2874705',
+      'Rustem Haïdar': 'Q22948760', 'Highness Prince Charoon': 'Q6581535', 'R. A. Blankenberg': 'Q2137951', 'G. de Martino': 'Q5557882',
+      'Rolin-Jacquemyns': 'Q1287604', 'Vikyuin Wellington Koo': 'Q317462', 'Ladislas Grabski': 'Q470954', 'L. Grabski': 'Q470954', 'Stanislas Patek': 'Q7599204', 'St. Patek': 'Q7599204',
+      'Victor Antonesco': 'Q6271083', 'Al. Stamboliiski': 'Q313535',
+      'Mesta Karasu': 'Q193904', 'Mesta-Karasu': 'Q193904', Slivnica: 'Q406470', Trn: 'Q406863', Sofiya: 'Q472', 'Jisr Mustafa Pasha': 'Q405789', 'Belashitza Planina': 'Q587149',
+      'Ograjden Planina': 'Q2381742', 'Males Planina': 'Q2377452', 'Ruj Planina': 'Q202098',
+      // (a convention of no title, and the style before Sir Eric Drummond's name, left standing once the names beside them are links)
+      ...untag('International Convention', 'Honourable Sir'),
+    },
+  },
+  {
+    // The treaty of peace signed for the Ottoman Empire at Sèvres and never ratified (step 8, 1 January 2027), whole: the
+    // preamble, the thirteen parts with their annexes and tables, and the signatures; its maps are not in the text. Its
+    // makers are named as the Treaty of Versailles' are (role "parties"), by the words of its own preamble ("the Allied
+    // Powers, of the one part; and Turkey, of the other part"). Its articles run from 1 to 433 with none missing.
+    slug: 'treaty-of-sevres',
+    title: 'The Treaty of Peace with Turkey (Treaty of Sèvres, 1920)',
+    author: { name: 'The Allied Powers and Turkey', qid: null, born: null, died: null, role: 'parties' },
+    translator: null,
+    // Wikidata Q182515, Treaty of Sèvres ("peace treaty between the Ottoman Empire and the Allied Powers at the end of World War I",
+    // 10 August 1920), read through the cast's client, 1 January 2027.
+    work: { qid: 'Q182515', written: 1920, published: 1920 },
+    era: [1914, 1920],
+    // English Wikisource types Parts II to XI, Part XIII and the signatures on a page each, with no scan. It gives no text of
+    // its own for Part I (the Covenant) and Part XII (Labour): each is a link to the Treaty of Versailles. Those two were made
+    // from the Treaty of Versailles' text (this shelf's treaty-of-versailles, chapters 1 and 13), read article by article
+    // against this treaty's print and put as the print has them, its article numbers with it; they and the preamble were
+    // typed to scripts/typed (webtext.mjs, `typed`, `typedFirst`), and the four tables stand in the mends.
+    web: {
+      site: 'wikisource', title: 'Treaty of Sèvres/Part II', revision: 13904940,
+      url: 'https://en.wikisource.org/w/index.php?oldid=13904940', read: '2027-01-01',
+      source: 'Wikisource', id: 'Treaty of Sèvres',
+      typedFirst: 'treaty-of-sevres-1.txt', headingStops: true,
+      more: [
+        { title: 'Treaty of Sèvres/Part III', revision: 15149019 }, { title: 'Treaty of Sèvres/Part IV', revision: 13903911 },
+        { title: 'Treaty of Sèvres/Part V', revision: 13902327 }, { title: 'Treaty of Sèvres/Part VI', revision: 13894856 },
+        { title: 'Treaty of Sèvres/Part VII', revision: 13901311 }, { title: 'Treaty of Sèvres/Part VIII', revision: 13902787 },
+        { title: 'Treaty of Sèvres/Part IX', revision: 13902959 }, { title: 'Treaty of Sèvres/Part X', revision: 13904672 },
+        { title: 'Treaty of Sèvres/Part XI', revision: 13902415 }, { typed: 'treaty-of-sevres-12.txt' },
+        { title: 'Treaty of Sèvres/Part XIII', revision: 13895882 }, { title: 'Treaty of Sèvres/Protocol', revision: 13895895 },
+      ],
+      licence: 'English Wikisource, Treaty of Sèvres, a text with no scan, one page to each Part (Part II, revision 13904940; III, 15149019; IV, '
+        + '13903911; V, 13902327; VI, 13894856; VII, 13901311; VIII, 13902787; IX, 13902959; X, 13904672; XI, 13902415; XIII, 13895882; the '
+        + 'closing lines and signatures, 13895895), put here as the print has it: the treaty as printed for the British Parliament (London: His '
+        + 'Majesty’s Stationery Office, 1920; Treaty Series No. 11, Cmd. 964), read word by word from two copies; a plain misprint of that print for which the transcription has the right word is not restored. Parts I and XII, which the '
+        + 'site gives only as links to the Treaty of Versailles, were typed from that treaty’s text and read article by article against this '
+        + 'print; the preamble, the tables and the signatures were typed from the print. The treaty is in the public domain; Wikisource and its '
+        + 'contributors, whose own additions are under CC BY-SA 4.0, are credited for the typing. The headers, notes and links of their '
+        + 'pages have been removed.',
+    },
+    published: 1920,
+    edition: 'the English text as printed by His Majesty’s Stationery Office, London, 1920 (Treaty Series No. 11, Cmd. 964); Parts I and XII from the text of the Treaty of Versailles, checked article by article against this print',
+    rights: {
+      us: 'pd', uk: 'pd',
+      // An official act (rights.official; officialTerms): no person's life measures the term.
+      official: [
+        // The rules as the Treaty of Versailles' entry read them on 17 December 2026: legislation.gov.uk answered "503:
+        // undergoing scheduled maintenance" on 1 January 2027.
+        { where: 'United Kingdom', ended: 1970, read: '2026-12-17', url: 'https://www.legislation.gov.uk/ukpga/1988/48/schedule/1/paragraph/41',
+          rule: 'a work of the Crown published in 1920: under the Copyright, Designs and Patents Act 1988, Schedule 1, paragraph 41(2)(a), the Crown '
+            + 'copyright in a published literary work lasted until it would have expired under the Copyright Act 1956, section 39, fifty years from '
+            + 'the end of the year of first publication, so to the end of 1970 (were it a work of unknown authorship instead, its longest term, 70 years '
+            + 'from the end of the year in which it was made available, s.12(3) of the 1988 Act, ended in 1990)' },
+        { where: 'Ireland', ended: 1990, read: '2027-01-01', url: 'https://www.irishstatutebook.ie/eli/2000/act/28/section/24/enacted/en/html',
+          rule: 'an anonymous work: 70 years after it was first lawfully made available to the public (Copyright and Related Rights Act 2000, s.24(2)); as a '
+            + 'work of a Government its term was shorter, 50 years from the end of the year in which it was made (s.191)' },
+      ],
+      basis: 'A treaty is an official act and names no author: no life measures its term. It was signed on 10 August 1920, and this English text was '
+        + 'published the same year. In the United Kingdom, as a work of the Crown published before the Copyright, Designs and Patents Act 1988, its copyright '
+        + 'lasted, by that Act’s Schedule 1, paragraph 41(2)(a), only until it would have expired under the Copyright Act 1956, section 39: fifty years '
+        + 'from the end of the year of first publication, so to the end of 1970 (and the longest term the 1988 Act gives a work of unknown authorship, '
+        + '70 years from the end of the year in which it was made available, s.12(3), would have ended in 1990). In Ireland its term (70 years after it '
+        + 'was made available: Copyright and Related Rights Act 2000, s.24(2)) ended in 1990; as a work of a Government (s.191) it ended sooner; and every '
+        + 'work published before 1931 is in the public domain in the United States (17 U.S.C. § 304).',
+      checked: '2027-01-01',
+    },
+    // The context mark: the card of batch 5 asks for it (decided under BI-32). The treaty was signed and never ratified, and
+    // its clauses on Armenia and the Kurdish areas were not carried out; each sentence says only what the page beside it
+    // says (Treaty of Sèvres, revision 1393684465; Wilsonian Armenia, 1384319967; Kurdistan, 1393608156), and what the
+    // articles provide is from the articles themselves.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'a 1920 treaty signed between some of the Allies of World War I and the Ottoman Empire, but not ratified', source: { name: 'English Wikipedia, Treaty of Sèvres', url: 'https://en.wikipedia.org/wiki/Treaty_of_S%C3%A8vres', read: '2027-01-01', locator: 'the lead (revision 1393684465)' } },
+      facts: [
+        { text: 'The treaty was signed on 10 August 1920 at Sèvres; it was never ratified, and after the Turkish War of Independence most of its signatories signed and ratified the Treaty of Lausanne in 1923 and 1924, which replaced it.',
+          source: { name: 'English Wikipedia, Treaty of Sèvres', url: 'https://en.wikipedia.org/wiki/Treaty_of_S%C3%A8vres', read: '2027-01-01' } },
+        { text: 'By its articles Turkey recognises Armenia as a free and independent State, and the frontier between them in four vilayets is submitted to the arbitration of the President of the United States (Articles 88 and 89); a commission is to draft a scheme of local autonomy for the predominantly Kurdish areas, which may afterwards ask the League of Nations for independence from Turkey (Articles 62 to 64); and Part IV is on the protection of minorities.',
+          source: { name: 'the treaty’s own articles', url: 'https://archive.org/details/india.history.resource.74790', read: '2027-01-01' } },
+        { text: 'The boundary of Armenia drawn for the treaty by President Wilson’s Department of State was never implemented.',
+          source: { name: 'English Wikipedia, Wilsonian Armenia', url: 'https://en.wikipedia.org/wiki/Wilsonian_Armenia', read: '2027-01-01' } },
+        { text: 'The Allies went on to accept the Treaty of Lausanne (1923) and the borders of the modern Republic of Turkey, which left the Kurds without a self-ruled region.',
+          source: { name: 'English Wikipedia, Kurdistan', url: 'https://en.wikipedia.org/wiki/Kurdistan', read: '2027-01-01' } },
+      ],
+    },
+    // No position: a treaty is an act of its parties, not a work of argument by an author; the site's course does not name
+    // it (fe/learning, searched 1 January 2027), and no source read for this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // The thirteen parts are its chapters; the title, the Powers and their plenipotentiaries before Part I are chapter 0, as in the Treaty
+    // of Versailles. The closing lines and the signatures end Part XIII, as the print has them. The mends are the work's own file's.
+    layout: {
+      fix: SEVRES_FIX,
+      opens: /^PART [IVX]+\b/,
+      front: { title: 'The Powers and their plenipotentiaries', pieces: [] },
+      chapter: { heading: /^PART ([IVX]+)\.? (.+)$/, title: 'line', label: 'Part', count: 13 },
+      tables: 'gaps',
+      lower: ['clauses', 'navigation', 'waterways'],
+      proper: ['League', 'Nations', 'Turkey'],
+    },
+    decisions: {
+      // The states of 1920 by the items of their day, as the entries of the Treaties of Versailles and Neuilly send them: Turkey
+      // the Ottoman Empire, which signs; Germany the republic its own treaty of peace binds, but the Empire where the preamble
+      // and Article 231 speak of the war; Armenia, Azerbaijan and Georgia the republics of 1918 to 1920; Syria, Mesopotamia and
+      // Palestine the lands. Libya, which the index knows only as a later state, is left plain.
+      Japan: 'Q188712', 'Great Britain': 'Q174193', India: 'Q129286', Turkey: 'Q12560', 'Turkish Empire': 'Q12560', Poland: 'Q207272', France: 'Q70802', 'French Republic': 'Q70802',
+      Hungary: 'Q171150', Bulgaria: 'Q147909', Greece: 'Q209065', Serbia: 'Q241748', Egypt: 'Q370173', Morocco: 'Q907234', Tunis: 'Q2017684', Albania: 'Q187035',
+      Roumania: 'Q203493', Persia: 'Q63158027', 'South Africa': 'Q193619', Rome: 'Q220', Washington: 'Q61', Austria: 'Q518101', China: 'Q13426199',
+      Siam: 'Q869', 'Czecho-Slovak State': 'Q33946', 'Serb-Croat-Slovene State': 'Q15102440', Cyprus: 'Q644636', CYPRUS: 'Q644636', Soudan: 'Q541455', SOUDAN: 'Q541455',
+      Armenia: 'Q139670', Azerbaijan: 'Q206411', Georgia: 'Q245160', Syria: 'Q13415123', Hedjaz: 'Q956357',
+      ...at('Germany', 'Q43287', 'c00-p10', 'c08-p02'), ...at('Russia', 'Q34266', 'c02-p29', 'c09-p83#2', 'c09-p85#2'),
+      'Turkish Government': 'Q12560', 'French Government': 'Q70802', 'Egyptian Government': 'Q370173',
+      ...untag(...LIBERTY_IDIOMS, 'paper', 'States', 'Republic', 'Labour', 'Athens', 'Libya'), ...at('International Law', null, 'c00-p34'), ...at('Hague', null, 'c05-p110'), ...at('liberty', null, 'c03-p32#1', 'c03-p32#2', 'c03-p217', 'c10-p02'), // Athens: in the name of the treaty of 1913
+      'Monroe doctrine': 'Q181026', Geneva: 'Q71', 'European Commission': 'Q1377293', 'Suez Canal': 'Q899', Kurds: 'Q12223', Jews: 'Q7325', 'Balkan Wars': 'Q165725',
+      // The treaty's own bodies and sides; the armistice is Turkey's own, of 30 October 1918 (the Armistice of Mudros), and the
+      // League's Covenant Part I. The Council of the Debt is the council of the administration set up in 1881.
+      'Principal Allied and Associated Powers': 'Q215669', League: 'Q38130', Covenant: 'Q1769635',
+      Armistice: 'Q328499', 'Administration of the Ottoman Public Debt': 'Q358779', 'Council of the Ottoman Public Debt': 'Q358779', 'Council of the Debt': 'Q358779',
+      // Its ideas, by the items the Treaty of Versailles' entry read: reparation is war reparations, but not the Covenant's
+      // reparation for a breach of an obligation (c01-p56) nor a claimant's (c09-p198); the mandate that of Article 22; the customs
+      // tariff, not the tariffs of the railways and ports.
+      reparation: 'Q194181', reparations: 'Q194181', ...at('reparation', null, 'c01-p56', 'c09-p198'),
+      arbitration: 'Q207946', ...at('mandate', 'Q426759', 'c01-p94', 'c06-p48', 'c09-p139', 'c13-p50'), ...at('Mandate', 'Q426759', 'c01-p98'), ...at('mandates', 'Q426759', 'c01-p100', 'c03-p192'),
+      ...at('tariffs', 'Q52389', 'c09-p29#1', 'c09-p29#2'), 'most-favoured-nation': 'Q827518',
+      colonies: 'Q133156', ...at('Colony', 'Q133156', 'c01-p05'), 'international law': 'Q4394526',
+      ...at('Protectorate', 'Q164142', 'c03-p205', 'c03-p251', 'c03-p255'),
+      // The declaration "originally made on November 2, 1917, by the British Government" (Article 95) is the Balfour Declaration.
+      ...at('declaration', 'Q187152', 'c03-p189'),
+      // The treaties it names, each by its year: of Lausanne, 1912, of London and of Athens, 1913 (in the cast); of Bucharest and
+      // Brest-Litovsk, 1918 (Article 259); with Germany, of 28 June 1919, the Treaty of Versailles; with Austria, of 10 September
+      // 1919, that of Saint-Germain; with Bulgaria, of 27 November 1919, that of Neuilly.
+      ...at('Bucharest', 'Q165755', 'c08-p84'), ...at('Brest-Litovsk', 'Q122371', 'c08-p84'), ...at('Brest-Litovsk Treaties', 'Q122371', 'c03-p296'),
+      'Treaty of Peace with Germany': 'Q8736', 'Treaty of Peace concluded with Germany': 'Q8736', 'Treaty of Peace concluded at Versailles': 'Q8736',
+      'Treaty of Peace with Austria': 'Q192924', 'Treaty of Peace signed at Neuilly-sur-Seine': 'Q269267', 'Treaty of Peace concluded with Bulgaria': 'Q269267',
+      // Ships of the Turkish fleet (Articles 181 and 183), whose names are also names of places and men, are left plain.
+      // Names the cast feeds (bibliotheca/data/cast/treaty-of-sevres.json), and those it keeps to this book ("local").
+      'Opium Convention': 'Q751398',
+      Straits: 'Q1051401', Mitylene: 'Q128087', 'Djaihun Irmak': 'Q1057961', 'A. Millerand': 'Q274540', 'Haidar Pasha': 'Q2634867', 'Turkish Navy': 'Q1062125', Venisélos: 'Q205545',
+      'Eleftherios K. Venisélos': 'Q205545', 'vilayet of Mosul': 'Q1969497', 'A. Romanos': 'Q12872214', 'Affonso Costa': 'Q383401', 'Affonso da Costa': 'Q383401', Aharonian: 'Q790333',
+      'Ak Hissar': 'Q209905', Calki: 'Q917162', Kharki: 'Q917162', Casso: 'Q533410', Chatalja: 'Q272681', Chorlu: 'Q214655', 'D. J. Ghika': 'Q5277536', 'Djezire-ibn-Omar': 'Q821363',
+      'François-Marsal': 'Q459212', 'Georges Maurice Paléologue': 'Q2164102', Paléologue: 'Q2164102', Heuvel: 'Q142627', Lipso: 'Q548524', 'Manias Geul': 'Q1891954', Misiros: 'Q767528',
+      Phocea: 'Q1921294', Pscopis: 'Q898718', 'R. A. Blankenberg': 'Q2137951', 'Riza Tevfik': 'Q344232', 'Riza Tewfik': 'Q344232', Sini: 'Q429430',
+      Wakfs: 'Q815509', 'Abulliont Geul': 'Q4809067', Amadia: 'Q460736', 'Anatolian Railway Co': 'Q488238',
+      'Auguste Paul-Louis Isaac': 'Q2871238', Azekh: 'Q4595546', Biridjik: 'Q849497', Bitlis: 'Q1587075', 'Biyuk Chekmeje Geul': 'Q1021881', Chinda: 'Q723859',
+      'Conference of Ambassadors': 'Q59491', 'Convention of October 29, 1888': 'Q761454', 'Dolma Bagtchi': 'Q6074262', 'Gulf of Xeros': 'Q2474092', 'Haadi Pasha': 'Q14907022',
+      Hairobolu: 'Q1011282', 'Iznik Geul': 'Q192369', Karsbazar: 'Q1012824', 'Khabur Su': 'Q607977', Kirkagach: 'Q1948452', Malgara: 'Q937499',
+      'Maurice Zamoyski': 'Q1911719', Odemish: 'Q293927', 'Oriental Railways': 'Q1121125', Panderma: 'Q214651', 'Russian Archæological Institute': 'Q4400729',
+      Sevres: 'Q206493', Skalanova: 'Q211952', Sokia: 'Q1012854', 'St. Stefano': 'Q1010949', Susighirli: 'Q1023133', Van: 'Q3975923', 'Vilayets of Erzerum': 'Q1366246',
+      // The Sea of Marmora is given here and not by the cast: older books have the name from the Master Index, and a name fed here
+      // would leave them. Batum is this book's as it is the Eastern Question's. Muradli (c05-p114) stays plain: the index dates
+      // its town, Muratlı, from 1957.
+      'Sea of Marmora': 'Q35367', Batum: 'Q25475', Muradli: null,
+      // (titles, offices and bodies of no entry, left standing once the names beside them are links)
+      ...untag('Sandjak', 'Bey', 'Count', 'International Convention', 'Caza', 'Chairmanship of the Commission', 'His Majesty the King', 'Holy Places', 'Honourable Sir', 'Library', 'Lifeboat Service',
+        'National Life-boat Service', 'Prince', 'Viscount'),
+    },
+  },
+  {
+    // The Executive Summary of the Report of the Iraq Inquiry (House of Commons paper HC 264, 6 July 2016): the Inquiry's own summary of its
+    // report in twelve volumes, whole, its 283 footnotes and its timeline with it. Its makers are a Committee of Privy
+    // Counsellors, as a body (author.role "body"); it is Crown copyright, carried by the licence its imprint states
+    // (crownLicence above), no term having run. The text is the published PDF's own, a born-digital file: taken from its text layer by
+    // script into bibliotheca/scripts/typed/iraq-inquiry-executive-summary.txt (the lines of a paragraph joined, the running heads,
+    // page numbers and contents list left out, each footnote set after the paragraph that cites it, the timeline's two
+    // columns typed from the page images), and checked word by word against that layer at every build (webtext.mjs, site 'govuk-pdf').
+    slug: 'iraq-inquiry-executive-summary',
+    title: 'The Report of the Iraq Inquiry: Executive Summary',
+    author: { name: 'The Iraq Inquiry (a Committee of Privy Counsellors)', qid: null, born: null, died: null, role: 'body' },
+    translator: null,
+    // The work: Wikidata Q25631184, The Report of the Iraq Inquiry (a report), read through the cast's client, 1 January 2027;
+    // Wikidata has no item for the Summary alone.
+    work: { qid: 'Q25631184', written: 2016, published: 2016 },
+    // The years its terms of reference name: "the period from the summer of 2001 to the end of July 2009" (Volume I, Introduction, paragraph 6).
+    era: [2001, 2009],
+    web: {
+      site: 'govuk-pdf', url: 'https://www.gov.uk/government/publications/the-report-of-the-iraq-inquiry',
+      pdf: 'https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf',
+      typed: 'iraq-inquiry-executive-summary.txt', read: '2027-01-01',
+      // (the share of the book's words the PDF's own layer has in the same order, under which the build stops: what
+      // stands in another place is the notes, moved from the foot of the page to their paragraphs, and the timeline's columns)
+      agree: 0.9,
+      source: 'GOV.UK', id: 'HC 264 (2016), Web ISBN 9781474133326',
+      licence: 'GOV.UK, The Report of the Iraq Inquiry: Executive Summary, the PDF as published (HC 264, 6 July 2016; Print ISBN 9781474133319, Web '
+        + 'ISBN 9781474133326; read 1 January 2027), 150 pages, under the Open Government Licence v3.0. The cover, the contents list, the '
+        + 'running heads and the page numbers are left out; the footnotes keep their numbers and stand after the paragraphs that cite them.',
+    },
+    published: 2016,
+    edition: 'The Executive Summary as published, HC 264, 6 July 2016 (the web PDF)',
+    rights: crownLicence({
+      title: 'The Report of the Iraq Inquiry: Executive Summary', authors: ['The Iraq Inquiry (a Committee of Privy Counsellors)'],
+      citation: 'HC 264, ordered by the House of Commons to be printed on 6 July 2016', year: 2016,
+      url: 'https://www.gov.uk/government/publications/the-report-of-the-iraq-inquiry', copyright: '© Crown copyright 2016',
+      page: 'https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf', read: '2027-01-01',
+      statement: 'This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated.',
+      also: 'Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.',
+      thirdParty: 'The Summary was read for any item marked as a third party’s, in its imprint, a caption or a note, and none was found; it has no picture, figure or map.',
+      changes: 'The text is the published one, its words unaltered and its typography set as the reader sets every text. Vitruvian Manager leaves '
+        + 'out the cover, the contents list, the running heads and the page numbers, sets each footnote after the paragraph that cites it, '
+        + 'and adds links to the names and ideas in it.',
+    }),
+    // The context mark (the brief's choice, 1 January 2027): the class is the report's own title page's; the facts are the report's own, in its words.
+    context: {
+      kind: 'sensitive', decided: 'BI-32', lawChecked: null,
+      describedAs: { text: 'Report of a Committee of Privy Counsellors', source: { name: 'its own title page', url: 'https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf', read: '2027-01-01', locator: 'title page' } },
+      facts: [
+        { text: 'On 15 June 2009 Gordon Brown, the Prime Minister, announced in the House of Commons the establishment of “an independent Privy Counsellor committee of inquiry”. It would be chaired by Sir John Chilcot and would include Baroness Usha Prashar, Sir Roderic Lyne, Sir Lawrence Freedman and Sir Martin Gilbert, who was taken ill in April 2012, was unable thereafter to take part in its work, and died on 3 February 2015.',
+          source: { name: 'the report, Volume I, Introduction, paragraphs 1 and 3', url: 'https://assets.publishing.service.gov.uk/media/5a809f9d40f0b62302694943/The_Report_of_the_Iraq_Inquiry_-_Volume_I.pdf', read: '2027-01-01' } },
+        { text: 'Its terms of reference were to consider the United Kingdom’s involvement in Iraq from the summer of 2001 to the end of July 2009, “embracing the run-up to the conflict in Iraq, the military action and its aftermath”, including the way decisions were made and actions taken, “to establish as accurately and reliably as possible what happened, and to identify the lessons that can be learned”.',
+          source: { name: 'the report, Volume I, Introduction, paragraph 6', url: 'https://assets.publishing.service.gov.uk/media/5a809f9d40f0b62302694943/The_Report_of_the_Iraq_Inquiry_-_Volume_I.pdf', read: '2027-01-01' } },
+        { text: 'The report was published on 6 July 2016, in an Executive Summary and twelve volumes.',
+          source: { name: 'GOV.UK, The Report of the Iraq Inquiry', url: 'https://www.gov.uk/government/publications/the-report-of-the-iraq-inquiry', read: '2027-01-01' } },
+        { text: 'In this Summary the Inquiry sets out its own conclusions on a number of issues “that have been central to the controversies surrounding Iraq”, its key findings and a compilation of lessons; what follows its first pages are extracts from the main body of the report.',
+          source: { name: 'the Executive Summary, paragraphs 7 and 9', url: 'https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf', read: '2027-01-01' } },
+      ],
+    },
+    // No position: the report of a public inquiry, by a committee; the site's course does not name it, and no source read for
+    // this entry places it on the line from left to right.
+    positionNone: 'applies-none',
+    // Its fourteen sections are its chapters, in the contents list's order and by its titles (marked "# " in the typed text, since three
+    // of its smaller headings repeat a section's); the smaller headings stand as paragraphs. Its footnotes keep the print's numbers.
+    layout: {
+      opens: /^# Introduction$/,
+      sections: [
+        ['Introduction', 1], ['Pre-conflict strategy and planning', 2], ['The UK decision to support US military action', 3], ['Why Iraq? Why now?', 4],
+        ['The UK’s relationship with the US', 5], ['Decision-making', 6], ['Advice on the legal basis for military action', 7], ['Weapons of mass destruction', 8],
+        ['Planning for a post-Saddam Hussein Iraq', 9], ['The post-conflict period', 10], ['Did the UK achieve its objectives in Iraq?', 11], ['Key findings', 12],
+        ['Lessons', 13], ['Timeline of events', 14],
+      ].map(([title, n]) => ({ heading: new RegExp(`^# ${title.replace(/\?/g, '\\?')}$`), n, title })),
+      // (no numbered chapters: the pattern is one no line has, as Tocqueville’s Parts have it)
+      chapter: { heading: /^Part (\d+)$/, numbering: 'arabic', count: 0 },
+      notes: 'bracket', tables: 'gaps', verse: false,
+    },
+    decisions: {
+      // A text of 2016 about the years from 2001 to 2009, so a country is the present state of its name; the persons the index holds under
+      // another of their name are set to the one the text means (Mr Blair, President Bush, Mr Brown).
+      UK: 'Q145', 'United Kingdom': 'Q145', 'Great Britain': 'Q145', Britain: 'Q145', China: 'Q148', Syria: 'Q858', Blair: 'Q9545', Brown: 'Q10648', 'President Bush': 'Q207', Bush: 'Q207',
+      'President Clinton': 'Q1124', 'President Putin': 'Q7747', Putin: 'Q7747', 'President Chirac': 'Q2105', Chirac: 'Q2105', Aznar: 'Q55637', Hussein: 'Q1316', 'New York': 'Q60', Washington: 'Q61',
+      'House of Commons': 'Q11005', Congress: 'Q11268', 'Labour Party': 'Q9630', 'Gulf War': 'Q37643', 'Gulf Conflict': 'Q37643', Gulf: 'Q34675',
+      // Iraq before and after the invasion is not one item in the index: the name is the Ba'athist state (Q3108185, 1968 to 9 April 2003)
+      // wherever the sentence is of the years before the invasion, and the country (Q796) where it is of the occupation and the years after,
+      // of what was planned for the country once Saddam Hussein was gone, or of the whole span to 2009; a note by the date of its document.
+      // France and Germany are the present-day states, as a report of 2016 on the years 2001 to 2009 means them: the data test's
+      // allowance (OWN_DAY) is given for this work (the main session's choice at the landing, 1 January 2027).
+      France: 'Q142', Germany: 'Q183', Iraq: 'Q3108185',
+      ...at('Iraq', 'Q796',
+        'c01-p02#1', 'c01-p02#2', 'c01-p03#1', 'c01-p03#2', 'c01-p04#1', 'c01-p05#1', 'c01-p05#2', 'c01-p07#1', 'c01-p07#2', 'c03-p110#1', 'c03-p110#2', 'c03-n281', 'c03-n487', 'c04-p128#1',
+        'c04-p128#2', 'c04-p141', 'c04-p143', 'c04-p148', 'c06-p01', 'c06-n18#1', 'c08-p99#1', 'c08-p106', 'c09-p10', 'c09-p13', 'c09-n15#2', 'c09-p18', 'c09-n21#2', 'c09-n27',
+        'c09-n28', 'c09-n30', 'c09-p31#1', 'c09-n35', 'c09-n42', 'c09-n44#2', 'c09-p45', 'c09-p48', 'c09-p51', 'c09-p55', 'c09-p72', 'c09-p75#1', 'c09-p75#2', 'c09-n76',
+        'c09-p81', 'c09-n82', 'c09-p87', 'c09-p88', 'c09-p96#1', 'c09-p96#2', 'c09-p98', 'c09-p100', 'c09-p104', 'c09-p110#1', 'c09-p118', 'c09-p119', 'c09-p121', 'c09-p122',
+        'c09-p123', 'c09-p124', 'c10-p04#1', 'c10-p04#2', 'c10-n15', 'c10-p20', 'c10-n21', 'c10-p22', 'c10-p30', 'c10-p33#1', 'c10-p35', 'c10-p36', 'c10-p38', 'c10-p40',
+        'c10-p42', 'c10-p49', 'c10-p51', 'c10-p53#1', 'c10-p53#2', 'c10-p55', 'c10-p57#1', 'c10-p57#2', 'c10-p59', 'c10-n61', 'c10-p65', 'c10-n71#1', 'c10-n71#2', 'c10-p72',
+        'c10-p76', 'c10-p77#1', 'c10-p77#2', 'c10-n78', 'c10-p80#1', 'c10-p80#2', 'c10-p83', 'c10-n88', 'c10-n89', 'c10-p91', 'c10-n92', 'c10-n94', 'c10-p95#1', 'c10-p95#2',
+        'c10-p98', 'c10-p102', 'c10-n103', 'c10-p105', 'c10-p106', 'c10-p107', 'c10-p111', 'c10-p113', 'c10-p117#1', 'c10-p117#2', 'c10-n118', 'c10-p119', 'c10-p123', 'c10-p125#1',
+        'c10-n126', 'c10-p129', 'c10-n132', 'c10-p141#1', 'c10-p141#2', 'c10-p141#3', 'c10-p143', 'c10-p150#1', 'c10-p150#2', 'c10-p150#3', 'c10-p151', 'c10-n160', 'c10-n162', 'c10-p163#1',
+        'c10-p163#2', 'c10-n170', 'c10-p173', 'c10-p174#1', 'c10-p174#2', 'c10-n177', 'c10-p178', 'c10-p184#1', 'c10-p184#2', 'c10-p186', 'c10-p190', 'c10-n191', 'c10-p192#1', 'c10-p192#2',
+        'c10-n193', 'c10-p195', 'c10-n198', 'c10-p200', 'c10-n208', 'c10-p213', 'c10-p215', 'c10-p216', 'c10-n217', 'c10-p219#1', 'c10-p219#2', 'c10-n220', 'c10-p221', 'c10-n222',
+        'c10-n225', 'c10-p227#1', 'c10-p227#2', 'c10-n228', 'c10-p229#1', 'c10-p229#2', 'c10-p231', 'c10-n232', 'c11-p01', 'c11-p03', 'c11-p08', 'c11-p09', 'c11-p13', 'c11-p14#1',
+        'c11-p14#2', 'c11-p15#1', 'c11-p15#2', 'c11-n16', 'c11-p18#1', 'c11-p18#2', 'c11-p18#3', 'c11-p18#4', 'c11-n19', 'c11-p20#1', 'c11-p20#3', 'c11-p21', 'c12-p94#1', 'c12-p150',
+        'c12-p152#2', 'c12-p153', 'c12-p155#1', 'c12-p155#2', 'c12-p162', 'c12-p164', 'c12-p167', 'c12-p169', 'c12-p172#1', 'c12-p172#2', 'c12-p175', 'c12-p178', 'c12-p179', 'c12-p180',
+        'c12-p181', 'c12-p185#1', 'c12-p185#2', 'c12-p188', 'c12-p189', 'c12-p195', 'c12-p198#1', 'c12-p198#2', 'c12-p199', 'c12-p202', 'c12-p205', 'c12-p206', 'c12-p207', 'c12-p208',
+        'c12-p212', 'c12-p215', 'c12-p217', 'c12-p221', 'c12-p223', 'c12-p243', 'c13-p01', 'c13-p46#1', 'c13-p46#2', 'c13-p49', 'c13-p55', 'c13-p61', 'c13-p62#1', 'c13-p62#2',
+        'c13-p63', 'c13-p64#1', 'c13-p64#2', 'c13-p65#1', 'c13-p65#2', 'c13-p66', 'c13-p68', 'c13-p69#1', 'c13-p69#2', 'c13-p69#3', 'c13-p71', 'c13-p102', 'c13-p112', 'c13-p118',
+        'c13-p119#1', 'c13-p119#2', 'c13-p120#1', 'c13-p120#2', 'c13-p124', 'c13-p128', 'c14-v14#1', 'c14-v14#2', 'c14-v22#1', 'c14-v22#2', 'c14-v22#3',
+      ),
+      // The Middle East's and Britain's wars, where the text names a war by its place ("for example Suez, the Vietnam War, the
+      // Falklands, Grenada, Bosnia"; "This is not Kosovo"); Bosnia at c10-p138 is the place.
+      Suez: 'Q49101', Falklands: 'Q48249', Grenada: 'Q501866', Kosovo: 'Q190029', ...at('Bosnia', 'Q181533', 'c05-p26'), ...at('Bosnia', 'Q225', 'c10-p138'), 'Charge of the Knights': 'Q2888122',
+      ...at('World War', 'Q362', 'c05-p28'), ...at('West', 'Q160381', 'c04-p111', 'c04-p112', 'c04-p141'),
+      // "the Council" alone is the Security Council wherever it stands so
+      ...at('Council', 'Q37470', 'c03-p167#2', 'c03-p201#2', 'c03-p340', 'c03-p389#2', 'c03-p416#2', 'c03-p426', 'c03-p463', 'c03-p483', 'c04-p97#2', 'c07-p10#2', 'c12-p30#2'),
+      // Names the text uses alone, each of one man or woman at every place: read through.
+      Hoon: 'Q332385', Manning: 'Q3364689', Rycroft: 'Q6791184', Blix: 'Q297275', McDonald: 'Q16873055', Walker: 'Q992668', Reid: 'Q333461', Powell: 'Q3183438', Jackson: 'Q716899', Rice: 'Q47216', Short: 'Q333550',
+      Boyce: 'Q335407', Cook: 'Q311214', Lagos: 'Q331', Scarlett: 'Q1701687', Campbell: 'Q653236', Franks: 'Q461823', Houghton: 'Q14425000', Bremer: 'Q217683', Maysan: 'Q213170', Muthanna: 'Q212761', 'Élysée': 'Q188190',
+      ...at('Campbell', null, 'c03-n449'), 'al-Sistani': 'Q337489',
+      'resolution 1441': 'Q1208235', 'Resolution 1441': 'Q1208235', 'resolution 678': 'Q1460058', 'resolution 687': 'Q2355527', 'resolution 1284': 'Q2598856', 'Resolution 1284': 'Q2598856', 'resolution 1483': 'Q2607325', 'Resolution 1483': 'Q2607325',
+      'weapons of mass destruction': 'Q49394', '16 Air Assault Brigade': 'Q4029029', 'resolution 1382': 'Q2230344', 'resolution 1546': 'Q1325446', 'resolution 1637': 'Q2295613', 'resolution 1723': 'Q1788764',
+      // "containment" here is the policy towards Iraq from 1991, not the American strategy towards the Soviet Union the index has
+      ...untag('containment', 'Containment', 'paper', 'Paper', 'National', 'CDS', 'PS', 'States', 'Owen', 'Telephone', 'telephone', 'Republic', 'African', 'GW', 'OP', 'North', 'John Murray', 'Armed Forces', 'Francis', 'Matthew', 'None', 'Development Fund'),
+      // The Treasury Solicitor is the Government's lawyer, not the Treasury; the Pentagon struck on 11 September 2001 is the building.
+      ...at('Treasury', null, 'c07-p43', 'c12-p114'), ...at('Pentagon', null, 'c14-v04'), ...untag('Occupation of Iraq', 'impartiality'),
+      ...at('Multi-National Division', null, 'c10-p202'),
+      // (ranks, offices, bodies of no entry and pieces of titles, left standing once the names beside them are links)
+      ...untag('ACM', 'Gen', 'Lt Gen', 'Ms', 'Lieutenant General', 'General Officer Commanding', 'Adm', 'Peace Process', 'Secretariat', 'Air Marshal', 'Chairman', 'Committees', 'Maj Gen', 'Major General', 'Admiral',
+        'Admiral Sir', 'Air Chief Marshal Sir', 'Al', 'Brigadier', 'Commanding General', 'Diaries', 'Email', 'Establishes New Monitoring Commission For', 'General Office Commanding', 'General Sir', 'GOC', 'Interim Report',
+        'Iranian-backed', 'Legal Adviser', 'Lieutenant General Sir', 'Minutes of Evidence Taken Before', 'Permanent Under Secretary', 'Policy Director', 'Press Conference Secretary of State', 'Regulation No', 'Secretaries',
+        'Security Plan', 'Senior Adviser', 'Special Groups', 'Start of Prime Minister', 'Strategic Planning Group', 'Technical Directorate', 'Tuesday', 'Under the Spotlight'),
+    },
+  },
+  {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
     // types them from a scan of that edition.
@@ -20402,6 +20936,8 @@ export function indexEntry(book) {
     ...(book.context ? { context: structuredClone(book.context) } : {}),
     ...(book.positions?.length ? { positions: structuredClone(book.positions) } : {}),
     ...(book.positionNone ? { positionNone: book.positionNone } : {}),
+    // (a book of the Books shelf carried by a licence, not by its term: the shelf's rights line counts it, 1 January 2027)
+    ...(book.shelf === 'books' && book.rights?.licence ? { licence: book.rights.licence.name } : {}),
   };
 }
 

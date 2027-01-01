@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T02:07:49.021Z",
+ "generated": "2027-01-01T09:21:04.620Z",
  "books": [
   {
    "slug": "the-prince",
@@ -2144,6 +2144,175 @@
     "volumes": 2
    },
    "positionNone": "applies-none"
+  },
+  {
+   "slug": "parliament-act-1911",
+   "title": "The Parliament Act 1911 (18 August 1911)",
+   "shelf": "books",
+   "author": "The Parliament of the United Kingdom",
+   "translator": null,
+   "year": 1911,
+   "era": [
+    1911,
+    1911
+   ],
+   "words": 1212,
+   "chapters": 1,
+   "paragraphs": 22,
+   "terms": 72,
+   "generated": "2027-01-01T09:20:49.901Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "treaty-of-neuilly",
+   "title": "The Treaty of Peace with Bulgaria (Treaty of Neuilly-sur-Seine, 1919)",
+   "shelf": "books",
+   "author": "The Allied and Associated Powers and Bulgaria",
+   "translator": null,
+   "year": 1920,
+   "era": [
+    1914,
+    1919
+   ],
+   "words": 48477,
+   "chapters": 14,
+   "paragraphs": 1444,
+   "terms": 1465,
+   "generated": "2027-01-01T09:20:54.282Z",
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "treaty-of-sevres",
+   "title": "The Treaty of Peace with Turkey (Treaty of Sèvres, 1920)",
+   "shelf": "books",
+   "author": "The Allied Powers and Turkey",
+   "translator": null,
+   "year": 1920,
+   "era": [
+    1914,
+    1920
+   ],
+   "words": 53045,
+   "chapters": 14,
+   "paragraphs": 1707,
+   "terms": 1632,
+   "generated": "2027-01-01T09:20:58.773Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a 1920 treaty signed between some of the Allies of World War I and the Ottoman Empire, but not ratified",
+     "source": {
+      "name": "English Wikipedia, Treaty of Sèvres",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_S%C3%A8vres",
+      "read": "2027-01-01",
+      "locator": "the lead (revision 1393684465)"
+     }
+    },
+    "facts": [
+     {
+      "text": "The treaty was signed on 10 August 1920 at Sèvres; it was never ratified, and after the Turkish War of Independence most of its signatories signed and ratified the Treaty of Lausanne in 1923 and 1924, which replaced it.",
+      "source": {
+       "name": "English Wikipedia, Treaty of Sèvres",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_S%C3%A8vres",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "By its articles Turkey recognises Armenia as a free and independent State, and the frontier between them in four vilayets is submitted to the arbitration of the President of the United States (Articles 88 and 89); a commission is to draft a scheme of local autonomy for the predominantly Kurdish areas, which may afterwards ask the League of Nations for independence from Turkey (Articles 62 to 64); and Part IV is on the protection of minorities.",
+      "source": {
+       "name": "the treaty’s own articles",
+       "url": "https://archive.org/details/india.history.resource.74790",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The boundary of Armenia drawn for the treaty by President Wilson’s Department of State was never implemented.",
+      "source": {
+       "name": "English Wikipedia, Wilsonian Armenia",
+       "url": "https://en.wikipedia.org/wiki/Wilsonian_Armenia",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The Allies went on to accept the Treaty of Lausanne (1923) and the borders of the modern Republic of Turkey, which left the Kurds without a self-ruled region.",
+      "source": {
+       "name": "English Wikipedia, Kurdistan",
+       "url": "https://en.wikipedia.org/wiki/Kurdistan",
+       "read": "2027-01-01"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "iraq-inquiry-executive-summary",
+   "title": "The Report of the Iraq Inquiry: Executive Summary",
+   "shelf": "books",
+   "author": "The Iraq Inquiry (a Committee of Privy Counsellors)",
+   "translator": null,
+   "year": 2016,
+   "era": [
+    2001,
+    2009
+   ],
+   "words": 59946,
+   "chapters": 14,
+   "paragraphs": 1770,
+   "terms": 4923,
+   "generated": "2027-01-01T09:21:03.345Z",
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "Report of a Committee of Privy Counsellors",
+     "source": {
+      "name": "its own title page",
+      "url": "https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf",
+      "read": "2027-01-01",
+      "locator": "title page"
+     }
+    },
+    "facts": [
+     {
+      "text": "On 15 June 2009 Gordon Brown, the Prime Minister, announced in the House of Commons the establishment of “an independent Privy Counsellor committee of inquiry”. It would be chaired by Sir John Chilcot and would include Baroness Usha Prashar, Sir Roderic Lyne, Sir Lawrence Freedman and Sir Martin Gilbert, who was taken ill in April 2012, was unable thereafter to take part in its work, and died on 3 February 2015.",
+      "source": {
+       "name": "the report, Volume I, Introduction, paragraphs 1 and 3",
+       "url": "https://assets.publishing.service.gov.uk/media/5a809f9d40f0b62302694943/The_Report_of_the_Iraq_Inquiry_-_Volume_I.pdf",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "Its terms of reference were to consider the United Kingdom’s involvement in Iraq from the summer of 2001 to the end of July 2009, “embracing the run-up to the conflict in Iraq, the military action and its aftermath”, including the way decisions were made and actions taken, “to establish as accurately and reliably as possible what happened, and to identify the lessons that can be learned”.",
+      "source": {
+       "name": "the report, Volume I, Introduction, paragraph 6",
+       "url": "https://assets.publishing.service.gov.uk/media/5a809f9d40f0b62302694943/The_Report_of_the_Iraq_Inquiry_-_Volume_I.pdf",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The report was published on 6 July 2016, in an Executive Summary and twelve volumes.",
+      "source": {
+       "name": "GOV.UK, The Report of the Iraq Inquiry",
+       "url": "https://www.gov.uk/government/publications/the-report-of-the-iraq-inquiry",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "In this Summary the Inquiry sets out its own conclusions on a number of issues “that have been central to the controversies surrounding Iraq”, its key findings and a compilation of lessons; what follows its first pages are extracts from the main body of the report.",
+      "source": {
+       "name": "the Executive Summary, paragraphs 7 and 9",
+       "url": "https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf",
+       "read": "2027-01-01"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none",
+   "licence": "OGL v3.0"
   },
   {
    "slug": "free-trade",

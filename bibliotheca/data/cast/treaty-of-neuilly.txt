@@ -1,0 +1,935 @@
+The Treaty of Peace with Bulgaria (Treaty of Neuilly-sur-Seine, 1919): the cast — 566 names the lake does not know, seen at least once (Wikidata: 0 requests, 3063 answers from the cache)
+  resolved 129 into 105 records: 105 auto (fed to the lake), 0 review (fed once a human flips them); 343 unresolved; 94 skipped by the overrides
+  threshold 0.75; 203 overrides; era 1914–1919, names bound to 1920 (1920 for a name only a note uses)
+
+Auto: fed to the lake: 105
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.86  Q2144947   organisation 1919–1930   Reparation Commission (29)                      Inter-Allied Reparations Commission — body established by the Treaty of Versailles
+  0.92  Q1653      place                    Danube (17)                                     Danube — second-longest river in Europe
+  0.39  Q194181    null                     reparation (17)                                 war reparations — compensation payments made after a war by the vanquished to the victors
+  0.80  Q27481109  organisation             International Labour Office (14)                International Labour Office — permanent secretariat of the International Labour Organization (ILO)
+  0.73  Q838946    null         1922–1946   Permanent Court of International Justice (11)   Permanent Court of International Justice — international court from 1922 to 1946
+  0.88  Q90        place        300 BC–     Paris (10)                                      Paris — capital of France
+  0.37  Q133156    null                     colonies (9)                                    colony — territory under the political control of an overseas state, generally with its own subord
+  0.68  Q207946    null                     arbitration (8)                                 arbitration — technique for the resolution of disputes
+  0.68  Q2121097   person       1853–1930   Bliss (6) + Tasker H                            Tasker H. Bliss — 8th Chief of Staff of the United States Army (1917-1918)
+  0.85  Q1953312   organisation 1878–       Bulgarian Army (6)                              Bulgarian Land Forces — land warfare branch of Bulgaria's military
+  0.71  Q1239212   person       1864–1925   Eyre A. Crowe (6) + Eyre Crowe                  Eyre Crowe — British diplomat (1864-1925)
+  0.82  Q30917     polity       1848–       Federal Council (6)                             Swiss Federal Council — executive council and head of state in Switzerland
+  0.70  Q12751     null         1860–       Haute-Savoie (5)                                Haute-Savoie — French department
+  0.39  Q426759    null         1919–1945   mandate (5)                                     League of Nations mandate — political territorial entity
+  0.69  Q827518    null                     most favoured nation (5)                        most favoured nation — a category of trade relationships which benefit recipient countries disprop
+  0.81  Q753919    place                    Timok (5)                                       Timok — river in Serbia and Bulgaria
+  0.51  Q2540011   null         1918–       Armistice (4)                                   Armistice of Salonica
+  0.88  Q28513     polity       1867–1918   Austria-Hungary (4)                             Austria–Hungary — 1867–1918 empire in Central Europe
+  0.84  Q1377293   place        1856–1948   European Commission of the Danube (4)           European Commission of the Danube — international river management body
+  0.82  Q202451    place                    Gex (4)                                         Gex — commune in Ain, France
+  0.71  Q204347    place                    Maritsa (4)                                     Maritsa — river in the Balkans
+  0.83  Q472       place                    Sofia (4) + Sofiya                              Sofia — capital city of Bulgaria
+  0.59  Q383401    person       1871–1937   Affonso Costa (3) + Affonso da Costa            Afonso Costa — Portuguese politician (1871-1937)
+  0.61  Q313535    person       1879–1923   Al. Stamboliiski (3) + Alexander Stamboliiski   Aleksandar Stamboliyski — Bulgarian prime minister (14 October 1919 – 9 June 1923)
+  0.85  Q314016    person       1862–1928   Andrew Fisher (3) + Right Honourable Andrew Fi  Andrew Fisher — Australian politician, fifth Prime Minister of Australia (1862-1928)
+  0.85  Q571638    person       1864–1938   Ante Trumbic (3)                                Ante Trumbić — Croatian politician (1864-1938)
+  0.58  Q2874705   person       1889–1970   Aouni Abdul-Hadi (3) + Abdul Hadi Aouni         Awni Abd al-Hadi — Palestinian politician
+  0.82  Q70        place        1191–       Berne (3)                                       Bern — city in Switzerland, capital of the canton of Bern and de facto capital of Switzerland
+  0.83  Q166       place                    Black Sea (3)                                   Black Sea — sea between Europe and Asia
+  0.63  Q5056111   person       1869–1948   Cecil Harmsworth (3)                            Cecil Harmsworth, 1st Baron Harmsworth — British politician (1869-1948)
+  0.55  Q6581535   person       1875–1928   Charoon (3) + Highness Prince Charoon           Charoonsakdi Kritakara — Thai prince
+  0.83  Q171730    person       1841–1929   Clemenceau (3) + Georges Clemenceau             Georges Clemenceau — Prime Minister of France, 1906–1909 and 1917–1920 (1841–1929)
+  0.86  Q205545    person       1864–1936   Elefthérios Venizelos (3) + Venisélos           Eleftherios Venizelos — Greek politician, former Prime Minister of Greece (1864–1936)
+  0.77  Q1814120   person       1871–1943   Frank L. Polk (3) + Frank Lyon Polk             Frank Polk — United States lawyer and diplomat (1871-1943)
+  0.61  Q5557882   person       1868–1957   G. de Martino (3) + Giacomo de Martino          Giacomo De Martino — Italian noble, diplomat and politician (1868-1957)
+  0.76  Q3101623   person       1857–1938   George H. Perley (3) + George Halsey Perley     George Halsey Perley — Canadian politician (1857-1938)
+  0.66  Q142627    person       1854–1926   Heuvel (3)                                      Jules Van den Heuvel — Belgian jurist and politician (1854-1926)
+  0.38  Q17495     null         1874–       International Bureau (3) + Postal Union         Universal Postal Union — specialized agency of the United Nations focused on cooperation within th
+  0.81  Q7325395   person       1867–1925   Ivan Zolger (3)                                 Ivan Žolger — Austrian servant (1867–1925)
+  0.58  Q10304923  person       1847–1935   Jayme Batalha Reis (3)                          Jaime Batalha Reis — Portuguese Agronomist and Diplomat
+  0.85  Q706123    person       1845–1935   Jules Cambon (3)                                Jules Cambon — French diplomat (1845–1935)
+  0.77  Q179586    person       1868–1930   Klotz (3) + Louis-Lucien Klotz                  Louis-Lucien Klotz — French journalist and politician (1868-1930)
+  0.61  Q470954    person       1874–1938   L. Grabski (3) + Ladislas Grabski               Władysław Grabski — Polish economist, politician and academic (1874–1938)
+  0.52  Q3246440   person       1868–1946   Matsui (3)                                      Matsui Keishirō — Japanese politician
+  0.68  Q48958     place                    Neuilly-sur-Seine (3)                           Neuilly-sur-Seine — commune in Hauts-de-Seine, France
+  0.57  Q751398    null         1912–       Opium Convention (3)                            International Opium Convention — 1912 document which became the first international drug control t
+  0.64  Q313843    person       1845–1926   Pachitch (3)                                    Nikola Pašić — Serbian and Yugoslav politician (1845-1926)
+  0.78  Q1069292   person       1857–1933   Pichon (3) + Stephen Pichon                     Stephen Pichon — French politician (1857-1933)
+  0.68  Q1230002   person       1872–1942   Politis (3) + Nicolas Politis                   Nikolaos Politis — Greek diplomat and politician (1872-1942)
+  0.72  Q2137951   person       1876–1960   R. A. Blankenberg (3) + Reginald Andrew Blanke  Reginald Andrew Blankenberg — South African diplomat (1876–1960)
+  0.63  Q1287604   person       1863–1936   Rolin-Jaequemyns (3) + Rolin-Jacquemyns         Edouard Rolin Jaequemyns — Belgian politician (1863-1936)
+  0.59  Q22948760  person       1889–1940   Rustem Haïdar (3)                               Rustam Haidar — Iraqi politician
+  0.54  Q869       polity       1768–       Siam (3)                                        Thailand — country in Southeast Asia
+  0.57  Q7599204   person       1866–1944   St. Patek (3) + Stanislas Patek                 Stanisław Patek — Polish lawyer and diplomat (1866–1944)
+  0.81  Q3508058   person       1899–1973   Stefan Osusky (3) + Stephen Osusky              Štefan Osuský — Czechoslovak diplomat, politician, lawyer and Slovak nation politician (1899–1973)
+  0.68  Q52389     null                     tariff (3)                                      tariff — tax on the import and export of goods
+  0.40  Q406863    place                    Trn (3)                                         Tran — city in Tran municipality, Pernik oblast, Bulgaria
+  0.64  Q317462    person       1888–1985   Vikyuin Wellington Koo (3)                      Wellington Koo — Diplomat and former President of the Republic of China
+  0.73  Q34575     place                    Aegean Sea (2)                                  Aegean Sea — part of the Mediterranean Sea, between the Greek mainland, the Turkish mainland, Cret
+  0.62  Q405383    place                    Bregovo (2)                                     Bregovo — city in Bregovo municipality, Vidin oblast, Bulgaria
+  0.78  Q515187    person       1857–1932   Coanda (2) + Constantin Coanda                  Constantin Coandă — Romanian politician (1857-1932)
+  0.51  Q2639354   place                    Dragovishtitsa (2)                              Dragovištica — river in Serbia
+  0.83  Q115592    person       1845–1928   Gustave Ador (2)                                Gustave Ador — member of the Swiss Federal Council and president of the ICRC (1845-1928)
+  0.83  Q36600     place        1201–       Hague (2)                                       The Hague — city and municipality in South Holland, Netherlands, seat of the Dutch government
+  0.47  Q956357    polity       1916–1926   Hedjaz (2)                                      Kingdom of Hejaz — former country
+  0.65  Q3133152   person       1850–1927   Henry White (2)                                 Henry White — American diplomat (1850-1927)
+  0.78  Q84        place        47–         London (2)                                      London — capital and largest city of England and the United Kingdom
+  0.50  Q193904    place                    Mesta Karasu (2) + Mesta-Karasu                 Nestos — river in Bulgaria and Greece
+  0.79  Q1665892   organisation 1919–       Military Inter-Allied Commission of Control (2  Military Inter-Allied Commission of Control — Post-World War 1 group responsible for monitoring th
+  0.63  Q14118     place                    Savoy (2)                                       Savoy — historical region of Europe
+  0.71  Q206153    person       1854–1930   Thomas Mackenzie (2)                            Thomas Mackenzie — Prime Minister of New Zealand (1854-1930)
+  0.64  Q41741     polity                   Thrace (2)                                      Thrace — geographical and historical region in Southeast Europe
+  0.63  Q269606    null         1913–       Treaty of Constantinople (2)                    Treaty of Constantinople — 1913 treaty between Bulgaria and the Ottoman Empire
+  0.72  Q747470    place                    Tsaribrod (2)                                   Dimitrovgrad — town and municipality in Serbia
+  0.50  Q587149    place                    Belashitza Planina (1)                          Belasica — mountain range in Sintiki municipality, Greece
+  0.59  Q407314    place                    Berkovitsa (1)                                  Berkovitsa — city in Berkovitsa municipality, Montana oblast, Bulgaria
+  0.76  Q27433     place                    Central Africa (1)                              Central Africa — core region of the African continent
+  0.52  Q152274    person       1884–1948   Eduard Benes (1)                                Edvard Beneš — Czechoslovak politician (1884-1948)
+  0.77  Q46        place                    Europe (1)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.82  Q188559    organisation 1831–       Foreign Legion (1)                              Foreign Legion — Corps of the French Army, which is partly made up of foreign nationals
+  0.65  Q71        place                    Geneva (1)                                      Geneva — capital of the canton of Geneva, Switzerland
+  0.73  Q1766099   organisation 1905–1945   International Agricultural Institute (1)        International Institute of Agriculture — Agriculture institution founded in Rome
+  0.74  Q7079125   organisation 1907–1946   International Office of Public Hygiene (1)      Office international d'hygiène publique — international medical organization
+  0.69  Q207376    place                    Iron Gates (1)                                  Iron Gate — gorge on the river Danube in Romania
+  0.57  Q335120    person       1876–1951   James Eric Drummond (1)                         Eric Drummond, 16th Earl of Perth — Scottish diplomat, Secretary General of the League of Nations 
+  0.49  Q405789    place                    Jisr Mustafa Pasha (1)                          Svilengrad — city in Svilengrad municipality, Haskovo oblast, Bulgaria
+  0.71  Q1722593   place                    Kalotina (1)                                    Kalotina — village in Dragoman municipality, Sofia oblast, Bulgaria
+  0.76  Q189305    place        1–          Kyustendil (1)                                  Kyustendil — city in Kyustendil municipality, Kyustendil oblast, Bulgaria
+  0.65  Q597       place                    Lisbon (1)                                      Lisbon — municipality and capital city of Portugal
+  0.75  Q3843158   person       1856–1929   Maggiorino Ferraris (1)                         Maggiorino Ferraris — Italian politician (1856–1929)
+  0.48  Q2377452   place                    Males Planina (1)                               Maleshevo — mountain in Bulgaria
+  0.48  Q2381742   place                    Ograjden Planina (1)                            Ograzhden — mountain in Bulgaria
+  0.63  Q185289    place                    Pernik (1)                                      Pernik — city in Pernik municipality, Pernik oblast, Bulgaria
+  0.72  Q656       place        1703–       Petersburg (1)                                  Saint Petersburg — federal city and former capital of Russia
+  0.73  Q309343    place                    Pirot (1)                                       Pirot — city in Serbia
+  0.48  Q202098    place                    Ruj Planina (1)                                 Ruy Mountain — mountain in Bulgaria and Serbia
+  0.53  Q4723405   person       1877–1958   Sao-ke Alfred Sze (1)                           Alfred Sao-ke Sze — Chinese politician
+  0.49  Q406470    place                    Slivnica (1)                                    Slivnitsa — city in Slivnitsa municipality, Sofia oblast, Bulgaria
+  0.48  Q2468822   place                    Strezimirovci (1)                               Strezimirovtsi — village in Tran municipality, Pernik oblast, Bulgaria
+  0.34  Q149214    place                    Strumitsa (1)                                   Strumica — river in North Macedonia and Bulgaria
+  0.78  Q2458024   organisation 1917–1920   Supreme War Council (1)                         Supreme War Council — central command created by British Prime Minister David Lloyd George to coor
+  0.28  Q2458111   null                     Tumba (1)                                       Tumba Peak — peak located in Belasica mountains in the region of Macedonia
+  0.84  Q3012      place        1181–       Ulm (1)                                         Ulm — large city in Baden-Württemberg, Germany
+  0.53  Q6271083   person       1871–1947   Victor Antonesco (1)                            Victor Antonescu — Romanian politician (1871–1947)
+  0.78  Q1741      polity       100 BC–     Vienna (1)                                      Vienna — capital of and state in Austria
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 34, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Armistice": 'Q2540011', // Armistice of Salonica (in the shelf)
+  "Sofiya": 'Q472', // Sofia (in the shelf)
+  "Affonso Costa": 'Q383401', // Afonso Costa (in the shelf)
+  "Affonso da Costa": 'Q383401', // Afonso Costa (in the shelf)
+  "Al. Stamboliiski": 'Q313535', // Aleksandar Stamboliyski (in the shelf)
+  "Aouni Abdul-Hadi": 'Q2874705', // Awni Abd al-Hadi (in the shelf)
+  "Abdul Hadi Aouni": 'Q2874705', // Awni Abd al-Hadi (in the shelf)
+  "Highness Prince Charoon": 'Q6581535', // Charoonsakdi Kritakara (in the shelf)
+  "Elefthérios Venizelos": 'Q205545', // Eleftherios Venizelos (in the shelf)
+  "G. de Martino": 'Q5557882', // Giacomo De Martino (in the shelf)
+  "Heuvel": 'Q142627', // Jules Van den Heuvel (in the shelf)
+  "L. Grabski": 'Q470954', // Władysław Grabski (in the shelf)
+  "Ladislas Grabski": 'Q470954', // Władysław Grabski (in the shelf)
+  "Opium Convention": 'Q751398', // International Opium Convention (in the shelf)
+  "R. A. Blankenberg": 'Q2137951', // Reginald Andrew Blankenberg (in the shelf)
+  "Rolin-Jacquemyns": 'Q1287604', // Edouard Rolin Jaequemyns (in the shelf)
+  "Rustem Haïdar": 'Q22948760', // Rustam Haidar (in the shelf)
+  "Siam": 'Q869', // Thailand (in the shelf)
+  "St. Patek": 'Q7599204', // Stanisław Patek (in the shelf)
+  "Stanislas Patek": 'Q7599204', // Stanisław Patek (in the shelf)
+  "Trn": 'Q406863', // Tran (in the shelf)
+  "Vikyuin Wellington Koo": 'Q317462', // Wellington Koo (in the shelf)
+  "Mesta Karasu": 'Q193904', // Nestos (in the shelf)
+  "Mesta-Karasu": 'Q193904', // Nestos (in the shelf)
+  "Belashitza Planina": 'Q587149', // Belasica (in the shelf)
+  "Jisr Mustafa Pasha": 'Q405789', // Svilengrad (in the shelf)
+  "Males Planina": 'Q2377452', // Maleshevo (in the shelf)
+  "Ograjden Planina": 'Q2381742', // Ograzhden (in the shelf)
+  "Ruj Planina": 'Q202098', // Ruy Mountain (in the shelf)
+  "Slivnica": 'Q406470', // Slivnitsa (in the shelf)
+  "Victor Antonesco": 'Q6271083', // Victor Antonescu (in the shelf)
+  None proposed for 3, whose bare form the book uses for others too (the overrides' "shelf": false):
+    "Venisélos" (Q205545 Eleftherios Venizelos): Eleftherios Venizelos (1 January 2027)
+    "Klotz" (Q179586 Louis-Lucien Klotz): L.-L. Klotz, as he signs (1 January 2027)
+    "Coanda" (Q515187 Constantin Coandă): General Constantin Coanda (1 January 2027)
+
+Skipped by the overrides: 94
+  "Bulgarian" (171) → Q219 Bulgaria: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Council" (78) → Q28513 Austria–Hungary: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Governing Body" (23) → Q457367 Governing Body of Jehovah's Witnesses: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Inter-Allied Commission" (23) → Q1665892 Military Inter-Allied Commission of Control: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "August" (15) → Q84 London: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "French" (11) → Q30971 French Polynesia: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "October" (11) → Q116476883 October: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "President" (9) → Q34296 Woodrow Wilson: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "International Commission" (7) → Q1071346 International Commission on Zoological Nomenclature: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Mandatory" (7) → Q193714 Mandatory Palestine: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "English" (6) → Q34640 English Channel: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Minister" (5) → Q2602778 Ministry of the Ecological Transition: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Austrian" (4) → Q131964 Austrian Empire: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Crowe" (4) → Q1239212 Eyre Crowe: a piece of a longer name, which is linked whole (1 January 2027)
+  "Eyre A" (4) → Q1239212 Eyre Crowe: a piece of a longer name, which is linked whole (1 January 2027)
+  "Hungarian" (4) → Q28513 Austria–Hungary: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Cavalry" (3) → Q47315 cavalry: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Chairman" (3) → Q5816 Mao Zedong: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Field Artillery" (3) → Q120966519 Field Artillery: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "High Commissioner" (3) → Q2424466 Caucasus Viceroyalty: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Infantry" (3) → Q29171 infantry: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Jablanica" (3) → Q568256 Jablanica Mountains: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "Lukavica" (3) → Q1044869 Lukavica: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "St" (3) → Q656 Saint Petersburg: a piece of a longer name, which is linked whole (1 January 2027)
+  "Unit" (3) → Q30 United States: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Al" (2) → Q173 Alabama: a piece of a longer name, which is linked whole (1 January 2027)
+  "Blankenberg" (2) → Q652992 Blankenberg: a piece of a longer name, which is linked whole (1 January 2027)
+  "Colony" (2) → Q1978 Prince Edward Island: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "George H" (2) → Q289441 George Hendrik Breitner: a piece of a longer name, which is linked whole (1 January 2027)
+  "Grabski" (2) → Q470954 Władysław Grabski: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Greek" (2) → Q9129 Greek: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Krivodol" (2) → Q405697 Krivodol: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "March" (2) → Q2569076 March: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Martino" (2) → Q1155177 Martino di Bartolomeo: a piece of a longer name, which is linked whole (1 January 2027)
+  "Mountain Artillery" (2) → Q25160157 Mountain Artillery Regiment: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Nik" (2) → Q43718 Nikolai Gogol: a piece of a longer name, which is linked whole (1 January 2027)
+  "Patek" (2) → Q2009496 Pátek: a piece of a longer name, which is linked whole (1 January 2027)
+  "Perley" (2) → Q2228356 Perley: a piece of a longer name, which is linked whole (1 January 2027)
+  "Polk" (2) → Q372648 Polk County: a piece of a longer name, which is linked whole (1 January 2027)
+  "Stamboliiski" (2) → Q405708 Stamboliyski: a piece of a longer name, which is linked whole (1 January 2027)
+  "Ambassador" (1) → Q157037 nuncio: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Artillery" (1) → Q19923372 Artillery: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Berlin" (1) → Q64 Berlin: given by the shelf’s decisions or left as the index has it (1 January 2027)
+  "Brigade" (1) → Q102356 brigade: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "British" (1) → Q6373 British Museum: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Bulgarian State" (1) → Q610143 Bulgarian State Railways: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Bulgarians" (1) → Q29933863 Bulgarians overrun the Turkish positions: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Cavalry Squadron" (1) → Q252280 cavalry squadron: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Chili" (1) → Q298 Chile: given by the shelf’s decisions or left as the index has it (1 January 2027)
+  "Christian" (1) → Q160422 Theo van Doesburg: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Commercial Association" (1) → Q16494847 Commercial Association of Porto: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Commissary General" (1) → Q5082675 Charles Stewart: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Commissioners" (1) → Q3684800 Commissioners of Irish Lights: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Committee" (1) → Q5987345 International Committee of the Red Cross: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Crown" (1) → Q28513 Austria–Hungary: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Egri" (1) → Q504388 Enguri: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "Egyptian" (1) → Q173959 Al-Azhar University: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Eighth" (1) → Q209312 Eighth Russo-Turkish War: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Federal Government" (1) → Q1155561 politics of Russia: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "French Protectorate" (1) → Q907234 French protectorate in Morocco: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Government of the State" (1) → Q131351488 Government of the State of Mexico: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "GREECE" (1) → Q41 Greece: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Horses" (1) → Q111637526 Horses: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Inter-Allied Commission of Control" (1) → Q1665892 Military Inter-Allied Commission of Control: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "International Committee" (1) → Q5987345 International Committee of the Red Cross: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "International Union" (1) → Q1136032 International Union of Socialist Youth: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Izvor" (1) → Q12724882 Izvoru: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "Jules" (1) → Q33977 Jules Verne: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "King" (1) → Q29 Spain: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Kriva" (1) → Q1026601 Krivá: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "Mares" (1) → Q1025427 Maresville: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Marica" (1) → Q847037 Maricá: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "Mules" (1) → Q982501 Muleshoe: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Nicolas P" (1) → Q41554 Nicolas Poussin: a piece of a longer name, which is linked whole (1 January 2027)
+  "Ninth" (1) → Q287942 Ninth Russo-Turkish War: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "None" (1) → Q9512 None: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Ottoman" (1) → Q12560 Ottoman Empire: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Palanka" (1) → Q4342436 Palanka: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "Permanent Court" (1) → Q1045198 Permanent Court of Arbitration: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Principality" (1) → Q228 Andorra: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Red Cross" (1) → Q7178 International Red Cross and Red Crescent Movement: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "ROUMANIA" (1) → Q218 Romania: given by the shelf’s decisions or left as the index has it (1 January 2027)
+  "Seas" (1) → Q158607 marine art: a common word, an office or a body the treaty itself names, read at each place: not that item (1 January 2027)
+  "Serbian" (1) → Q241748 Kingdom of Serbia: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Seventh" (1) → Q104319 Seventh-day Adventist Church: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "Sixth" (1) → Q2133 O'Higgins Region: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "South-West Africa" (1) → Q953068 South-West Africa: given by the shelf’s decisions or left as the index has it (1 January 2027)
+  "Squadron" (1) → Q679165 squadron: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Squadron of Cavalry" (1) → Q252280 cavalry squadron: the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Stamboul" (1) → Q406 Istanbul: a month, a number, a common word, a capitalised heading or a part of a longer name (1 January 2027)
+  "TABLE I" (1) → Q2542701 Table in a Cafe (Bottle of Pernod): the arms and units of the military clauses and their tables, no names (1 January 2027)
+  "Turkish" (1) → Q12560 Ottoman Empire: an adjective or a people’s name, as the shelf’s other treaties leave it (1 January 2027)
+  "Visan" (1) → Q1092716 Visan: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+  "Vrabca" (1) → Q1631 Édith Piaf: a village or a stream of the frontier between Serbia and Bulgaria which the candidate is not, or of which two or more bear the name (1 January 2027)
+
+Unresolved: 343
+  "Associated Power" (50): Wikidata has no item of that name
+        c09-p22: …he flag flown by the vessels of an Allied or [Associated Power] having no sea-coast which are registered at …
+  "Annex" (46): no candidate fits: Q131445298 Annex (dated 2018, after 1920)
+        c01-p04: …se of the Signatories which are named in the [Annex] to this Covenant and also such of those othe…
+  "Conference" (41): no candidate fits: Q58916 National League (first dated 1979, after 1920); Q18504 National League (first dated 1979, after 1920)
+        c11-p77: …ed by the Allied and Associated Powers, at a [Conference] which shall meet within one year after the c…
+  "Mixed Arbitral Tribunal" (35): Wikidata has no item of that name
+        c09-p167: …y agreement between them, or referred to the [Mixed Arbitral Tribunal] provided for in Section VI hereafter.
+  "High Contracting Parties" (31): Wikidata has no item of that name
+        c00-p11: For this purpose the [HIGH CONTRACTING PARTIES] have appointed as their Plenipotentiaries:
+  "Associated Powers" (27): Wikidata has no item of that name
+        c05-p33: …nce of any nationals of any of the Allied or [Associated Powers], or have neglected to reveal the presence of…
+  "Assembly" (24): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p05: … admission is agreed to by two-thirds of the [Assembly], provided that it shall give effective guara…
+  "Clearing Offices" (22): Wikidata has no item of that name
+        c09-p124: …shall be settled through the intervention of [Clearing Offices] to be established by each of the High Contra…
+  "Clearing Office" (19): Wikidata has no item of that name
+        c09-p133: … of an Opposing Power will be debited to the [Clearing Office] of the country of the debtor, and paid to th…
+  "Associated Governments" (15): Wikidata has no item of that name
+        c05-p20: …cluded from repatriation; but the Allied and [Associated Governments] reserve to themselves the right either to re…
+  "July" (15): no candidate fits: Q16183076 July (first dated 1980, after 1920)
+        c00-p10: … in the declaration of war against Serbia on [July] 28, 1914, by Austria-Hungary, and in the hos…
+  "September" (14): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1920); Q150812 1939 Invasion of Poland (first dated 1939, after 1920)
+        c00-p09: …aria an Armistice was granted to Bulgaria on [September] 29, 1918, by the principal Allied and Associ…
+  "Creditor Clearing Office" (13): Wikidata has no item of that name
+        c09-p143: …n the country of the creditor is called the “[Creditor Clearing Office]”, and the Clearing Office in the country of …
+  "Associated States" (12): Wikidata has no item of that name
+        c09-p04: …e or manufacture of any one of the Allied or [Associated States] imported into Bulgarian territory, from what…
+  "Commission of Enquiry" (12): no candidate fits: Q105222106 Lytton Commission (undated and little known (5 sitelinks): a namesake)
+        c12-p99: … fit, before referring such a complaint to a [Commission of Enquiry], as hereinafter provided for, communicate wi…
+  "Debtor Clearing Office" (10): Wikidata has no item of that name
+        c09-p143: … in the country of the debtor is called the “[Debtor Clearing Office].”
+  "Secretariat" (10): no candidate fits: Q587892 Secretariat of Health (first dated 1943, after 1920); Q750174 Secretariat of Infrastructure, Communications and Transportation (first dated 1967, after 1920)
+        c01-p04: …effected by a Declaration deposited with the [Secretariat] within two months of the coming into force o…
+  "Delegate" (9): no candidate fits: Q2295730 Delegate (undated and little known (11 sitelinks): a namesake)
+        c12-p16: Each [Delegate] may be accompanied by advisers, who shall no…
+  "Director" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p42: The [Director] or his deputy shall attend all meetings of t…
+  "January" (9): no candidate fits: Q223786 January Jones (first dated 1978, after 1920); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c03-p10: …o became resident in these territories after [January] 1, 1913, will not acquire Serb-Croat-Slovene…
+  "Secretary General" (8): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p26: …the League. The Secretariat shall comprise a [Secretary General] and such secretaries and staff as may be req…
+  "Foreign Affairs" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p15: …rmsworth, M.P., Under-Secretary of State for [Foreign Affairs]; Sir Eyre Crowe, K.C.B., K.C.M.G., Minister …
+  "June" (6): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c07-p07: …eated by the Treaty of Peace with Germany of [June] 28, 1919, as constituted by the Treaty with …
+  "Treaty of Peace" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p09: …Allied and Associated Powers in order that a [Treaty of Peace] might be concluded, and
+  "Associated State" (5): no candidate fits: Q1193879 State of Vietnam (first dated 1949, after 1920); Q111939938 Associated State of Antigua (first dated 1967, after 1920)
+        c09-p12: …f goods granted by Bulgaria to any Allied or [Associated State] or to any other foreign country whatever sha…
+  "CHAPTER I" (5): no candidate fits: Q28749752 Chapter II: These Binds Will Set You Free (dated 2012, after 1920)
+        c04-p03: [CHAPTER I]. GENERAL.
+  "CHAPTER II" (5): no candidate fits: Q28749752 Chapter II: These Binds Will Set You Free (dated 2012, after 1920)
+        c04-p08: [CHAPTER II]. EFFECTIVES AND CADRES OF THE BULGARIAN ARMY…
+  "Envoy Extraordinary" (5): no candidate fits: Q5381418 Envoy Extraordinary (first dated 1956, after 1920)
+        c00-p34: Mr. Jules van den Heuvel, [Envoy Extraordinary] and Minister Plenipotentiary, Minister of St…
+  "German" (5): no candidate fits: Q16957 East Germany (first dated 1949, after 1920); Q183 Germany (first dated 1949, after 1920); Q189266 Eastern Front (first dated 1941, after 1920)
+        c08-p24: …rights, interests and securities held by any [German], Austrian or Hungarian national under the co…
+  "Headquarters" (5): no candidate fits: Q47272186 headquarters (undated and little known (6 sitelinks): a namesake); Q91678151 headquarters (undated and little known (0 sitelinks): a namesake); Q28036410 Headquarters (first dated 1984, after 1920)
+        c04-v83: …                            Officers.   Men. [Headquarters] of an Infantry Division            25       …
+  "Minister Plenipotentiary" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p15: …n Affairs; Sir Eyre Crowe, K.C.B., K.C.M.G., [Minister Plenipotentiary], Assistant Under-Secretary of State for Fore…
+  "November" (5): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c00-p01: …s and Bulgaria, signed at Neuilly-sur-Seine, [November] 27, 1919.
+  "President of the Council of Ministers" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p40: Mr. Elefthérios Venisélos, [President of the Council of Ministers]; Mr. Nicolas Politis, Minister for Foreign A…
+  "Serb-Croat-Slovene" (5): Wikidata has no item of that name
+        c03-p09: …to the Serb-Croat-Slovene State will acquire [Serb-Croat-Slovene] nationality ipso facto and will lose their B…
+  "April" (4): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1920); Q2858967 April (first dated 1996, after 1920)
+        c09-p90: …9) Sanitary Conventions of January 30, 1892, [April] 15, 1893, April 3, 1894, March 19, 1897, and…
+  "Armistice of September" (4): Wikidata has no item of that name
+        c04-p116: …Bulgaria at the date of the signature of the [Armistice of September] 29, 1918, are declared to be finally surrend…
+  "British Dominions" (4): no candidate fits: Q104876828 British Dominions Women's Suffrage Union (undated and little known (1 sitelinks): a namesake)
+        c00-p14: …gdom of Great Britain and Ireland and of the [British Dominions] beyond the Seas, Emperor of India:
+  "CHAPTER III" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p35: [CHAPTER III]. RECRUITING AND MILITARY TRAINING.
+  "CHAPTER IV" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p43: [CHAPTER IV]. SCHOOLS, EDUCATIONAL ESTABLISHMENTS, MILITA…
+  "Contracting Powers" (4): Wikidata has no item of that name
+        c09-p125: … the war and due by a national of one of the [Contracting Powers], residing within its territory, to a nationa…
+  "Dominion" (4): no candidate fits: Q664 New Zealand (first dated 1986, after 1920); Q1775277 Dominion of India (first dated 1947, after 1920)
+        c00-p17: for the [Dominion] of Canada:
+  "Each Regiment" (4): Wikidata has no item of that name
+        c04-p84: (1) [Each Regiment] comprises 3 Battalions of Infantry. Each Bat…
+  "Financial Clauses" (4): Wikidata has no item of that name
+        c03-p18: …d in accordance with Article 141, Part VIII ([Financial Clauses]), of the present Treaty.
+  "Opposing Power" (4): Wikidata has no item of that name
+        c09-p125: …ng within its territory, to a national of an [Opposing Power] residing within its territory;
+  "Table V" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p14: …nd howitzers shall not exceed those fixed in [Table V] annexed to the present Section per thousand …
+  "Batteries" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p86: …of Field or Mountain Artillery, comprising 8 [Batteries], each Battery comprising 4 guns or howitzers…
+  "Boundary Commissions" (3): no candidate fits: Q100161399 Boundary Commissions Act 1992 (undated and little known (0 sitelinks): a namesake)
+        c02-p40: The expenses of the [Boundary Commissions] shall be borne in equal shares by the two St…
+  "Bulgarian Public Debt" (3): Wikidata has no item of that name
+        c08-p30: …ay a contribution towards the charge for the [Bulgarian Public Debt] as it stood on October 11, 1915, including t…
+  "Cavalry Division" (3): no candidate fits: Q14755051 cavalry division (undated and little known (2 sitelinks): a namesake); Q23905058 cavalry division (undated and little known (2 sitelinks): a namesake); Q105571050 cavalry division (undated and little known (0 sitelinks): a namesake)
+        c04-v89: …          Officers.   Men. Headquarters of a [Cavalry Division]                  1                          …
+  "December" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p88: …te proclaimed over Egypt by Great Britain on [December] 18, 1914, and that she will make no claim on…
+  "Furthermore" (3): no candidate fits: Q136769590 Furthermore (undated and little known (0 sitelinks): a namesake); Q124845790 FURTHERMORE grants in publishing (first dated 1945, after 1920)
+        c05-p42: [Furthermore] they reciprocally agree to afford, so far as…
+  "Government of the Allied" (3): Wikidata has no item of that name
+        c09-p233: …hange and of interest shall apply unless the [Government of the Allied] or Associated Power concerned shall, within …
+  "Infantry Division" (3): no candidate fits: Q9248092 infantry division (undated and little known (3 sitelinks): a namesake); Q828569 Wehrmacht infantry division (undated and little known (6 sitelinks): a namesake); Q28933594 motorized infantry division (undated and little known (2 sitelinks): a namesake)
+        c04-v83: …         Officers.   Men. Headquarters of an [Infantry Division]            25          70 Headquarters of Di…
+  "Inter-Allied Commissions of Control" (3): Wikidata has no item of that name
+        c04-p146: SECTION IV. [Inter-Allied Commissions of Control].
+  "Italian" (3): no candidate fits: Q38 Italy (first dated 1946, after 1920); Q214195 Italian National Institute of Statistics (first dated 1926, after 1920)
+        c09-p347: …ess otherwise agreed, be English, French, or [Italian], as may be determined by the Allied or Assoc…
+  "Majesty the King" (3): Wikidata has no item of that name
+        c00-p14: His [Majesty the King] of the United Kingdom of Great Britain and I…
+  "Ottoman Public Debt" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p09: …arge for the service of the external pre-war [Ottoman Public Debt], both in respect of territory ceded by Turke…
+  "Rafael Martinez Ortiz" (3): Wikidata has no item of that name
+        c00-p38: Dr. [Rafael Martinez Ortiz], Envoy Extraordinary and Minister Plenipoten…
+  "Sections III" (3): Wikidata has no item of that name
+        c09-p270: For the purpose of [Sections III], IV, V and VII, the expression “during the w…
+  "Serb-Bulgarian" (3): Wikidata has no item of that name
+        c02-p15: …na) about 17 kilometres west of Trn, the old [Serb-Bulgarian] frontier;
+  "Treaty the High Contracting Parties" (3): Wikidata has no item of that name
+        c09-p60: From the coming into force of the present [Treaty the High Contracting Parties] shall apply the conventions and agreements h…
+  "Trench Mortars" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-v97: …         150      2           120 Company of [Trench Mortars]             3                    150      2 …
+  "Vikyuin" (3): Wikidata has no item of that name
+        c00-p36: Mr. [Vikyuin] Wellington Koo; Mr. Sao-ke Alfred Sze;
+  "Aerial Navigation" (2): no candidate fits: Q65082177 Aerial Navigation Act 1911 (undated and little known (1 sitelinks): a namesake); Q65082199 Aerial Navigation Act 1913 (undated and little known (1 sitelinks): a namesake)
+        c10-p14: …been laid down in the Convention relative to [Aerial Navigation] concluded between the Allied and Associated …
+  "Aeronautical Inter-Allied Commission of Control" (2): Wikidata has no item of that name
+        c04-p166: It will be the special duty of the [Aeronautical Inter-Allied Commission of Control] to make an inventory of the aeronautical mat…
+  "Agreement of May" (2): Wikidata has no item of that name
+        c09-p52: (2) [Agreement of May] 15, 1886, regarding the sealing of railway t…
+  "Ambassador Extraordinary" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p13: … State; The Honourable Henry White, formerly [Ambassador Extraordinary] and Plenipotentiary of the United States at …
+  "Amendments" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p115: [Amendments] to this Covenant will take effect when ratif…
+  "Battalions of Infantry" (2): Wikidata has no item of that name
+        c04-p84: (1) Each Regiment comprises 3 [Battalions of Infantry]. Each Battalion comprises 3 Companies of Inf…
+  "CHAPTER V" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p53: [CHAPTER V]. ARMAMENT, MUNITIONS AND MATERIAL, FORTIFICA…
+  "Clauses Relating" (2): Wikidata has no item of that name
+        c11-p28: 1. General [Clauses Relating] to River Systems Declared International.
+  "Companies of Infantry" (2): Wikidata has no item of that name
+        c04-p84: …ions of Infantry. Each Battalion comprises 3 [Companies of Infantry] and 1 machine gun Company.
+  "Convention of December" (2): Wikidata has no item of that name
+        c09-p83: (2) [Convention of December] 31, 1913, regarding the unification of comme…
+  "Convention of July" (2): Wikidata has no item of that name
+        c09-p54: (4) [Convention of July] 5, 1890, regarding the publication of custom…
+  "Convention of May" (2): Wikidata has no item of that name
+        c09-p55: (5) [Convention of May] 20, 1875, regarding the unification and impr…
+  "Convention of November" (2): Wikidata has no item of that name
+        c09-p56: (6) [Convention of November] 29, 1906, regarding the unification of pharm…
+  "Convention of September" (2): Wikidata has no item of that name
+        c09-p86: (5) [Convention of September] 26, 1906, for the suppression of Night Work …
+  "Declaration of November" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p11: …the Treaties of 1815 and particularly by the [Declaration of November] 20, 1815.
+  "Director of the International Labour Office" (2): Wikidata has no item of that name
+        c12-p41: There shall be a [Director of the International Labour Office], who shall be appointed by the Governing Bod…
+  "Dl" (2): no candidate fits: Q1141788 Democracy Is Freedom – The Daisy (first dated 2002, after 1920); Q9325 Lufthansa (first dated 1926, after 1920); Q188920 Delta Air Lines (first dated 1925, after 1920)
+        c02-p08: …the river Komstica about 1½ kilometres above [Dl]. Krivodol;
+  "Each of the High Contracting Parties" (2): Wikidata has no item of that name
+        c09-p131: (a) [Each of the High Contracting Parties] shall prohibit, as from the coming into forc…
+  "Economic Clauses" (2): Wikidata has no item of that name
+        c03-p76: …inancial Clauses), and Article 171, Part IX ([Economic Clauses]), of the present Treaty, Bulgaria accepts de…
+  "Federal Chambers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p10: …a) It will be understood that as long as the [Federal Chambers] have not ratified the agreement come to betw…
+  "General Conference of Representatives of the Members" (2): Wikidata has no item of that name
+        c12-p12: (1) a [General Conference of Representatives of the Members], and
+  "General Convention" (2): no candidate fits: Q9872850 General Convention of the Assemblies of God in Brazil (undated and little known (4 sitelinks): a namesake); Q4135339 General Convention of the Episcopal Church in the United States of America (undated and little known (3 sitelinks): a namesake)
+        c11-p52: …ll be superseded by one to be laid down in a [General Convention] drawn up by the Allied and Associated Powers…
+  "Governing Body of the International Labour Office" (2): Wikidata has no item of that name
+        c09-p405: …other interested Government and three by the [Governing Body of the International Labour Office] from the nationals of other States. This Com…
+  "Government Delegates" (2): Wikidata has no item of that name
+        c12-p15: …of each of the Members, of whom two shall be [Government Delegates] and the two others shall be Delegates repres…
+  "Jerma" (2): no candidate fits: Q1279831 Jerma (undated and little known (18 sitelinks): a namesake); Q188746 Jermain Defoe (first dated 1982, after 1920); Q110084960 Jerma985 (first dated 1985, after 1920)
+        c02-p13: …s to the confluence of the Jablanica and the [Jerma] (Trnska), the course of the Jablanica;
+  "Judgments" (2): no candidate fits: Q100164948 Judgments Act 1838 (undated and little known (0 sitelinks): a namesake); Q106237800 Judgments Act 1840 (undated and little known (0 sitelinks): a namesake); Q106255856 Judgments (Ireland) Act 1844 (undated and little known (0 sitelinks): a namesake)
+        c09-p235: SECTION V. Contracts, Prescriptions, [Judgments].
+  "Kuchuk-Derbend" (2): Wikidata has no item of that name
+        c02-p24: …nt 1295 situated about 18 kilometres west of [Kuchuk-Derbend]: a line to be fixed on the ground following …
+  "Mandatories" (2): Wikidata has no item of that name
+        c01-p93: …this tutelage should be exercised by them as [Mandatories] on behalf of the League.
+  "Member of the Council" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p70: Bulgaria agrees that any [Member of the Council] of the League of Nations shall have the righ…
+  "Members of the Governing Body" (2): Wikidata has no item of that name
+        c12-p38: The period of office of the [Members of the Governing Body] will be three years. The method of filling v…
+  "Members of the Permanent Organization" (2): Wikidata has no item of that name
+        c12-p65: … Director, who shall circulate it to all the [Members of the Permanent Organization].
+  "Minister of War" (2): no candidate fits: Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c00-p28: …eorges Clemenceau, President of the Council, [Minister of War]; Mr. Stephen Pichon, Minister for Foreign Af…
+  "Miscellaneous" (2): no candidate fits: Q86630688 Other (undated and little known (0 sitelinks): a namesake); Q24055187 Miscellaneous (first dated 1999, after 1920)
+        c04-v89: … 1                            4           80 [Miscellaneous] services                              …     …
+  "Mixed Arbitral Tribunals" (2): Wikidata has no item of that name
+        c09-p332: (b) The [Mixed Arbitral Tribunals] established pursuant to paragraph (a) shall …
+  "Mixed Brigade" (2): no candidate fits: Q4890673 mixed brigade (undated and little known (7 sitelinks): a namesake); Q16933282 Mixed Brigades (undated and little known (2 sitelinks): a namesake)
+        c04-v94: …                   10          200 Total for [Mixed Brigade]                             198         5,35…
+  "National Courts" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p333: …l Powers, are within the jurisdiction of the [National Courts] of those Powers. Such questions shall be dec…
+  "Naval Inter-Allied Commission of Control" (2): Wikidata has no item of that name
+        c04-p163: It will be the special duty of the [Naval Inter-Allied Commission of Control] to take delivery of arms, munitions, and oth…
+  "Pioneers" (2): no candidate fits: Q7196857 Pioneers' Party (first dated 2002, after 1920); Q20493093 Pioneers (first dated 1931, after 1920); Q33093746 Pioneers and Leaders in Library Services to Youth (dated 2003, after 1920)
+        c04-p23: A battalion of [Pioneers].
+  "Plenipotentiaries" (2): Wikidata has no item of that name
+        c00-p11: … CONTRACTING PARTIES have appointed as their [Plenipotentiaries]:
+  "President of the Conference" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p18: …pany and by the special authorisation of the [President of the Conference], and may not vote.
+  "President of the Tribunal" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p329: In case of failure to reach agreement, the [President of the Tribunal] and two other persons, either of whom may in…
+  "Regiments of Infantry" (2): Wikidata has no item of that name
+        c04-v83: …sional Artillery            4           30 3 [Regiments of Infantry] (1) (on the basis of 65 officers and 2,000 m…
+  "Senator of the Kingdom" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p30: The Honourable Maggiorino Ferraris, [Senator of the Kingdom]; The Honourable Guglielmo Marconi, Senator o…
+  "Serb-Croat-Slovenes" (2): Wikidata has no item of that name
+        c03-p12: …ntitled to opt for their former nationality. [Serb-Croat-Slovenes] over 18 years of age who are Bulgarian natio…
+  "Table IV" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p12: …een the maximum and minimum figures shown in [Table IV] annexed to the present Section.
+  "Transfers" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p244: [Transfers] of territory under the present Treaty shall …
+  "Treaties of Peace" (2): no candidate fits: Q100164543 Treaties of Peace (Italy, Roumania, Bulgaria, Hungary and Finland) Act 1947 (undated and little known (0 sitelinks): a namesake); Q117799632 Treaties of Peace (Austria and Bulgaria) Act 1920 (undated and little known (0 sitelinks): a namesake)
+        c03-p81: …ndertakes to recognize the full force of the [Treaties of Peace] and additional conventions which have been o…
+  "Treaty of Sofia" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p28: …of the salient formed by the frontier of the [Treaty of Sofia], 1915, about 10 kilometres east-south-east o…
+  "Trnska" (2): no candidate fits: Q21722303 Trnska Brda (undated and little known (1 sitelinks): a namesake)
+        c02-p13: …e confluence of the Jablanica and the Jerma ([Trnska]), the course of the Jablanica;
+  "Abstention" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p54: …when a unanimous vote is expressly required. [Abstention] from voting is to be treated as a vote again…
+  "Act of November" (1): Wikidata has no item of that name
+        c13-p04: … the Treaties of 1815, and especially by the [Act of November] 20, 1815, in favour of Switzerland, the said…
+  "Acting High Commissioner" (1): Wikidata has no item of that name
+        c00-p22: Mr. Reginald Andrew Blankenberg, O.B.E., [Acting High Commissioner] for the Union of South Africa in the United …
+  "Additional Protocol" (1): no candidate fits: Q4681323 Additional Protocol to the Convention on Cybercrime (first dated 2003, after 1920); Q109042211 Additional Protocol to the Council of Europe Convention on the Prevention of Terrorism (first dated 2015, after 1920); Q109346825 Additional Protocol to the Convention on Human Rights and Biomedicine, concerning Biomedical Research (first dated 2005, after 1920)
+        c09-p117: … the Opium Convention and a signature of the [Additional Protocol] of 1914.
+  "Additional Protocol of Berne of March" (1): Wikidata has no item of that name
+        c09-p77: …ised at Berlin on November 13, 1908, and the [Additional Protocol of Berne of March] 20, 1914, relating to the Protection of lite…
+  "Agreements of the Postal Union" (1): Wikidata has no item of that name
+        c09-p63: Conventions and [Agreements of the Postal Union] signed at Washington on June 15, 1897.
+  "Air Traffic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p14: …and signals, Rules of the Air, and Rules for [Air Traffic] on and in the neighbourhood of aerodromes, w…
+  "Akcehisar" (1): Wikidata has no item of that name
+        c02-p25: …rming the southern limit of the basin of the [Akcehisar] (Dzuma) Suju;
+  "Amount of Munitions" (1): Wikidata has no item of that name
+        c04-v99: …                              Quantity for   [Amount of Munitions] per arm                                     …
+  "AND CADRES OF THE BULGARIAN ARMY" (1): Wikidata has no item of that name
+        c04-p08: CHAPTER II. EFFECTIVES [AND CADRES OF THE BULGARIAN ARMY].
+  "AND MAXIMUM EFFECTIVES FOR A CAVALRY DIVISION" (1): Wikidata has no item of that name
+        c04-p88: TABLE II. COMPOSITION [AND MAXIMUM EFFECTIVES FOR A CAVALRY DIVISION].
+  "AND MAXIMUM EFFECTIVES FOR A MIXED BRIGADE" (1): Wikidata has no item of that name
+        c04-p93: TABLE III. COMPOSITION [AND MAXIMUM EFFECTIVES FOR A MIXED BRIGADE].
+  "AND MAXIMUM EFFECTIVES OF AN INFANTRY DIVISION" (1): Wikidata has no item of that name
+        c04-p82: TABLE I. COMPOSITION [AND MAXIMUM EFFECTIVES OF AN INFANTRY DIVISION].
+  "Annex II" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p07: …th Austria of September 10, 1919, Part VIII, [Annex II], paragraph 2 (this Commission is hereinafter…
+  "Annex the Commission" (1): Wikidata has no item of that name
+        c07-p61: …igations under Articles 121 and 130 and this [Annex the Commission] shall be entitled to assume to the extent an…
+  "Arbitration Tribunal" (1): no candidate fits: Q136699815 Arbitration Tribunal (Schiedsgerichtsbarkeit NS-Raubgut) (first dated 2025, after 1920)
+        c09-p169: …e Mixed Arbitral Tribunal, the Court, or the [Arbitration Tribunal] to be due shall be effected through the Clea…
+  "Armistice Agreement" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c08-p18: …nationals, restored or surrendered under the [Armistice Agreement] in specie, shall not be credited to Bulgaria…
+  "Arrangement of December" (1): Wikidata has no item of that name
+        c09-p58: (8) [Arrangement of December] 9, 1907, for the creation of an Internationa…
+  "Articles of the Treaties" (1): Wikidata has no item of that name
+        c07-p19: …of Peace with Germany, and the corresponding [Articles of the Treaties] with Austria, Hungary and Turkey.
+  "Assistant Under-Secretary of State" (1): Wikidata has no item of that name
+        c00-p15: … K.C.B., K.C.M.G., Minister Plenipotentiary, [Assistant Under-Secretary of State] for Foreign Affairs;
+  "Associated Clearing Offices" (1): Wikidata has no item of that name
+        c09-p139: …bject to arrangements between the Allied and [Associated Clearing Offices] concerned.
+  "Associated Government" (1): Wikidata has no item of that name
+        c08-p06: …ncy of Bulgaria. In cases where an Allied or [Associated Government], in order to make such purchases or requisit…
+  "AUTHORIZED ARMAMENTS AND MUNITION SUPPLIES" (1): Wikidata has no item of that name
+        c04-p98: TABLE V. MAXIMUM [AUTHORIZED ARMAMENTS AND MUNITION SUPPLIES].
+  "Automatic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p100: (1) [Automatic] rifles or carbines are counted as light mach…
+  "Badilen" (1): Wikidata has no item of that name
+        c02-p20: …Ograjden Planina, passing east of Stinek and [Badilen], west of Bajkovo, cutting the Strumitsa abou…
+  "Bajkovo" (1): no candidate fits: Q2892266 Bajkovo (undated and little known (8 sitelinks): a namesake); Q1088110 Baykovo (undated and little known (11 sitelinks): a namesake); Q4075597 Baykovo (undated and little known (4 sitelinks): a namesake)
+        c02-p20: … passing east of Stinek and Badilen, west of [Bajkovo], cutting the Strumitsa about 3 kilometres ea…
+  "Battalion Cyclists" (1): Wikidata has no item of that name
+        c04-v83: …y (3)                    80          1,200 1 [Battalion Cyclists] (comprising 3 Companies)   18          450 1…
+  "Battalion of Pioneers" (1): Wikidata has no item of that name
+        c04-v83: … Artillery (3 Companies)   14          500 1 [Battalion of Pioneers] (2)                     14          500 Regi…
+  "Battalion of Trench Artillery" (1): Wikidata has no item of that name
+        c04-v83: …                           6           160 1 [Battalion of Trench Artillery] (3 Companies)   14          500 1 Battalion …
+  "Battery" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p86: …tain Artillery, comprising 8 Batteries, each [Battery] comprising 4 guns or howitzers (field or mou…
+  "Battery of Field Artillery" (1): Wikidata has no item of that name
+        c04-v97: …                  1,200    60          1,000 [Battery of Field Artillery]            4                    150      2  …
+  "Battery of Mountain Artillery" (1): Wikidata has no item of that name
+        c04-v97: …4                   500      8           300 [Battery of Mountain Artillery]         5                    320      3     …
+  "Berne Convention" (1): no candidate fits: Q375083 Convention on the Conservation of European Wildlife and Natural Habitats (first dated 1979, after 1920)
+        c11-p91: …garia shall conform to the provisions of the [Berne Convention] and the subsequent additions referred to abo…
+  "Berne Convention of May" (1): Wikidata has no item of that name
+        c11-p102: … and Associated Powers as are parties to the [Berne Convention of May] 15, 1886, as modified on May 18, 1907, witho…
+  "Berne Convention of October" (1): Wikidata has no item of that name
+        c11-p91: …ail shall have been concluded to replace the [Berne Convention of October] 14, 1890, and the subsequent additions refer…
+  "Bezdanica" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p05: … between Serbia and Bulgaria meets the river [Bezdanica], a line to be fixed on the ground passing th…
+  "Bozicka" (1): no candidate fits: Q2639354 Dragovištica (undated and little known (14 sitelinks): a namesake); Q32528789 Božička Reka (undated and little known (1 sitelinks): a namesake)
+        c02-p17: …e watershed between the basins of the rivers [Bozicka] and Meljanska and passing through points 173…
+  "Brebevnica" (1): no candidate fits: Q849265 Brebevnica (undated and little known (14 sitelinks): a namesake)
+        c02-p09: …ng east of Mozgos, west of Staninci, east of [Brebevnica] and through point 738 north-east of Lipinci;
+  "Bridging Section" (1): Wikidata has no item of that name
+        c04-p85: …rises 1 Headquarters, 2 Pioneer Companies, 1 [Bridging Section], 1 Searchlight Section.
+  "British Dominion" (1): no candidate fits: Q104876828 British Dominions Women's Suffrage Union (undated and little known (1 sitelinks): a namesake); Q17084857 Commonwealth Countries League (undated and little known (1 sitelinks): a namesake)
+        c09-p134: …d or Associated Power, Colony, Protectorate, [British Dominion] or India, at the pre-war rate of exchange.
+  "Brussels of July" (1): Wikidata has no item of that name
+        c13-p02: … Acts of Berlin of February 26, 1885, and of [Brussels of July] 2, 1890, and the conventions completing or m…
+  "Bulgarian Court" (1): Wikidata has no item of that name
+        c09-p265: …ccupied before the judgment was given by the [Bulgarian Court].
+  "Bulgarian Offices" (1): Wikidata has no item of that name
+        c09-p378: …ventual transmission or communication by the [Bulgarian Offices] to the Offices of the States to which Bulgar…
+  "Bulgarian Prize Courts" (1): Wikidata has no item of that name
+        c13-p40: …ey may determine all decisions and orders of [Bulgarian Prize Courts], whether affecting the property rights of na…
+  "Bulgarian Treasury Bills" (1): Wikidata has no item of that name
+        c08-p25: …ionals, and (2) the rights of the holders of [Bulgarian Treasury Bills] issued in France in 1912 and 1913 to be reim…
+  "Bulls" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-v30: …ECE.   ROUMANIA.   SERB-CROAT-SLOVENE STATE. [Bulls] (18 months to 3 years)      15        60    …
+  "Cavalry Units" (1): Wikidata has no item of that name
+        c04-p92: Note.—The large [Cavalry Units] may include a variable number of regiments a…
+  "Commercial Associations" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p287: …s made during the occupation by Exchanges or [Commercial Associations] in the districts occupied by the enemy.
+  "Commissioner" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p44: Bulgaria shall be represented by a [Commissioner], who shall take part in the sittings of the …
+  "Commissions of Control" (1): Wikidata has no item of that name
+        c04-p156: The upkeep and cost of the [Commissions of Control] and the expenses involved by their work shal…
+  "Consequently" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p47: [Consequently], within the time fixed above, all military c…
+  "Contracting Power" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p126: …e payable during the war to nationals of one [Contracting Power] residing within its territory and arose out …
+  "Convention of June" (1): Wikidata has no item of that name
+        c09-p57: (7) [Convention of June] 7, 1905, regarding the creation of an Intern…
+  "Convention of March" (1): Wikidata has no item of that name
+        c09-p92: (11) [Convention of March] 19, 1902, regarding the protection of birds …
+  "Convention of October" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p51: (1) [Convention of October] 11, 1909, regarding the international circul…
+  "Conventions of March" (1): Wikidata has no item of that name
+        c09-p82: (1) [Conventions of March] 14, 1884, December 1, 1886, and March 23, 18…
+  "Conventions of May" (1): Wikidata has no item of that name
+        c09-p88: (7) [Conventions of May] 18, 1904, and May 4, 1910, regarding the sup…
+  "Conventions of November" (1): Wikidata has no item of that name
+        c09-p91: (10) [Conventions of November] 3, 1881, and April 15, 1889, regarding preca…
+  "Conventions of September" (1): Wikidata has no item of that name
+        c09-p84: (3) [Conventions of September] 23, 1910, respecting the unification of Cert…
+  "Corps Commander" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p48: …oumania at Paris; General Constantin Coanda, [Corps Commander], A.D.C. to the King, formerly President of t…
+  "Croats" (1): no candidate fits: Q262718 Croats (undated and little known (6 sitelinks): a namesake)
+        c00-p49: His Majesty the King of the Serbs, the [Croats], and the Slovenes:
+  "Cyclist Battalion" (1): Wikidata has no item of that name
+        c04-v94: …                         130         4,000 1 [Cyclist Battalion] (3 Companies)                   18          …
+  "Cyclist Group" (1): Wikidata has no item of that name
+        c04-v97: …                    160      2           120 [Cyclist Group]                         18                  …
+  "Delejna" (1): no candidate fits: Q1078439 Deleyna (undated and little known (11 sitelinks): a namesake)
+        c02-p05: …asins of the Timok on the north-west and the [Delejna] and Topolovitsa on the south-east, leaving t…
+  "Descani Kladenac" (1): Wikidata has no item of that name
+        c02-p14: …cted on the old frontier at the salient near [Descani Kladenac]: a line to be fixed on the ground following …
+  "Dibikli" (1): Wikidata has no item of that name
+        c02-p22: …ritsa (Marica) on the north near point 1587 ([Dibikli]), the frontier of 1913 between Bulgaria and …
+  "Divisional Medical Corps" (1): Wikidata has no item of that name
+        c04-v83: … (4)                         11          330 [Divisional Medical Corps]                        28          550 Divis…
+  "Divisional Parks" (1): Wikidata has no item of that name
+        c04-v83: …Corps                        28          550 [Divisional Parks] and Trains                     14          9…
+  "Dobrilaka" (1): Wikidata has no item of that name
+        c02-p19: …oint 1445 on the Males Planina south-west of [Dobrilaka], the old Serb-Bulgarian frontier;
+  "Doctor of Law" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p50: …nister for Foreign Affairs; Mr. Ivan Zolger, [Doctor of Law];
+  "Draught Oxen" (1): Wikidata has no item of that name
+        c07-v30: …                 450       1,050       1,000 [Draught Oxen]                      1,800     3,400       4…
+  "DUTIES AND RESTRICTIONS" (1): Wikidata has no item of that name
+        c09-p02: CHAPTER I. CUSTOMS REGULATIONS, [DUTIES AND RESTRICTIONS].
+  "Dzincovci" (1): Wikidata has no item of that name
+        c02-p17: …ne to be fixed on the ground passing west of [Dzincovci], through points 1112 and 1329, following the…
+  "Dzuma" (1): no candidate fits: Q3033078 Džumabos (undated and little known (8 sitelinks): a namesake); Q12278043 Džumalija (undated and little known (3 sitelinks): a namesake); Q4071131 Džumaš Asanalijeŭ (first dated 1923, after 1920)
+        c02-p25: …outhern limit of the basin of the Akcehisar ([Dzuma]) Suju;
+  "Each Battalion" (1): Wikidata has no item of that name
+        c04-p85: (2) [Each Battalion] comprises 1 Headquarters, 2 Pioneer Companie…
+  "Each Government" (1): Wikidata has no item of that name
+        c09-p336: (e) [Each Government] will pay the remuneration of the member of t…
+  "Each Mixed Arbitral Tribunal" (1): Wikidata has no item of that name
+        c09-p335: (d) [Each Mixed Arbitral Tribunal] will settle its own procedure, except in so …
+  "Each State" (1): Wikidata has no item of that name
+        c12-p168: Ninth.—[Each State] should make provision for a system of inspec…
+  "EDUCATIONAL ESTABLISHMENTS" (1): Wikidata has no item of that name
+        c04-p43: CHAPTER IV. SCHOOLS, [EDUCATIONAL ESTABLISHMENTS], MILITARY CLUBS AND SOCIETIES.
+  "EFFECTIVES OF UNITS WHATEVER ORGANISATION IS ADOPTED IN THE ARMY" (1): Wikidata has no item of that name
+        c04-p96: TABLE IV. MINIMUM [EFFECTIVES OF UNITS WHATEVER ORGANISATION IS ADOPTED IN THE ARMY]. (Divisions, Mixed Brigades, etc.)
+  "Elefthérios Venisélos" (1): Wikidata has no item of that name
+        c00-p40: Mr. [Elefthérios Venisélos], President of the Council of Ministers; Mr. …
+  "Envoy" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p30: …ator of the Kingdom; Sir Giacomo de Martino, [Envoy] extraordinary and Minister Plenipotentiary;
+  "EXCHANGE AND COMMERCIAL EXCHANGE CONTRACTS" (1): Wikidata has no item of that name
+        c09-p282: STOCK [EXCHANGE AND COMMERCIAL EXCHANGE CONTRACTS].
+  "FAITH WHEREOF" (1): Wikidata has no item of that name
+        c13-p49: IN [FAITH WHEREOF] the above-named Plenipotentiaries have signe…
+  "Fifth" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p164: [Fifth].—The adoption of a weekly rest of at least t…
+  "Final Protocol of July" (1): Wikidata has no item of that name
+        c09-p82: …4, December 1, 1886, and March 23, 1887, and [Final Protocol of July] 7, 1887, regarding the protection of submari…
+  "Fourth" (1): no candidate fits: Q49100 Yom Kippur War (first dated 1973, after 1920); Q42895123 Fourth Lake (undated and little known (3 sitelinks): a namesake)
+        c12-p163: [Fourth].—The adoption of an eight hours day or a for…
+  "Franco-American Military Affairs" (1): Wikidata has no item of that name
+        c00-p28: …e; Mr. André Tardieu, Commissary General for [Franco-American Military Affairs]; Mr. Jules Cambon, Ambassador of France;
+  "Gabrinovo" (1): Wikidata has no item of that name
+        c02-p20: …etres east of point 177, and passing east of [Gabrinovo].
+  "General Acts of Berlin of February" (1): Wikidata has no item of that name
+        c13-p02: …o as to the other subjects dealt with in the [General Acts of Berlin of February] 26, 1885, and of Brussels of July 2, 1890, a…
+  "General Conventions" (1): Wikidata has no item of that name
+        c11-p128: …Powers, Bulgaria undertakes to adhere to any [General Conventions] regarding the international regime of transi…
+  "German Plenipotentiaries" (1): Wikidata has no item of that name
+        c13-p20: …435 in the Peace conditions presented to the [German Plenipotentiaries].
+  "Golema Rudina" (1): no candidate fits: Q20932095 Q20932095 (undated and little known (1 sitelinks): a namesake)
+        c02-p15: thence south-westwards to point 1516 ([Golema Rudina]) about 17 kilometres west of Trn, the old Se…
+  "Government Departments" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p52: The [Government Departments] of any of the Members which deal with questi…
+  "Governments of the Members" (1): Wikidata has no item of that name
+        c12-p65: Any of the [Governments of the Members] may formally object to the inclusion of any …
+  "Grn" (1): no candidate fits: Q769 Grenada (first dated 1974, after 1920)
+        c02-p08: …hrough points 1602 and 1344, passing east of [Grn]. Krivodol and crossing the river Komstica ab…
+  "Group Field" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-v94: …                           5           100 1 [Group Field] or Mountain Artillery (3 Batteries)   20    …
+  "Groups of Field" (1): Wikidata has no item of that name
+        c04-p86: …3) Each Regiment comprises 1 Headquarters, 3 [Groups of Field] or Mountain Artillery, comprising 8 Batterie…
+  "Hadi-K" (1): no candidate fits: Q30081749 Hadi Khosroshahi (first dated 1939, after 1920); Q102322502 Hadi Kharaghani (undated and little known (0 sitelinks): a namesake); Q102349692 Hadi Khatibzadeh (undated and little known (0 sitelinks): a namesake)
+        c02-p27: …ut 3 kilometres below the railway station of [Hadi-K]. (Kadikoj), the principal course of the Mari…
+  "Halovo" (1): no candidate fits: Q3106347 Halovo (undated and little known (13 sitelinks): a namesake)
+        c02-p05: …b-Croat-Slovene State Kojilovo, Sipikovo and [Halovo] with the road connecting the two latter plac…
+  "Headquarters of Divisional Artillery" (1): Wikidata has no item of that name
+        c04-v83: …visional Infantry             5           50 [Headquarters of Divisional Artillery]            4           30 3 Regiments of Inf…
+  "Headquarters of Divisional Infantry" (1): Wikidata has no item of that name
+        c04-v83: … Infantry Division            25          70 [Headquarters of Divisional Infantry]             5           50 Headquarters of D…
+  "His Serene Highness the Prince" (1): Wikidata has no item of that name
+        c13-p28: …f the French Republic on July 17, 1918, with [His Serene Highness the Prince] of Monaco defining the relations between Fra…
+  "Honourable Frank Lyon Polk" (1): Wikidata has no item of that name
+        c00-p13: The [Honourable Frank Lyon Polk], Under Secretary of State; The Honourable He…
+  "Honourable Henry White" (1): Wikidata has no item of that name
+        c00-p13: …ank Lyon Polk, Under Secretary of State; The [Honourable Henry White], formerly Ambassador Extraordinary and Pleni…
+  "Honourable Maggiorino Ferraris" (1): Wikidata has no item of that name
+        c00-p30: The [Honourable Maggiorino Ferraris], Senator of the Kingdom; The Honourable Gugl…
+  "Honourable Sir George Halsey Perley" (1): Wikidata has no item of that name
+        c00-p18: The [Honourable Sir George Halsey Perley], K.C.M.G., High Commissioner for Canada in t…
+  "Honourable Sir James Eric Drummond" (1): Wikidata has no item of that name
+        c01-p123: The [Honourable Sir James Eric Drummond], K.C.M.G., C.B.
+  "Honourable Sir Thomas Mackenzie" (1): Wikidata has no item of that name
+        c00-p24: The [Honourable Sir Thomas Mackenzie], K.C.M.G., High Commissioner for New Zealand…
+  "Infantry of Machine-guns" (1): Wikidata has no item of that name
+        c04-v97: …         650      12          500 Company of [Infantry of Machine-guns]   3                    160      2           …
+  "Inter-Allied Commissions" (1): Wikidata has no item of that name
+        c04-p148: …be executed by Bulgaria under the control of [Inter-Allied Commissions] appointed for this purpose by the Principal …
+  "Inter-Allied Military Commission of Control" (1): Wikidata has no item of that name
+        c04-p29: …r other like officials shall be fixed by the [Inter-Allied Military Commission of Control] referred to in Article 98, and shall not exc…
+  "International Convention of Berne of September" (1): Wikidata has no item of that name
+        c09-p77: …vised at Washington on June 2, 1911, and the [International Convention of Berne of September] 9, 1886, for the protection of literary and …
+  "International Convention of Paris of March" (1): Wikidata has no item of that name
+        c09-p77: …eaty to adhere in the prescribed form to the [International Convention of Paris of March] 20, 1883, for the protection of industrial p…
+  "International Conventions" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p154: (5) Extension and application of the [International Conventions] adopted at Berne in 1906 on the prohibition …
+  "International Conventions of Paris" (1): Wikidata has no item of that name
+        c09-p353: …property, as such property is defined by the [International Conventions of Paris] and of Berne, mentioned in Article 166, shal…
+  "International Organizing Committee" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p148: The [International Organizing Committee] will consist of seven Members, appointed by …
+  "International Radio-Telegraphic Convention of July" (1): Wikidata has no item of that name
+        c09-p70: …shall apply, in so far as concerns them, the [International Radio-Telegraphic Convention of July] 5, 1912, Bulgaria undertaking to comply with…
+  "International Telegraphic Conference" (1): Wikidata has no item of that name
+        c09-p67: Regulations and tariffs drawn up by the [International Telegraphic Conference], Lisbon, June 11, 1908.
+  "International Telegraphic Union" (1): Wikidata has no item of that name
+        c09-p68: …ing to the Universal Postal Union and to the [International Telegraphic Union], to which the said new States have adhered o…
+  "Kadikoj" (1): Wikidata has no item of that name
+        c02-p27: …metres below the railway station of Hadi-K. ([Kadikoj]), the principal course of the Maritsa downst…
+  "Kojilovo" (1): Wikidata has no item of that name
+        c02-p05: …ast, leaving to the Serb-Croat-Slovene State [Kojilovo], Sipikovo and Halovo with the road connectin…
+  "Kom Balkan" (1): Wikidata has no item of that name
+        c02-p07: …gl.), a line to be fixed on the crest of the [Kom Balkan];
+  "Komstica" (1): no candidate fits: Q2016350 Komshtitsa (undated and little known (9 sitelinks): a namesake)
+        c02-p08: …east of Grn. Krivodol and crossing the river [Komstica] about 1½ kilometres above Dl. Krivodol;
+  "Legacies" (1): no candidate fits: Q55230216 Legacies (undated and little known (0 sitelinks): a namesake); Q6517186 Legacies (dated 1998, after 1920)
+        c09-p387: [Legacies], donations and funds given or established in…
+  "Legation" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p19: In a note dated May 5 the Swiss [Legation] in Paris was good enough to inform the Gover…
+  "Legation of May" (1): Wikidata has no item of that name
+        c13-p26: …ntioned paragraph of the note from the Swiss [Legation of May] 5, whose object is to provide for the passag…
+  "Lipinci" (1): no candidate fits: Q2017322 Lipintsi (undated and little known (11 sitelinks): a namesake)
+        c02-p09: …ebevnica and through point 738 north-east of [Lipinci];
+  "Lomnica" (1): no candidate fits: Q2718544 Lomnica (undated and little known (12 sitelinks): a namesake); Q3075988 Lomnica (undated and little known (10 sitelinks): a namesake); Q12770517 Lomnica (undated and little known (4 sitelinks): a namesake)
+        c02-p18: …the Dragovishtitsa on the north-west and the [Lomnica] and Sovolstica on the south-east;
+  "Majesty the Emperor" (1): Wikidata has no item of that name
+        c00-p31: His [Majesty the Emperor] of Japan:
+  "Majesty the King of Siam" (1): Wikidata has no item of that name
+        c00-p51: His [Majesty the King of Siam]:
+  "Majesty the King of the Belgians" (1): Wikidata has no item of that name
+        c00-p33: His [Majesty the King of the Belgians]:
+  "Majesty the King of the Hedjaz" (1): Wikidata has no item of that name
+        c00-p41: His [Majesty the King of the Hedjaz]:
+  "Majesty the King of the Hellenes" (1): Wikidata has no item of that name
+        c00-p39: His [Majesty the King of the Hellenes]:
+  "Majesty the King of the Serbs" (1): Wikidata has no item of that name
+        c00-p49: His [Majesty the King of the Serbs], the Croats, and the Slovenes:
+  "Maximalist Government" (1): Wikidata has no item of that name
+        c03-p76: … and agreements entered into by her with the [Maximalist Government] in Russia.
+  "Meeting of Annual Labour Conference" (1): Wikidata has no item of that name
+        c12-p145: ANNEX. First [Meeting of Annual Labour Conference], 1919.
+  "Meljanska" (1): Wikidata has no item of that name
+        c02-p17: …between the basins of the rivers Bozicka and [Meljanska] and passing through points 1731, 1671, 1730 …
+  "Member of the Institute of Private" (1): Wikidata has no item of that name
+        c00-p34: …ry, Minister of State; Mr. Rolin-Jacquemyns, [Member of the Institute of Private] International Law, Secretary-General of the …
+  "Members of the Commission of Enquiry" (1): Wikidata has no item of that name
+        c12-p105: …o shall together form a panel from which the [Members of the Commission of Enquiry] shall be drawn.
+  "MEMBERS OF THE LEAGUE OF NATIONS" (1): Wikidata has no item of that name
+        c01-p118: I. ORIGINAL [MEMBERS OF THE LEAGUE OF NATIONS].
+  "Milch Cows" (1): Wikidata has no item of that name
+        c07-v30: …hs to 3 years)      15        60          50 [Milch Cows] (2 to 6 years)         1,500     6,000      …
+  "MILITARY CLUBS AND SOCIETIES" (1): Wikidata has no item of that name
+        c04-p43: …TER IV. SCHOOLS, EDUCATIONAL ESTABLISHMENTS, [MILITARY CLUBS AND SOCIETIES].
+  "Military Representative" (1): no candidate fits: Q28413138 Military Representative Bureau of the Equipment Development Department of the Central Military Commission (first dated 2016, after 1920)
+        c00-p13: … at Rome and Paris; General Tasker H. Bliss, [Military Representative] of the United States on the Supreme War Coun…
+  "Minimum Effectives" (1): Wikidata has no item of that name
+        c04-v97: …               Maximum Effectives            [Minimum Effectives].                                       (for …
+  "Minister of Finance" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p28: …for Foreign Affairs; Mr. Louis-Lucien Klotz, [Minister of Finance]; Mr. André Tardieu, Commissary General for F…
+  "Minister of State" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p34: … Extraordinary and Minister Plenipotentiary, [Minister of State]; Mr. Rolin-Jacquemyns, Member of the Institu…
+  "Minister Plenipotentiary of H" (1): Wikidata has no item of that name
+        c00-p52: …ness Prince Charoon, Envoy Extraordinary and [Minister Plenipotentiary of H]. M. the King of Siam at Paris;
+  "Minister Plenipotentiary of the Cuban Republic" (1): Wikidata has no item of that name
+        c00-p38: …fael Martinez Ortiz, Envoy Extraordinary and [Minister Plenipotentiary of the Cuban Republic] at Paris;
+  "Minister Plenipotentiary of the Czecho-Slovak Republic" (1): Wikidata has no item of that name
+        c00-p54: … Mr. Stephen Osusky, Envoy Extraordinary and [Minister Plenipotentiary of the Czecho-Slovak Republic] at London;
+  "Ministry of War" (1): no candidate fits: Q718044 Ministry of War (undated and little known (12 sitelinks): a namesake); Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake); Q26844984 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c04-p50: …ssociations must have no connection with the [Ministry of War] or any other military authority.
+  "Mixed Brigades" (1): no candidate fits: Q16933282 Mixed Brigades (undated and little known (2 sitelinks): a namesake)
+        c04-p96: …NISATION IS ADOPTED IN THE ARMY. (Divisions, [Mixed Brigades], etc.)
+  "Moroccan" (1): no candidate fits: Q3116927 Moroccan Football Federation (first dated 1956, after 1920); Q23731014 Moroccanoil Inc. (first dated 2008, after 1920)
+        c03-p86: [Moroccan] goods entering Bulgaria shall enjoy the trea…
+  "Mozgos" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p09: …ne to be fixed on the ground passing east of [Mozgos], west of Staninci, east of Brebevnica and th…
+  "MUNITIONS AND MATERIAL" (1): Wikidata has no item of that name
+        c04-p53: CHAPTER V. ARMAMENT, [MUNITIONS AND MATERIAL], FORTIFICATIONS.
+  "Nacelles" (1): no candidate fits: Q131791193 Q131791193 (first dated 2008, after 1920)
+        c04-p139: [Nacelles] and fuselages.
+  "NATIONALS OF ALLIED AND ASSOCIATED POWERS" (1): Wikidata has no item of that name
+        c09-p29: CHAPTER IV. TREATMENT OF [NATIONALS OF ALLIED AND ASSOCIATED POWERS].
+  "Neutral Powers" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p333: … under the laws of the Allied, Associated or [Neutral Powers], are within the jurisdiction of the National…
+  "Nevlja" (1): Wikidata has no item of that name
+        c02-p11: …of the Lukavica with the stream on which Dl. [Nevlja] is situated, the course of the Lukavica upst…
+  "Night Work" (1): no candidate fits: Q788388 Night Work (dated 2006, after 1920); Q55663976 Night Work (dated 1975, after 1920); Q7033564 Night Work (dated 2000, after 1920)
+        c09-p86: …f September 26, 1906, for the suppression of [Night Work] for women.
+  "Offices of the States" (1): Wikidata has no item of that name
+        c09-p378: …ommunication by the Bulgarian Offices to the [Offices of the States] to which Bulgarian territory is transferred.
+  "Opposing Powers" (1): Wikidata has no item of that name
+        c09-p128: …n respect of securities issued by one of the [Opposing Powers], provided that the payment of such capital s…
+  "Parts I" (1): no candidate fits: Q131650419 Q131650419 (first dated 2022, after 1920)
+        c13-p42: …ce, the French text shall prevail, except in [Parts I] (Covenant of the League of Nations) and XII …
+  "Pioneer Companies" (1): Wikidata has no item of that name
+        c04-p85: …) Each Battalion comprises 1 Headquarters, 2 [Pioneer Companies], 1 Bridging Section, 1 Searchlight Section.
+  "Pirot-Sofia" (1): Wikidata has no item of that name
+        c07-p35: …il on the Serb-Croat-Slovene frontier on the [Pirot-Sofia] railway.
+  "Plenipotentiary of H" (1): Wikidata has no item of that name
+        c00-p32: Mr. K. Matsui, Ambassador Extraordinary and [Plenipotentiary of H]. M. the Emperor of Japan at Paris;
+  "Powers of the Treaties" (1): Wikidata has no item of that name
+        c13-p12: …eavour to obtain the assent of the signatory [Powers of the Treaties] of 1815 and of the Declaration of November 2…
+  "Preamble" (1): no candidate fits: Q130051739 Preamble (undated and little known (1 sitelinks): a namesake); Q122934402 Preamble (first dated 1987, after 1920)
+        c12-p08: …he promotion of the objects set forth in the [Preamble].
+  "President of the Chinese Republic" (1): Wikidata has no item of that name
+        c00-p35: The [President of the Chinese Republic]:
+  "President of the Commission" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p107: …uiry, and shall designate one of them as the [President of the Commission]. None of these three persons shall be a pers…
+  "President of the Council" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p28: Mr. Georges Clemenceau, [President of the Council], Minister of War; Mr. Stephen Pichon, Minist…
+  "President of the Cuban Republic" (1): Wikidata has no item of that name
+        c00-p37: The [President of the Cuban Republic]:
+  "President of the Czecho-Slovak Republic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p53: The [President of the Czecho-Slovak Republic]:
+  "President of the Polish Republic" (1): Wikidata has no item of that name
+        c00-p43: The [President of the Polish Republic]:
+  "Principal Powers" (1): no candidate fits: Q25933211 Principal Powers (undated and little known (0 sitelinks): a namesake)
+        c00-p05: These Powers constituting, with the [Principal Powers] mentioned above, the Allied and Associated P…
+  "Prize Court" (1): no candidate fits: Q100162840 Prize Courts (Procedure) Act 1914 (undated and little known (0 sitelinks): a namesake); Q100162843 Prize Courts Act 1894 (undated and little known (0 sitelinks): a namesake); Q100162848 Prize Courts Act 1915 (undated and little known (0 sitelinks): a namesake)
+        c13-p39: …relating to the payment of costs made by any [Prize Court] of any of the Allied or Associated Powers, a…
+  "Protocol of May" (1): Wikidata has no item of that name
+        c09-p52: …ay trucks subject to customs inspection, and [Protocol of May] 18, 1907.
+  "Provisions Relating" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p379: SECTION VIII. Special [Provisions Relating] to Transferred Territory.
+  "Rakitnica" (1): no candidate fits: Q2372129 Rakitnica (undated and little known (12 sitelinks): a namesake); Q3074593 Rakitnica (undated and little known (9 sitelinks): a namesake); Q3393940 Rakitnica (undated and little known (8 sitelinks): a namesake)
+        c02-p05: … two latter places, and to Bulgaria Bregovo, [Rakitnica] and Kosovo;
+  "RECRUITING AND MILITARY TRAINING" (1): Wikidata has no item of that name
+        c04-p35: CHAPTER III. [RECRUITING AND MILITARY TRAINING].
+  "RELATING TO CERTAIN CLASSES OF CONTRACTS" (1): Wikidata has no item of that name
+        c09-p281: II. PROVISIONS [RELATING TO CERTAIN CLASSES OF CONTRACTS].
+  "RELATING TO INTERNATIONAL TRANSPORT" (1): Wikidata has no item of that name
+        c11-p85: CHAPTER I. CLAUSES [RELATING TO INTERNATIONAL TRANSPORT].
+  "RELATING TO THE DANUBE" (1): Wikidata has no item of that name
+        c11-p27: CHAPTER II. CLAUSES [RELATING TO THE DANUBE].
+  "Representatives of the Members" (1): Wikidata has no item of that name
+        c01-p10: The Assembly shall consist of [Representatives of the Members] of the League.
+  "Revision of Permanent Clauses" (1): Wikidata has no item of that name
+        c11-p118: SECTION IV. Disputes and [Revision of Permanent Clauses].
+  "River Systems Declared International" (1): Wikidata has no item of that name
+        c11-p28: 1. General Clauses Relating to [River Systems Declared International].
+  "Royal Government" (1): no candidate fits: Q142259956 Royal Government (undated and little known (0 sitelinks): a namesake)
+        c00-p09: Whereas on the request of the [Royal Government] of Bulgaria an Armistice was granted to Bulg…
+  "Rules of the Air" (1): Wikidata has no item of that name
+        c10-p14: …ply with the Rules as to lights and signals, [Rules of the Air], and Rules for Air Traffic on and in the nei…
+  "Sanitary Conventions of January" (1): Wikidata has no item of that name
+        c09-p90: (9) [Sanitary Conventions of January] 30, 1892, April 15, 1893, April 3, 1894, Mar…
+  "Searchlight Section" (1): Wikidata has no item of that name
+        c04-p85: …, 2 Pioneer Companies, 1 Bridging Section, 1 [Searchlight Section].
+  "SECRETARY GENERAL OF THE LEAGUE OF NATIONS" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p122: II. FIRST [SECRETARY GENERAL OF THE LEAGUE OF NATIONS].
+  "Secretary of the Conference" (1): Wikidata has no item of that name
+        c12-p63: The Director shall act as the [Secretary of the Conference], and shall transmit the agenda so as to reac…
+  "Secretary-General of the Belgian Delegation" (1): Wikidata has no item of that name
+        c00-p34: … the Institute of Private International Law, [Secretary-General of the Belgian Delegation];
+  "SERB-CROAT-SLOVENE STATE" (1): Wikidata has no item of that name
+        c07-v30: …                       GREECE.   ROUMANIA.   [SERB-CROAT-SLOVENE STATE]. Bulls (18 months to 3 years)      15       …
+  "Sheep" (1): no candidate fits: Q4628 Faroe Islands (first dated 1948, after 1920); Q129263995 Sheep (undated and little known (0 sitelinks): a namesake)
+        c07-v30: …                 1,800     3,400       4,000 [Sheep]                             6,000     15,000…
+  "Signal Detachment" (1): Wikidata has no item of that name
+        c04-v83: …(comprising 3 Companies)   18          450 1 [Signal Detachment] (4)                         11          330 …
+  "Signatory Powers" (1): Wikidata has no item of that name
+        c13-p50: …ed copies will be transmitted to each of the [Signatory Powers].
+  "Sipikovo" (1): no candidate fits: Q2628456 Šipikovo (undated and little known (15 sitelinks): a namesake)
+        c02-p05: …ng to the Serb-Croat-Slovene State Kojilovo, [Sipikovo] and Halovo with the road connecting the two …
+  "Slovenes" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p49: …y the King of the Serbs, the Croats, and the [Slovenes]:
+  "South Pacific Islands" (1): no candidate fits: Q25275534 South Pacific Islands (undated and little known (1 sitelinks): a namesake)
+        c01-p97: …such as South-West Africa and certain of the [South Pacific Islands], which, owing to the sparseness of their pop…
+  "Sovolstica" (1): Wikidata has no item of that name
+        c02-p18: …htitsa on the north-west and the Lomnica and [Sovolstica] on the south-east;
+  "Special Protocol" (1): no candidate fits: Q140606820 Special Protocol Service Section (undated and little known (1 sitelinks): a namesake)
+        c09-p116: …that Convention, and to the signature of the [Special Protocol] which was opened at The Hague in accordance …
+  "Squadrons" (1): Wikidata has no item of that name
+        c04-p90: (1) Each Regiment comprises 4 [Squadrons].
+  "Srebrena" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p07: …wards for about 1½ kilometres to point 1929 ([Srebrena] gl.), a line to be fixed on the crest of the…
+  "Staninci" (1): Wikidata has no item of that name
+        c02-p09: …n the ground passing east of Mozgos, west of [Staninci], east of Brebevnica and through point 738 no…
+  "State Insurance" (1): no candidate fits: Q7603385 State Insurance (undated and little known (2 sitelinks): a namesake)
+        c09-p402: …attributable to the carrying on of Social or [State Insurance] in such territory.
+  "STATES INVITED TO ACCEDE TO THE COVENANT" (1): Wikidata has no item of that name
+        c01-p120: [STATES INVITED TO ACCEDE TO THE COVENANT].
+  "Stinek" (1): no candidate fits: Q68687588 Stineke van Houte (undated and little known (0 sitelinks): a namesake)
+        c02-p20: …600 on the Ograjden Planina, passing east of [Stinek] and Badilen, west of Bajkovo, cutting the St…
+  "Sub-Commission" (1): no candidate fits: Q4367669 Sub-Commission on the Promotion and Protection of Human Rights (undated and little known (3 sitelinks): a namesake)
+        c05-p06: …r each of the Allied and Associated Powers a [Sub-Commission], composed exclusively of representatives of …
+  "Suju" (1): no candidate fits: Q102309234 Sujung Choi (undated and little known (0 sitelinks): a namesake); Q102599679 Sujuan Gao (undated and little known (0 sitelinks): a namesake); Q104061154 Sujun Ding (undated and little known (0 sitelinks): a namesake)
+        c02-p25: … limit of the basin of the Akcehisar (Dzuma) [Suju];
+  "Sunday" (1): no candidate fits: Q2366171 Sunday (first dated 1987, after 1920); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake)
+        c12-p164: …east twenty-four hours, which should include [Sunday] wherever practicable.
+  "TABLE II" (1): no candidate fits: Q106566834 Table II (first dated 1988, after 1920)
+        c04-p88: [TABLE II]. COMPOSITION AND MAXIMUM EFFECTIVES FOR A CA…
+  "TABLE III" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p93: [TABLE III]. COMPOSITION AND MAXIMUM EFFECTIVES FOR A MI…
+  "Tables" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p17: …taffs and of all formations are given in the [Tables] annexed to the present Section; these figure…
+  "Tables I" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p17: …ivision, the latter being in accordance with [Tables I], II and IV annexed to the present Section. T…
+  "Third Opium Conference" (1): Wikidata has no item of that name
+        c09-p116: …cordance with the resolutions adopted by the [Third Opium Conference] in 1914 for bringing the said Convention int…
+  "Topolovitsa" (1): Wikidata has no item of that name
+        c02-p05: … Timok on the north-west and the Delejna and [Topolovitsa] on the south-east, leaving to the Serb-Croat…
+  "Transferred Territory" (1): Wikidata has no item of that name
+        c09-p379: SECTION VIII. Special Provisions Relating to [Transferred Territory].
+  "TRANSFERS OF RAILWAY LINES" (1): Wikidata has no item of that name
+        c11-p105: CHAPTER III. [TRANSFERS OF RAILWAY LINES].
+  "Treaties of Constantinople" (1): Wikidata has no item of that name
+        c09-p244: …judice the private rights referred to in the [Treaties of Constantinople], 1913, of Athens, 1913, and of Stamboul, 191…
+  "Treaty the Allied" (1): Wikidata has no item of that name
+        c09-p223: …ar from the coming into force of the present [Treaty the Allied] or Associated Powers will specify the proper…
+  "Treaty the Bulgarian" (1): Wikidata has no item of that name
+        c04-p170: …hs from the coming into force of the present [Treaty the Bulgarian] laws must have been modified and shall be ma…
+  "Trench Mortar Company" (1): Wikidata has no item of that name
+        c04-v94: … Artillery (3 Batteries)   20          400 1 [Trench Mortar Company]                             5           150 …
+  "Turkish Governments" (1): Wikidata has no item of that name
+        c08-p40: …sition by the German, Austrian, Hungarian or [Turkish Governments] of any rights and interests of German, Austr…
+  "Under Secretary of State" (1): no candidate fits: Q23900472 Theodore Barrow (undated and little known (0 sitelinks): a namesake)
+        c00-p13: The Honourable Frank Lyon Polk, [Under Secretary of State]; The Honourable Henry White, formerly Ambass…
+  "Under-Secretary of State" (1): no candidate fits: Q23900472 Theodore Barrow (undated and little known (0 sitelinks): a namesake)
+        c00-p15: Mr. Cecil Harmsworth, M.P., [Under-Secretary of State] for Foreign Affairs; Sir Eyre Crowe, K.C.B.,…
+  "Upper Savoy" (1): no candidate fits: Q115126630 Upper Savoy (undated and little known (0 sitelinks): a namesake)
+        c13-p05: …plementary Acts concerning the free zones of [Upper Savoy] and the Gex district are no longer consisten…
+  "Vidlic Gora" (1): Wikidata has no item of that name
+        c02-p08: … south-south-westwards to point 1109, on the [Vidlic Gora] south of Vlkovija: a line to be fixed on the…
+  "Vk" (1): no candidate fits: Q145 United Kingdom (first dated 1921, after 1920); Q1885456 VK (company) (first dated 2005, after 1920); Q1559583 Traffic cadets (first dated 1967, after 1920)
+        c02-p05: thence south-westwards to the point east of [Vk]. Izvor, where the old frontier between Serbi…
+  "Vlkovija" (1): no candidate fits: Q916934 Vlkovija (undated and little known (14 sitelinks): a namesake)
+        c02-p08: …s to point 1109, on the Vidlic Gora south of [Vlkovija]: a line to be fixed on the ground passing th…
+  "White Slave Traffic" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c09-p88: …ay 4, 1910, regarding the suppression of the [White Slave Traffic].

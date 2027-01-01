@@ -266,7 +266,10 @@ function renderMeta() {
   const k = rows.filter(b => b.translatorKind === 'ai').length;
   // The Papers shelf (18 December 2026): each paper is under the open licence its publisher states, credited on its
   // own page (renderSources, marks.js licensedCredit).
-  const rights = s.id === 'papers' ? '<span>Rights <b>open licence (CC BY)</b>, credited on each paper</span>' : s.id !== 'books' ? '' : k > 0 ? `<span>Rights <b>public domain in the US and the UK</b> (${n - k} ${s.many}; ${esc(META_RIGHTS_AI(k))})</span>` : '<span>Rights <b>public domain in the US and the UK</b></span>';
+  // (a book of the Books shelf under the Open Government Licence, not by its term, is counted apart: 1 January 2027)
+  const o = rows.filter(b => b.licence).length;
+  const ogl = o ? `; ${o} under the Open Government Licence, credited on its own page` : '';
+  const rights = s.id === 'papers' ? '<span>Rights <b>open licence (CC BY)</b>, credited on each paper</span>' : s.id !== 'books' ? '' : k > 0 ? `<span>Rights <b>public domain in the US and the UK</b> (${n - k - o} ${s.many}; ${esc(META_RIGHTS_AI(k))}${ogl})</span>` : `<span>Rights <b>public domain in the US and the UK</b>${ogl}</span>`;
   $('#meta').innerHTML = [`<span><b>${n}</b> ${n === 1 ? s.one : s.many} on the shelf</span>`, `<span><b>${fmt(words)}</b> words</span>`,
     rights, '<span>Terms <b>the Master Index</b></span>', day ? `<span>Built <b>${esc(day)}</b></span>` : ''].join('');
 }

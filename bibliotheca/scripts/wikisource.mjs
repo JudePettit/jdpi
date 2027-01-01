@@ -66,6 +66,10 @@
 // Mackinder's Democratic Ideals and Reality (26 December 2026), typed from the first edition of 1919: with wikisource.figures
 // true, a map or diagram goes and its caption stays (setFigures, below); {{center/s}}, {{center/e}}, {{larger block/s}} and
 // {{larger block/e}}, a heading's dress opened and closed, break paragraphs; {{=}} is an equals sign.
+// The Parliament Act 1911 (1 January 2027), typed from the King's Printer's copy: {{Outside RL|…}} and {{Outside L|…}}, a
+// side note of the print set in the margin, go, as an Act's side notes go everywhere on the shelf; {{di|W}}, a large first
+// letter, is its letter; {{float right|…}}, the date of the Royal Assent at the end of the long title's line, follows the
+// title after a space.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const UA = { 'User-Agent': 'PRP-Bibliotheca/1.0 (https://jdpi.pages.dev; bibliotheca/scripts/wikisource.mjs)' };
@@ -158,6 +162,9 @@ function template(inner, opts = {}) {
     if (!set) throw new Error(`Wikisource: the fraction {{${inner}}} is not one this reader knows`);
     return whole + set;
   }
+  if (key === 'outside rl' || key === 'outside l') return ''; // (the Parliament Act 1911: a side note in the margin)
+  if (key === 'di' || key === 'u') return args[0] ?? ''; // (the same: a large first letter; an underline)
+  if (key === 'float right') return ` ${args.at(-1)}`; // (the same: the day of the Royal Assent, set at the line's end)
   if (key === 'brace') return args[0] === 'l' ? '{' : '}';
   if (key === 'dotted toc page listing' || key === 'dtpl') return args.map(a => a.trim()).filter(Boolean).join(' ') || '…'; // a row's leaders alone: no figure
   // a list set in columns, its first column's lines and then its second's

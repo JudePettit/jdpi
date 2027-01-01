@@ -11,7 +11,7 @@ import { readFileSync, statSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { stripBoilerplate, normalise, roman, sentenceCase, splitChapters } from '../bibliotheca/scripts/text.mjs';
 import { buildAliasIndex, tagText, tagBook, newStats, report, firstYear, fold, loadLake, TYPE_RANK, typeRank, choose, placeDecisions, placeSpans } from '../bibliotheca/scripts/tag-terms.mjs';
-import { SHELF, shelfEntry, checkRights, checkEuRights, officialTerms, indexEntry, bookJson, licenceReasons, LICENSED_CHANGES, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE, usGovernmentReasons, usGovernmentBasis, US_GOVERNMENT_LAW, EU_GOV_RULE } from '../bibliotheca/scripts/shelf.mjs';
+import { SHELF, shelfEntry, checkRights, checkEuRights, officialTerms, indexEntry, bookJson, licenceReasons, LICENSED_CHANGES, OGL, BOOKS, INDEX, ROOT, MAX_BYTES, CACHE, usGovernmentReasons, usGovernmentBasis, US_GOVERNMENT_LAW, EU_GOV_RULE } from '../bibliotheca/scripts/shelf.mjs';
 import { chaptersOf, paperFile } from '../bibliotheca/scripts/paper.mjs';
 import { expandBook, compactBook, isCompact } from '../bibliotheca/lib/terms.js';
 import { servedTranslated } from '../bibliotheca/scripts/translated.mjs';
@@ -459,7 +459,8 @@ test('shelf: every book is public domain in the US and the UK by its dates, and 
 // statement in the publisher's words, the page and the day) and the attribution the licence asks for (authors, title,
 // journal, year, DOI, copyright, licence, VM's changes), and passes by that route alone: not by both, not by neither.
 test('shelf: a paper under an open licence has every field of its licence and attribution, and passes by one route only', () => {
-  const papers = SHELF.filter(e => e.rights.licence);
+  // (the report under the Open Government Licence passes by the same route on other fields: the test after this one)
+  const papers = SHELF.filter(e => e.rights.licence && e.rights.licence.name !== OGL.name);
   assert.ok(papers.length >= 1, 'the Papers shelf has a paper');
   for (const e of papers) {
     const r = e.rights, l = r.licence, a = r.attribution, at = what => `${e.slug}: ${what}`;
@@ -498,6 +499,34 @@ test('shelf: a paper under an open licence has every field of its licence and at
     assert.throws(() => licenceReasons({ ...paper, rights: { ...paper.rights, attribution: short } }), new RegExp(`no ${k}`), k);
   }
   assert.throws(() => licenceReasons({ ...paper, rights: { ...paper.rights, attribution: { ...paper.rights.attribution, authors: ['Someone Else'] } } }), /are not the entry’s/);
+});
+
+// A report VM carries under the Open Government Licence its own imprint states (shelf.mjs, crownLicence and oglReasons; 1 January
+// 2027). Its entry has the licence as read and the attribution the licence asks for, and no public-domain finding.
+test('shelf: a report under the Open Government Licence passes by its own imprint, with the attribution the licence asks for', () => {
+  const works = SHELF.filter(e => e.rights.licence?.name === OGL.name);
+  assert.deepEqual(works.map(e => e.slug), ['iraq-inquiry-executive-summary']);
+  for (const e of works) {
+    const r = e.rights, l = r.licence, a = r.attribution, at = what => `${e.slug}: ${what}`;
+    assert.equal(e.shelf ?? 'books', 'books', at('on the Books shelf'));
+    assert.deepEqual([l.version, l.url], [OGL.version, OGL.url], at('the licence and its address'));
+    assert.match(l.statement, /Open Government Licence v3\.0/, at('the statement as read'));
+    assert.match(l.page, /^https:\/\/assets\.publishing\.service\.gov\.uk\//, at('the page it was read on'));
+    assert.equal(a.statement, OGL.attribution, at('the attribution statement, in the licence’s words'));
+    assert.match(a.copyright, /^© Crown copyright \d{4}$/, at('the copyright line'));
+    assert.ok(!('us' in r) && !('uk' in r) && !('eu' in r), at('no public-domain finding'));
+    assert.ok(checkRights(e).length > 1, at('the licence route'));
+    assert.equal(e.web.site, 'govuk-pdf'); assert.match(e.web.pdf, /^https:\/\/assets\.publishing\.service\.gov\.uk\/.*\.pdf$/); assert.ok(e.web.agree > 0);
+    assert.equal(shelfIndex.books.find(b => b.slug === e.slug).licence, OGL.name, at('its row in the index says so, and no public-domain note counts it'));
+  }
+  const report = works[0], prince = shelfEntry('the-prince'), by = x => ({ ...report, rights: { ...report.rights, ...x } });
+  assert.throws(() => checkRights(by({ us: 'pd', uk: 'pd' })), /one route, not both/);
+  assert.throws(() => checkRights({ ...prince, rights: { ...prince.rights, licence: report.rights.licence, attribution: report.rights.attribution } }), /one route, not both/);
+  assert.throws(() => licenceReasons(by({ licence: { ...report.rights.licence, url: 'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/' } })));
+  assert.throws(() => licenceReasons(by({ licence: { ...report.rights.licence, statement: '© Crown copyright 2016. All rights reserved.' } })));
+  assert.throws(() => licenceReasons(by({ licence: { ...report.rights.licence, read: undefined } })));
+  assert.throws(() => licenceReasons(by({ attribution: { ...report.rights.attribution, statement: undefined } })));
+  assert.throws(() => licenceReasons(by({ attribution: { ...report.rights.attribution, authors: ['Someone Else'] } })));
 });
 
 // ---- The fourth route (content order step 8d, 18 December 2026): a work of the United States Government (shelf.mjs,
@@ -855,6 +884,10 @@ const STATED = {
   // chapters XIX to XXXIII; the notes under the pages, and the verse he quotes.
   'bismarck-the-man-and-the-statesman-1': { n: range(0, 18), notes: 133, verse: 8, words: [120600, 121400] },
   'bismarck-the-man-and-the-statesman-2': { n: range(19, 33), notes: 99, verse: 1, words: [97400, 98100] },
+  'parliament-act-1911': { n: [1], notes: 0, verse: 0, words: [1200, 1225] },
+  'treaty-of-neuilly': { n: range(0, 13), notes: 0, verse: 10, words: [48200, 48800] },
+  'treaty-of-sevres': { n: range(0, 13), notes: 0, verse: 11, words: [52700, 53400] },
+  'iraq-inquiry-executive-summary': { n: range(1, 14), notes: 283, verse: 11, words: [59600, 60300] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -956,7 +989,7 @@ test('built: every book on the shelf follows the data contract, with the chapter
     const head = bookRecord(e, []);
     for (const k of ['slug', 'title', 'author', 'translator', 'editors', 'set', 'work', 'era', 'rights']) assert.deepEqual(book[k], head[k], at(k));
     assert.deepEqual({ ...book.edition }, head.edition, at('edition'));
-    if (e.paper) assert.ok(book.rights.licence && !('us' in book.rights), at('the licence route'));
+    if (e.paper || e.rights.licence) assert.ok(book.rights.licence && !('us' in book.rights), at('the licence route'));
     else assert.deepEqual([book.rights.us, book.rights.uk], ['pd', 'pd'], at('pd/pd'));
     assert.ok(checkRights(e).length > 1, at('the dates bear the finding out'));
     if (e.paper) {
@@ -1018,6 +1051,14 @@ test('built: every book on the shelf follows the data contract, with the chapter
       assert.match(book.edition.url, /^https:\/\/www\.legislation\.gov\.uk\/ukpga\//, at('edition url'));
       assert.ok(existsSync(join(ROOT, 'bibliotheca/scripts/typed', e.web.typed)), at('the typed text is in the repository'));
       assert.match(book.edition.licence, /typed from the PDF’s .* page images and checked word by word against that layer\. Contains public sector information licensed under the Open Government Licence v3\.0\./, at('licence'));
+    } else if (e.web?.site === 'govuk-pdf') {
+      // A report of 2016 taken from the text layer of its own PDF on GOV.UK (webtext.mjs; 1 January 2027: the Executive
+      // Summary of the Report of the Iraq Inquiry), Crown copyright, under the Open Government Licence by its own imprint.
+      assert.ok(e.author?.role === 'body' && e.rights.licence.name === OGL.name && !e.rights.official && !e.rights.usGovernment, at('a report under the Open Government Licence'));
+      assert.deepEqual([book.edition.source, book.edition.id, book.edition.url], [e.web.source, e.web.id, e.web.url], at('edition'));
+      assert.match(book.edition.url, /^https:\/\/www\.gov\.uk\/government\/publications\//, at('edition url'));
+      assert.ok(existsSync(join(ROOT, 'bibliotheca/scripts/typed', e.web.typed)), at('the typed text is in the repository'));
+      assert.match(book.edition.licence, /Open Government Licence v3\.0/, at('licence'));
     } else if (e.web?.site === 'marxists') {
       // A book as the Marxists Internet Archive transcribes it (webtext.mjs; 26 December 2026: Trotsky's My Life), compared with
       // the scanned print; its author dead over seventy years, no government's work.
@@ -1174,7 +1215,7 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
   // And Trotsky's My Life and Hobson's Imperialism (26 December 2026).
   // And step 8's card 13.1 (31 December 2026): Bismarck, the Man and the Statesman in its two volumes.
-  assert.equal(files.length, 133);
+  assert.equal(files.length, 137);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1268,6 +1309,13 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('bismarck-the-man-and-the-statesman-2', 19, /^My successor at Paris was Count Robert von der Goltz/, /impracticable\.$/);
   ends('bismarck-the-man-and-the-statesman-2', 29, /^The triple alliance which I originally sought/, /toujours en vedette\.$/);
   ends('bismarck-the-man-and-the-statesman-2', 33, /^It was a widespread error/, /‘Frederick\.’$/);
+  ends('parliament-act-1911', 1, /^CHAPTER 13\.$/, /^8\. This Act may be cited as the Parliament Act, 1911\.$/);
+  ends('treaty-of-neuilly', 0, /^Treaty of Peace between the Allied and Associated Powers and Bulgaria, signed at Neuilly-sur-Seine/, /official relations will exist between the Allied and Associated Powers and Bulgaria\.$/);
+  ends('treaty-of-neuilly', 13, /^Article 290\.$/, /Stefan Osusky\.\nAl\. Stamboliiski\.$/);
+  ends('treaty-of-sevres', 0, /^Treaty of Peace with Turkey\.$/, /official relations will exist between the Allied Powers and Turkey\.$/);
+  ends('treaty-of-sevres', 13, /^Article 415\.$/, /Dr\. Riza Tewfik\.\n\(L\.S\.\) Réchad Haliss\.$/);
+  ends('iraq-inquiry-executive-summary', 1, /^1\. In 2003, for the first time since the Second World War, the United Kingdom took part in /, /some of the most important issues considered by the Inquiry\.$/);
+  ends('iraq-inquiry-executive-summary', 14, /^Before 2001$/, /Departure of the last UK naval training team from Iraq$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);
@@ -1406,7 +1454,9 @@ test('built: every term has valid offsets, a whole word, a known string of its e
   // France, which “saw political and economic rebirth” after the war, are today’s, and the Germany the barriers “cut
   // across” is the country as a whole, then two states; where he names West Germany the link is West Germany’s. Each
   // allowance must be in use, so one that is no longer needed fails here.)
-  const OWN_DAY = { 'reagan-brandenburg-gate': ['Q38', 'Q142', 'Q183'] };
+  // (the Executive Summary of the Report of the Iraq Inquiry, 2016, on the years 2001 to 2009, is of the present states’ own day
+  // too: its France and Germany are today’s states, whose governments’ positions of 2002 and 2003 it reports)
+  const OWN_DAY = { 'reagan-brandenburg-gate': ['Q38', 'Q142', 'Q183'], 'iraq-inquiry-executive-summary': ['Q142', 'Q183'] };
   for (const [e] of shelfBooks.filter(([e]) => e.shelf !== 'papers')) for (const q of ['Q38', 'Q41', 'Q79', 'Q142', 'Q183', 'Q668']) {
     if ((OWN_DAY[e.slug] || []).includes(q)) assert.ok(qids(e.slug).has(q), `${e.slug}: its allowance for the present-day state ${q} is in use`);
     else assert.ok(!qids(e.slug).has(q), `${e.slug}: no present-day state ${q}`);

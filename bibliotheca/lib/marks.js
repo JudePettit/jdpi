@@ -266,13 +266,15 @@ export function textCcBySa({ indexUrl = null, indexRevision = null, contentsUrl 
 /** The credit a work under an open licence carries wherever its rights are shown (content order step 8c, 18 December
     2026; shelf.mjs, the licence route): the attribution the licence asks for, from the record's rights.attribution and
     rights.licence, as segments [{ text, href? }] a page links, as textCcBySa's are: "{authors}, “{title}”, {citation},
-    {DOI address}. {copyright}. Licensed under {CC BY n.n} ({address}). Changes: {what VM changed}". */
+    {DOI address}. {copyright}. Licensed under {CC BY n.n} ({address}). Changes: {what VM changed}". A work under the Open
+    Government Licence (1 January 2027: shelf.mjs, OGL) has its publication's page for the DOI, and the licence's own
+    sentence, "Contains public sector information …", after the copyright. */
 export function licensedCredit(rights = {}) {
   const a = rights.attribution || {}, l = rights.licence || {};
   return [
-    { text: `${listAnd(a.authors || [])}, “${a.title}”, ${a.citation}, ` }, { text: a.doi, href: a.doi },
+    { text: `${listAnd(a.authors || [])}, “${a.title}”, ${a.citation}, ` }, { text: a.doi ?? a.url, href: a.doi ?? a.url },
     // (a paper whose publisher prints no copyright line has copyright null, and none is shown: BI-36)
-    { text: `.${a.copyright == null ? '' : ` ${a.copyright}.`} Licensed under ` }, { text: l.name, href: l.url }, { text: ` (${l.url}). Changes: ${a.changes}` },
+    { text: `.${a.copyright == null ? '' : ` ${a.copyright}.`}${a.statement ? ` ${a.statement}` : ''} Licensed under ` }, { text: l.name, href: l.url }, { text: ` (${l.url}). Changes: ${a.changes}` },
   ];
 }
 /** The front's chip for such a work: the licence's name ("CC BY 4.0"). */

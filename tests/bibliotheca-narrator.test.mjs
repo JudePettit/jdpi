@@ -604,6 +604,8 @@ describe('Screens only: pictures and screens in turn', () => {
       // (batch 5, 23 December 2026: the conference documents of 1945 with no picture, bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
       'potsdam-protocol': 'a work of the United States Government with no picture yet',
       'yalta-agreements': 'a work of the United States Government with no picture yet',
+      // (step 8's four official documents, 1 January 2027: bibliotheca-pictures.test.mjs, NO_FRONT_PICTURE_YET)
+      'parliament-act-1911': 'an Act with no picture', 'treaty-of-neuilly': 'a treaty with no picture yet', 'treaty-of-sevres': 'a treaty with no picture yet', 'iraq-inquiry-executive-summary': 'a report with no picture',
       // (batch 5, 23 December 2026: Kennedy's inaugural address and Reagan's remarks at the Brandenburg Gate, no picture yet)
       'kennedy-inaugural-address': 'a work of the United States Government with no picture yet',
       'reagan-brandenburg-gate': 'a work of the United States Government with no picture yet' };

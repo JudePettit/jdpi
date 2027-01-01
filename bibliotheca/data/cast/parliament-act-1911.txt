@@ -1,0 +1,56 @@
+The Parliament Act 1911 (18 August 1911): the cast — 27 names the lake does not know, seen at least once (Wikidata: 0 requests, 206 answers from the cache)
+  resolved 13 into 12 records: 9 auto (fed to the lake), 3 review (fed once a human flips them); 9 unresolved; 5 skipped by the overrides
+  threshold 0.75; 16 overrides; era 1911–1911, names bound to 1911 (1911 for a name only a note uses)
+
+Auto: fed to the lake: 9
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.68  Q464103    null         1377–       Speaker (12) + Speaker of the House of Commons  Speaker of the House of Commons — presiding officer of the United Kingdom's lower chamber of Parli
+  0.59  Q10857741  null                     Money Bill (4)                                  money bill — bill that solely concerns taxation or government spending
+  0.65  Q1070654   null                     Royal Assent (3)                                royal assent — formal approval of a proposed law in monarchies
+  0.50  Q15080258  polity       1911–       Parliament Act, 1911 (2)                        Parliament Act 1911 — United Kingdom legislation
+  0.48  Q7130822   null                     Chairmen’s Panel (1)                            Panel of Chairs — other committee of the UK House of Commons
+  0.52  Q5153025   null                     Committee of Selection (1)                      Committee of Selection — select committee of the House of Commons
+  0.54  Q5163273   null                     Consolidated Fund (1)                           Consolidated Fund — main bank account of the government in certain countries
+  0.52  Q7252753   null                     Provisional Order (1)                           Provisional Order — form of UK legislation that is provisionally ordered by a minister under a pri
+  0.32  Q7452260   null         1716–       Septennial Act, 1715 (1)                        Septennial Act 1715 — United Kingdom legislation
+
+Review: not fed until a human flips them (overrides): 3
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.54  Q84        place        47–         August (1)                                      London — capital and largest city of England and the United Kingdom
+        only the start of its name matches; 47–, in the era 1911–1911; 357 sitelinks; 1 mention; next: Q76351 August Grisebach; held: only the start of its name matches
+  0.71  Q216285    organisation             CHAPTER (1)                                     chapter — body of clergy in Roman Catholic, Anglican, and Nordic Lutheran churches
+        the name is its label; undated; 25 sitelinks; 1 mention; no other candidate; held: a one-word name for an item known to 25 sites
+  0.47  Q29        polity       1715–       King (1)                                        Spain — country in southwestern Europe
+        only the start of its name matches; 1715–, in the era 1911–1911; 396 sitelinks; 1 mention; next: Q20 Norway; held: only the start of its name matches; Q20 Norway is close behind; "King" tags Q269412 in the book now
+
+Book-only names: 3, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Speaker": 'Q464103', // Speaker of the House of Commons (in the shelf)
+  "Parliament Act, 1911": 'Q15080258', // Parliament Act 1911 (in the shelf)
+  "Septennial Act, 1715": 'Q7452260', // Septennial Act 1715 (in the shelf)
+
+Skipped by the overrides: 5
+  "Act" (11) → Q3258 Australian Capital Territory: “this Act”, “an Act of Parliament”: a word, not the Australian Capital Territory (1 January 2027)
+  "His Majesty" (5) → Q62378 Tower of London: the King, not the Tower of London (1 January 2027)
+  "House" (3) → Q233262 House of Representatives: “that House”, “both Houses”: the House the sentence speaks of, not the Dutch House (1 January 2027)
+  "A Bill" (2) → Q42405524 Recollections of a Billiard-marker: a bill, not Tolstoy’s story (1 January 2027)
+  "Second Chamber" (2) → Q233262 House of Representatives: the “Second Chamber constituted on a popular instead of hereditary basis” that the recitals intend, which no Act had made: not the Netherlands’ House of Representatives (1 January 2027)
+
+Unresolved: 9
+  "Bill" (21): no candidate fits: Q5284 Bill Gates (first dated 1955, after 1911); Q1124 Bill Clinton (first dated 1946, after 1911); Q1077206 Bill (undated and little known (4 sitelinks): a namesake)
+        c01-p07: …th after it is so sent up to that House, the [Bill] shall, unless the House of Commons direct to…
+  "Public Bill" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p08: (2) A Money Bill means a [Public Bill] which in the opinion of the Speaker of the H…
+  "Excellent Majesty" (2): Wikidata has no item of that name
+        c01-p06: Be it therefore enacted by the King’s most [Excellent Majesty], by and with the advice and consent of the L…
+  "A Money Bill" (1): Wikidata has no item of that name
+        c01-p08: (2) [A Money Bill] means a Public Bill which in the opinion of …
+  "Chairmen" (1): no candidate fits: Q4399960 Chairperson of the Presidium of the Supreme Soviet of the Azerbaijan Soviet Socialist Republic (first dated 1938, after 1911)
+        c01-p09: …icable, two members to be appointed from the [Chairmen]’s Panel at the beginning of each Session by …
+  "Houses" (1): no candidate fits: Q100354902 Houses (undated and little known (0 sitelinks): a namesake); Q100367055 Houses (undated and little known (0 sitelinks): a namesake); Q100367895 Houses (undated and little known (0 sitelinks): a namesake)
+        c01-p12: … amendments only as may be agreed to by both [Houses].
+  "Nothing" (1): no candidate fits: Q42336667 Nothing,Nowhere (first dated 1992, after 1911)
+        c01-p20: 6. [Nothing] in this Act shall diminish or qualify the ex…
+  "Panel" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: … members to be appointed from the Chairmen’s [Panel] at the beginning of each Session by the Comm…
+  "Septennial Act" (1): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p21: …the maximum duration of Parliament under the [Septennial Act], 1715.

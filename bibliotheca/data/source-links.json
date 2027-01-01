@@ -9829,6 +9829,184 @@
    "entry": false
   },
   {
+   "work": "parliament-act-1911",
+   "wq": "Q15080258",
+   "part": null,
+   "subject": {
+    "q": "Q784210",
+    "label": "constitution of the United Kingdom",
+    "kind": "idea"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Act itself, in force from 18 August 1911: it sets when a bill becomes law without the consent of the House of Lords (sections 1 and 2) and fixes five years as the longest life of a Parliament (section 7).",
+   "source": [
+    {
+     "book": "parliament-act-1911",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The text of an Act that settled the powers of the two Houses and the length of Parliaments.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "parliament-act-1911",
+   "wq": "Q15080258",
+   "part": null,
+   "subject": {
+    "q": "Q11007",
+    "label": "House of Lords",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "The Act is enacted with the advice and consent of the Lords Spiritual and Temporal and limits that House’s own powers: a month over a Money Bill (section 1), and two years and three sessions over other public bills (section 2).",
+   "source": [
+    {
+     "book": "parliament-act-1911",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The law, passed with the Lords’ consent, that restricted the powers of their House.",
+   "note": "The Act has no author: its maker is the Parliament of the United Kingdom.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-neuilly",
+   "wq": "Q269267",
+   "part": null,
+   "subject": {
+    "q": "Q38130",
+    "label": "League of Nations",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Part I of the treaty is the Covenant of the League of Nations, the articles that set out the League’s members, its organs and its duties.",
+   "source": [
+    {
+     "book": "treaty-of-neuilly",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The League’s Covenant is Part I of the treaty, in its own words.",
+   "note": "The treaty has no author: its makers are the Allied and Associated Powers and Bulgaria, whose plenipotentiaries the preamble names.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-neuilly",
+   "wq": "Q269267",
+   "part": null,
+   "subject": {
+    "q": "Q54129",
+    "label": "International Labour Organization",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Part XII of the treaty, on labour, gives the constitution of a permanent organisation of a General Conference of the members’ representatives and an International Labour Office, and lays down its rules.",
+   "source": [
+    {
+     "book": "treaty-of-neuilly",
+     "ch": 12
+    }
+   ],
+   "confidence": "high",
+   "why": "The organisation’s constitution is Part XII of the treaty.",
+   "note": "The treaty has no author: its makers are the Allied and Associated Powers and Bulgaria, whose plenipotentiaries the preamble names.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-sevres",
+   "wq": "Q182515",
+   "part": null,
+   "subject": {
+    "q": "Q38130",
+    "label": "League of Nations",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Part I of the treaty is the Covenant of the League of Nations, the articles that set out the League’s members, its organs and its duties.",
+   "source": [
+    {
+     "book": "treaty-of-sevres",
+     "ch": 1
+    }
+   ],
+   "confidence": "high",
+   "why": "The League’s Covenant is Part I of the treaty, in its own words.",
+   "note": "The treaty has no author: its makers are the Allied Powers and Turkey, whose plenipotentiaries the preamble names.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "treaty-of-sevres",
+   "wq": "Q182515",
+   "part": null,
+   "subject": {
+    "q": "Q54129",
+    "label": "International Labour Organization",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "ACT",
+   "flags": [],
+   "evidence": "Part XII of the treaty, on labour, gives the constitution of a permanent organisation of a General Conference of the members’ representatives and an International Labour Office, and lays down its rules.",
+   "source": [
+    {
+     "book": "treaty-of-sevres",
+     "ch": 12
+    }
+   ],
+   "confidence": "high",
+   "why": "The organisation’s constitution is Part XII of the treaty.",
+   "note": "The treaty has no author: its makers are the Allied Powers and Turkey, whose plenipotentiaries the preamble names.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "iraq-inquiry-executive-summary",
+   "wq": "Q25631184",
+   "part": null,
+   "subject": {
+    "q": "Q545449",
+    "label": "Iraq War",
+    "kind": "happening"
+   },
+   "tag": "secondary",
+   "basis": "FROMOTHERS",
+   "flags": [],
+   "evidence": "The Summary draws its account from what those who took part told the Inquiry and from the Government’s documents, which its notes cite line by line.",
+   "source": [
+    {
+     "book": "iraq-inquiry-executive-summary",
+     "ch": 1
+    },
+    {
+     "book": "iraq-inquiry-executive-summary",
+     "ch": 6
+    }
+   ],
+   "confidence": "high",
+   "why": "The report is an inquiry into the war made afterwards from the evidence of others, its witnesses and the papers of the time.",
+   "note": "The author is a committee appointed in 2009 to inquire into the war, so no person’s dates decide the tag; the report’s own account of its evidence does.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
    "work": "free-trade",
    "wq": null,
    "part": null,

@@ -527,10 +527,16 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 // province (Q15878), a term; the cast has the whole name unresolved, Wikidata having no item of it.
 // My Life's one (step 8, 26 December 2026): "the Central Committees of the Bolsheviks and the 'left' Socialist-Revolutionists",
 // twice in one paragraph, two bodies in one plural, which is no one entry's.
+// Ludendorff's My War Memories, both volumes (1 January 2027), the same kind: pieces of longer names whose other part is a term
+// ("Königsberg Main Reserve", "Army Group of Field-Marshal Prince Leopold", "the Grodno Lipsk chaussée", "Chief of Staff General" before a
+// general's name) and two general words ("Supreme War Lord", "High Command"), and Lake Ochrida, for which the index has no entry.
+// The cast sees the whole names; none of the pieces has an entry here.
 const KNOWN_GAPS = { 'decline-and-fall-1': ['Militia Romana', 'Edificiis', 'Magnitudine Romana', 'Periplus'],
   'democracy-in-america-1': ['Collection of the Laws', 'Antiquities', 'Digest of the Laws'],
   'old-regime-and-the-revolution': ['Provincial Assembly of Lower'],
-  'my-life-trotsky': ['Central Committees'] };
+  'my-life-trotsky': ['Central Committees'],
+  'my-war-memories-1': ['Main Reserve', 'Army Group of Field-Marshal', 'Lipsk', 'Supreme War Lord'],
+  'my-war-memories-2': ['Chief of Staff General', 'High Command', 'Lake Ochrida'] };
 test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
   assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
   const all = readLake(), feeds = castFeeds();

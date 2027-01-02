@@ -1,0 +1,763 @@
+My War Memories, 1914–1918, Volume II: the cast — 588 names the lake does not know, seen at least twice (Wikidata: 0 requests, 4918 answers from the cache)
+  resolved 339 into 323 records: 323 auto (fed to the lake), 0 review (fed once a human flips them); 139 unresolved; 110 skipped by the overrides
+  threshold 0.75; 351 overrides; era 1914–1918, names bound to 1919 (1919 for a name only a note uses)
+
+Auto: fed to the lake: 323
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.93  Q215669    organisation 1914–1918   Entente (152) + Entente Powers                  Allies of the First World War — opposing side to the Central Powers in World War I
+  0.96  Q28513     polity       1867–1918   Austria-Hungary (78) + Austro-Hungarian         Austria–Hungary — 1867–1918 empire in Central Europe
+  0.94  Q64        polity       1244–       Berlin (78)                                     Berlin — federated state, capital and largest city of Germany
+  0.81  Q41962     place                    Aisne (43)                                      Aisne — river in France, tributary of the Oise
+  0.58  Q78560     person       1872–1932   Count Czernin (39)                              Ottokar Czernin — Czech diplomat and politician (1872–1932)
+  0.64  Q215821    person       1864–1941   Hintze (38)                                     Paul von Hintze — German admiral (1864-1941)
+  0.74  Q39865     place                    Spa (38)                                        Spa — city in Wallonia, Belgium
+  0.77  Q41983     place                    Marne (34)                                      Marne — river in France
+  0.79  Q200231    place                    Oise (34)                                       Oise — river in Belgium and France
+  0.69  Q34296     person       1856–1924   Wilson (34)                                     Woodrow Wilson — 28th President of the United States (1913–1921)
+  0.68  Q41876     place                    Rheims (33)                                     Reims — city in Marne, France
+  0.85  Q167152    place                    Soissons (33)                                   Soissons — commune in Aisne, France
+  0.73  Q37646     place                    Somme (33)                                      River Somme — river in Picardy, France
+  0.78  Q234       place                    Flanders (31)                                   Flanders — ethnic territory of the Flemish people
+  0.78  Q216109    person       1873–1948   Kühlmann (30)                                   Richard von Kühlmann — German diplomat and industrialist (1873-1948)
+  0.63  Q30        polity       1776–       America (27)                                    United States — country located primarily in North America
+  0.98  Q83372     organisation 1903–       Bolsheviks (27)                                 Bolsheviks — faction of the Marxist Russian Social Democratic Labour Party; a major faction in the
+  0.87  Q57621     person       1882–1951   German Crown Prince (27)                        Wilhelm, German Crown Prince — Prussian Crown Prince (1882-1951)
+  0.86  Q140147    place        1017–       Brest (26) + Brest-Litovsk                      Brest — city of Belarus, capital of Byerastsye Region
+  0.93  Q155144    place        1871–1918   Alsace-Lorraine (25) + Reichsland               Alsace–Lorraine — 1871–1918 territory of the German Empire
+  0.81  Q185072    place                    Courland (25)                                   Courland — historical and cultural region of Latvia
+  0.67  Q78595     person       1857–1935   Arz (24)                                        Arthur Arz von Straußenburg — Austro-Hungarian general
+  0.77  Q154748    place                    Verdun (24)                                     Verdun — commune in Meuse, France
+  0.80  Q131329    place                    Arras (23)                                      Arras — commune in Pas-de-Calais, France
+  0.81  Q7047      place        1227–       Kreuznach (22)                                  Bad Kreuznach — city in Rhineland-Palatinate, Germany
+  0.75  Q208493    place                    Lys (22)                                        Lys — river in France and Belgium, and a left tributary of the Scheldt
+  0.92  Q313422    organisation 1871–1919   German Army (20)                                Imperial German Army — 1871–1919 land warfare branch of the German military
+  0.58  Q76908     person       1867–1929   Prince Max (20)                                 Prince Maximilian of Baden — German chancellor (1867-1929)
+  0.96  Q33391     person       1879–1940   Trotsky (20)                                    Leon Trotsky — Russian Marxist revolutionary (1879–1940)
+  0.86  Q181285    place                    Cambrai (19)                                    Cambrai — commune in Nord, France
+  0.72  Q161084    person       1843–1919   Hertling (19) + Count Hertling                  Georg von Hertling — German chancellor (1843–1919)
+  0.76  Q729611    place                    Vesle (19)                                      Vesle — river in France
+  0.59  Q87970     person       1870–1937   Haeften (18)                                    Hans von Haeften — German intelligence officer and president of the National Archives (1870-1937)
+  0.74  Q103251    place                    Macedonia (18)                                  Macedonia — geographical and historical region in southeastern Europe, today forming parts of the 
+  0.95  Q171730    person       1841–1929   Clemenceau (17)                                 Georges Clemenceau — Prime Minister of France, 1906–1909 and 1917–1920 (1841–1929)
+  0.59  Q51068     person       1887–1922   Emperor Charles (17)                            Charles I of Austria — Last monarch of Austria-Hungary (r. 1916–1918)
+  0.69  Q522120    person       1851–1922   Count Burian (16) + Baron Burian                Stephan Burián von Rajecz — Minister of Finance and Foreign Affairs of Austria-Hungary (1851-1922)
+  0.77  Q44893     person       1869–1955   Crown Prince Rupprecht (16) + Rupprecht, Princ  Rupprecht, Crown Prince of Bavaria — German general (1869–1955)
+  0.83  Q152283    organisation 1914–1918   Quadruple Alliance (16) + Central Powers        Central Powers — military coalition in World War I
+  0.71  Q61027     person       1869–1927   General Hoffmann (15) + Hoffmann                Max Hoffmann — German general (1869–1927)
+  0.61  Q67271     person       1847–1931   Payer (15)                                      Friedrich von Payer — German politician (1847-1931)
+  0.69  Q217178    place                    Avesnes (14)                                    Avesnes-sur-Helpe — commune in Nord, France
+  0.85  Q41986     place                    Meuse (14)                                      Meuse — river in western Europe
+  0.90  Q90        place        300 BC–     Paris (14)                                      Paris — capital of France
+  0.51  Q311721    null         1917–1917   Siegfried line (14)                             Hindenburg Line — fortified line of World War I
+  0.72  Q640019    place                    Ardre (13)                                      Ardre — river in France
+  0.91  Q1653      place                    Danube (13)                                     Danube — second-longest river in Europe
+  0.80  Q332034    place                    La Fère (13) + Fère                             La Fère — commune in Aisne, France
+  0.65  Q60115     person       1857–1936   Michaelis (13)                                  Georg Michaelis — German civil servant and chancellor (1857-1936)
+  0.91  Q472       place                    Sofia (13)                                      Sofia — capital city of Bulgaria
+  0.75  Q73402     person       1850–1921   Boehn (12)                                      Max von Boehn — Prussian officer involved in the Franco-Prussian War and World War I
+  0.78  Q18869     place                    Caucasus (12)                                   Caucasus — region spanning Europe and Asia
+  0.56  Q1069359   null                     Chemin des Dames (12)                           Chemin des Dames — road in France
+  0.65  Q153899    person       1881–1922   Enver (12)                                      Enver Pasha — Ottoman politician and general (1881–1922)
+  0.74  Q217768    place                    Péronne (12)                                    Péronne — commune in Somme, France
+  0.88  Q102728    place                    Ypres (12)                                      Ypres — city in West Flanders, Belgium
+  0.87  Q682645    organisation 1867–1918   Austro-Hungarian Army (11)                      Austro-Hungarian Army — ground force of the Austro-Hungarian Dual Monarchy from 1867 to 1918
+  0.90  Q9248      place                    Baku (11)                                       Baku — capital of Azerbaijan
+  0.90  Q46        place                    Europe (11)                                     Europe — terrestrial continent located in north-western Eurasia
+  0.87  Q180086    place                    Galicia (11)                                    Galicia — historical and geographic region in western Ukraine and southern Poland
+  0.77  Q62428     person       1852–1937   Gallwitz (11)                                   Max von Gallwitz — German general (1852-1937)
+  0.86  Q213462    place                    Piave (11)                                      Piave — river in Italy
+  0.57  Q182744    place                    Quentin (11)                                    Saint-Quentin — commune in Aisne, France
+  0.96  Q1773      polity       1201–       Riga (11)                                       Riga — capital and largest city of Latvia
+  0.82  Q405073    place                    Ailette (10)                                    Ailette — river
+  0.53  Q649125    place                    Argonne (10)                                    Forest of Argonne — site of Meuse-Argonne Offensive
+  0.77  Q77113     person       1856–1921   Bethmann (10)                                   Theobald von Bethmann Hollweg — German politician (1856–1921)
+  0.58  Q8197      place                    Dvina (10)                                      Daugava — river in Latvia, Belarus and Russia
+  0.89  Q720496    polity       1721–1918   Esthonia (10)                                   Estonia Governorate — governorate of the Russian Empire in what is now northern Estonia
+  0.71  Q183464    place                    Livonia (10)                                    Livonia — historic region along the eastern shores of the Baltic Sea
+  0.92  Q1137      place        –2016       Lorraine (10)                                   Lorraine — cultural region in France
+  0.67  Q209754    place                    Moldavia (10)                                   Western Moldavia — region in north-eastern Romania
+  0.69  Q656       place        1703–       Petrograd (10)                                  Saint Petersburg — federal city and former capital of Russia
+  0.72  Q105206    place                    Bukovina (9)                                    Bukovina — historical region in Central Europe
+  0.69  Q310296    organisation 1917–1920   Independent Socialists (9)                      Independent Social Democratic Party of Germany — political party
+  0.79  Q49831     place                    Noyon (9)                                       Noyon — commune in Oise, France
+  0.71  Q711557    place                    Roye (9)                                        Roye — commune in Somme, France
+  0.90  Q1741      polity       100 BC–     Vienna (9)                                      Vienna — capital of and state in Austria
+  0.78  Q41604     place                    Amiens (8)                                      Amiens — commune in Somme, France
+  0.85  Q16869     place        330–1922    Constantinople (8)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.54  Q202760    null                     Isonzo (8)                                      Soča — Slovenian-Italian river
+  0.65  Q318330    person       1883–1927   Joffe (8) + Herr Joffe                          Adolph Joffe — Soviet diplomat (1883-1927)
+  0.85  Q84        place        47–         London (8)                                      London — capital and largest city of England and the United Kingdom
+  0.62  Q76909     person       1849–1945   Mackensen (8)                                   August von Mackensen — German field marshal (1849–1945)
+  0.82  Q951302    place                    Osel (8)                                        Saaremaa — largest island in Estonia
+  0.77  Q1818615   place                    Scarpe (8)                                      Scarpe — river in France
+  0.89  Q216       place        1201–       Vilna (8)                                       Vilnius — capital and largest city of Lithuania
+  0.72  Q2174414   place                    Wytschaete (8)                                  Wijtschate — section of Heuvelland, Belgium
+  0.82  Q194145    place                    Château-Thierry (7) + Château Thierry           Château-Thierry — commune in Aisne, France
+  0.50  Q182660    place                    Dobrudja (7)                                    Dobruja — historical region shared by Romania and Bulgaria
+  0.70  Q192615    person       1851–1929   General Foch (7)                                Ferdinand Foch — French marchal and military theorist (1851–1929)
+  0.77  Q167141    place                    Laon (7)                                        Laon — commune in Aisne, France
+  0.76  Q165271    place                    Lens (7)                                        Lens — commune in Pas-de-Calais, France
+  0.65  Q73367     person       1868–1942   Loszberg (7)                                    Fritz von Loßberg — German general (1868–1942)
+  0.67  Q213732    person       1860–1928   Prince Lichnowsky (7)                           Karl Max, Prince Lichnowsky — German diplomat, noble (1860-1928)
+  0.58  Q73378     person       1851–1927   Scholtz (7)                                     Friedrich von Scholtz — Prussian general (1851–1927)
+  0.72  Q193925    place                    Armentières (6)                                 Armentières — commune in Nord, France
+  0.67  Q476475    place                    Avre (6)                                        Avre — river in France, tributary of the Somme
+  0.60  Q1530      place        762–        Bagdad (6)                                      Baghdad — capital city of Iraq
+  0.82  Q23522     place                    Balkans (6)                                     Balkans — geopolitical and cultural region of Southeast Europe
+  0.95  Q19660     place        1459–       Bucharest (6)                                   Bucharest — capital and largest city of Romania
+  0.65  Q63846     person       1869–1947   Colonel Heye (6)                                Wilhelm Heye — German Major General (1869–1947)
+  0.83  Q47805     polity                   Cossacks (6)                                    Cossacks — military estate of East Slavic people
+  0.57  Q55        polity       1795–       Holland (6)                                     Netherlands — one of the four autonomous countries of the Kingdom of the Netherlands; with territo
+  0.77  Q127063    place                    Kars (6)                                        Kars — central district and city in Kars Province, Turkey
+  0.66  Q73409     person       1862–1953   Krafft (6) + Dellmensingen                      Konrad Krafft von Dellmensingen — German general (1862–1953)
+  0.79  Q648       place                    Lille (6)                                       Lille — city and commune in Nord, Hauts-de-France, Northern France
+  0.90  Q1262377   war          1915–1918   Macedonian Front (6)                            Macedonian Front — part of the Balkans Theatre of WWI
+  0.81  Q945377    place                    Ourcq (6)                                       Ourcq — river in France
+  0.78  Q189596    place                    Vardar (6)                                      Vardar — river in North Macedonia and Greece
+  0.69  Q489438    place                    Ancre (5)                                       Ancre — river in France
+  0.69  Q486450    place                    Baden (5)                                       Baden — municipality in Lower Austria, Austria
+  0.82  Q317235    place                    Bapaume (5)                                     Bapaume — commune in Pas-de-Calais, France
+  0.86  Q166       place                    Black Sea (5)                                   Black Sea — sea between Europe and Asia
+  0.63  Q90265     person       1863–1948   Colonel Bruchmüller (5)                         Georg Bruchmüller — German artillery officer (1863–1948)
+  0.67  Q318268    place                    Croisilles (5)                                  Croisilles — commune in Pas-de-Calais, France
+  0.81  Q1214970   place                    Fismes (5)                                      Fismes — commune in Marne, France
+  0.64  Q4165      place                    Homburg (5)                                     Bad Homburg vor der Höhe — seat of Hochtaunuskreis and city in Hesse, Germany
+  0.90  Q1899      place        482–        Kieff (5)                                       Kyiv — capital and largest city of Ukraine
+  0.62  Q61808     person       1870–1948   Kresz (5) + Kress                               Friedrich Freiherr Kress von Kressenstein — German general of the artillery of the Reichswehr (187
+  0.66  Q10555398  place                    Kuban (5)                                       Kuban — geographic and historic region of Southern Russia
+  0.55  Q73419     person       1856–1958   Kuhl (5)                                        Hermann von Kuhl — German general and historian (1856–1958)
+  0.68  Q74308     place                    Montdidier (5)                                  Montdidier — commune in Somme, France
+  0.72  Q649       place                    Moscow (5)                                      Moscow — capital and most populous city of Russia
+  0.29  Q209541    null                     Mount Kemmel (5)                                Kemmelberg — hill in Heuvelland, Belgium
+  0.88  Q58043     person       1857–1944   Otto von Below (5)                              Otto von Below — Prussian general (1857–1944)
+  0.65  Q454661    person       1854–1929   Radoslavoff (5)                                 Vasil Radoslavov — Prime Minister of Bulgaria (1854-1929)
+  0.81  Q209790    place                    Rethel (5)                                      Rethel — commune in Ardennes, France
+  0.83  Q37620     place                    Scheldt (5)                                     Scheldt — river in France, Belgium and the Netherlands
+  0.79  Q7525      place        1783–       Sebastopol (5)                                  Sevastopol — port city in Crimea, disputed between Ukraine and Russia
+  0.62  Q213745    person       1862–1936   Secretary Solf (5) + Solf                       Wilhelm Heinrich Solf — German politician (1862-1936)
+  0.67  Q467800    null         1876–       Vorwärts (5)                                    Vorwärts — party newspaper from Germany (1876–)
+  0.58  Q148928    place                    Zborow (5)                                      Zboriv — city of Ukraine
+  0.65  Q57612     person       1863–1928   Admiral Scheer (4)                              Reinhard Scheer — German admiral (1863-1928)
+  0.68  Q332310    place                    Bailleul (4)                                    Bailleul — commune in Nord, France
+  0.68  Q545       place                    Baltic (4)                                      Baltic Sea — inland sea of the Atlantic Ocean basin
+  0.84  Q222595    organisation 1707–       British Army (4)                                British Army — United Kingdom military land warfare branch of the British Armed Forces
+  0.80  Q1288      place                    Carpathians (4)                                 Carpathians — mountain range in Central and Eastern Europe
+  0.85  Q5484      place                    Caspian Sea (4)                                 Caspian Sea — largest landlocked salt lake, located between Europe and Asia
+  0.41  Q1140644   place                    Cerna (4)                                       Crna — river in North Macedonia
+  0.51  Q28502968  person       1861–1940   Cramon (4)                                      August von Cramon
+  0.53  Q157725    place                    Czernowitz (4)                                  Chernivtsi — capital city of Chernivtsi Oblast in western Ukraine and historical center of the Buk
+  0.83  Q131210    place                    Dniester (4)                                    Dniester — river in Eastern Europe
+  0.70  Q73415     person       1844–1936   Falkenhausen (4)                                Ludwig von Falkenhausen — German general (1844–1936)
+  0.82  Q174731    place                    Gulf of Riga (4)                                Gulf of Riga — bay of the Baltic Sea between Latvia and Estonia
+  0.67  Q629049    place                    Ham (4)                                         Ham — commune in Somme, France
+  0.68  Q46852     polity       1408–       Jassy (4)                                       Iași — capital of the county of Iași, Romania
+  0.68  Q121169    person       1853–1932   Lyncker (4)                                     Moriz von Lyncker — German general (1853–1932)
+  0.63  Q459632    person       1867–1938   Malinoff (4)                                    Aleksandar Malinov — Bulgarian politician (1867-1938)
+  0.74  Q11767     polity                   Mesopotamia (4)                                 Mesopotamia — historical region within the Tigris–Euphrates river system
+  0.87  Q179830    polity       1226–       Mitau (4)                                       Jelgava — state city in central Latvia
+  0.57  Q1100082   place                    Moeuvres (4)                                    Mœuvres — commune in Nord, France
+  0.62  Q211328    place                    Morava (4)                                      Great Morava — river in Serbia
+  0.82  Q1667      place                    Moselle (4)                                     Moselle — river in Western Europe
+  0.77  Q1874      place        1500–       Odessa (4)                                      Odesa — city in southwestern Ukraine, administrative center of Odesa Oblast and Odesa Raion
+  0.89  Q1754      place        1187–       Stockholm (4)                                   Stockholm — capital and largest city of Sweden
+  0.80  Q747929    place                    Tagliamento (4)                                 Tagliamento — river in Italy
+  0.87  Q156743    place        1540–       Tarnopol (4)                                    Ternopil — city of Ternopil Oblast, Ukraine
+  0.88  Q994       place        455–        Tiflis (4)                                      Tbilisi — capital and the largest city of Georgia (country)
+  0.50  Q589513    place                    Vailly (4)                                      Vailly-sur-Aisne — commune in Aisne, France
+  0.74  Q626       place                    Volga (4)                                       Volga — river in Russia; the longest river in Europe
+  0.87  Q1430243   organisation –1920       Volunteer Army (4)                              Volunteer Army — volunteer military during the Russian Civil War
+  0.80  Q217061    place                    Yser (4)                                        Yser — river in northern France and Belgium
+  0.62  Q1694094   battle       1917–1917   Aisne-Champagne battle (3)                      Second Battle of the Aisne — 1917 battle on the Western Front of World War I
+  0.41  Q540485    null         1915–1918   Alpine Corps (3)                                Alpenkorps — provisional mountain formation of division size during World War I
+  0.62  Q78535     person       1872–1962   Archduke Joseph (3)                             Archduke Joseph August of Austria — Archduke of Austria (1872-1962)
+  0.67  Q51614     place                    Asia Minor (3)                                  Anatolia — peninsula in Western Asia
+  0.37  Q1518988   null                     Auxiliary Service Law (3)                       Auxiliary Services Act — world War I German economic mobilization program
+  0.71  Q174994    place                    Bessarabia (3)                                  Bessarabia — historical region in present-day Moldova and Ukraine
+  0.79  Q994971    place                    Bourlon (3)                                     Bourlon — commune in Pas-de-Calais, France
+  0.60  Q251119    place                    Bray (3)                                        Bray-sur-Somme — commune in Somme, France
+  0.64  Q214551    place                    Brenta (3)                                      Brenta — river in Italy
+  0.71  Q12994     place                    Bruges (3)                                      Bruges — city in West Flanders, Belgium
+  0.76  Q239       place                    Brussels (3)                                    Brussels — municipality in the Brussels-Capital Region and capital of Belgium
+  0.57  Q60113     person       1849–1929   Bülow (3)                                       Bernhard von Bülow — German and Prussian politician (1849–1929)
+  0.68  Q6454      place                    Calais (3)                                      Calais — commune in Pas-de-Calais, France
+  0.41  Q3618115   place                    Caporetto (3)                                   Kobarid — town in Slovenia
+  0.64  Q53245     place                    Cividale (3)                                    Cividale del Friuli — Italian comune
+  0.61  Q67930     person       1869–1929   Colonel Bauer (3)                               Max Bauer — German artillery expert in the First World War
+  0.60  Q70803     person       1873–1947   Colonel Nicolai (3)                             Walter Nicolai — German intelligence officer (1873-1947)
+  0.78  Q193826    place                    Douai (3)                                       Douai — commune in Nord, France
+  0.48  Q60504     person       1865–1939   Duke Albrecht (3)                               Albrecht, Duke of Württemberg — German Generalfeldmarschall (1865–1939)
+  0.86  Q80021     polity       1275–       Dvinsk (3)                                      Daugavpils — state city in south-eastern Latvia
+  0.68  Q205537    place                    Epernay (3)                                     Épernay — commune in Marne, France
+  0.70  Q57755     person       1875–1921   Erzberger (3)                                   Matthias Erzberger — German politician (1875–1921)
+  0.66  Q57153     person       1861–1922   Falkenhayn (3)                                  Erich von Falkenhayn — Chief of Germany's General Staff during the first two years of the First Wo
+  0.85  Q47492     place        1500 BC–    Gaza (3)                                        Gaza City — ancient Levantine metropolis and modern city in Gaza Strip
+  0.65  Q58579     person       1865–1937   General Ludendorff (3)                          Erich Ludendorff — German general and politician (1865–1937)
+  0.64  Q49448     person       1856–1924   General Nivelle (3)                             Robert Nivelle — French general who participated in the First World War (1856–1924)
+  0.55  Q61959     person       1865–1946   Goltz (3)                                       Rüdiger von der Goltz — German militeary personnel (1865-1946)
+  0.51  Q98168     person       1854–1919   Gröber (3)                                      Adolf Gröber — German judge and politician (1854-1919)
+  0.44  Q90253     person       1857–1922   Haussmann (3)                                   Conrad Haußmann — German politician (1857-1922)
+  0.69  Q67018     person       1872–1924   Helfferich (3)                                  Karl Theodor Helfferich — German politician, diplomat and banker (1872-1924)
+  0.64  Q435090    person       1873–1945   Hetman Skropadsky (3)                           Pavlo Skoropadsky — Ukrainian general (1873-1945)
+  0.62  Q1619276   null                     Hindenburg programme (3)                        Hindenburg Programme — German armaments and economic policy in World War I
+  0.58  Q62425     person       1857–1934   Hutier (3)                                      Oskar von Hutier — German general (1857–1934)
+  0.64  Q78544     person       1854–1924   Kövess (3)                                      Hermann Kövess von Kövessháza — Austro-Hungarian field marshal
+  0.85  Q167668    polity       1625–       Libau (3)                                       Liepāja — state city in western Latvia, along the Baltic Sea
+  0.80  Q3992      place        800–        Liége (3)                                       Liège — city of the province of Liège within the region of Wallonia, in Belgium, Europe
+  0.54  Q62546     person       1868–1938   Lossow (3)                                      Otto von Lossow — German general (1868–1938)
+  0.73  Q445609    place                    Lower Rhine (3)                                 Lower Rhine — geographic region
+  0.57  Q204347    place                    Maritza (3)                                     Maritsa — river in the Balkans
+  0.55  Q194932    place                    Mihiel (3)                                      Saint-Mihiel — commune in Meuse, France
+  0.57  Q1778301   place                    Moon (3)                                        Muhu — island in Estonia
+  0.81  Q83317     place                    Mosul (3)                                       Mosul — city in northern Iraq and capital of Nineveh Province
+  0.81  Q102158    place        1345–       Narva (3)                                       Narva — city in Estonia
+  0.58  Q129259    place                    Nish (3)                                        Niš — city in southern Serbia
+  0.54  Q2598603   person       1881–1949   Nuri (3)                                        Nuri Killigil — Turkish general and statesperson (1889–1949)
+  0.83  Q584       place                    Rhine (3)                                       Rhine — river in Western Europe to the North Sea
+  0.64  Q70581     person       1865–1939   Secretary Scheidemann (3)                       Philipp Scheidemann — German politician (1865-1939)
+  0.77  Q5428      place                    Siberia (3)                                     Siberia — geographical region of Russia comprising North Asia
+  0.40  Q8011223   place                    Tolmino (3)                                     Tolmin — town in northwestern Slovenia
+  0.73  Q153809    place        1140–       Tyrol (3)                                       Tyrol — region across the Alps
+  0.71  Q2790      place                    Udine (3)                                       Udine — Italian comune
+  0.69  Q163795    place                    Valenciennes (3)                                Valenciennes — French commune in Nord, Hauts-de-France
+  0.77  Q159626    polity       1083–1952   Würtemberg (3)                                  Württemberg — historical German territory in different forms from 1092 until 1945
+  0.66  Q43387     place        125–        Adrianople (2)                                  Edirne — central district and city in Edirne Province, Turkey
+  0.63  Q840966    place        –2018       Anizy (2)                                       Anizy-le-Château — former commune in Aisne, France
+  0.53  Q73384     person       1851–1936   Arnim (2)                                       Friedrich Sixt von Armin — German general (1851–1936)
+  0.57  Q166714    person       1852–1928   Asquith (2)                                     H. H. Asquith — British politician; Prime Minister of the United Kingdom from 1908 to 1916 (1852–1
+  0.85  Q153858    battle       1914–1914   Battle of Tannenberg (2)                        Battle of Tannenberg — 1914 battle between Russia and Germany
+  0.84  Q41843     place        1900–       Beersheba (2)                                   Beersheba — city in Israel
+  0.61  Q285879    place                    Bingen (2)                                      Bingen am Rhein — German town on the Rhine, home of the Mäuseturm
+  0.56  Q8442      person       1815–1898   Bismarck (2)                                    Otto von Bismarck — German statesman and Chancellor (1815-1898)
+  0.68  Q93363     person       1856–1920   Boroevic (2)                                    Svetozar Boroević — Austro-Hungarian field marshal
+  0.66  Q65836     person       1852–1937   Bothmer (2)                                     Felix Graf von Bothmer — German general (1852–1937)
+  0.74  Q1218337   place                    Brimont (2)                                     Brimont — commune in Marne, France
+  0.84  Q217131    place        1577–       Buftea (2)                                      Buftea — town in Ilfov County, Romania
+  0.77  Q993259    place                    Bullecourt (2)                                  Bullecourt — commune in Pas-de-Calais, France
+  0.37  Q1012996   place                    Canale (2)                                      Kanal ob Soči — human settlement
+  0.50  Q96729     person       1858–1928   Carlowitz (2)                                   Hans Carl Adolph von Carlowitz — German politician (1858-1922)
+  0.76  Q180871    place                    Compiègne (2)                                   Compiègne — French commune in Oise
+  0.54  Q78521     person       1852–1925   Conrad (2)                                      Franz Conrad von Hötzendorf — Field Marshal of the Austro-Hungarian Empire (1852–1925)
+  0.68  Q12995     place                    Courtrai (2)                                    Kortrijk — municipality in West Flanders, Belgium
+  0.76  Q1095002   place                    Cuts (2)                                        Cuts — commune in Oise, France
+  0.48  Q20730840  organisation             Czecho-Slovaks (2)                              Czechoslovak legions in Russia — volunteer ethnic Czech and Slovak troops organized in Russia duri
+  0.72  Q146530    place                    Dagö (2)                                        Hiiumaa — second largest island in Estonia
+  0.86  Q3766      place        2000 BC–    Damascus (2)                                    Damascus — capital and largest city of Syria
+  0.60  Q191238    place                    Donetz (2)                                      Donets — river in Ukraine and Russia, tributary of the Don River
+  0.70  Q2646      person       1871–1925   Ebert (2)                                       Friedrich Ebert — German politician, president of Germany (1871-1925)
+  0.57  Q61023     person       1848–1918   Eichhorn (2)                                    Hermann von Eichhorn — German general (1848-1918)
+  0.54  Q62716     person       1853–1934   Einem (2)                                       Karl von Einem — German general (1853-1934)
+  0.74  Q210885    place                    Enzeli (2)                                      Bandar-e Anzali — city in Gilan Province, Iran
+  0.73  Q1465      place                    Feltre (2)                                      Feltre — town and comune in Italy
+  0.54  Q15855     place                    Flitsch (2)                                     Bovec — city in Slovenia
+  0.85  Q192265    polity       1482–       Focsani (2)                                     Focșani — capital of the county of Vrancea, Romania
+  0.55  Q125806    person       1864–1931   General Hell (2)                                Emil Hell — German officer (1864–1931)
+  0.57  Q695691    person       1861–1949   General Lequis (2)                              Arnold Lequis — German officer (1861-1949)
+  0.64  Q5721      person       1856–1951   General Pétain (2)                              Philippe Pétain — French military and political leader (1856–1951)
+  0.63  Q10572199  null         1871–1919   German General Staff (2)                        German General Staff — full-time body at the head of the Prussian Army and German Army (1871–1919)
+  0.69  Q1296      place                    Ghent (2)                                       Ghent — city in the province of East Flanders, Belgium
+  0.46  Q477021    place        –2016       Grand Pré (2)                                   Grandpré — former commune in Ardennes, France
+  0.78  Q122574    place                    Gulf of Bothnia (2)                             Gulf of Bothnia — northernmost arm of the Baltic Sea
+  0.82  Q216790    place        1874–       Hango (2) + Hangö                               Hanko — town in the region of Uusimaa in Finland
+  0.53  Q1757      place        1550–       Helsingfors (2)                                 Helsinki — capital and most populous city of Finland
+  0.66  Q75874     person       1853–1919   Holtzendorff (2)                                Henning von Holtzendorff — German admiral (1853-1919)
+  0.84  Q83969     organisation 1100–       House of Hohenzollern (2)                       House of Hohenzollern — German royal and imperial dynasty
+  0.60  Q375302    person       1865–1949   Jekoff (2)                                      Nikola Zhekov — Bulgarian general, Minister of War, and commander-in-chief during World War I (186
+  0.63  Q146453    place        1437–       Kalusch (2)                                     Kalush — city in Ukraine
+  0.77  Q4115712   place        1361–       Kovno (2)                                       Kaunas — city and administrative center of Kaunas County in Lithuania
+  0.74  Q375776    place                    La Bassée (2)                                   La Bassée — commune in Nord, France
+  0.77  Q842559    place                    Laffaux (2)                                     Laffaux — commune in Aisne, France
+  0.77  Q632808    place                    Landrecies (2)                                  Landrecies — commune in Nord, France
+  0.50  Q726498    place                    Langemarck (2)                                  Langemark — section of Langemark-Poelkapelle, Belgium
+  0.60  Q329103    place                    Le Cateau (2)                                   Le Cateau-Cambrésis — commune in Nord, France
+  0.74  Q596175    place                    Le Catelet (2)                                  Le Catelet — commune in Aisne, France
+  0.51  Q2600881   place                    Lomnitza (2)                                    Limnytsia — river in Ukraine
+  0.61  Q500400    place                    Marie-aux-Mines (2)                             Sainte-Marie-aux-Mines — commune in Haut-Rhin, France
+  0.67  Q62476     person       1856–1929   Marwitz (2)                                     Georg von der Marwitz — German general (1856–1929)
+  0.77  Q138648    place        661–        Maubeuge (2)                                    Maubeuge — commune in Nord, France
+  0.73  Q213224    place                    Menin (2)                                       Menen — city in West Flanders, Belgium
+  0.57  Q750674    place                    Méry (2)                                        Méry-la-Bataille — commune in Oise, France
+  0.73  Q737077    place                    Messines (2)                                    Mesen — city in West Flanders, Belgium
+  0.55  Q178168    place                    Mitrovitza (2)                                  Mitrovica — city in Kosovo
+  0.61  Q157246    place                    Monastir (2)                                    Bitola — town and seat of Bitola Municipality, North Macedonia
+  0.58  Q1027166   place                    Monchy (2)                                      Monchy-le-Preux — commune in Pas-de-Calais, France
+  0.53  Q2067956   place                    Moon Sound (2)                                  Väinameri — part of the Baltic Sea
+  0.77  Q115426    place                    Moreuil (2)                                     Moreuil — commune in Somme, France
+  0.87  Q1726      place        1158–       Munich (2)                                      Munich — capital and most populous city of Bavaria, Germany
+  0.87  Q1763      place        1916–       Murmansk (2)                                    Murmansk — city in the northwest of Russia
+  0.63  Q585873    place                    Nesle (2)                                       Nesle — commune in Somme, France
+  0.74  Q8187      place                    Northern Dvina (2)                              Northern Dvina — river in Arkhangelsk and Vologda Oblasts, Russia
+  0.78  Q283344    place        1826–       Nouvron (2)                                     Nouvron-Vingré — commune in Aisne, France
+  0.64  Q15760     place        1838–       Novorossisk (2)                                 Novorossiysk — city in Krasnodar Krai, Russia
+  0.50  Q7309923   null                     Peace Resolution (2)                            Reichstag Peace Resolution — unsuccessful attempt by the Reichstag to end World War I
+  0.49  Q2026781   place                    Poelcapelle (2)                                 Poelcappelle — section of Langemark-Poelkapelle, Belgium
+  0.51  Q96708     person       1850–1939   Quast (2)                                       Ferdinand von Quast — Prussian World War I general
+  0.63  Q104693    person       1870–1954   Roedern (2)                                     Siegfried von Roedern — German politician (1870–1954)
+  0.76  Q908       place        1749–       Rostoff (2)                                     Rostov-on-Don — city and administrative center of Rostov Oblast in southern Russia
+  0.68  Q211037    place                    Roulers (2)                                     Roeselare — city in West Flanders, Belgium
+  0.75  Q1724      polity                   Saarbrücken (2)                                 Saarbrücken — capital of the German state of Saarland
+  0.64  Q7835800   person       1863–1920   Sauberzweig (2)                                 Traugott von Sauberzweig — German general (1863-1920)
+  0.66  Q68314     person       1864–1946   Scheüch (2)                                     Heinrich Scheuch — German general (1864-1946)
+  0.62  Q958617    place        1503–       Smorgon (2)                                     Smarhon — city in Belarus
+  0.77  Q1024742   place                    Souchez (2)                                     Souchez — commune in Pas-de-Calais, France
+  0.66  Q66864     person       1870–1924   Stinnes (2)                                     Hugo Stinnes — German politician (1870–1924)
+  0.51  Q1848901   place                    Stochod (2)                                     Stokhid River — river in Ukraine
+  0.77  Q204127    place                    Struma (2)                                      Struma — river in Bulgaria and Greece
+  0.52  Q1634832   place                    Sworbe Peninsula (2)                            Sõrve Peninsula — peninsula in Estonia
+  0.79  Q80053     place                    Tabriz (2)                                      Tabriz — city in East Azerbaijan Province, Iran
+  0.85  Q40840     place        1779–       Tammerfors (2)                                  Tampere — city in the region of Pirkanmaa in Finland
+  0.79  Q202158    place        1639–       Tavastehus (2)                                  Hämeenlinna — city in the region of Kanta-Häme in Finland
+  0.54  Q5738      person       1797–1877   Thiers (2)                                      Adolphe Thiers — President of France from 1871 to 1873 (1797-1877)
+  0.72  Q47554     place        1233–       Thorn (2)                                       Toruń — city in north-central Poland
+  0.64  Q165755    null         1918–       Treaty of Bucharest (2)                         Treaty of Bucharest — 1918 peace treaty
+  0.76  Q81011     place                    Upper Silesia (2)                               Upper Silesia — part of the historical region of Silesia in Poland and Czechia
+  0.47  Q2174290   person       1855–1925   Valentini (2)                                   Rudolf Valentini
+  0.72  Q14657     place        1293–       Viborg (2)                                      Vyborg — city in Leningrad Oblast, Russia
+  0.77  Q213883    place                    Villers-Cotterets (2)                           Villers-Cotterêts — commune in Aisne, France
+  0.76  Q674872    place                    Villers-Guislain (2)                            Villers-Guislain — commune in Nord, France
+  0.76  Q548       place                    Vistula (2)                                     Vistula — river in East-Central Europe
+  0.50  Q109311    person       1856–1937   Waldow (2)                                      Wilhelm von Waldow — German politician and jurist (1856-1937)
+  0.75  Q171393    place                    Wallachia (2)                                   Wallachia — historical and geographical region of Romania
+  0.65  Q161947    null         1773–1920   West Prussia (2)                                West Prussia — province of Prussia
+  0.77  Q8614      place        1815–       Westphalia (2)                                  Westphalia — region in Germany
+  0.79  Q44133     place                    White Sea (2)                                   White Sea — marginal sea of the Arctic Ocean
+  0.64  Q1201484   person       1867–1940   Winterfeldt (2)                                 Detlof von Winterfeldt — German diplomat (1867-1940)
+  0.72  Q1476825   place                    Woevre (2)                                      Woëvre — natural region of Lorraine, France
+  0.56  Q77416     person       1847–1920   Woyrsch (2)                                     Remus von Woyrsch — German Field Marshal (1847-1920)
+  0.40  Q973951    place                    Zbrucz (2)                                      Zbruch — river in Ukraine
+  0.54  Q2890541   battle       1917–1917   Battle of the Laffaux Salient (1)               Battle of La Malmaison — final French action of the 1917 campaign of the First World War
+  0.58  Q654374    battle       1917–1917   battles of Cambrai (1)                          Battle of Cambrai — 1917 World War I battle
+  0.78  Q1187701   battle       1917–1917   Eleventh Battle of the Isonzo (1)               Eleventh Battle of the Isonzo — 1917 World War I battles fought between Italy and Austria-Hungary
+
+Review: not fed until a human flips them (overrides): 0
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+
+Book-only names: 37, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Wilson": 'Q34296', // Woodrow Wilson (in the shelf)
+  "America": 'Q30', // United States (in the shelf)
+  "Macedonia": 'Q103251', // Macedonia (in the shelf)
+  "Emperor Charles": 'Q51068', // Charles I of Austria (in the shelf)
+  "Siegfried line": 'Q311721', // Hindenburg Line (in the shelf)
+  "Michaelis": 'Q60115', // Georg Michaelis (in the shelf)
+  "Chemin des Dames": 'Q1069359', // Chemin des Dames (in the shelf)
+  "Enver": 'Q153899', // Enver Pasha (in the shelf)
+  "Quentin": 'Q182744', // Saint-Quentin
+  "Holland": 'Q55', // Netherlands (in the shelf)
+  "Krafft": 'Q73409', // Konrad Krafft von Dellmensingen (in the shelf)
+  "Kuhl": 'Q73419', // Hermann von Kuhl (in the shelf)
+  "Otto von Below": 'Q58043', // Otto von Below (in the shelf)
+  "Aisne-Champagne battle": 'Q1694094', // Second Battle of the Aisne (in the shelf)
+  "Gröber": 'Q98168', // Adolf Gröber (in the shelf)
+  "Haussmann": 'Q90253', // Conrad Haußmann (in the shelf)
+  "Hindenburg programme": 'Q1619276', // Hindenburg Programme (in the shelf)
+  "Maritza": 'Q204347', // Maritsa (in the shelf)
+  "Moon": 'Q1778301', // Muhu (in the shelf)
+  "Nish": 'Q129259', // Niš (in the shelf)
+  "Nuri": 'Q2598603', // Nuri Killigil (in the shelf)
+  "Tolmino": 'Q8011223', // Tolmin (in the shelf)
+  "Arnim": 'Q73384', // Friedrich Sixt von Armin (in the shelf)
+  "Asquith": 'Q166714', // H. H. Asquith (in the shelf)
+  "Battle of Tannenberg": 'Q153858', // Battle of Tannenberg (in the shelf)
+  "Bismarck": 'Q8442', // Otto von Bismarck (in the shelf)
+  "Conrad": 'Q78521', // Franz Conrad von Hötzendorf (in the shelf)
+  "Czecho-Slovaks": 'Q20730840', // Czechoslovak legions in Russia (in the shelf)
+  "Ebert": 'Q2646', // Friedrich Ebert (in the shelf)
+  "Jekoff": 'Q375302', // Nikola Zhekov (in the shelf)
+  "Peace Resolution": 'Q7309923', // Reichstag Peace Resolution (in the shelf)
+  "Stinnes": 'Q66864', // Hugo Stinnes (in the shelf)
+  "Thiers": 'Q5738', // Adolphe Thiers (in the shelf)
+  "West Prussia": 'Q161947', // West Prussia (in the shelf)
+  "Battle of the Laffaux Salient": 'Q2890541', // Battle of La Malmaison (in the shelf)
+  "battles of Cambrai": 'Q654374', // Battle of Cambrai (in the shelf)
+  "Eleventh Battle of the Isonzo": 'Q1187701', // Eleventh Battle of the Isonzo (in the shelf)
+
+Skipped by the overrides: 110
+  "German" (209) → Q57621 Wilhelm, German Crown Prince: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "August" (84) → Q84 London: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Field-Marshal" (84) → Q131691 Arthur Wellesley, 1st Duke of Wellington: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "October" (78) → Q116476883 October: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Chancellor" (74) → Q8442 Otto von Bismarck: not the item the search found, or a name two bearers share (1 January 2027)
+  "September" (69) → Q137927450 September in Australia: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "English" (64) → Q83164 East India Company: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "French" (62) → Q30971 French Polynesia: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "His Majesty" (54) → Q62378 Tower of London: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Emperor" (47) → Q181765 Holy Roman Emperor: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "American" (36) → Q141817 German Americans: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Russian" (33) → Q34266 Russian Empire: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "November" (32) → Q119155303 November in the Dolomites: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Army Group" (29) → Q208109 army group: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Foreign Office" (26) → Q58211956 Foreign Office: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Siegfried" (21) → Q537554 Sigurd: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Polish" (20) → Q172107 Polish–Lithuanian Commonwealth: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "British" (19) → Q6373 British Museum: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Herr" (19) → Q165140 Herrnhut: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "General Staff" (17) → Q6813432 military staff: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Bulgarians" (16) → Q29933863 Bulgarians overrun the Turkish positions: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Austrian" (15) → Q131964 Austrian Empire: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "St" (15) → Q656 Saint Petersburg: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Bulgarian Army" (14) → Q1953312 Bulgarian Land Forces: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Austro-Polish" (13) → Q306150 Polish–Austrian War: not the item the search found, or a name two bearers share (1 January 2027)
+  "Bulgarian" (13) → Q219 Bulgaria: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Busche" (13) → Q2893562 Buscheto: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Chemin" (12) → Q1063745 Chemin: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Dames" (12) → Q1694094 Second Battle of the Aisne: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Hermann" (12) → Q83324 Sibiu: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Imperial Government" (12) → Q117269410 Imperial Railway Board: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Poles" (12) → Q1027274 Polesí: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Prussian" (12) → Q706042 Prussian Army: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Albert" (11) → Q937 Albert Einstein: not the item the search found, or a name two bearers share (1 January 2027)
+  "Lithuanian" (11) → Q172107 Polish–Lithuanian Commonwealth: not the item the search found, or a name two bearers share (1 January 2027)
+  "Russian Army" (11) → Q1031386 Russian Ground Forces: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Champagne" (10) → Q195110 Champagne: not the item the search found, or a name two bearers share (1 January 2027)
+  "Turkish" (10) → Q12560 Ottoman Empire: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Lieut" (9) → Q805678 Lieutadès: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Minister" (9) → Q2602778 Ministry of the Ecological Transition: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Americans" (8) → Q141817 German Americans: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Crown Prince" (8) → Q154912 Olav V of Norway: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Eastern Galicia" (8) → Q132705705 Eastern Galician Conservators Circle: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "King" (8) → Q302 Jesus Christ: not the item the search found, or a name two bearers share (1 January 2027)
+  "Empire" (7) → Q60 New York City: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "French Army" (7) → Q1076619 French Army: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Tsar" (7) → Q34266 Russian Empire: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Alberich" (6) → Q55315665 Q55315665: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "German Government" (6) → Q159493 politics of Germany: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Kaiser" (6) → Q181765 Holy Roman Emperor: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Balkan" (5) → Q23522 Balkans: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Dutch" (5) → Q115148 Dutchess County: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Letts" (5) → Q1510327 Letts: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Ministry of the Interior" (5) → Q1518496 Ministry of the Interior: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Socialist" (5) → Q2184 Russian Soviet Federative Socialist Republic: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Sundgau" (5) → Q252268 County of Sundgau: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Turkish Army" (5) → Q1954282 Turkish Land Forces: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Count Limburg-Stirum" (4) → Q76258684 Cornelia Johanna Sara van Limburg Stirum: not the item the search found, or a name two bearers share (1 January 2027)
+  "Div" (4) → Q1048 Julius Caesar: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "English Army" (4) → Q5378171 English Army: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Field Army" (4) → Q51977 field army: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "General Count" (4) → Q1351171 Jean Rapp: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Georgian" (4) → Q235644 Georgiana Cavendish, Duchess of Devonshire: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "God" (4) → Q302 Jesus Christ: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Luce" (4) → Q545293 Maximilien Luce: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Murman" (4) → Q1763 Murmansk: not the item the search found, or a name two bearers share (1 January 2027)
+  "Pope" (4) → Q33923 Saint Peter: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Bavarian" (3) → Q26678 BMW: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Belgian" (3) → Q1095 Limburg: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Chiefs of Staff" (3) → Q25450145 General Staff Presidency: not the item the search found, or a name two bearers share (1 January 2027)
+  "East I" (3) → Q83164 East India Company: not the item the search found, or a name two bearers share (1 January 2027)
+  "European" (3) → Q46 Europe: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "General Otto" (3) → Q2040606 Otto Seitz: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Landwehr" (3) → Q670018 Landwehr: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "November I" (3) → Q119155303 November in the Dolomites: not the item the search found, or a name two bearers share (1 January 2027)
+  "Scheidemann" (3) → Q70581 Philipp Scheidemann: given by the shelf: older books read the name from the Master Index or keep it to themselves, and a name fed here would change that (1 January 2027)
+  "Willisen" (3) → Q65970 Karl Wilhelm von Willisen: not the item the search found, or a name two bearers share (1 January 2027)
+  "Wotan" (3) → Q43610 Odin: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Aire" (2) → Q403349 Aire: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "August I" (2) → Q60791 Augustus, Grand Duke of Oldenburg: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Australian" (2) → Q3258 Australian Capital Territory: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Beerfelde" (2) → Q552508 Beerfelden: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Cassel" (2) → Q2865 Kassel: not the item the search found, or a name two bearers share (1 January 2027)
+  "Central Bureau" (2) → Q2627361 Central Bureau for Astronomical Telegrams: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Combres" (2) → Q607796 Combres: not the item the search found, or a name two bearers share (1 January 2027)
+  "Crown Council" (2) → Q12725412 Crown Council of Romania: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Czecho-Slovak" (2) → Q33946 Czechoslovakia: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Finns" (2) → Q1015949 Finnsnes: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Foch" (2) → Q192615 Ferdinand Foch: given by the shelf: older books read the name from the Master Index or keep it to themselves, and a name fed here would change that (1 January 2027)
+  "General Staff Office" (2) → Q495430 general staff: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Governor-General" (2) → Q11972414 Governor General's Foot Guards: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Greek Army" (2) → Q1546449 Hellenic Army: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Gulf" (2) → Q12630 Gulf of Mexico: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Irak" (2) → Q160544 Heraklion: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Isenburg" (2) → Q656336 Isenburg: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Jäger" (2) → Q167109 Eger: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Matajur" (2) → Q40034164 Matajūrō Okumura: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "May I" (2) → Q460262 May McAvoy: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Ministry" (2) → Q1518496 Ministry of the Interior: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Montello" (2) → Q101251 Montello: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "October I" (2) → Q20737868 October in the Catskills: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Parma" (2) → Q2683 Parma: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "September I" (2) → Q137927450 September in Australia: not the item the search found, or a name two bearers share (1 January 2027)
+  "Serbian" (2) → Q241748 Kingdom of Serbia: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Serre" (2) → Q81688 Serre: not the item the search found, or a name two bearers share (1 January 2027)
+  "Soviet" (2) → Q2184 Russian Soviet Federative Socialist Republic: not the item the search found, or a name two bearers share (1 January 2027)
+  "Stein" (2) → Q205863 Jan Steen: not the item the search found, or a name two bearers share (1 January 2027)
+  "Tardenois" (2) → Q2462283 Third Battle of the Aisne: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "Ukrainian" (2) → Q133356 Ukrainian Soviet Socialist Republic: a word, a title, a people or a body with no item of its own here (1 January 2027)
+  "West Front" (2) → Q98144509 West Front Of St Albans' Abbey: a word, a title, a people or a body with no item of its own here (1 January 2027)
+
+Unresolved: 139
+  "Imperial Chancellor" (83): no candidate fits: Q63518897 Imperial chancellor (undated and little known (0 sitelinks): a namesake)
+        c12-p89: …was so large that even I was astonished. The [Imperial Chancellor] approached me with the request to make as li…
+  "April" (62): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1919); Q2858967 April (first dated 1996, after 1919)
+        c12-p08: … Front it was scarcely to be expected before [April]. The big Russian advance in the spring of 19…
+  "July" (61): no candidate fits: Q16183076 July (first dated 1980, after 1919)
+        c12-p67: … depression. The Minister of War admitted in [July] that the attack had failed with losses that …
+  "Secretary of State" (52): no candidate fits: Q19889041 The Secretary of State (first dated 2005, after 1919)
+        c12-p174: …f the 13th. Before the conference began, the [Secretary of State], Dr. Helfferich, and Under-Secretary of Stat…
+  "Commander-in-Chief" (43): no candidate fits: Q20992351 Commander in Chief (dated 2015, after 1919)
+        c12-p02: …f war now demanded the presence there of the [Commander-in-Chief]. I suggested Spa or Kreuznach as the new hea…
+  "February" (40): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p02: …tein and Bingen, and the second fortnight of [February] was contemplated as the time when the transf…
+  "June" (39): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c12-p45: …ty to do so. That time has now come.” And on [June] 3rd the American Admiral Sims spoke as follo…
+  "Colonel" (34): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p12: …by furnishing them with special news. He and [Colonel] von Haeften had so to influence the home and…
+  "Chief of Staff" (25): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p27: … von Arnim—Army detachments C, A., B., whose [Chief of Staff] was General Kraft von Dellmensingen. Thanks …
+  "Germans" (24): no candidate fits: Q2429732 Germansweek (undated and little known (11 sitelinks): a namesake); Q779169 Germans Abroad (undated and little known (3 sitelinks): a namesake); Q265891 Germansen River (undated and little known (5 sitelinks): a namesake)
+        c12-p100: …f attack were not equal to the task, and the [Germans] alone were not strong enough. Communications…
+  "January" (24): no candidate fits: Q223786 January Jones (first dated 1978, after 1919); Q117454349 January (undated and little known (0 sitelinks): a namesake)
+        c12-p07: …ance in the direction of Mitau at the end of [January] alarmed both ourselves and the Commander-in-…
+  "December" (23): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p55: …y. The last attacks at Verdun in October and [December] had confirmed the old adage that the right p…
+  "Turks" (19): no candidate fits: Q18221 Turks and Caicos Islands (first dated 1973, after 1919); Q2590736 Ruud Feltkamp (first dated 1989, after 1919); Q2670634 Turks Fruit (dated 1969, after 1919)
+        c13-p101: …is they displayed too much confidence in the [Turks].
+  "Lithuanians" (18): no candidate fits: Q9008562 Lithuanians in Argentina (undated and little known (5 sitelinks): a namesake)
+        c12-p237: …vember would have a depressing effect on the [Lithuanians] and would produce a Pan-Polish agitation in …
+  "Russians" (18): no candidate fits: Q19216930 Russians (first dated 1923, after 1919)
+        c12-p08: …tion of the ground. It was unlikely that the [Russians] would repeat this attempt so early in the ye…
+  "Soviet Government" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p145: …g, were trying to bring about. Only when the [Soviet Government] discovered that the Entente was its deadly e…
+  "Vice-Chancellor" (18): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p230: …d the Secretary of State were Bavarians, the [Vice-Chancellor], Von Payer, a Würtemberger. They were strang…
+  "General Headquarters" (15): no candidate fits: Q47272186 headquarters (undated and little known (6 sitelinks): a namesake)
+        c12-p02: …mmodation. Orders were accordingly given for [General Headquarters] to be established at Kreuznach, Munster am S…
+  "Secretary" (15): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p73: G.H.Q. had no news from [Secretary] von Hintze; all they knew was that he was to…
+  "Army Headquarters" (14): no candidate fits: Q2862927 Indonesian Army (undated and little known (12 sitelinks): a namesake); Q124822130 Army Headquarters (undated and little known (1 sitelinks): a namesake); Q47306974 army headquarters (undated and little known (0 sitelinks): a namesake)
+        c12-p221: …uted I continued to receive reports from the [Army Headquarters] as to the spirit and feeling of the Army and…
+  "Majesty" (14): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p242: …ny, provided the Federal Princes agreed. His [Majesty] approved this opinion and insisted on the ne…
+  "Army Group of the German Crown Prince" (13): Wikidata has no item of that name
+        c15-p198: …a few divisions remained below strength. The [Army Group of the German Crown Prince] had, of course, been heavily taxed in the co…
+  "Italian" (13): no candidate fits: Q38 Italy (first dated 1946, after 1919); Q214195 Italian National Institute of Statistics (first dated 1926, after 1919)
+        c13-p02: …ver large portions of the Western Front, the [Italian] and Macedonian Fronts, and finally as far as…
+  "Major Freiherr" (12): Wikidata has no item of that name
+        c12-p95: …nks in part to the energetic intervention of [Major Freiherr] von dem Busche, of my staff, to hold the pos…
+  "Corps of Officers" (10): Wikidata has no item of that name
+        c15-p228: It was all so senseless. In Germany the [Corps of Officers] has never taken part in politics; during the…
+  "Foreign Affairs" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p88: …s question was not uniform. The Minister for [Foreign Affairs], Miliukoff, pressed for the continuation of …
+  "Group Headquarters" (9): Wikidata has no item of that name
+        c12-p55: …ation at Souchez was abandoned. I begged the [Group Headquarters] to bring up their reserves nearer to the lin…
+  "War Minister" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p158: The [War Minister] agreed with us as to the bad effect of the e…
+  "War Ministry" (9): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p206: After discussion with the [War Ministry], G.H.Q. considered it imperative to create a…
+  "Army Group of Crown Prince Rupprecht" (8): Wikidata has no item of that name
+        c15-p17: …rmies were to remain under the orders of the [Army Group of Crown Prince Rupprecht]. The 18th Army joined that of the German Cro…
+  "Army Groups" (8): Wikidata has no item of that name
+        c12-p105: …mpossible to continue it. The attacks of the [Army Groups] under Mackensen and the Archduke Joseph were…
+  "Finnish" (8): no candidate fits: Q5700 Lapland (first dated 2010, after 1919); Q1138982 Christian Democrats (first dated 1958, after 1919); Q72729671 Finnish Biodiversity Information Facility (first dated 2012, after 1919)
+        c14-p92: … past I had been in communication with a few [Finnish] gentlemen. First and foremost, I would menti…
+  "Italians" (8): no candidate fits: Q19887567 Italians (undated and little known (0 sitelinks): a namesake)
+        c13-p18: …nty kilometres and proved successful for the [Italians]. Early in September the fighting was continu…
+  "Secretaries of State" (8): no candidate fits: Q100163879 Secretaries of State Act 1926 (undated and little known (0 sitelinks): a namesake)
+        c12-p114: …is important document was first known to the [Secretaries of State] and G.H.Q. on February 5th, 1918.
+  "Army Commanders" (6): Wikidata has no item of that name
+        c15-p105: …hing to do with it. Even in dealing with the [Army Commanders] all I could do was to point out and emphasiz…
+  "War Cabinet" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p17: … with the rest. At a meeting of Prince Max’s [War Cabinet] in October, Secretary Scheidemann called my …
+  "Wilson Note" (6): Wikidata has no item of that name
+        c16-p182: … emphasized “that the fourteen points of the [Wilson Note] were to serve as the basis for the discussio…
+  "Bolshevik Government" (5): Wikidata has no item of that name
+        c14-p66: …-open hostilities. This would bring down the [Bolshevik Government] and any other that might succeed it would ha…
+  "Chief of the Naval Staff" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p123: …hem from the military point of view, and the [Chief of the Naval Staff] from the naval. Of course we said, as in dut…
+  "Quartermaster-General" (5): no candidate fits: Q58421016 Quartermaster General's Branch (undated and little known (0 sitelinks): a namesake)
+        c12-p190: … propaganda in the Army were observable. The [Quartermaster-General] wrote on the 25th of July: “It is certain th…
+  "Russian Government" (5): no candidate fits: Q4377076 Russian government prize for science and technology (undated and little known (3 sitelinks): a namesake)
+        c12-p88: …round in Russia, but the attitude of the new [Russian Government] and of the Russian people and Army towards t…
+  "Aisne-Champagne" (4): Wikidata has no item of that name
+        c12-p70: …ng these two months of 1917, in spite of our [Aisne-Champagne] victory, it was the Russian Revolution alone…
+  "Antwerp-Meuse" (4): Wikidata has no item of that name
+        c16-p58: …pstream along the Meuse; this was called the [Antwerp-Meuse] line. The fortresses in Alsace-Lorraine were…
+  "Army Group of Duke Albrecht" (4): Wikidata has no item of that name
+        c13-p31: …mensingen who was then Chief of Staff to the [Army Group of Duke Albrecht], and Major Freiherr von Willisen were ordere…
+  "Governments" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p150: … of the uncompromising attitude of the enemy [Governments] felt bound to draw attention to the harm tha…
+  "Group of Crown Prince Rupprecht" (4): Wikidata has no item of that name
+        c15-p21: Between Ypres and Lens, by the [Group of Crown Prince Rupprecht];
+  "Group of the German Crown Prince" (4): Wikidata has no item of that name
+        c15-p17: …fullest possible use of the resources of the [Group of the German Crown Prince] and this was facilitated by the organization…
+  "Headquarters Staff" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p28: …ras and Laon made it possible to release the [Headquarters Staff] of the 1st Army. It was transferred to the g…
+  "Inf" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p315: …se divisions (in the first instance the 20th [Inf]. Div.) which had been intended for the conti…
+  "Italian Army" (4): no candidate fits: Q796411 Italian Army (first dated 1946, after 1919); Q2659016 Italian Army in Russia (first dated 1942, after 1919); Q790859 Italian Army Aviation (first dated 1951, after 1919)
+        c12-p72: …nzo once more closed without victory for the [Italian Army]. In Macedonia an enemy offensive on a large …
+  "Michael" (4): no candidate fits: Q2831 Michael Jackson (first dated 1958, after 1919); Q109786929 Michael (first dated 1954, after 1919)
+        c16-p57: …allwitz’s Army Group which terminated in the [Michael] line. This ran across the Woevre plateau to …
+  "Military Cabinet" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p148: …n the West, I received through the Emperor’s [Military Cabinet] a telegram from the Imperial Chancellor to t…
+  "Rumanians" (4): Wikidata has no item of that name
+        c12-p105: …en and the Archduke Joseph were held up. The [Rumanians], in their turn, now made unsuccessful attack…
+  "White Ruthenes" (4): Wikidata has no item of that name
+        c12-p239: …ast must be based on the Lithuanians and the [White Ruthenes]. At the same time we suggested a conference …
+  "Your Majesty" (4): no candidate fits: Q100374973 Your Majesty (undated and little known (0 sitelinks): a namesake)
+        c14-p46: “It is [Your Majesty]’s exalted right to decide. But Your Majesty …
+  "Army Groups of the Crown Prince Rupprecht" (3): Wikidata has no item of that name
+        c12-p54: …ions. We had exchanged views on tactics. The [Army Groups of the Crown Prince Rupprecht] and the German Crown Prince were strengthene…
+  "Austro-Hungarian Armies" (3): Wikidata has no item of that name
+        c13-p18: …ion. The Italians were again successful. The [Austro-Hungarian Armies] had indeed held their ground, but their loss…
+  "Baltic Division" (3): Wikidata has no item of that name
+        c15-p159: The [Baltic Division] had been formed at Danzig under General Coun…
+  "Defensive Battle" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p55: …r reserves is close to the firing-line. The “[Defensive Battle]” manual laid down that, in many places on th…
+  "Director of Railways" (3): Wikidata has no item of that name
+        c14-p141: …atives. It required all the vigilance of the [Director of Railways] at General Headquarters to obtain even toler…
+  "East Galicia" (3): Wikidata has no item of that name
+        c12-p92: … was the Zborow—valley of the Sereth line in [East Galicia]. From here an attempt might be made to envel…
+  "Esthonians" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p243: …acuation by the Russians, so as to allow the [Esthonians] and Letts to exercise their right of self-de…
+  "Imperial Master" (3): Wikidata has no item of that name
+        c12-p167: … the Chancellor did not arise to protect his [Imperial Master]. The Reichstag protested, but the Imperial C…
+  "Minister of War" (3): no candidate fits: Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c12-p63: …in command of the 3rd Army, is well known as [Minister of War], an able and far-sighted officer who knew th…
+  "New Year" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p02: …itary situation was more favourable to us at [New Year], 1918, than one could ever have expected. As…
+  "Oise-Aisne Canal" (3): Wikidata has no item of that name
+        c13-p64: …ation, and the line was withdrawn behind the [Oise-Aisne Canal]. The losses were very serious; once more sev…
+  "Oranienhof" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p231: …ion had been realized. Our office was in the [Oranienhof]. The distance to it was short, and my regula…
+  "Siberian" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p273: …re therefore to be conveyed to France by the [Siberian] railway. All this was sanctioned by a Govern…
+  "Supreme War Lord" (3): Wikidata has no item of that name
+        c14-p41: …. This, coming as it did from my Emperor and [Supreme War Lord], was unbearable and irreconcilable with my s…
+  "Upper Silesian" (3): no candidate fits: Q2010924 Upper Silesian Industrial Region (undated and little known (15 sitelinks): a namesake)
+        c13-p175: …s would have to suffice for safeguarding the [Upper Silesian] coalfield and the iron mines of Lorraine fro…
+  "Admiral" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p101: …blic opinion in Austria-Hungary demanded it. [Admiral] von Holtzendorff could only reply that every…
+  "Allied Headquarters" (2): Wikidata has no item of that name
+        c13-p135: …submitted to the Imperial Government and the [Allied Headquarters] and was agreed to. Minor changes involved no…
+  "April I" (2): no candidate fits: Q57003748 April Idalski Carcone (undated and little known (0 sitelinks): a namesake); Q123897361 April Indow (first dated 1976, after 1919); Q75747504 April Inez Daphne Wickham (dated 1921, after 1919)
+        c12-p55: …out at the beginning of April. On the 6th of [April I] had no doubt that a great British offensive …
+  "Arleux-Moeuvres" (2): Wikidata has no item of that name
+        c16-p55: …the 17th Army was to be withdrawn behind the [Arleux-Moeuvres] canal during the night of the 3rd, whilst in…
+  "Armies of Crown Prince Rupprecht" (2): Wikidata has no item of that name
+        c15-p29: … between the inner wings of the 17th and 2nd [Armies of Crown Prince Rupprecht]’s Group, so as to ensure the Cambrai re-entr…
+  "Army Commander" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p60: The [Army Commander] of the 6th Army, General von Falkenhausen, w…
+  "Army Detachment C" (2): Wikidata has no item of that name
+        c16-p91: … the Chief of Staff of the Army Group and of [Army Detachment C], which was exposed to the attack, the evacua…
+  "Army Group of Prince Rupprecht" (2): Wikidata has no item of that name
+        c13-p70: …y concentration in Flanders, had induced the [Army Group of Prince Rupprecht], with the consent of G.H.Q., to weaken the t…
+  "Asiatic Corps" (2): Wikidata has no item of that name
+        c12-p32: …istry of War began the formation of the weak [Asiatic Corps].
+  "Austrian Army" (2): no candidate fits: Q306279 Austrian Army Sports Association (undated and little known (1 sitelinks): a namesake); Q30589364 Austrian Army Sports Association (first dated 1967, after 1919)
+        c12-p101: …the terrible grip of trench warfare. But the [Austrian Army], in spite of all the care lavished on it, sh…
+  "Austro-Hungarian Front" (2): Wikidata has no item of that name
+        c12-p116: General von Arz had similar hopes for the [Austro-Hungarian Front], but added that in consequence of lack of ra…
+  "Austro-Hungarian G" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p02: …be in the East. Direct co-operation with the [Austro-Hungarian G].H.Q. was not so necessary as it had been dur…
+  "Austro-Hungarian Government" (2): Wikidata has no item of that name
+        c12-p160: …her confusion was caused when, suddenly, the [Austro-Hungarian Government] openly sided with the Imperial Chancellor vo…
+  "Austro-Hungarian Headquarters" (2): Wikidata has no item of that name
+        c12-p03: The [Austro-Hungarian Headquarters] was transferred to Baden, near Vienna.
+  "Bartenwerffer" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p30: … members of my immediate circle. General von [Bartenwerffer] knew about the conference of the 14th of Aug…
+  "Belgian Army" (2): no candidate fits: Q2257572 Belgian Army (undated and little known (17 sitelinks): a namesake); Q3355537 Belgian Army order of battle (undated and little known (5 sitelinks): a namesake); Q26539572 Belgian War Memorial at City Road Cemetery (undated and little known (0 sitelinks): a namesake)
+        c15-p196: …lemish propaganda had begun to influence the [Belgian Army]. Deserters continually came over to us, from…
+  "Beverloo" (2): no candidate fits: Q469335 Guillaume Cornelis van Beverloo (first dated 1922, after 1919); Q2054357 Beverloo Camp (undated and little known (6 sitelinks): a namesake); Q851683 Beverlo (undated and little known (8 sitelinks): a namesake)
+        c15-p106: … men trained at the Belgian training camp of [Beverloo]. The units attached all the more importance …
+  "Bolshevists" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p123: … is that simultaneously with the rise of the [Bolshevists] in the autumn the disintegration of the Russ…
+  "Bulgarian Front" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p03: …om September 15th onwards, took place on the [Bulgarian Front] and sealed the fate of the Quadruple Allianc…
+  "Bulgarian Government" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p39: …ment failed to secure his recall through the [Bulgarian Government], although I requested them several times to …
+  "Captain" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p207: …inst Prince Lichnowsky. On the military side [Captain] von Beerfelde was called to account for diss…
+  "Cernavoda-Constanza" (2): Wikidata has no item of that name
+        c14-p126: …h might arise if the universal traffic route—[Cernavoda-Constanza]—fell into Bulgarian hands. Towards the end I…
+  "Chancellors" (2): no candidate fits: Q5070815 Chancellorsville Confederate order of battle (undated and little known (3 sitelinks): a namesake); Q5070816 Chancellorsville Union order of battle (undated and little known (3 sitelinks): a namesake)
+        c13-p213: … the people. The political leadership of the [Chancellors] was a failure. Thus the balance of internal …
+  "Chiefs of Staff of the Army Groups" (2): Wikidata has no item of that name
+        c15-p05: …he selection of the front of attack with the [Chiefs of Staff of the Army Groups], and with the officers of my Staff, and hear…
+  "Chiefs of Staffs" (2): Wikidata has no item of that name
+        c15-p197: …siness having to listen every morning to the [Chiefs of Staffs]’ recital of the number of influenza cases, a…
+  "Christmas" (2): no candidate fits: Q31063 Christmas Island (first dated 1958, after 1919)
+        c13-p145: …iations were to begin at Brest-Litovsk about [Christmas]. We had some prospect of gaining the final v…
+  "Confidential Council" (2): Wikidata has no item of that name
+        c12-p246: …ies being represented by single members. The [Confidential Council] was intended to be the official channel by w…
+  "Corps Districts" (2): Wikidata has no item of that name
+        c12-p208: …xtended to the domain of the G.O.C.’s of the [Corps Districts]. In the summer of 1918, at his request, he w…
+  "Court" (2): no candidate fits: Q58912 Courteney Cox (first dated 1964, after 1919); Q22401412 Court (undated and little known (1 sitelinks): a namesake)
+        c13-p240: …na would have had the Polish nobility at his [Court], the officers of the army would be Poles, an…
+  "Croisilles-Moeuvres" (2): Wikidata has no item of that name
+        c15-p16: …herefore, had to make the attack on the line [Croisilles-Moeuvres], the 2nd and 18th that between Villers-Guisl…
+  "Deputy Erzberger" (2): Wikidata has no item of that name
+        c12-p185: When we left I requested [Deputy Erzberger] to stop the peace resolution. Beyond that I …
+  "Eastern Army" (2): no candidate fits: Q5329987 Eastern Army (undated and little known (3 sitelinks): a namesake); Q11686746 Eastern Army (undated and little known (2 sitelinks): a namesake); Q5329989 Eastern Army (first dated 1960, after 1919)
+        c14-p199: …arters still had a reserve of its own in the [Eastern Army] and the Army of Occupation in Rumania. As th…
+  "Fatherland Party" (2): Wikidata has no item of that name
+        c12-p217: …engthen the fighting spirit and founded the “[Fatherland Party]” (Vaterlandspartei). I had no connection wit…
+  "Field-Marshal Duke Albrecht of Würtemberg" (2): Wikidata has no item of that name
+        c12-p27: …Orne, east of Verdun. Then came the group of [Field-Marshal Duke Albrecht of Würtemberg]—who had handed over the 4th Army to General …
+  "Forest of Villers-Cotterets" (2): Wikidata has no item of that name
+        c15-p172: …ack further except between the Aisne and the [Forest of Villers-Cotterets], south-west of Soissons. We wanted to gain m…
+  "General Sixt" (2): Wikidata has no item of that name
+        c12-p27: …rtemberg—who had handed over the 4th Army to [General Sixt] von Arnim—Army detachments C, A., B., whose …
+  "German Jäger" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c13-p39: …decisive point on both sides of Tolmino. The [German Jäger] were moved into the Flitsch Valley.
+  "Hermann-Hunding-Brunhild" (2): Wikidata has no item of that name
+        c16-p58: …emoved from the region west and south of the [Hermann-Hunding-Brunhild] line, whilst preparations were to be made fo…
+  "Home Army" (2): no candidate fits: Q152529 Armia Krajowa (first dated 1942, after 1919); Q5888225 Home Army 5th Wilno Brigade (first dated 1943, after 1919); Q34522303 Home Army Headquarters (first dated 1942, after 1919)
+        c14-p199: …nts, the War Ministry did release men of the [Home Army] and the garrison troops who could have joine…
+  "Hotel Britannique" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p37: …accommodation there. The offices were in the [Hotel Britannique], in which I had been billeted before, during…
+  "Hunding-Brunhild" (2): Wikidata has no item of that name
+        c16-p57: …h-west of Marle, the Hermann line joined the [Hunding-Brunhild] position which, constructed in 1917, passed …
+  "Hungarian Parliament" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c15-p184: …rwards in Austria-Hungary, especially in the [Hungarian Parliament], was most deplorable. Under very similar cir…
+  "Imperial Economic Office" (2): Wikidata has no item of that name
+        c15-p146: …llection of supplies was in the hands of the [Imperial Economic Office]. A more confused and motley organization it …
+  "Infantry Div" (2): no candidate fits: Q828569 Wehrmacht infantry division (undated and little known (6 sitelinks): a namesake); Q9248092 infantry division (undated and little known (3 sitelinks): a namesake); Q28933594 motorized infantry division (undated and little known (2 sitelinks): a namesake)
+        c15-p324: The 5th [Infantry Div]. was being transported north-east of Soisson…
+  "Infantry Division" (2): no candidate fits: Q9248092 infantry division (undated and little known (3 sitelinks): a namesake); Q828569 Wehrmacht infantry division (undated and little known (6 sitelinks): a namesake); Q28933594 motorized infantry division (undated and little known (2 sitelinks): a namesake)
+        c13-p75: …ght well, and so did the newly arrived 107th [Infantry Division]. To its intervention the early check to the …
+  "Jäger Battalion" (2): no candidate fits: Q116198659 jäger battalion (undated and little known (1 sitelinks): a namesake)
+        c14-p92: … loved their country, had been formed into a [Jäger Battalion], which was employed at Mitau. Whether we sho…
+  "Jäger Battalions" (2): Wikidata has no item of that name
+        c13-p34: …th and 26th (Würtemberg) Divisions and a few [Jäger Battalions], which were later formed into the German Jäg…
+  "Lawe" (2): no candidate fits: Q952685 Lawe (undated and little known (11 sitelinks): a namesake)
+        c15-p87: …had reached the Lys and were approaching the [Lawe]. In the direction of Béthune we made little …
+  "Lieutenant-Colonel Prince" (2): Wikidata has no item of that name
+        c13-p238: …egan an agitation against the Administrator, [Lieutenant-Colonel Prince] von Isenburg. The complaints were usually al…
+  "Local Councils" (2): no candidate fits: Q6663985 local councils in Uganda (undated and little known (2 sitelinks): a namesake); Q85781870 Local Councils Association of the Punjab (undated and little known (1 sitelinks): a namesake); Q12192339 municipal majlis (first dated 1924, after 1919)
+        c12-p248: …ard to these two countries. In both of them “[Local Councils]” were to be instituted.
+  "Ludendorff Fund" (2): Wikidata has no item of that name
+        c12-p224: …ated and which was then called after me. The [Ludendorff Fund] was a brilliant success. It was originated b…
+  "Macedonian Fronts" (2): Wikidata has no item of that name
+        c13-p02: …rtions of the Western Front, the Italian and [Macedonian Fronts], and finally as far as Palestine.
+  "Majority Parties" (2): Wikidata has no item of that name
+        c13-p152: … Press of the Right declined it, that of the [Majority Parties] was in favour of it and invited the enemy to…
+  "Ministry of War" (2): no candidate fits: Q718044 Ministry of War (undated and little known (12 sitelinks): a namesake); Q11249274 Ministry of War (undated and little known (3 sitelinks): a namesake); Q26844984 Ministry of War (undated and little known (3 sitelinks): a namesake)
+        c12-p32: …as given command of the group of armies. The [Ministry of War] began the formation of the weak Asiatic Corp…
+  "October the Field-Marshal" (2): Wikidata has no item of that name
+        c16-p180: On the 4th [October the Field-Marshal] returned to Spa, and on the 5th the first No…
+  "Operations Branch" (2): Wikidata has no item of that name
+        c15-p37: …ake Avesnes as the quarters of the augmented [Operations Branch]. From there we could easily reach all parts …
+  "Pan-Polish" (2): Wikidata has no item of that name
+        c12-p237: …ffect on the Lithuanians and would produce a [Pan-Polish] agitation in the territory under the Command…
+  "Parliamentary Secretaries of State" (2): Wikidata has no item of that name
+        c12-p169: … reason I thought it advantageous to include [Parliamentary Secretaries of State] in the Cabinet. I hoped, too, that through t…
+  "Parliaments" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c16-p86: …orge and Clemenceau had the control of their [Parliaments], for these were “their” Parliaments. At the …
+  "Powers of the Quadruple Alliance" (2): Wikidata has no item of that name
+        c13-p143: …f the Entente to destroy us imposed upon the [Powers of the Quadruple Alliance].
+  "Rhine Province" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p251: …g” its inhabitants. Prussia had absorbed the [Rhine Province], of which the population had retained its ty…
+  "Rumanian Army" (2): Wikidata has no item of that name
+        c14-p132: …ed to demand the complete disarmament of the [Rumanian Army].
+  "Rupprecht Army Group" (2): Wikidata has no item of that name
+        c15-p347: …efore decided to abandon this offensive. The [Rupprecht Army Group] was to stand on the defensive and to surrend…
+  "Russian Delegation" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c14-p111: “Gentlemen, the [Russian Delegation] at Brest-Litovsk, under Trotsky’s leadership…
+  "Russian Embassy" (2): no candidate fits: Q18574300 Russian embassy (1576 engraving) (undated and little known (2 sitelinks): a namesake)
+        c15-p221: …ffice, to the revolutionary intrigues of the [Russian Embassy] in Berlin, with its very large staff and its…
+  "Russo-Rumanian" (2): Wikidata has no item of that name
+        c12-p103: …ountains between Focsani and the frontier, a [Russo-Rumanian] offensive had opened on July 24th to relieve…
+  "Secretary of State Solf" (2): Wikidata has no item of that name
+        c16-p31: …cussed the situation with various Ministers. [Secretary of State Solf] came about this time to Avesnes. A private l…
+  "Waldersee" (2): no candidate fits: Q16897721 Waldersee (undated and little known (1 sitelinks): a namesake); Q2541481 Waldersee (Adelsgeschlecht) (undated and little known (5 sitelinks): a namesake)
+        c13-p245: …al Administrative General, General Count von [Waldersee], and a high administrative official, Under-S…
+  "War Chancellor" (2): Wikidata has no item of that name
+        c13-p227: …o reckon with the fact, that he, too, was no [War Chancellor]. His platform was entirely that of the Major…

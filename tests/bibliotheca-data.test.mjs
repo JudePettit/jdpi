@@ -893,6 +893,10 @@ const STATED = {
   'slavery-abolition-act-1833': { n: [1, 2, 3, 4], notes: 0, verse: 0, words: [14380, 14480] },
   'representation-of-the-people-act-1832': { n: [1, 2, 3, 4, 5, 6], notes: 0, verse: 28, words: [26630, 26730] },
   'code-napoleon': { n: [0, ...range(101, 111), ...range(201, 204), ...range(300, 320)], notes: 0, verse: 0, words: [114330, 114430] },
+  // Ludendorff's My War Memories (1 January 2027): the English of 1919 from its scans, in the two volumes of the print; the
+  // chapters are numbered through both, the Preface 0 and the Epilogue 17.
+  'my-war-memories-1': { n: range(0, 11), notes: 4, verse: 1, words: [135100, 135300] },
+  'my-war-memories-2': { n: range(12, 17), notes: 3, verse: 0, words: [123100, 123300] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -1220,7 +1224,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // Mackinder's Democratic Ideals and Reality, Gobineau's Moral and Intellectual Diversity of Races.
   // And Trotsky's My Life and Hobson's Imperialism (26 December 2026).
   // And step 8's card 13.1 (31 December 2026): Bismarck, the Man and the Statesman in its two volumes.
-  assert.equal(files.length, 142);
+  // And step 8's card 17.1 (1 January 2027): Ludendorff's My War Memories in its two volumes.
+  assert.equal(files.length, 144);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1333,6 +1338,10 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('code-napoleon', 0, /^FRENCH CIVIL CODE\.$/, /contravene the laws which concern public order and good morals\.$/);
   ends('code-napoleon', 300, /^Decreed the 19th of April, 1803\./, /whereof the owner does not appear\.$/);
   ends('code-napoleon', 320, /^Decreed/, /^Certified, the Grand Judge, Minister of Justice, Regnier\.$/);
+  ends('my-war-memories-1', 0, /^TO THE HEROES WHO FELL/, /the day on which we accepted \(!\) the Peace\.$/);
+  ends('my-war-memories-1', 11, /^I$/, /Weeds, too, grew up and choked what had hitherto been a good crop\.$/);
+  ends('my-war-memories-2', 12, /^I$/, /It took place\. Nothing definite was achieved\.$/);
+  ends('my-war-memories-2', 17, /^From the end of October events followed one another at an increasing pace\./, /God grant it!$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);
@@ -1545,10 +1554,12 @@ test('built: every term is of its text’s time: first dated by the time the tex
   //   (1973, 1989, 1794 and 2008).
   // - Honduras in the Slavery Abolition Act 1833: the British settlement, which its item calls a British possession from 1798
   //   and dates from 1862, the year it was made a colony (the override marked "late" in the Act's cast, 1 January 2027).
+  // - Prekuln and the Bialoviesa Forest in the first volume of Ludendorff's memoirs (1919): the town east of Libau, which Wikidata dates
+  //   from 1928, and the forest the armies crossed in 1915, which it dates from 1932 (the overrides marked "late" in its cast, 1 January 2027).
   const ALLOWED = new Set(['Q209842', 'Q1387', 'Q1454', 'Q16551', 'Q1603', 'Q724', 'Q14112', 'Q760', 'Q45797', 'Q26180', 'Q1183', 'Q1216', 'Q26253', 'Q639421',
     'Q200521', 'Q170361', 'Q216173', 'Q1208250', 'Q838946', 'Q753646', 'Q30', 'Q1140152',
     'Q759', 'Q771', 'Q779', 'Q1384', 'Q1408', 'Q1400', 'Q1393', 'Q1391', 'Q1370', 'Q1456', 'Q1428', 'Q664', 'Q8646', 'Q809806', 'Q59173',
-    'Q688473', 'Q1158414', 'Q459683', 'Q212420', 'Q1643555']);
+    'Q688473', 'Q1158414', 'Q459683', 'Q212420', 'Q1643555', 'Q908683', 'Q192666']);
   const lake = loadLake(), late = [];
   for (const row of shelfIndex.books) {
     const book = readBookFile(join(BOOKS, `${row.slug}.json`));

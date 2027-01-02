@@ -3300,6 +3300,27 @@
    "asked": "File:Herzl-balcony.jpg",
    "at": "2026-12-25T23:43:42.877Z"
   },
+  "File:Hindenburg-ludendorff.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Hindenburg-ludendorff.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hindenburg-ludendorff.jpg/500px-Hindenburg-ludendorff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 350,
+   "width": 637,
+   "height": 446,
+   "mime": "image/jpeg",
+   "artist": "Hugo Vogel",
+   "credit": "Schlachten des Weltkrieges, Band 19, Tannenberg, Published by Verlag Gerhard von Stalling, Oldenburg/Berlin 1928. Scanned by Lars Helbo",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "circa 1917",
+   "object": "Hindenburg-ludendorff",
+   "description": "Paul von Hindenburg (left) and Erich Ludendorff. Painting by Professor Hugo Vogel.",
+   "pdSelf": false,
+   "title": "File:Hindenburg-ludendorff.jpg",
+   "asked": "File:Hindenburg-ludendorff.jpg",
+   "at": "2027-01-01T22:46:28.115Z"
+  },
   "File:Hobbes-Leviathan-Knowledge-1651.jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Hobbes-Leviathan-Knowledge-1651.jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hobbes-Leviathan-Knowledge-1651.jpg/500px-Hobbes-Leviathan-Knowledge-1651.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8515,6 +8536,12 @@
    "bytes": 77697,
    "type": "image/jpeg",
    "at": "2026-12-17T19:35:04.218Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Hindenburg-ludendorff.jpg/500px-Hindenburg-ludendorff.jpg": {
+   "status": 200,
+   "bytes": 69217,
+   "type": "image/jpeg",
+   "at": "2027-01-01T22:46:28.115Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/The_Economic_consequences_of_peace.jpg/500px-The_Economic_consequences_of_peace.jpg": {
    "status": 200,

@@ -1364,6 +1364,35 @@ async function typedScan(entry) {
   if (!(same / a.length >= s.agree)) throw new Error(`${entry.slug}: the typed text agrees with the scan's OCR layer on ${(100 * same / a.length).toFixed(1)}% of its words, under ${100 * s.agree}%`);
   return { text: `${typed.trim()}\n`, problems: [], typed: { words: a.length, same, differ } };
 }
+/* (`maskOut`, a single scan's: { page: [[top, bottom] or [left, top, right, bottom], …] } in the layer's own pixels, the parts of a
+   page that are no text: a map set in the page with its lettering, its key and its caption, a sheet's signature. The words whose middle
+   lies inside go, and the lines under a part as wide as the page move up to the line above it, so that a paragraph it stands in reads on.) */
+function maskParts(pages, parts) {
+  if (!parts) return pages;
+  for (const [p, boxes] of Object.entries(parts)) {
+    const pg = pages[p];
+    for (const box of [...boxes].sort((a, b) => b.at(-1) - a.at(-1))) {
+      const [x0, y0, x1, y1] = box.length === 2 ? [0, box[0], pg.w, box[1]] : box;
+      const inside = w => { const x = (w.b[0] + w.b[2]) / 2, y = (w.b[1] + w.b[3]) / 2; return x > x0 && x < x1 && y > y0 && y < y1; };
+      const n = pg.lines.reduce((k, l) => k + l.words.length, 0);
+      for (const l of pg.lines) {
+        const left = l.words.filter(w => !inside(w));
+        if (left.length === l.words.length) continue;
+        l.words = left;
+        if (left.length) l.bbox = [Math.min(...left.map(w => w.b[0])), Math.min(...left.map(w => w.b[1])), Math.max(...left.map(w => w.b[2])), Math.max(...left.map(w => w.b[3]))];
+      }
+      pg.lines = pg.lines.filter(l => l.words.length);
+      if (n === pg.lines.reduce((k, l) => k + l.words.length, 0)) throw new Error(`maskOut: page ${p} has no word in [${box.join(', ')}]`);
+      if (box.length !== 2) continue;
+      const above = pg.lines.filter(l => l.bbox[3] <= y0 + 40 && l.words.length >= 4).at(-1), below = pg.lines.filter(l => l.bbox[1] >= y1 - 40 && l.bbox[1] < 0.92 * pg.h); // (the page number keeps its place)
+      const pitches = pg.lines.slice(1).map((l, i) => l.bbox[1] - pg.lines[i].bbox[1]).filter(d => d > 30).sort((a, b) => a - b), pitch = pitches[pitches.length >> 1];
+      if (!above || !below.length || !pitch) continue;
+      const up = below[0].bbox[1] - above.bbox[1] - pitch;
+      for (const l of below) { l.bbox = [l.bbox[0], l.bbox[1] - up, l.bbox[2], l.bbox[3] - up]; l.base -= up; l.words = l.words.map(w => ({ ...w, b: [w.b[0], w.b[1] - up, w.b[2], w.b[3] - up] })); }
+    }
+  }
+  return pages;
+}
 async function scanAlone(entry, { log = [] } = {}) {
   const s = entry.scan;
   mkdirSync(CACHE, { recursive: true });
@@ -1384,7 +1413,7 @@ async function scanAlone(entry, { log = [] } = {}) {
   const pairWith = s.pair ? readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))) : null;
   known.count = w => vocab.count.get(letters(w)) || 0;
   const marksWitness = s.witnessPages && !s.pair ? ocrText(readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))), { ...s, pages: s.witnessPages, marks: null }, { raw: true, known }) : null;
-  const { text: raw, problems, stats } = ocrText(readHocr(hocr), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness, three: src2 && [src, src2], pairWith });
+  const { text: raw, problems, stats } = ocrText(maskParts(readHocr(hocr), s.maskOut), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness, three: src2 && [src, src2], pairWith });
   let text = raw;
   // (`runOn`: a paragraph the layout parted from its own beginning, a page's turn or a line set in, joins it again: one
   // that opens in a small letter after one with no stop at its end, or that closes a bracket the one before opened; a

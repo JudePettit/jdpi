@@ -1,0 +1,46 @@
+{
+ "slug": "my-war-memories-1",
+ "built": "2027-01-01",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "hindenburg-ludendorff-vogel-1917",
+   "place": "front",
+   "file": "File:Hindenburg-ludendorff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hindenburg-ludendorff.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Hindenburg-ludendorff.jpg/500px-Hindenburg-ludendorff.jpg",
+   "width": 500,
+   "height": 350,
+   "title": "Hindenburg-ludendorff",
+   "author": "Hugo Vogel",
+   "date": "circa 1917",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Hugo Vogel",
+     "year": 1934,
+     "source": "https://www.wikidata.org/wiki/Q1635814"
+    }
+   ],
+   "bytes": 69217,
+   "read": "2027-01-01",
+   "alt": "Hugo Vogel’s painting of Hindenburg and Ludendorff, about 1917: Hindenburg sits on the left in a long grey-blue coat with red facings, one hand on a table spread with maps; Ludendorff, in field grey, leans over the maps from the right, his head propped on his hand",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     40,
+     50,
+     1.06
+    ],
+    "to": [
+     60,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

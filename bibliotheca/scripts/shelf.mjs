@@ -27,6 +27,7 @@ import { TROTSKY_MENDS, TROTSKY_TITLES } from './trotsky-my-life.mjs';
 import { NEUILLY_FIX } from './treaty-of-neuilly.mjs';
 import { SEVRES_FIX } from './treaty-of-sevres.mjs';
 import { CODE_LAYOUT } from './code-napoleon.mjs';
+import { ludendorffEntry } from './ludendorff-memories.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -17790,6 +17791,128 @@ export const SHELF = [
       paper: null, ...at('liberty', null, 'c302-p80', 'c302-p131', 'c302-p270'),
     },
   },
+  /* Ludendorff’s war memoirs, the Meine Kriegserinnerungen of 1919, in the unsigned English of the same year: one work in the two volumes it
+     was printed in, tied by `set` (card 17.1, 1 January 2027). Each volume is read from its scan; the pages, the mends, the rights finding, the
+     context mark and the entry itself, which the two share, are in ludendorff-memories.mjs. */
+  ludendorffEntry(1, {
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Tagging decisions (see the Prince's for the form), read against the book on 1 January 2027. The states are those of the
+      // war years: Germany the Empire (the Republic where the Preface speaks of June 1919; no state where 1866 or South Germany is
+      // meant); Austria, the Monarchy and the Dual Monarchy Austria-Hungary; Russia the Empire, whose end this volume does not
+      // reach; Turkey the Ottoman Empire; England and Great Britain the United Kingdom of the day. Poland, Lithuania, Albania,
+      // Armenia, Egypt, Ireland and Syria are left plain: the index has only later or other states under the names.
+      Germany: 'Q43287', ...at('Germany', 'Q41304', 'c00-p06'), ...at('Germany', null, 'c10-p74', 'c11-p144#2'),
+      Austria: 'Q28513', Monarchy: 'Q28513', France: 'Q70802', England: 'Q174193', 'Great Britain': 'Q174193', Italy: 'Q172579', Russia: 'Q34266', Turkey: 'Q12560',
+      Bulgaria: 'Q147909', Rumania: 'Q203493', Roumania: 'Q203493', Serbia: 'Q241748', Greece: 'Q209065', Hungary: 'Q171150', Saxony: 'Q153015', Norway: 'Q20',
+      Finland: 'Q62633', Persia: 'Q63158027', China: 'Q13426199', India: 'Q129286', America: 'Q30', Poland: null, 'Serbia and Montenegro': null, Montenegro: null,
+      'Kingdom of Poland': 'Q696908', ...at('Kingdom of Poland', null, 'c11-p297'),
+      'East Prussia': 'Q103801', 'West Prussia': 'Q161947', Moldavia: 'Q209754', Macedonia: 'Q103251', Straits: 'Q1051401',
+      // Towns the index gives to a namesake or to an older state; the Strasburg of chapter III is the one in West Prussia, now Brodnica.
+      Athens: 'Q1524', Rome: 'Q220', Washington: 'Q61', Jerusalem: 'Q1218', Hanover: 'Q1715', Brod: null,
+      ...at('Strasburg', 'Q690030', 'c03-p23', 'c03-p44', 'c03-p52'), 'St. Mihiel': 'Q194932',
+      // "Our Allies" are Germany's own; the Entente's only in these three places.
+      Allies: null, ...at('Allies', 'Q215669', 'c07-p246', 'c10-p71', 'c11-p170'),
+      // "The States" are the German ones or any; the United States in two places.
+      States: null, ...at('States', 'Q30', 'c10-p33#3', 'c10-p41#2'),
+      // The battles, by the book's own phrases. "Tannenberg" alone is the battle, but for the two places that name the village.
+      Tannenberg: 'Q153858', ...at('Tannenberg', 'Q545312', 'c03-p42', 'c03-p44'),
+      'Battle of the Masurian Lakes': 'Q660655', 'battle of the Masurian Lakes': 'Q660655', 'battle of Gorlice': 'Q670489', 'battle of Limanova': 'Q2237589',
+      'Battle of the Somme': 'Q132568', 'battle of the Somme': 'Q132568', 'Somme battle': 'Q132568', 'Somme Battle': 'Q132568', 'Somme battles': 'Q132568', 'battle on the Somme': 'Q132568',
+      'battle of Coronel': 'Q40144', 'Skager Rack battle': 'Q156554', 'sinking of the Lusitania': 'Q5551560', Lusitania: null, Sussex: null,
+      'Balkan war': 'Q165725', 'Balkan War': 'Q165725', 'Balkan wars': 'Q165725', 'second Balkan war': 'Q184183',
+      ...at('Peace of Bucharest', 'Q500067', 'c09-p60'), 'peace of Shimonoseki': 'Q269655',
+      'Great War': 'Q361', 'world war': 'Q361', 'world-war': 'Q361', ...at('revolution', 'Q170306', 'c07-p96'), ...at('Revolution', 'Q170306', 'c01-p26', 'c11-p66'),
+      'unrestricted submarine warfare': 'Q1119089', 'Unrestricted submarine warfare': 'Q1119089', 'unrestricted submarine war': 'Q1119089', 'unrestricted submarine campaign': 'Q1119089',
+      // Parties, bodies and papers of the years of the book.
+      'Social Democratic Party': 'Q49768', 'Social Democracy': 'Q49768', 'Social Democratic': 'Q49768', 'Independent Socialists': 'Q310296',
+      'Independent Social-Democratic Party': 'Q310296', 'Independent Social Democrats': 'Q310296', Reichstag: 'Q160208',
+      'Auxiliary Service Bill': 'Q1518988', 'Hindenburg programme': 'Q1619276', 'Pour le Mérite': 'Q156478',
+      Times: 'Q50008', Temps: 'Q639137', 'Vorwärts': 'Q467800',
+      // The elder Moltke at Königgrätz and in the Reichstag of 1890; the Stein of c09-p115 is the Under-Secretary of State, not the general.
+      ...at('Moltke', 'Q44205', 'c04-p153', 'c09-p12'), ...at('Stein', null, 'c09-p115'),
+      // Links of the index that the sentences do not bear out: languages for peoples, a university for a farm and a king, a cell's
+      // nucleus, a newspaper or a plan on paper for the material, a later East Germany and a later General Government.
+      ...untag('Rumanian', 'Roumanian', 'Swiss', 'General Government', 'High Court', 'King’s', 'Koch', 'Farm', 'nucleus', 'Democrat', 'materialism', 'East Germany',
+        'Protestant Church', 'paper'),
+      ...at('paper', 'Q11472', 'c07-p153#1', 'c07-p153#2'), ...at('democracy', null, 'c07-p183'),
+      // Names the cast keeps to this book.
+      Conrad: 'Q78521', Wilna: 'Q216', 'Emperor Charles': 'Q51068', 'Emperor Franz Joseph': 'Q51056', Vilia: 'Q207903', Enver: 'Q153899', 'Kühne': 'Q125868', Wilson: 'Q34296', Holland: 'Q55',
+      Somme: 'Q37646', Krafft: 'Q73409', Maros: 'Q207493', Kuhl: 'Q73419', Styr: 'Q1136609', Bismarck: 'Q8442', Constanza: 'Q79808', Francois: 'Q63715', Stein: 'Q66923',
+      Kitchener: 'Q216129', Strasburg: 'Q6602', Salonica: 'Q17151', Gnesen: 'Q51432', Turtukai: 'Q404939', Aluta: 'Q126822', Sereth: 'Q208302', 'Lloyd George': 'Q134982',
+      // Rivers that bear a town's name (the Windau but for its port in chapter VII, the Disna, the Buzau's mouth) are left plain: the
+      // index has the towns. Posen is the city, and the province where the sentence names it beside provinces.
+      ...at('Windau', null, 'c06-p29', 'c06-p34', 'c06-p124', 'c06-p127', 'c06-p128', 'c07-p59#1', 'c07-p59#2'),
+      Disna: null, ...at('Buzau', null, 'c09-p258'),
+      'province of Posen': 'Q635253', ...at('Posen', 'Q635253', 'c03-p172', 'c04-p119', 'c04-p145', 'c07-p90'),
+      // (an entry the index took in with another name of 1 January 2027, its other names on Wikidata spoilt that day)
+      'Serbian campaign': null, LUDENDORFF: null, Olita: 'Q450625', Roshan: 'Q995141', Prekuln: 'Q908683', 'Bialoviesa Forest': 'Q192666',
+    },
+  }),
+  ludendorffEntry(2, {
+    decisions: {
+      ...untag(...LATER_STATES, ...LIBERTY_IDIOMS),
+      // Tagging decisions (see the Prince's for the form), read against the book on 1 January 2027. The states are those of the
+      // years told: Russia the Empire until the winter of 1917 and Soviet Russia from the armistice of December on; Germany the
+      // Empire, and the Republic where the text speaks of the time after 9 November 1918; the Ukraine the People's Republic, and
+      // the Hetman's state from May 1918; Georgia, Armenia and Azerbaian the republics of 1918. Poland, Lithuania, Albania and
+      // Syria are left plain: the index has only later or other states under the names.
+      Germany: 'Q43287', ...at('Germany', 'Q41304', 'c16-p338#2', 'c17-p18#1', 'c17-p18#3', 'c17-p20', 'c17-p24', 'c17-p28#1', 'c17-p28#2', 'c17-p35'), ...at('Germany', null, 'c17-p38'),
+      Russia: 'Q34266', ...at('Russia', 'Q2305208', 'c13-p95', 'c13-p128', 'c13-p129', 'c13-p130', 'c13-p133', 'c13-p134', 'c13-p136', 'c13-p242',
+        'c14-p21', 'c14-p35', 'c14-p58', 'c14-p59', 'c14-p69', 'c14-p73', 'c14-p87', 'c14-p92', 'c14-p102#1', 'c14-p102#2', 'c14-p103#1', 'c14-p103#2', 'c14-p105#1', 'c14-p105#2', 'c14-p105#3',
+        'c14-p105#4', 'c14-p105#5', 'c14-p105#6', 'c14-p106#1', 'c14-p106#2', 'c14-p111',
+        'c14-p113', 'c14-p114', 'c14-p116#1', 'c14-p116#2', 'c14-p121', 'c14-p139', 'c14-p145', 'c14-p147', 'c14-p196', 'c15-p31', 'c15-p103', 'c15-p130', 'c15-p139',
+        'c15-p153', 'c15-p161', 'c15-p212', 'c15-p273', 'c15-p274', 'c15-p277', 'c15-p283', 'c15-p285#1', 'c15-p285#2', 'c15-p285#3', 'c15-p286', 'c15-p293', 'c16-p80', 'c16-p109',
+        'c16-p123', 'c16-p217', 'c16-p265', 'c16-p267'),
+      Ukraine: 'Q243610', ...at('Ukraine', 'Q1508143', 'c15-p150', 'c15-p151#3', 'c15-p151#4', 'c15-p164', 'c15-p283', 'c15-p285', 'c15-p288', 'c15-p291', 'c15-p292', 'c16-p63',
+        'c16-p115#1', 'c16-p115#2', 'c16-p118', 'c16-p217', 'c16-p253', 'c16-p265', 'c16-p269#1', 'c16-p269#2', 'c16-p270', 'c16-p271#2', 'c16-p271#3', 'c16-p271#4'),
+      Finland: 'Q33', Georgia: 'Q245160', Azerbaian: 'Q206411', ...at('Armenia', 'Q139670', 'c15-p136#2'), Poland: null, 'Grand Duchy of Lithuania': null,
+      'Kingdom of Poland': 'Q696908', Austria: 'Q28513', Monarchy: 'Q28513', 'Austrian Empire': 'Q28513', Hungary: 'Q171150', ...at('Hungary', 'Q516160', 'c17-p10'),
+      France: 'Q70802', England: 'Q174193', 'Great Britain': 'Q174193', Italy: 'Q172579', Turkey: 'Q12560', Bulgaria: 'Q147909', Rumania: 'Q203493', Serbia: 'Q241748',
+      Persia: 'Q63158027', America: 'Q30', Argentine: 'Q414', Salonica: 'Q17151', 'Province of Posen': 'Q635253', 'province of Posen': 'Q635253', Batum: 'Q25475', Foch: 'Q192615', Scheidemann: 'Q70581', Sereth: 'Q208302', 'Lloyd George': 'Q134982',
+      // (an entry the index took in with another name of 1 January 2027, its other names on Wikidata spoilt that day)
+      'Serbian campaign': null, Holland: 'Q55', Luxemburg: 'Q32', Montenegro: null,
+      'East Prussia': 'Q103801', 'West Prussia': 'Q161947', Moldavia: 'Q209754', Macedonia: 'Q103251', ...at('Baden', 'Q186320', 'c16-p70', 'c16-p169'),
+      // "Our Allies" are Germany's own and "the Allies" of the peace with Rumania the Quadruple Alliance; the Entente's only in these places.
+      Allies: null, ...at('Allies', 'Q215669', 'c12-p45', 'c12-p46', 'c12-p47', 'c12-p48', 'c13-p95', 'c15-p73', 'c15-p75', 'c15-p261'),
+      States: null,
+      // Towns, rivers and country the index or the cast gives to a namesake: the Dvina of chapter XV runs to the White Sea.
+      Jerusalem: 'Q1218', Rome: 'Q220', Washington: 'Q61', Warsaw: 'Q270', Danzig: 'Q1792', Danzic: 'Q1792', Uskub: 'Q384', Monastir: 'Q157246', Nish: 'Q129259', Tolmino: 'Q8011223',
+      Maritza: 'Q204347', Strassburg: 'Q6602', 'St. Quentin': 'Q182744', 'St. Mihiel': 'Q194932', Somme: 'Q37646', Avre: 'Q476475', Woevre: 'Q1476825', 'Chemin des Dames': 'Q1069359',
+      Kuban: 'Q10555398', ...at('Dvina', 'Q8187', 'c15-p278', 'c15-p279'), ...at('Don', 'Q1229', 'c15-p280#2', 'c15-p286#1'), 'Sea of Azoff': 'Q35000', Crimea: 'Q7835',
+      Grodno: 'Q181376', Transylvania: 'Q39473', ...at('Silesia', 'Q81720', 'c12-p122'), Jaffa: 'Q180294', 'Sinai Peninsula': 'Q36755', 'Red Sea': 'Q23406', Euphrates: 'Q34589', Tigris: 'Q35591',
+      Ostend: 'Q12996', Versailles: 'Q621', 'Aix-la-Chapelle': 'Q1017', Mohileff: 'Q154835', Pskoff: 'Q2214', Cherson: 'Q156732', 'Balkan Peninsula': 'Q23522', 'Brest Litovsk': 'Q140147', Beresina: 'Q207927', Moon: 'Q1778301', Australia: 'Q408',
+      // The battles, treaties and resolutions, by the book's own phrases.
+      'battle of Arras': 'Q239255', 'Battle of Arras': 'Q239255', 'battle of Flanders': 'Q426227', 'Battle of Flanders': 'Q426227', 'Flanders battle': 'Q426227', 'Flanders Battle': 'Q426227',
+      'battle of the Somme': 'Q132568', 'Somme battle': 'Q132568', 'Somme battles': 'Q132568', 'Aisne-Champagne battle': 'Q1694094', 'Aisne-Champagne Battle': 'Q1694094',
+      'double battle of the Aisne and Champagne': 'Q1694094', 'battles of Cambrai': 'Q654374', 'Battle of the Laffaux Salient': 'Q2890541',
+      'Eleventh Battle of the Isonzo': 'Q1187701', 'Battle of Tannenberg': 'Q153858', ...at('Tannenberg', 'Q153858', 'c14-p19'),
+      'Siegfried line': 'Q311721', 'Siegfried Line': 'Q311721', 'Siegfried position': 'Q311721', ...at('Siegfried line', null, 'c12-p19#2'),
+      'World War': 'Q361', 'world war': 'Q361', 'world-war': 'Q361', 'peace of Brest': 'Q122371', 'Peace of Brest': 'Q122371', 'Peace of Brest-Litovsk': 'Q122371',
+      'peace of Bucharest': 'Q165755', 'Treaty of Bucharest': 'Q165755', ...at('Armistice', 'Q253224', 'c15-p73'),
+      'peace resolution': 'Q7309923', 'Peace Resolution': 'Q7309923', 'fourteen points': 'Q157648', 'Hindenburg programme': 'Q1619276',
+      Revolution: 'Q170306', ...at('Revolution', 'Q8729', 'c12-p33#1', 'c12-p33#2', 'c12-p33#3', 'c12-p34', 'c12-p35', 'c12-p99', 'c12-p138', 'c12-p244'), ...at('Revolution', null, 'c12-p142', 'c14-p73'),
+      'Russian Revolution': 'Q8729', 'Russian revolution': 'Q8729', ...at('revolution', 'Q170306', 'c16-p199', 'c16-p202', 'c16-p320#1', 'c16-p320#2'), 'unrestricted submarine warfare': 'Q1119089', 'unrestricted submarine war': 'Q1119089', 'unrestricted submarine campaign': 'Q1119089',
+      // Parties, bodies and papers.
+      'Social Democratic Party': 'Q49768', 'Independent Social Democratic Party': 'Q310296', 'Independent Social Democrats': 'Q310296', 'Social Democracy': 'Q49768', 'Social Democrats': 'Q49768',
+      'Social Democrat': 'Q49768', 'Social Democratic': 'Q49768', 'Majority Socialists': 'Q49768', ...at('Centre', 'Q157537', 'c15-p216'), Reichstag: 'Q160208', 'Constituent Assembly': 'Q1468062',
+      'Red Guard': 'Q1418376', ...at('Czecho-Slovak', 'Q20730840', 'c14-p117', 'c15-p273'), 'Czecho-Slovaks': 'Q20730840', Czechoslovaks: 'Q20730840', Vatican: 'Q159583',
+      Times: 'Q50008', 'Vossische Zeitung': 'Q675003', 'Morning Post': 'Q1750567', Economist: 'Q180089', Krupp: 'Q159656',
+      // Names the cast or the index keeps to this book, and rulers named with their state.
+      Wilson: 'Q34296', 'Emperor Charles': 'Q51068', Michaelis: 'Q60115', 'Bethmann-Hollweg': 'Q77113', Enver: 'Q153899', Krafft: 'Q73409', Kuhl: 'Q73419', Nuri: 'Q2598603', Arnim: 'Q73384', Asquith: 'Q166714', Conrad: 'Q78521',
+      Ebert: 'Q2646', Thiers: 'Q5738', Bismarck: 'Q8442', Alexeieff: 'Q354108', Jekoff: 'Q375302', 'Gröber': 'Q98168', Groeber: 'Q98168', Haussmann: 'Q90253', 'Conrad Hauszmann': 'Q90253',
+      'Otto von Below': 'Q58043', ...at('Below', 'Q58043', 'c13-p38', 'c13-p88'), 'Hugo Stinnes': 'Q66864', Stinnes: 'Q66864', Zimmermann: 'Q57910', Krasnoff: 'Q35448',
+      Kerensky: 'Q48211', Lenin: 'Q1394', Krylenko: 'Q1346112', Miliukoff: 'Q380286', 'Südekum': 'Q123399', Ledebour: 'Q75677', Liebknecht: 'Q75886', Stresemann: 'Q103955', Westarp: 'Q65782',
+      Talleyrand: 'Q160499', Gambetta: 'Q295090', Roon: 'Q77281', Fichte: 'Q102585', 'Crown Prince Boris': 'Q159585', 'Emperor William': 'Q150652',
+      'Queen of Holland': 'Q150747', 'Queen of the Netherlands': 'Q150747',
+      // A title that stands alone (the Kaiser, the King, the Tsar, the Pope, the Crown Prince) is left plain.
+      'Tsar of Bulgaria': 'Q151667',
+      // Links of the index that the sentences do not bear out: a computer of 1943, the Congress of India, a party of Slovakia, languages for peoples,
+      // and words in a plain sense.
+      ...untag('Colossus', 'Congress', 'Republic', 'glasses', 'Rumanian', 'Swiss', 'Democrat', 'Democrats', 'natural law', 'balance of power', 'paper', 'Russian State'),
+      ...at('democracy', null, 'c12-p250'),
+    },
+  }),
   {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
@@ -20213,6 +20336,11 @@ export const SHELF = [
       ...at('Islam', null, 'c05-p02', 'c09-p55'),
       // The wars, by their whole phrase (c04-p01, "refugees from the Yugoslav wars"): the lake writes Wars.
       'Yugoslav wars': 'Q242352',
+      // Political pluralism by the bare word, as the paper writes it ("a turn from liberalism and pluralism", c01-p04;
+      // c01-p05, c02-p01). Wikidata has renamed its item from "pluralism" to "political pluralism" and no longer lists
+      // the bare word among its names, so the index stopped giving it by that word (met at the landing of Ludendorff's
+      // My War Memories, 2 January 2027). The sense here is the political one: the word keeps its link.
+      pluralism: 'Q333024',
     },
   }),
   licensedPaper({
@@ -20820,6 +20948,11 @@ export const SHELF = [
       // Andrew Stirling, Lena Maria Schaffer, Wei Yi-Ming); and the word “paper”.
       MLP: null, Smith: null, 'Adrian Smith': null, Johnson: null, Matthew: null, Andrew: null, Maria: null, Wei: null,
       paper: null, Paper: null,
+      // Political pluralism by the bare word ("Almond structures the debate around pluralism vs. statism", c03-n41).
+      // Wikidata has renamed its item from "pluralism" to "political pluralism" and no longer lists the bare word among
+      // its names, so the index stopped giving it by that word (met at the landing of Ludendorff's My War Memories,
+      // 2 January 2027). The sense here is political science's: the word keeps its link.
+      pluralism: 'Q333024',
     },
   }),
   licensedPaper({
@@ -21089,6 +21222,7 @@ const DEATH_SOURCES = {
   'Henry IV, King of France': `${wdLater('Q936976', 1610, '1 January 2027')} (14 May 1610, through the cast's Wikidata client); English Wikipedia, Henry IV of France (revision 1393343388), the infobox: 13 December 1553 – 14 May 1610, read the same day`,
   // Card 11.5 (1 January 2027): the translator of the Code Napoleon, by the attribution of later books.
   'a Barrister of the Inner Temple, named by later books as George Spence': 'Dictionary of National Biography, volume 53 (1898), page 335, George Spence, by J. M. Rigg: born 1787, died 12 December 1850 (Wikisource, page 341 of its scan); English Wikipedia, George Spence (MP) (revision 1274891040), gives the same; both read 1 January 2027',
+  'Erich Ludendorff': `${wdLater('Q58579', 1937, '1 January 2027')} (20 December 1937); English Wikipedia, Erich Ludendorff, revision 1393693479, gives 20 December 1937, read the same day`,
   'John, King of England': `${wdLater('Q129308', 1216, '23 December 2026')} (19 October 1216, through the cast's Wikidata client); English Wikipedia, John, King of England (revision 1386781706), the lead and the infobox: Christmastide 1166/7 – 19 October 1216, read the same day`,
   'W. S. McKechnie': 'English Wikipedia, William Sharp McKechnie (revision 1390048734), the lead and the infobox: 2 September 1863 – 2 July 1930; '
     + 'Wikisource, Author:William Sharp McKechnie (revision 10804589), gives 1930; both read 23 December 2026',

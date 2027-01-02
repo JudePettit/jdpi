@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:33:43.405Z",
+ "generated": "2027-01-02T02:39:26.198Z",
  "books": [
   {
    "slug": "the-prince",
@@ -2469,6 +2469,182 @@
    "positionNone": "applies-none"
   },
   {
+   "slug": "my-war-memories-1",
+   "title": "My War Memories, 1914–1918, Volume I",
+   "shelf": "books",
+   "author": "Erich Ludendorff",
+   "translator": null,
+   "year": 1919,
+   "era": [
+    1914,
+    1918
+   ],
+   "words": 135197,
+   "chapters": 12,
+   "paragraphs": 1904,
+   "terms": 4223,
+   "generated": "2027-01-02T02:38:50.353Z",
+   "set": {
+    "slug": "my-war-memories",
+    "title": "My War Memories, 1914–1918",
+    "volume": 1,
+    "volumes": 2
+   },
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "two volumes of detailed memoirs",
+     "source": {
+      "name": "English Wikipedia, Erich Ludendorff",
+      "url": "https://en.wikipedia.org/wiki/Erich_Ludendorff",
+      "read": "2027-01-01",
+      "locator": "the section World War I, Downfall (revision 1393693479)"
+     }
+    },
+    "facts": [
+     {
+      "text": "Made First Quartermaster General of the Great General Staff in 1916, Ludendorff had virtually every decision on Germany’s strategy and war effort in his charge until the country’s defeat in 1918. The article dates his time in that post from 29 August 1916 to 26 October 1918.",
+      "source": {
+       "name": "English Wikipedia, Erich Ludendorff",
+       "url": "https://en.wikipedia.org/wiki/Erich_Ludendorff",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The Preface says that the book was written at Hessleholmsgard, in Sweden, between November 1918 and February 1919 and completed in Berlin by 23 June, “the day on which we accepted (!) the Peace”, and that it draws chiefly upon its author’s memory.",
+      "source": {
+       "name": "the book itself (Internet Archive scan mywarmemories19101lude)",
+       "url": "https://archive.org/details/mywarmemories19101lude",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The claim known as the stab in the back, an antisemitic and anti-communist conspiracy theory that was widely believed in Germany after 1918, held that the Imperial German Army had not lost the war on the battlefield but had been betrayed on the home front, especially by Jews, by revolutionary socialists and by republican politicians. Historians reject it. They recognise that the collapse of the economy and of morale at home was a factor in the defeat, and point to the army’s lack of further reserves, the danger of invasion from the south and the greater numbers of the Allied forces on the western front as evidence that Germany had already lost the war militarily by late 1918.",
+      "source": {
+       "name": "English Wikipedia, Stab-in-the-back myth",
+       "url": "https://en.wikipedia.org/wiki/Stab-in-the-back_myth",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "Ludendorff is considered largely responsible for the claim, whose foundation he laid in his writings in exile: he insisted that a crisis at home had brought on the surrender while the military situation held firm, and ignored that he himself had pressed the politicians for an armistice on military grounds.",
+      "source": {
+       "name": "English Wikipedia, Erich Ludendorff",
+       "url": "https://en.wikipedia.org/wiki/Erich_Ludendorff",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "This volume prepares the claim. In its last chapter (pages 360 to 365) blockade and propaganda undermine “our moral resolution”, the idea of revolution gains ground in the army and navy “through the Independent Socialists”, and the German people, “at home and the front”, receives its “death-blow”; “our enemies gave us the revolution”, he writes, “and we accepted the poison”. Volume II carries it to its end, in the Epilogue.",
+      "source": {
+       "name": "the book itself (Internet Archive scan mywarmemories19101lude)",
+       "url": "https://archive.org/details/mywarmemories19101lude",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "After the war right-wing groups turned the claim against the early government of the Weimar Republic, led by the Social Democratic Party of Germany.",
+      "source": {
+       "name": "English Wikipedia, Stab-in-the-back myth",
+       "url": "https://en.wikipedia.org/wiki/Stab-in-the-back_myth",
+       "read": "2027-01-01"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "my-war-memories-2",
+   "title": "My War Memories, 1914–1918, Volume II",
+   "shelf": "books",
+   "author": "Erich Ludendorff",
+   "translator": null,
+   "year": 1919,
+   "era": [
+    1914,
+    1918
+   ],
+   "words": 123192,
+   "chapters": 6,
+   "paragraphs": 1463,
+   "terms": 4169,
+   "generated": "2027-01-02T02:38:59.603Z",
+   "set": {
+    "slug": "my-war-memories",
+    "title": "My War Memories, 1914–1918",
+    "volume": 2,
+    "volumes": 2
+   },
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "two volumes of detailed memoirs",
+     "source": {
+      "name": "English Wikipedia, Erich Ludendorff",
+      "url": "https://en.wikipedia.org/wiki/Erich_Ludendorff",
+      "read": "2027-01-01",
+      "locator": "the section World War I, Downfall (revision 1393693479)"
+     }
+    },
+    "facts": [
+     {
+      "text": "Made First Quartermaster General of the Great General Staff in 1916, Ludendorff had virtually every decision on Germany’s strategy and war effort in his charge until the country’s defeat in 1918. The article dates his time in that post from 29 August 1916 to 26 October 1918.",
+      "source": {
+       "name": "English Wikipedia, Erich Ludendorff",
+       "url": "https://en.wikipedia.org/wiki/Erich_Ludendorff",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The Preface, which the print gives in both volumes and the shelf in volume I, says that the book was written at Hessleholmsgard, in Sweden, between November 1918 and February 1919 and completed in Berlin by 23 June, “the day on which we accepted (!) the Peace”, and that it draws chiefly upon its author’s memory.",
+      "source": {
+       "name": "the book itself (Internet Archive scan mywarmemories19102lude)",
+       "url": "https://archive.org/details/mywarmemories19102lude",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "The claim known as the stab in the back, an antisemitic and anti-communist conspiracy theory that was widely believed in Germany after 1918, held that the Imperial German Army had not lost the war on the battlefield but had been betrayed on the home front, especially by Jews, by revolutionary socialists and by republican politicians. Historians reject it. They recognise that the collapse of the economy and of morale at home was a factor in the defeat, and point to the army’s lack of further reserves, the danger of invasion from the south and the greater numbers of the Allied forces on the western front as evidence that Germany had already lost the war militarily by late 1918.",
+      "source": {
+       "name": "English Wikipedia, Stab-in-the-back myth",
+       "url": "https://en.wikipedia.org/wiki/Stab-in-the-back_myth",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "Ludendorff is considered largely responsible for the claim, whose foundation he laid in his writings in exile: he insisted that a crisis at home had brought on the surrender while the military situation held firm, and ignored that he himself had pressed the politicians for an armistice on military grounds.",
+      "source": {
+       "name": "English Wikipedia, Erich Ludendorff",
+       "url": "https://en.wikipedia.org/wiki/Erich_Ludendorff",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "This volume makes the claim. In the Epilogue (page 767) the “proud German Army, after victoriously resisting an enemy superior in numbers for four years”, “disappeared in a moment”, and “the destruction of Germany’s power to defend herself—the work of Germans—was the most tragic crime the world has witnessed”. Earlier chapters lay the army’s low spirit on the influences that came to it from home (pages 613, 684 and 700).",
+      "source": {
+       "name": "the book itself (Internet Archive scan mywarmemories19102lude)",
+       "url": "https://archive.org/details/mywarmemories19102lude",
+       "read": "2027-01-01"
+      }
+     },
+     {
+      "text": "After the war right-wing groups turned the claim against the early government of the Weimar Republic, led by the Social Democratic Party of Germany.",
+      "source": {
+       "name": "English Wikipedia, Stab-in-the-back myth",
+       "url": "https://en.wikipedia.org/wiki/Stab-in-the-back_myth",
+       "read": "2027-01-01"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
    "slug": "free-trade",
    "title": "Free Trade: A Speech Delivered before the Democratic Club, Brussels (1848)",
    "shelf": "books",
@@ -2989,7 +3165,7 @@
    "chapters": 10,
    "paragraphs": 132,
    "terms": 662,
-   "generated": "2026-12-19T20:50:08.057Z",
+   "generated": "2027-01-02T02:39:08.210Z",
    "positionNone": "applies-none"
   },
   {
@@ -3079,7 +3255,7 @@
    "chapters": 8,
    "paragraphs": 304,
    "terms": 369,
-   "generated": "2026-12-20T04:32:19.267Z",
+   "generated": "2027-01-02T02:39:16.452Z",
    "positionNone": "applies-none"
   },
   {
@@ -3241,8 +3417,8 @@
    "words": 11714,
    "chapters": 14,
    "paragraphs": 434,
-   "terms": 167,
-   "generated": "2026-12-24T06:19:11.047Z"
+   "terms": 166,
+   "generated": "2027-01-02T02:39:24.602Z"
   }
  ]
 }

@@ -173,6 +173,8 @@ export const IDEAS = [
     'origin-of-species': { words: ['reversions', 'reversion'] },
   } },
   { q: 'Q831550', idea: 'attrition warfare', books: {
+    'my-war-memories-1': { words: ['battle of attrition', 'war of exhaustion'] },
+    'my-war-memories-2': { words: ['battle of attrition', 'tactics of attrition'] },
     'on-war': { words: ['wearing out'], at: { exhaustion: 'c102-p22 c808-p02#1 c808-p02#2 c808-p03 c808-p16' } },
     'personal-memoirs-of-u-s-grant-2': { at: { attrition: 'c72-p08' } },
     'some-principles-of-maritime-strategy': { at: { exhaustion: 'c101-p02' } },
@@ -284,6 +286,8 @@ export const IDEAS = [
     'some-principles-of-maritime-strategy': { words: ['blockades', 'blockade'] },
     'bismarck-the-man-and-the-statesman-1': { words: ['blockade'] },
     'bismarck-the-man-and-the-statesman-2': { words: ['blockade'] },
+    'my-war-memories-1': { words: ['blockades', 'blockade'] },
+    'my-war-memories-2': { words: ['blockade'] },
     'treaty-of-sevres': { words: ['blockade'] },
   } },
   { q: 'Q52090', idea: 'bourgeoisie', books: {
@@ -382,6 +386,7 @@ export const IDEAS = [
     'on-liberty': { words: ['censorship'] },
     'bismarck-the-man-and-the-statesman-1': { words: ['censorship'] },
     'bismarck-the-man-and-the-statesman-2': { words: ['censorship'] },
+    'my-war-memories-1': { words: ['censorship'] },
   } },
   { q: 'Q8272977', idea: 'checks and balances', books: {
     'english-constitution': { words: ['checks and balances'] },
@@ -482,6 +487,7 @@ export const IDEAS = [
     'imperialism-a-study': { words: ['civilisation'] },
     'bismarck-the-man-and-the-statesman-1': { words: ['civilisation'] },
     'bismarck-the-man-and-the-statesman-2': { words: ['civilisation'] },
+    'my-war-memories-1': { words: ['civilization'] },
     'natural-value': { words: ['civilisation'] },
     'on-liberty': { words: ['civilisation'] },
     'representative-government': { words: ['civilization'] },
@@ -596,6 +602,7 @@ export const IDEAS = [
     'democracy-in-america-1': { words: ['conscription'] },
     'my-life-trotsky': { words: ['conscription'] },
     'imperialism-a-study': { at: { conscription: 'c201-p59' } },
+    'my-war-memories-1': { words: ['compulsory service', 'conscription'], not: { conscription: 'c07-p140 c11-p27#1 c11-p27#2' } },
     'old-regime-and-the-revolution': { words: ['conscription'] },
     'on-war': { at: { conscription: 'c504-p42' } },
     'personal-memoirs-of-u-s-grant-1': { words: ['conscription'] },
@@ -618,6 +625,8 @@ export const IDEAS = [
     'imperialism-a-study': { at: { constitution: 'c203-p38 c206-p04' } },
     'bismarck-the-man-and-the-statesman-1': { at: { constitution: 'c03-p01 c15-p01#1 c15-p01#2 c01-p26#1 c01-p26#2 c07-p53#1 c12-p14 c15-p14', constitutions: 'c17-p06' } },
     'bismarck-the-man-and-the-statesman-2': { at: { constitution: 'c21-p09 c26-p78 c29-p07 c29-p51 c31-p01', Constitution: 'c21-p27#1 c21-p29 c25-p01' } },
+    'my-war-memories-1': { at: { constitution: 'c09-p116 c09-p117 c11-p67' } },
+    'my-war-memories-2': { at: { constitution: 'c12-p145 c13-p237 c16-p79' } },
     'on-liberty': { words: ['constitution'], not: { constitution: 'c04-p18' } },
     'personal-memoirs-of-u-s-grant-1': { at: { constitution: 'c03-p08 c14-p03' } },
     'second-treatise-of-government': { words: ['constitution'], not: { constitution: 'c07-p10 c08-p04' } },
@@ -711,6 +720,8 @@ export const IDEAS = [
     'iraq-inquiry-executive-summary': { words: ['disarmament'] },
     'on-war': { off: ['disarmament'] },
     'bismarck-the-man-and-the-statesman-2': { words: ['disarmament'] },
+    'my-war-memories-1': { words: ['disarmament'] },
+    'my-war-memories-2': { words: ['disarmament'] },
   } },
   { q: 'Q1043197', idea: 'divination', books: {
     'decline-and-fall-1': { words: ['divination'] },
@@ -1400,6 +1411,7 @@ export const IDEAS = [
     'slavery-abolition-act-1833': { words: ['rate of interest'] },
   } },
   { q: 'Q3884056', idea: 'interior lines', books: {
+    'my-war-memories-2': { words: ['interior lines'] },
     'on-war': { words: ['interior lines'] },
     'personal-memoirs-of-u-s-grant-2': { at: { 'interior lines': 'c72-p06' } },
   } },
@@ -1472,10 +1484,13 @@ export const IDEAS = [
     'wealth-of-nations-2': { at: { 'legal tender': 'c502-p13' } },
   } },
   { q: 'Q1821974', idea: 'Levée en masse', books: {
+    'my-war-memories-2': { words: ['Levée en Masse'] },
     'on-war': { words: ['levée en masse'] },
   } },
   { q: 'Q6151747', idea: 'line of communication', books: {
     'eastern-question': { words: ['line of communication', 'lines of communication'] },
+    'my-war-memories-1': { words: ['lines of communication', 'line of communications', 'line of communication'] },
+    'my-war-memories-2': { words: ['lines of communication', 'line of communications', 'line of communication'] },
     'on-war': { words: ['lines of communications', 'lines of communication', 'line of communication'] },
     'personal-memoirs-of-u-s-grant-2': { words: ['lines of communications', 'lines of communication', 'line of communication'] },
     'some-principles-of-maritime-strategy': { words: ['lines of communication', 'line of communication'] },
@@ -1641,6 +1656,7 @@ export const IDEAS = [
     'democracy-in-america-2': { words: ['middle classes'] },
     'old-regime-and-the-revolution': { words: ['middle classes', 'middle class'] },
     'eighteenth-brumaire': { words: ['middle class'] },
+    'my-war-memories-1': { words: ['middle classes'] },
     'reflections-on-the-revolution-in-france': { at: { 'middle classes': 'c10-p118' } },
     'reflections-on-violence': { words: ['middle classes', 'middle class'] },
     'the-federalist': { at: { 'middle class': 'c09-p21' } },
@@ -1651,10 +1667,14 @@ export const IDEAS = [
   { q: 'Q177266', idea: 'militarism', books: {
     'fabian-essays-in-socialism': { words: ['militarism'] },
     'junius-pamphlet': { words: ['militarism'] },
+    'my-war-memories-1': { words: ['militarism'] },
+    'my-war-memories-2': { words: ['militarism'] },
   } },
   { q: 'Q2088231', idea: 'military reserve', books: {
     'british-expedition-to-the-crimea': { at: { reserves: 'c101-p05 c204-p26 c204-p28 c204-p44 c303-p30 c503-p11 c601-p11 c601-p20 c601-p29 c702-p12 c702-p19 c702-p20 c704-p43#1 c704-p43#2 c706-p02 c706-p07 c706-p48 c706-p55#1 c706-p55#2 c706-p59 c707-p12 c708-p20 c802-p30 c902-p01 c1007-p02 c1009-p23#1 c1009-p23#2 c1010-p07 c1012-p10 c1012-p13' } },
     'eastern-question': { at: { reserves: 'c32-p07 c34-p09 c34-p10#1 c34-p10#2 c46-p04 c48-p28 c66-p13 c68-p08 c73-p14#1 c73-p14#2 c89-p04 c94-p06 c105-p07 c105-p09#1 c105-p09#2 c107-p04 c107-p07 c110-p23', reserve: 'c01-p10 c34-p13 c34-p14 c53-p13 c68-p09 c77-p17 c78-p02 c89-p06 c94-p05 c105-p05 c107-p02' } },
+    'my-war-memories-1': { words: ['reserves'] },
+    'my-war-memories-2': { words: ['reserves'], not: { reserves: 'c15-p151 c15-p288' } },
     'on-war': { words: ['strategic reserve', 'reserves', 'reserve'], at: { 'strategic reserves': 'c313-p11', 'tactical reserve': 'c312-p15' }, not: { reserves: 'c516-p02', reserve: 'c101-p66 c513-p16 c604-p01' } },
     'personal-memoirs-of-u-s-grant-1': { at: { reserves: 'c07-p05 c10-p05', reserve: 'c24-p12#1 c24-p12#2 c26-p01#1 c26-p01#2 c26-p01#3 c26-p08 c32-p25#1 c32-p25#2' } },
     'personal-memoirs-of-u-s-grant-2': { at: { reserves: 'c44-p12 c51-p24 c57-n18 c61-p09 c72-p250#1 c72-p250#2 c72-p253', reserve: 'c51-p22 c52-p09 c53-p01 c53-p24 c53-p25 c54-p43 c55-p08 c55-p12 c61-p07 c72-p87' } },
@@ -1673,6 +1693,8 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['tactics'], not: { Tactics: 'c65-n59' } },
     'eastern-question': { at: { tactics: 'c34-p12 c34-p13 c40-p06 c66-p13#1 c66-p13#2' } },
     'iraq-inquiry-executive-summary': { at: { tactics: 'c10-p26 c10-p209#1 c10-p209#2' } },
+    'my-war-memories-1': { words: ['tactics'] },
+    'my-war-memories-2': { words: ['tactics'] },
     'on-war': { words: ['tactics'], not: { Tactics: 'c201-p41' } },
     'personal-memoirs-of-u-s-grant-1': { at: { tactics: 'c02-p08 c02-p11 c03-p16 c06-p08 c11-p08 c18-p13#1 c18-p13#2 c18-p13#3 c18-p13#4 c18-p14#1 c18-p14#2 c18-p14#3 c18-p14#4 c19-p04 c24-p25' } },
     'personal-memoirs-of-u-s-grant-2': { at: { tactics: 'c49-p16 c49-p17 c49-p18 c49-p33' } },
@@ -1975,6 +1997,7 @@ export const IDEAS = [
     'imperialism-a-study': { words: ['parliamentary government'] },
     'bismarck-the-man-and-the-statesman-1': { words: ['parliamentary government', 'parliamentarism'] },
     'bismarck-the-man-and-the-statesman-2': { words: ['parliamentary government'] },
+    'my-war-memories-2': { words: ['parliamentary system'] },
     'reflections-on-violence': { words: ['parliamentarism'] },
   } },
   { q: 'Q183236', idea: 'parthenogenesis', books: {
@@ -1993,6 +2016,8 @@ export const IDEAS = [
     'decline-and-fall-6': { words: ['patriotism'] },
     'economic-consequences-of-the-peace': { at: { patriotism: 'c05-p46' } },
     'fabian-essays-in-socialism': { words: ['patriotism'] },
+    'my-war-memories-1': { words: ['patriotism'] },
+    'my-war-memories-2': { words: ['patriotism'] },
     'on-war': { words: ['patriotism'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['patriotism'] },
     'personal-memoirs-of-u-s-grant-2': { words: ['patriotism'] },
@@ -2232,6 +2257,8 @@ export const IDEAS = [
   } },
   { q: 'Q3561101', idea: 'profiteering', books: {
     'economic-consequences-of-the-peace': { words: ['profiteers'] },
+    'my-war-memories-1': { words: ['profiteering'] },
+    'my-war-memories-2': { words: ['profiteering'] },
   } },
   { q: 'Q46388', idea: 'prohibition', books: {
     'on-liberty': { off: ['prohibition'], at: { prohibition: 'c04-p20#1 c04-p20#2 c05-p09#1' } },
@@ -2312,6 +2339,8 @@ export const IDEAS = [
     'eighteenth-brumaire': { words: ['public opinion'] },
     'british-expedition-to-the-crimea': { words: ['public opinion'] },
     'eastern-question': { words: ['public opinion'] },
+    'my-war-memories-1': { words: ['public opinion'] },
+    'my-war-memories-2': { words: ['public opinion'] },
     'on-war': { words: ['public opinion'] },
     'personal-memoirs-of-u-s-grant-1': { words: ['public opinion'] },
     'positive-theory-of-capital': { at: { 'public opinion': 'c104-n11' } },
@@ -2333,6 +2362,7 @@ export const IDEAS = [
   { q: 'Q11639276', idea: 'pursuit', books: {
     'british-expedition-to-the-crimea': { at: { pursuit: 'c204-p28 c205-p07 c303-p31 c908-p11 c1010-p29' } },
     'eastern-question': { at: { pursuit: 'c40-p10 c80-p07' } },
+    'my-war-memories-1': { words: ['pursuit'] },
     'on-war': { words: ['pursuit'], not: { pursuit: 'c103-p27 c306-p13 c612-p10 c809-p72' } },
     'personal-memoirs-of-u-s-grant-1': { words: ['pursuit'], not: { pursuit: 'c15-p07' } },
     'personal-memoirs-of-u-s-grant-2': { words: ['pursuit'] },
@@ -2440,6 +2470,8 @@ export const IDEAS = [
     'what-is-property': { words: ['revolutions', 'revolution'], not: { revolution: 'c01-p07 c01-p52#1 c01-p68#1 c01-p68#2 c06-p165 c06-p166#1 c06-p166#2 c06-p166#3', REVOLUTION: 'c01-p68', revolutions: 'c03-p225 c06-p145 c06-p198', Revolution: 'c00-p69 c00-p71 c00-p73 c00-p77 c00-p80 c06-p197#2', 'Révolution': 'c00-p61#2' } },
     'bismarck-the-man-and-the-statesman-1': { at: { Revolution: 'c08-p37#1 c08-p37#2 c08-p37#3 c08-p58#1 c08-p58#2 c08-p63#1 c08-p63#2 c08-p63#3 c08-p63#4 c08-p63#5 c08-p63#6 c08-p66#1 c08-p66#2 c08-p67 c08-p68#1 c08-p68#2 c08-p68#3 c08-p69#2 c08-p69#3 c08-p83 c18-p95', revolution: 'c10-p01#1 c13-p10 c16-p32 c16-p42 c17-p23 c17-p44' } },
     'bismarck-the-man-and-the-statesman-2': { at: { revolution: 'c19-p07#1 c19-p07#2 c28-p03 c29-p18' } },
+    'my-war-memories-1': { at: { revolution: 'c11-p138 c11-p147 c11-p156#1 c11-p156#2 c11-p157#1 c11-p157#2 c11-p163#1 c11-p163#2 c11-p171 c11-p176' } },
+    'my-war-memories-2': { words: ['revolution'] },
   } },
   { q: 'Q2353993', idea: 'revolutionary syndicalism', books: {
     'reflections-on-violence': { words: ['revolutionary syndicalism'] },
@@ -2538,6 +2570,8 @@ export const IDEAS = [
     'my-life-trotsky': { words: ['self-determination'] },
     'national-socialist-program': { words: ['self-determination'] },
     'bismarck-the-man-and-the-statesman-2': { at: { 'self-determination': 'c25-p21' } },
+    'my-war-memories-1': { words: ['right of self-determination'] },
+    'my-war-memories-2': { words: ['right of self-determination', 'self-determination'] },
   } },
   // (the book never says "separation of powers": Books XI and XII speak of "the three powers", the legislative, the
   // executive and the judiciary, and of their distribution, 24 December 2026)
@@ -2716,6 +2750,8 @@ export const IDEAS = [
     'conquest-of-bread': { at: { strike: 'c11-p23' }, off: ['strike'] },
     'fabian-essays-in-socialism': { at: { strike: 'c01-p29 c05-p04 c05-p32' }, off: ['strike', 'strikes'] },
     'eastern-question': { at: { strikes: 'c26-p22 c30-p10 c39-p03' } },
+    'my-war-memories-1': { at: { strikes: 'c11-p23 c11-p95' } },
+    'my-war-memories-2': { at: { strikes: 'c12-p143 c13-p218#1 c13-p218#2 c14-p73 c14-p204 c14-p205', strike: 'c13-p201' } },
     'reflections-on-violence': { words: ['strikes', 'strike'], not: { strikes: 'c800-p02#2 c800-p06', strike: 'c104-p90 c104-p97' } },
   } },
   { q: 'Q3510630', idea: 'struggle for existence', books: {
@@ -2760,6 +2796,7 @@ export const IDEAS = [
     'the-federalist': { words: ['equality of suffrage', 'right of suffrage'], at: { 'right of equal suffrage': 'c22-p13', suffrage: 'c43-p08#1' } },
     'what-is-property': { words: ['suffrage'], at: { 'right of suffrage': 'c04-p248' } },
     'bismarck-the-man-and-the-statesman-2': { at: { suffrage: 'c21-p10#2' } },
+    'my-war-memories-2': { words: ['franchise'] },
     'representation-of-the-people-act-1832': { words: ['elective franchise', 'right of voting', 'right to vote'] },
   } },
   { q: 'Q760113', idea: 'sumptuary law', books: {
@@ -2878,6 +2915,7 @@ export const IDEAS = [
     'wealth-of-nations-2': { words: ['taxation'], off: ['tax'] },
     'what-is-property': { words: ['taxation'], off: ['tax'] },
     'edict-of-nantes': { words: ['taxes'] },
+    'my-war-memories-1': { words: ['taxes', 'taxation'], at: { tax: 'c07-p172 c07-p173' } },
     'slavery-abolition-act-1833': { words: ['tax'] },
     'representation-of-the-people-act-1832': { words: ['tax', 'taxes'] },
   } },
@@ -3204,6 +3242,8 @@ export const IDEAS = [
     'free-trade': { words: ['working class'] },
     'my-life-trotsky': { words: ['working classes', 'working class'] },
     'imperialism-a-study': { words: ['working classes'] },
+    'my-war-memories-1': { words: ['working class'] },
+    'my-war-memories-2': { words: ['working classes'] },
     'on-liberty': { words: ['labouring classes'], not: { 'Labouring Classes': 'c00-p15' } },
     'representative-government': { words: ['working classes'] },
     'protection-or-free-trade': { words: ['working classes', 'working class', 'laboring classes'] },

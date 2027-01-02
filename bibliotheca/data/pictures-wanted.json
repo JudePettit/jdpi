@@ -1771,6 +1771,22 @@
           "died": [],
           "motion": { "kind": "pan", "from": [50, 28, 1.06], "to": [50, 62, 1.06], "seconds": 24 } }
       ]
+    },
+    "my-war-memories-1": {
+      "pictures": [
+        { "id": "hindenburg-ludendorff-vogel-1917", "place": "front", "file": "File:Hindenburg-ludendorff.jpg", "basis": "pd-art",
+          "alt": "Hugo Vogel’s painting of Hindenburg and Ludendorff, about 1917: Hindenburg sits on the left in a long grey-blue coat with red facings, one hand on a table spread with maps; Ludendorff, in field grey, leans over the maps from the right, his head propped on his hand",
+          "died": [{ "name": "Hugo Vogel", "year": 1934, "source": "https://www.wikidata.org/wiki/Q1635814" }],
+          "motion": { "kind": "pan", "from": [40, 50, 1.06], "to": [60, 45, 1.12], "seconds": 26 } }
+      ]
+    },
+    "my-war-memories-2": {
+      "pictures": [
+        { "id": "hindenburg-ludendorff-vogel-1917", "place": "front", "file": "File:Hindenburg-ludendorff.jpg", "basis": "pd-art",
+          "alt": "Hugo Vogel’s painting of Hindenburg and Ludendorff, about 1917: Hindenburg sits on the left in a long grey-blue coat with red facings, one hand on a table spread with maps; Ludendorff, in field grey, leans over the maps from the right, his head propped on his hand",
+          "died": [{ "name": "Hugo Vogel", "year": 1934, "source": "https://www.wikidata.org/wiki/Q1635814" }],
+          "motion": { "kind": "pan", "from": [40, 50, 1.06], "to": [60, 45, 1.12], "seconds": 26 } }
+      ]
     }
   },
   "refused": [

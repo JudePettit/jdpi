@@ -10421,6 +10421,406 @@
    "entry": true
   },
   {
+   "work": "my-war-memories",
+   "wq": "Q65185187",
+   "part": null,
+   "subject": {
+    "q": "Q58579",
+    "label": "Erich Ludendorff",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "He tells his own war in the first person, from the order that sent him to the Second Army in August 1914 (chapter 2) to the end of his service on 26 October 1918 (chapter 16), and says in the Preface how and when he wrote the book.",
+   "source": [
+    {
+     "book": "my-war-memories-1",
+     "ch": 0
+    },
+    {
+     "book": "my-war-memories-1",
+     "ch": 2
+    },
+    {
+     "book": "my-war-memories-2",
+     "ch": 16
+    }
+   ],
+   "confidence": "high",
+   "why": "His own account of what he did and thought in the war.",
+   "note": "The work stands on the shelf in two volumes, in the unsigned English of 1919.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "my-war-memories",
+   "wq": "Q65185187",
+   "part": null,
+   "subject": {
+    "q": "Q361",
+    "label": "World War I",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The author tells the war as he served in it: at Liége and on the Eastern Front (chapters 2 to 8), then from 29 August 1916 as First Quartermaster-General beside Hindenburg (chapters 9 to 16). Wikidata dates the war from 1914 to 1918, within his life, and he wrote in the winter after it.",
+   "source": [
+    {
+     "book": "my-war-memories-1",
+     "ch": 1
+    },
+    {
+     "book": "my-war-memories-1",
+     "ch": 2
+    },
+    {
+     "book": "my-war-memories-1",
+     "ch": 3
+    },
+    {
+     "book": "my-war-memories-1",
+     "ch": 9
+    },
+    {
+     "book": "my-war-memories-1",
+     "ch": 11
+    },
+    {
+     "book": "my-war-memories-2",
+     "ch": 12
+    },
+    {
+     "book": "my-war-memories-2",
+     "ch": 15
+    },
+    {
+     "book": "my-war-memories-2",
+     "ch": 16
+    },
+    {
+     "wd": "Q58579",
+     "p": "P569"
+    },
+    {
+     "wd": "Q58579",
+     "p": "P570"
+    },
+    {
+     "wd": "Q361",
+     "p": "P580"
+    },
+    {
+     "wd": "Q361",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1865,
+     "Q58579",
+     "P569"
+    ],
+    "died": [
+     1937,
+     "Q58579",
+     "P570"
+    ],
+    "start": [
+     1914,
+     "Q361",
+     "P580"
+    ],
+    "end": [
+     1918,
+     "Q361",
+     "P582"
+    ],
+    "written": [
+     1919,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The whole book is his account of the war in which he was one of the two heads of the German command.",
+   "note": "The work stands on the shelf in two volumes, in the unsigned English of 1919.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "my-war-memories",
+   "wq": "Q65185187",
+   "part": null,
+   "subject": {
+    "q": "Q671594",
+    "label": "Battle of Liège",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "Chapter 2 tells how he took over the 14th Infantry Brigade when its commander fell, led it between the forts into the town, and had the gates of the citadel opened to him. Wikidata dates the battle to August 1914, within his life.",
+   "source": [
+    {
+     "book": "my-war-memories-1",
+     "ch": 2
+    },
+    {
+     "wd": "Q58579",
+     "p": "P569"
+    },
+    {
+     "wd": "Q58579",
+     "p": "P570"
+    },
+    {
+     "wd": "Q671594",
+     "p": "P580"
+    },
+    {
+     "wd": "Q671594",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1865,
+     "Q58579",
+     "P569"
+    ],
+    "died": [
+     1937,
+     "Q58579",
+     "P570"
+    ],
+    "start": [
+     1914,
+     "Q671594",
+     "P580"
+    ],
+    "end": [
+     1914,
+     "Q671594",
+     "P582"
+    ],
+    "written": [
+     1919,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "A chapter is his account of the night attack on the fortress and of the days in the town.",
+   "note": "The work stands on the shelf in two volumes, in the unsigned English of 1919.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "my-war-memories",
+   "wq": "Q65185187",
+   "part": null,
+   "subject": {
+    "q": "Q153858",
+    "label": "Battle of Tannenberg",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "Chapter 3 tells how he joined Hindenburg as Chief of Staff of the 8th Army and what orders the two gave for the battle, day by day to its end. Wikidata dates the battle to August 1914, within his life.",
+   "source": [
+    {
+     "book": "my-war-memories-1",
+     "ch": 3
+    },
+    {
+     "wd": "Q58579",
+     "p": "P569"
+    },
+    {
+     "wd": "Q58579",
+     "p": "P570"
+    },
+    {
+     "wd": "Q153858",
+     "p": "P580"
+    },
+    {
+     "wd": "Q153858",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1865,
+     "Q58579",
+     "P569"
+    ],
+    "died": [
+     1937,
+     "Q58579",
+     "P570"
+    ],
+    "start": [
+     1914,
+     "Q153858",
+     "P580"
+    ],
+    "end": [
+     1914,
+     "Q153858",
+     "P582"
+    ],
+    "written": [
+     1919,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The Chief of Staff of the army that fought the battle tells how it was planned and led.",
+   "note": "The work stands on the shelf in two volumes, in the unsigned English of 1919.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "my-war-memories",
+   "wq": "Q65185187",
+   "part": null,
+   "subject": {
+    "q": "Q750567",
+    "label": "Spring Offensive",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "Chapters 14 and 15 tell how he chose the place of the attack in the West, prepared it and led it from March 1918. Wikidata dates the offensive from March to July 1918, within his life.",
+   "source": [
+    {
+     "book": "my-war-memories-2",
+     "ch": 14
+    },
+    {
+     "book": "my-war-memories-2",
+     "ch": 15
+    },
+    {
+     "wd": "Q58579",
+     "p": "P569"
+    },
+    {
+     "wd": "Q58579",
+     "p": "P570"
+    },
+    {
+     "wd": "Q750567",
+     "p": "P580"
+    },
+    {
+     "wd": "Q750567",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1865,
+     "Q58579",
+     "P569"
+    ],
+    "died": [
+     1937,
+     "Q58579",
+     "P570"
+    ],
+    "start": [
+     1918,
+     "Q750567",
+     "P580"
+    ],
+    "end": [
+     1918,
+     "Q750567",
+     "P582"
+    ],
+    "written": [
+     1919,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "Two chapters are the account of the offensive by the man who planned and directed it.",
+   "note": "The work stands on the shelf in two volumes, in the unsigned English of 1919.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
+   "work": "my-war-memories",
+   "wq": "Q65185187",
+   "part": null,
+   "subject": {
+    "q": "Q2667",
+    "label": "Paul von Hindenburg",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "He worked at Hindenburg’s side for four years, tells of their first meeting and of how they shared the work and its decisions (chapters 1 and 3), and sets down his view of him.",
+   "source": [
+    {
+     "book": "my-war-memories-1",
+     "ch": 1
+    },
+    {
+     "book": "my-war-memories-1",
+     "ch": 3
+    },
+    {
+     "wd": "Q58579",
+     "p": "P569"
+    },
+    {
+     "wd": "Q58579",
+     "p": "P570"
+    },
+    {
+     "wd": "Q2667",
+     "p": "P569"
+    },
+    {
+     "wd": "Q2667",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1865,
+     "Q58579",
+     "P569"
+    ],
+    "died": [
+     1937,
+     "Q58579",
+     "P570"
+    ],
+    "start": [
+     1847,
+     "Q2667",
+     "P569"
+    ],
+    "end": [
+     1934,
+     "Q2667",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "First-hand recollections of the Field-Marshal by his Chief of Staff and First Quartermaster-General.",
+   "note": "The work stands on the shelf in two volumes, in the unsigned English of 1919.",
+   "judged": "2027-01-01",
+   "entry": true
+  },
+  {
    "work": "free-trade",
    "wq": null,
    "part": null,

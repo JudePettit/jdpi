@@ -82,11 +82,23 @@ test('data: index.json matches the stored day files, and every stored day is com
 
 // A change of method reaches the stored data: each stored day, scored again with this method against the stored days
 // before it, comes out as it is stored (node volatility/scripts/ingest.mjs --rescore after a change to gvi.mjs).
+// A day can only be scored again as it was while its whole baseline is still stored. The ingest prunes the day files
+// older than the newest days' baseline (pruneBefore), and a day that had a pruned day in its baseline then finds fewer
+// days than it was scored against: it is left out here, and its row lives on in the index. The store began on 26
+// September 2026 and nothing was pruned until the night of 1 January 2027: that night the first file went, 2 October
+// lost the seventh day of its baseline, this test failed and the refresh committed nothing. A day is only left out when
+// its baseline reaches back before the oldest stored file, so the newest days are always checked, and every day is while
+// nothing has been pruned (the index then holds no day older than the oldest file).
 test('data: every stored day is scored as this method scores it', () => {
   const files = dayFiles().map(f => f.slice(0, 10)), days = new Map(files.map(d => [d, read(`days/${d}.json`)]));
+  const pruned = read('index.json').global[0][0] < files[0];
   for (const d of files) {
     const prior = files.filter(p => p >= addDays(d, -(BASELINE_DAYS - 1)) && p < d).map(p => days.get(p)), x = days.get(d);
     const again = rescoreDay(x, prior);
+    if (again.baselineDays !== x.baselineDays) {
+      assert.ok(pruned && addDays(d, -(BASELINE_DAYS - 1)) < files[0], `${d}: ${again.baselineDays} days of its baseline are stored, and it was scored against ${x.baselineDays}`);
+      continue;
+    }
     assert.equal(again.globalMean, x.globalMean, `${d}: global mean`);
     for (const [iso, c] of Object.entries(x.countries)) assert.deepEqual([c.score, c.components], [again.countries[iso].score, again.countries[iso].components], `${d} ${iso}`);
   }

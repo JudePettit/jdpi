@@ -223,9 +223,14 @@ test('registration: omni-map in Digital Science, its freshness line, llms.txt, t
   const layers = read('omni/data/layers.json'), head = read('omni/data/layers.head.json');
   assert.equal(layers.generated, layers.layers.map(l => l.built).sort().at(-1));
   assert.deepEqual(head, { format: 'vm-layers-head/1', of: 'omni/data/layers.json', generated: layers.generated }, 'the head follows the catalogue');
-  // The day after the newest layer was built, whenever that is (a hand rebuild moves it).
-  const now = Date.parse(layers.generated) + 86400e3;
-  const day = new Date(layers.generated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  // The day after the newest layer was built, whenever that is (a hand rebuild moves it). The expected day is written
+  // out here as the line writes it, and not by toLocaleDateString. A layer built on 31 December is read the next day in
+  // another year, and the line then names the built day's year: the night refresh of 31 December 2026 built the
+  // Volatility layer, this test expected '31 Dec' where the line said '31 Dec 2026', and the refresh committed nothing.
+  // And Node 24's en-GB writes September as 'Sept' where the line says 'Sep'.
+  const now = Date.parse(layers.generated) + 86400e3, built = new Date(layers.generated);
+  const day = `${built.getUTCDate()} ${'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[built.getUTCMonth()]}`
+    + (built.getUTCFullYear() === new Date(now).getUTCFullYear() ? '' : ` ${built.getUTCFullYear()}`);
   assert.equal(freshnessLine(m, { 'omni/data/layers.head.json': head }, { now }).text, `Reference · built ${day} · no schedule`);
   assert.equal(freshnessLine(m, {}, { now }).text, 'Reference · no schedule');
   // llms.txt and its builder: one line, under Optional, after Bibliotheca's.

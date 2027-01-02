@@ -1,20 +1,31 @@
 {
  "format": "vm-gvi-index/1",
  "layer": "gvi",
- "built": "2026-12-30T08:03:33Z",
+ "built": "2027-01-02T02:11:27Z",
  "first": "2026-09-26",
- "last": "2026-12-29",
+ "last": "2027-01-01",
  "files": [
   {
    "year": 2026,
    "file": "2026.json",
    "first": "2026-09-26",
-   "last": "2026-12-29",
-   "days": 95,
+   "last": "2026-12-31",
+   "days": 97,
    "countries": 166,
-   "bytes": 101282,
-   "gzip": 20763,
-   "sha256": "523f64d88578a17ef5ec29a8f7152871525e69e03ce87fd4ed49656c3c648760"
+   "bytes": 103294,
+   "gzip": 21136,
+   "sha256": "b9e52992d7c78dd705ac81ae3be7ea60d9e584be3a693bf36137b5e901a5a2dc"
+  },
+  {
+   "year": 2027,
+   "file": "2027.json",
+   "first": "2027-01-01",
+   "last": "2027-01-01",
+   "days": 1,
+   "countries": 67,
+   "bytes": 2876,
+   "gzip": 1300,
+   "sha256": "9b48dd2a2efbea47e49a8464cc9a6d5a7f5517e6f656b0853709b50f95d7838c"
   }
  ]
 }

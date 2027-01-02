@@ -401,9 +401,13 @@ test('head: every writer of the catalogue writes its head (only `generated`), wh
     assert.ok(readFileSync(file).length > 400000, 'the catalogue has grown');
     assert.ok(head.length < 200, `the head is ${head.length} bytes`);
     assert.deepEqual(JSON.parse(head), { format: 'vm-layers-head/1', of: 'omni/data/layers.json', generated: cat.generated });
-    // build-borders.mjs's updateLayer (the borders and the battles) writes it too.
-    updateLayer(file, 'battles', { built: '2027-01-01T00:00:00Z', time: {} });
-    assert.equal(JSON.parse(readFileSync(headOf(file))).generated, '2027-01-01T00:00:00Z');
+    // build-borders.mjs's updateLayer (the borders and the battles) writes it too. The made-up build time is a day after
+    // the catalogue's newest, so that it is the newest whenever this runs. Until 2 January 2027 it was a fixed
+    // '2027-01-01T00:00:00Z': once a real layer was built after that day (the Volatility layer of 2 January), the head
+    // kept that layer's time and this failed.
+    const later = new Date(Date.parse(cat.generated) + 86400e3).toISOString().slice(0, 19) + 'Z';
+    updateLayer(file, 'battles', { built: later, time: {} });
+    assert.equal(JSON.parse(readFileSync(headOf(file))).generated, later);
     writeCatalogue(file, { ...cat, generated: 'g' });
     assert.equal(JSON.parse(readFileSync(headOf(file))).generated, 'g');
   } finally { rmSync(dir, { recursive: true, force: true }); }

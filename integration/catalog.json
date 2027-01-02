@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T09:10:10.232Z",
+  "generated": "2027-01-02T11:46:01.035Z",
   "name": "Vitruvian Manager data catalogue",
   "publisher": "JDP-Iq",
   "description": "Every public dataset in Vitruvian Manager (VM, by JDP-Iq), with its fields, size, licence and sources. Read-only; no keys. Files are static JSON on this site; the MCP server (/mcp) and the JSON API (/api/v1/) query them with row and size caps.",
@@ -2258,7 +2258,7 @@
           "description": "English Wikipedia article"
         }
       ],
-      "rows": 29318,
+      "rows": 29363,
       "licence": "Wikidata facts, labels and descriptions CC0; tags and links © JDP-Iq. (Wikipedia summaries, CC BY-SA 4.0, are only in the full entity records.)",
       "sources": [
         "Wikidata (CC0)",
@@ -2271,7 +2271,7 @@
         "lake/data/index.json",
         "lake/data/e/*.json"
       ],
-      "bytes": 8407291
+      "bytes": 8419872
     },
     {
       "id": "retrospective-wars",
@@ -2475,7 +2475,7 @@
         "Cliopatria v0.2.1 (Bennett et al. 2025), CC BY 4.0: one border a year",
         "English Wikipedia (CC BY-SA 4.0): the casualty fields of each battle’s infobox, at the revision named, and, where the page says so, its dates; figures and dates taken as facts, with at most a few words of its own"
       ],
-      "updated": "2026-12-04",
+      "updated": "2027-01-02",
       "refresh": "monthly",
       "page": "battlefield/focus/index.html",
       "bytes": 19187
@@ -2497,7 +2497,8 @@
         "integration/data/war-focus-battles/7.json",
         "integration/data/war-focus-battles/8.json",
         "integration/data/war-focus-battles/9.json",
-        "integration/data/war-focus-battles/10.json"
+        "integration/data/war-focus-battles/10.json",
+        "integration/data/war-focus-battles/11.json"
       ],
       "format": "json",
       "records": "records",
@@ -2653,19 +2654,19 @@
           "description": "figure, zero (a source records none), parts (counted through its parts), unread (figures VM could not read surely from the article) or none"
         }
       ],
-      "rows": 4266,
+      "rows": 4336,
       "licence": "Wikidata CC0; the figure_ columns, and a start or end War Focus takes from the battle's English Wikipedia article, from English Wikipedia, CC BY-SA 4.0 (as facts; each infobox figure's article is named at its revision in the figures files).",
       "sources": [
         "Wikidata (CC0): battles, sieges and operations that are part of each war",
         "English Wikipedia (CC BY-SA 4.0): the casualty fields of each battle's infobox, at the revision named; and a battle's start or end where War Focus takes it from the article (start, end)"
       ],
-      "updated": "2026-12-04",
+      "updated": "2027-01-02",
       "refresh": "monthly",
       "page": "battlefield/focus/index.html",
       "derivedFrom": [
         "battlefield/focus/data/wars/*.json"
       ],
-      "bytes": 3159775
+      "bytes": 3210758
     },
     {
       "id": "war-focus-monthly-deaths",
@@ -2721,13 +2722,13 @@
         "Cliopatria v0.2.1 (Bennett et al. 2025), CC BY 4.0: one border a year",
         "English Wikipedia (CC BY-SA 4.0): the casualty fields of each battle’s infobox, at the revision named, and, where the page says so, its dates; figures and dates taken as facts, with at most a few words of its own"
       ],
-      "updated": "2026-12-04",
+      "updated": "2027-01-02",
       "refresh": "monthly",
       "page": "battlefield/focus/index.html",
       "derivedFrom": [
         "battlefield/focus/data/wars/*.json"
       ],
-      "bytes": 1014700
+      "bytes": 1014698
     },
     {
       "id": "kardashev-polities",

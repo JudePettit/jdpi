@@ -5,28 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitruvian Manager Realtime Calendar
 X-WR-CALDESC:Political events from six months ago to eighteen months ahead 
- (2026-07-01 to 2028-07-01)\, from Vitruvian Manager's Realtime Calendar.
+ (2026-07-02 to 2028-07-02)\, from Vitruvian Manager's Realtime Calendar.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:5015e97a020bb0c2@jdpi.pages.dev
-DTSTAMP:20261219T105253Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260702
-SUMMARY:Christian Schmidt resigns as the High Representative for Bosnia and
-  Herzegovina
-DESCRIPTION:Christian Schmidt resigns as the High Representative for Bosnia
-  and Herzegovina\, with Principal Deputy Louis Crishock being appointed as
-  acting High Representative.\n\nResignation: Bosnia and Herzegovina\nRepor
- ted by The Guardian: https://www.theguardian.com/world/2026/jun/30/eu-dipl
- omats-clash-with-trump-administration-over-top-bosnia-and-herzegovina-post
- \nSource: https://en.wikipedia.org/wiki/Christian_Schmidt\nText: Wikipedia
-  (CC BY-SA 4.0)\, via Vitruvian Manager (jdpi.pages.dev).
-CATEGORIES:Resignation
-URL:https://en.wikipedia.org/wiki/Christian_Schmidt
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 BEGIN:VEVENT
 UID:f4ea9ef0cff7accc@jdpi.pages.dev
 DTSTAMP:20261219T105253Z

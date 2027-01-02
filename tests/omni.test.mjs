@@ -1256,20 +1256,25 @@ test('page: "Go to year" takes a year of the view past the borders, widens out l
     await page.waitForFunction(() => /VM holds borders for .* only, so the map stays on/.test(document.querySelector('#play-note').textContent));
     st = await page.evaluate(() => window.omniState);
     assert.deepEqual([st.frame, st.window], [1494, [held.from, 2030]]);
-    // With the Volatility score on (it holds 2026 alone), a refusal names that layer's own year, never the borders' and
-    // its years first to last; and 2025, between the borders' last year and 2026, is held by neither and is refused.
+    // With the Volatility score on, a refusal names that layer's own years, never the borders' and its years first to
+    // last; and 2025, between the borders' last year and 2026, is held by neither and is refused. The layer's years are
+    // read from the catalogue: it held 2026 alone until the build of 2 January 2027 and holds 2026–2027 since, and the
+    // words written out here for one year failed on GitHub from that day.
+    const gvi = read('omni/data/layers.json').layers.find(l => l.id === 'gvi').time;
+    const gviSpan = gvi.from === gvi.to ? String(gvi.from) : `${gvi.from}–${gvi.to}`;
     await page.focus('#ly-gvi');
     await page.keyboard.press('Space');
     await page.waitForFunction(() => (window.omniState?.lv?.on || []).includes('gvi'), null, { timeout: 30000 });
     await page.fill('#goto-year', 'AD 3000');
     await page.press('#goto-year', 'Enter');
     await page.waitForFunction(() => /Volatility score/.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
-    assert.match(await note(), /^VM holds borders for .* only, and Volatility score \(by country, by day\) holds 2026, so the map stays on AD 1494\.$/);
+    assert.match(await note(), new RegExp(`^VM holds borders for .* only, and Volatility score \\(by country, by day\\) holds ${gviSpan}, so the map stays on AD 1494\\.$`));
     await page.focus('#ly-gvi');
     await page.keyboard.press('Space');
     await page.waitForFunction(() => !(window.omniState?.lv?.on || []).includes('gvi'), null, { timeout: 30000 });
     // On a view of every year of the borders with the Volatility score on: 2025 (past the borders' last year, before
-    // the score's one year) is held by neither and is refused; 2026 widens the slider to it, and the note names it.
+    // the score's first year) is held by neither and is refused; 2026 widens the slider to the score's years, and the note
+    // names them.
     await page.goto(`${BASE}/omni/index.html#vr=1&at=2000&show=frame&step=y&base=plain&fill=gvi`, { waitUntil: 'domcontentloaded' });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await ready(page, 2000);
@@ -1278,16 +1283,16 @@ test('page: "Go to year" takes a year of the view past the borders, widens out l
     await page.fill('#goto-year', '2025');
     await page.press('#goto-year', 'Enter');
     await page.waitForFunction(() => /so the map stays on/.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
-    assert.match(await note(), /^VM holds borders for .* only, and Volatility score \(by country, by day\) holds 2026, so the map stays on AD 2000\.$/);
+    assert.match(await note(), new RegExp(`^VM holds borders for .* only, and Volatility score \\(by country, by day\\) holds ${gviSpan}, so the map stays on AD 2000\\.$`));
     st = await page.evaluate(() => window.omniState);
     assert.deepEqual([st.frame, st.window], [2000, [held.from, held.to]], '2025 is held by neither the borders nor the layer');
     await page.fill('#goto-year', '2026');
     await page.press('#goto-year', 'Enter');
     await ready(page, 2026);
     st = await page.evaluate(() => window.omniState);
-    assert.deepEqual(st.window, [held.from, 2026]);
+    assert.deepEqual(st.window, [held.from, gvi.to]);
     await page.waitForFunction(() => /slider now shows/.test(document.querySelector('#play-note').textContent), null, { timeout: 30000 });
-    assert.match(await note(), /so the slider now shows 3400 BC–AD 2026, this view's years and the year Volatility score \(by country, by day\) holds\.$/);
+    assert.match(await note(), new RegExp(`so the slider now shows 3400 BC–AD ${gvi.to}, this view's years and the year${gvi.from === gvi.to ? '' : 's'} Volatility score \\(by country, by day\\) holds\\.$`));
     // "Every year VM holds" is not offered once the window holds them all, past them or not.
     assert.equal(await page.isHidden('#whole-span'), true);
 

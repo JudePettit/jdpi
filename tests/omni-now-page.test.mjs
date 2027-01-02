@@ -100,8 +100,10 @@ test('page: the Volatility score shows the last day of its year; prp:focus with 
   const s = await settled(page, ['gvi']);
   assert.ok(requests.includes('/omni/data/layers/gvi/index.json') && requests.includes('/omni/data/layers/gvi/2026.json'));
   assert.ok(!requests.some(r => /\/wb\//.test(r)));
-  const last = await page.evaluate(() => fetch('data/layers/gvi/index.json').then(r => r.json()).then(j => j.last));
-  assert.equal(await page.getAttribute('[data-layer="gvi"] [data-day]', 'data-day'), last, 'drawn: the last day held');
+  // The last day held of the year shown, as the title says. Until 2 January 2027 this took the index's own last day,
+  // which was a day of 2026 while the layer held no other year; once it held a day of 2027 the test failed on GitHub.
+  const last = await page.evaluate(() => fetch('data/layers/gvi/index.json').then(r => r.json()).then(j => j.files.find(f => f.year === 2026).last));
+  assert.equal(await page.getAttribute('[data-layer="gvi"] [data-day]', 'data-day'), last, 'drawn: the last day held of the year shown');
   assert.match(legendOf(s, 'gvi'), /VM’s own score/);
   // prp:focus with ISO3: the map fits France, then the view's own box again.
   await page.waitForFunction(() => window.omniState?.map?.ready !== false && typeof window.omniFocus === 'function', null, { timeout: 30000 });
@@ -131,7 +133,9 @@ test('page: a layer with nothing at the year shown offers "Go to 2026, its neare
   await page.goto(`${BASE}/omni/index.html#vr=1&t=2020..2024&at=2024&show=frame&step=y&base=plain&fill=gvi`, { waitUntil: 'domcontentloaded' });
   await ready(page, 2024);
   await settled(page, ['gvi']);
-  assert.match(await page.textContent('#ly-gvi-what'), /holds .* 2026; the map is at 2024/);
+  // The design's words for the layer's span (heldText): its days while it held one year alone ("26 September to
+  // 31 December 2026"), its years once it holds a second ("2026 to 2027", since the build of 2 January 2027).
+  assert.match(await page.textContent('#ly-gvi-what'), /holds (?:.* 2026|2026 to \d{4}); the map is at 2024/);
   const btn = page.locator('#ly-gvi-goto');
   assert.equal(await btn.textContent(), 'Go to 2026, its nearest year');
   assert.equal(await btn.getAttribute('aria-label'), 'Go to 2026, its nearest year: Volatility score (by country, by day)');

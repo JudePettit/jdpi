@@ -1,0 +1,46 @@
+{
+ "slug": "letters-of-cortes-1",
+ "built": "2027-01-02",
+ "note": "Pictures for this book, each under its own licence; written by bibliotheca/scripts/build-pictures.mjs from bibliotheca/data/pictures-wanted.json. Never edited by hand.",
+ "pictures": [
+  {
+   "id": "cortes-weiditz-1529",
+   "place": "front",
+   "file": "File:Weiditz Trachtenbuch 077 Hernan Cortés.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg/500px-Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg",
+   "width": 500,
+   "height": 674,
+   "title": "Weiditz Trachtenbuch 077 Hernan Cortés",
+   "author": "Christoph Weiditz the Elder",
+   "date": "1530s",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "basis": "pd-art",
+   "died": [
+    {
+     "name": "Christoph Weiditz",
+     "year": 1559,
+     "source": "https://www.wikidata.org/wiki/Q828775"
+    }
+   ],
+   "bytes": 140191,
+   "read": "2027-01-02",
+   "alt": "Christoph Weiditz’s coloured drawing of Hernán Cortés in his costume book, with the year 1529 written above him in German: a bearded man in a dark cap, doublet and hose stands with one hand at his belt and holds with the other a large painted shield of arms that rests on the grass",
+   "motion": {
+    "kind": "pan",
+    "from": [
+     50,
+     30,
+     1.04
+    ],
+    "to": [
+     50,
+     45,
+     1.12
+    ],
+    "seconds": 26
+   }
+  }
+ ]
+}

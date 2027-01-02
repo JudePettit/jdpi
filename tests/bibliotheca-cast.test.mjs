@@ -531,12 +531,18 @@ test('built: every book with a cast is tagged with it (re-tagged after the lake 
 // ("Königsberg Main Reserve", "Army Group of Field-Marshal Prince Leopold", "the Grodno Lipsk chaussée", "Chief of Staff General" before a
 // general's name) and two general words ("Supreme War Lord", "High Command"), and Lake Ochrida, for which the index has no entry.
 // The cast sees the whole names; none of the pieces has an entry here.
+// The Letters of Cortés, both volumes (2 January 2027), the same kind: pieces of longer names whose other part is a term (Charnay's
+// "Ancient Cities of the New World", Landa's "Relacion de las Cosas de Yucatan", "Montezuma Xocoyotzin", "Fray" before a friar's name,
+// "the Municipal Council of Vera Cruz", "Diego" before "de Velasquez"), a title alone ("the Admiral"), and a town and a ship's master
+// for which the index has no entry (Xicalango, Alonzo Quintero).
 const KNOWN_GAPS = { 'decline-and-fall-1': ['Militia Romana', 'Edificiis', 'Magnitudine Romana', 'Periplus'],
   'democracy-in-america-1': ['Collection of the Laws', 'Antiquities', 'Digest of the Laws'],
   'old-regime-and-the-revolution': ['Provincial Assembly of Lower'],
   'my-life-trotsky': ['Central Committees'],
   'my-war-memories-1': ['Main Reserve', 'Army Group of Field-Marshal', 'Lipsk', 'Supreme War Lord'],
-  'my-war-memories-2': ['Chief of Staff General', 'High Command', 'Lake Ochrida'] };
+  'my-war-memories-2': ['Chief of Staff General', 'High Command', 'Lake Ochrida'],
+  'letters-of-cortes-1': ['Ancient Cities', 'Xicalango', 'Xocoyotzin', 'Admiral', 'Alonzo Quintero', 'Cosas', 'Fray', 'Municipal Council'],
+  'letters-of-cortes-2': ['Diego'] };
 test('built: every name the reader leaves untagged in a book with a cast is in its cast, with its reason', () => {
   assert.ok(casts.some(c => c.slug === 'karl-marx-and-the-close-of-his-system'), 'Böhm-Bawerk’s Karl Marx and the Close of His System has a cast (step 7’s first book)');
   const all = readLake(), feeds = castFeeds();

@@ -10821,6 +10821,401 @@
    "entry": true
   },
   {
+   "work": "letters-of-cortes",
+   "wq": "Q5753862",
+   "part": null,
+   "subject": {
+    "q": "Q7326",
+    "label": "Hernán Cortés",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "OWN",
+   "flags": [],
+   "evidence": "The Second to the Fifth Letter are in his own name and in the first person, from his march inland in 1519 (chapter 12) to his return from Honduras in 1526 (chapter 24). The First Letter is the town council’s, of July 1519 (chapter 7).",
+   "source": [
+    {
+     "book": "letters-of-cortes-1",
+     "ch": 7
+    },
+    {
+     "book": "letters-of-cortes-1",
+     "ch": 12
+    },
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 20
+    },
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 22
+    },
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 24
+    }
+   ],
+   "confidence": "high",
+   "why": "His own reports to the king of what he did and why.",
+   "note": "The work stands on the shelf in two volumes, in the English of 1908.",
+   "judged": "2027-01-02",
+   "entry": true
+  },
+  {
+   "work": "letters-of-cortes",
+   "wq": "Q5753862",
+   "part": null,
+   "subject": {
+    "q": "Q828435",
+    "label": "Spanish conquest of the Aztec Empire",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "He led the expedition and reports it while it goes on: the landing and the founding of Veracruz (chapter 7), the march to Mexico, the stay there and the retreat (chapter 12), the siege and the city’s fall (chapter 20). Wikidata dates the conquest from 1519 to 1521, within his life.",
+   "source": [
+    {
+     "book": "letters-of-cortes-1",
+     "ch": 7
+    },
+    {
+     "book": "letters-of-cortes-1",
+     "ch": 12
+    },
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 20
+    },
+    {
+     "wd": "Q7326",
+     "p": "P569"
+    },
+    {
+     "wd": "Q7326",
+     "p": "P570"
+    },
+    {
+     "wd": "Q828435",
+     "p": "P580"
+    },
+    {
+     "wd": "Q828435",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1485,
+     "Q7326",
+     "P569"
+    ],
+    "died": [
+     1547,
+     "Q7326",
+     "P570"
+    ],
+    "start": [
+     1519,
+     "Q828435",
+     "P580"
+    ],
+    "end": [
+     1521,
+     "Q828435",
+     "P582"
+    ],
+    "written": [
+     1526,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The reports of the commander of the conquest, written to the king as it went on.",
+   "note": "The work stands on the shelf in two volumes, in the English of 1908.",
+   "judged": "2027-01-02",
+   "entry": true
+  },
+  {
+   "work": "letters-of-cortes",
+   "wq": "Q5753862",
+   "part": null,
+   "subject": {
+    "q": "Q593267",
+    "label": "Fall of Tenochtitlan",
+    "kind": "happening"
+   },
+   "tag": "primary",
+   "basis": "PART",
+   "flags": [],
+   "evidence": "The Third Letter tells the siege from the building of the brigantines to the taking of the last Mexican ruler, by the commander of the besiegers (chapter 20). Wikidata dates the siege and the fall to 1521, within his life.",
+   "source": [
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 20
+    },
+    {
+     "wd": "Q7326",
+     "p": "P569"
+    },
+    {
+     "wd": "Q7326",
+     "p": "P570"
+    },
+    {
+     "wd": "Q593267",
+     "p": "P580"
+    },
+    {
+     "wd": "Q593267",
+     "p": "P582"
+    }
+   ],
+   "dates": {
+    "born": [
+     1485,
+     "Q7326",
+     "P569"
+    ],
+    "died": [
+     1547,
+     "Q7326",
+     "P570"
+    ],
+    "start": [
+     1521,
+     "Q593267",
+     "P580"
+    ],
+    "end": [
+     1521,
+     "Q593267",
+     "P582"
+    ],
+    "written": [
+     1526,
+     "shelf"
+    ]
+   },
+   "confidence": "high",
+   "why": "The letter on the siege is the account of the man who commanded it.",
+   "note": "The work stands on the shelf in two volumes, in the English of 1908.",
+   "judged": "2027-01-02",
+   "entry": true
+  },
+  {
+   "work": "letters-of-cortes",
+   "wq": "Q5753862",
+   "part": null,
+   "subject": {
+    "q": "Q141791",
+    "label": "Moctezuma II",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The Second Letter tells how he met the ruler at the entry to Mexico, sets down their talk, and tells how he held him prisoner until the ruler’s death in the rising of 1520 (chapter 12).",
+   "source": [
+    {
+     "book": "letters-of-cortes-1",
+     "ch": 12
+    },
+    {
+     "wd": "Q7326",
+     "p": "P569"
+    },
+    {
+     "wd": "Q7326",
+     "p": "P570"
+    },
+    {
+     "wd": "Q141791",
+     "p": "P569"
+    },
+    {
+     "wd": "Q141791",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1485,
+     "Q7326",
+     "P569"
+    ],
+    "died": [
+     1547,
+     "Q7326",
+     "P570"
+    ],
+    "start": [
+     1466,
+     "Q141791",
+     "P569"
+    ],
+    "end": [
+     1520,
+     "Q141791",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "An account of the ruler by the man who met him and held him prisoner.",
+   "note": "The work stands on the shelf in two volumes, in the English of 1908.",
+   "judged": "2027-01-02",
+   "entry": true
+  },
+  {
+   "work": "letters-of-cortes",
+   "wq": "Q5753862",
+   "part": null,
+   "subject": {
+    "q": "Q297050",
+    "label": "Cuauhtémoc",
+    "kind": "person"
+   },
+   "tag": "primary",
+   "basis": "WIT",
+   "flags": [],
+   "evidence": "The Third Letter tells how the last Mexican ruler was taken and brought to him (chapter 20), and the Fifth how he had him hanged on the march to Honduras (chapter 24).",
+   "source": [
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 20
+    },
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 24
+    },
+    {
+     "wd": "Q7326",
+     "p": "P569"
+    },
+    {
+     "wd": "Q7326",
+     "p": "P570"
+    },
+    {
+     "wd": "Q297050",
+     "p": "P569"
+    },
+    {
+     "wd": "Q297050",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1485,
+     "Q7326",
+     "P569"
+    ],
+    "died": [
+     1547,
+     "Q7326",
+     "P570"
+    ],
+    "start": [
+     1495,
+     "Q297050",
+     "P569"
+    ],
+    "end": [
+     1525,
+     "Q297050",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "An account of the last Mexican ruler by the man who fought him, held him and had him put to death.",
+   "note": "The work stands on the shelf in two volumes, in the English of 1908.",
+   "judged": "2027-01-02",
+   "entry": true
+  },
+  {
+   "work": "letters-of-cortes",
+   "wq": "Q5753862",
+   "part": {
+    "ch": 1,
+    "heading": "Biographical Note, Chapter I: Early Days",
+    "by": "Francis Augustus MacNutt",
+    "byq": "Q23017082",
+    "book": "letters-of-cortes-1"
+   },
+   "subject": {
+    "q": "Q7326",
+    "label": "Hernán Cortés",
+    "kind": "person"
+   },
+   "tag": "secondary",
+   "basis": "BORNAFTER",
+   "flags": [],
+   "evidence": "The Biographical Note, in four chapters of which this is the first, is the translator’s life of the author, from older histories and letters; Wikidata gives Francis Augustus MacNutt’s birth as 1863, after Cortés died in 1547.",
+   "source": [
+    {
+     "book": "letters-of-cortes-1",
+     "ch": 1
+    },
+    {
+     "wd": "Q23017082",
+     "p": "P569"
+    },
+    {
+     "wd": "Q7326",
+     "p": "P570"
+    }
+   ],
+   "dates": {
+    "born": [
+     1863,
+     "Q23017082",
+     "P569"
+    ],
+    "end": [
+     1547,
+     "Q7326",
+     "P570"
+    ]
+   },
+   "confidence": "high",
+   "why": "The translator’s introduction is a life of Cortés.",
+   "note": "The life runs on through the three chapters that follow.",
+   "judged": "2027-01-02",
+   "entry": true
+  },
+  {
+   "work": "letters-of-cortes",
+   "wq": "Q5753862",
+   "part": {
+    "ch": 23,
+    "heading": "Fourth Letter, Appendix: Encomienda System",
+    "by": "Francis Augustus MacNutt",
+    "byq": "Q23017082",
+    "book": "letters-of-cortes-2"
+   },
+   "subject": {
+    "q": "Q396287",
+    "label": "encomienda",
+    "kind": "idea"
+   },
+   "tag": "secondary",
+   "basis": "FROMOTHERS",
+   "flags": [],
+   "evidence": "The translator’s appendix to the Fourth Letter tells from older writers how the system grew up, what it did to the peoples put under it, and what Las Casas and the crown did about it.",
+   "source": [
+    {
+     "book": "letters-of-cortes-2",
+     "ch": 23
+    }
+   ],
+   "confidence": "medium",
+   "why": "The appendix is a short history of the system in the islands and in Mexico.",
+   "note": "The appendix is the translator’s, of 1908.",
+   "judged": "2027-01-02",
+   "entry": true
+  },
+  {
    "work": "free-trade",
    "wq": null,
    "part": null,

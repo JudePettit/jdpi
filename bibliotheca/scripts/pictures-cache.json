@@ -6666,6 +6666,27 @@
    "asked": "File:Wealth of Nations title.jpg",
    "at": "2026-12-06T01:42:09.743Z"
   },
+  "File:Weiditz Trachtenbuch 077 Hernan Cortés.jpg": {
+   "page": "https://commons.wikimedia.org/wiki/File:Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg",
+   "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg/500px-Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "thumbwidth": 500,
+   "thumbheight": 674,
+   "width": 1301,
+   "height": 1753,
+   "mime": "image/jpeg",
+   "artist": "Christoph Weiditz the Elder",
+   "credit": "http://dlib.gnm.de/item/Hs22474 (manipuliert, um das Buch in Doppelseiten anzuzeigen)",
+   "licence": "Public domain",
+   "licenceCode": "pd",
+   "licenceUrl": null,
+   "date": "1530s",
+   "object": "Weiditz Trachtenbuch 077 Hernan Cortés",
+   "description": "\"Trachtenbuch\" des Christoph Weiditz, Germanisches Nationalmuseum Nürnberg, Hs. 22474. Bl. 77–78 Ferdinand Cortez (1529) / Christoph Weiditz in seiner Schiffskleidung",
+   "pdSelf": false,
+   "title": "File:Weiditz Trachtenbuch 077 Hernan Cortés.jpg",
+   "asked": "File:Weiditz Trachtenbuch 077 Hernan Cortés.jpg",
+   "at": "2027-01-02T08:10:10.905Z"
+  },
   "File:Wenceslas Hollar - Richard Hooker (State 1).jpg": {
    "page": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Richard_Hooker_(State_1).jpg",
    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Wenceslas_Hollar_-_Richard_Hooker_%28State_1%29.jpg/500px-Wenceslas_Hollar_-_Richard_Hooker_%28State_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7786,6 +7807,12 @@
    "bytes": 62105,
    "type": "image/jpeg",
    "at": "2026-12-25T23:43:42.877Z"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg/500px-Weiditz_Trachtenbuch_077_Hernan_Cort%C3%A9s.jpg": {
+   "status": 200,
+   "bytes": 140191,
+   "type": "image/jpeg",
+   "at": "2027-01-02T08:10:10.905Z"
   },
   "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Karl_Marx_-_Free_Trade_-_tr._Florence_Kelley_%281888%29.djvu/page5-500px-Karl_Marx_-_Free_Trade_-_tr._Florence_Kelley_%281888%29.djvu.jpg": {
    "status": 200,

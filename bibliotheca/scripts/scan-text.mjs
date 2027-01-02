@@ -1400,7 +1400,9 @@ async function scanAlone(entry, { log = [] } = {}) {
   // and _djvu.txt; the cache keeps them under the item's own name)
   const iaFile = (id, name, ext) => `https://archive.org/download/${id}/${encodeURIComponent(name ?? id)}${ext}`;
   const hocr = await fetchTo(iaFile(s.id, s.file, '_hocr.html'), join(CACHE, `${s.id}_hocr.html`));
-  const src = s.witness ? await fetchTo(iaFile(s.witness, s.witnessFile, '_djvu.txt'), join(CACHE, `${s.witness}_djvu.txt`)) : null;
+  // (`prepare`, an entry's own function on the pages: the copies were laid against the scan when it was written, and what the
+  // page image showed stands in it, so the witness is named for the reader and no word is taken from it here)
+  const src = s.witness && !s.prepare ? await fetchTo(iaFile(s.witness, s.witnessFile, '_djvu.txt'), join(CACHE, `${s.witness}_djvu.txt`)) : null;
   // (`second`: another copy, a second witness; the three readings are then put to the vote, voteThree)
   const src2 = s.second ? await fetchTo(iaFile(s.second, s.secondFile, '_djvu.txt'), join(CACHE, `${s.second}_djvu.txt`)) : null;
   const vocab = shelfWords(entry.slug, s.words);
@@ -1413,7 +1415,7 @@ async function scanAlone(entry, { log = [] } = {}) {
   const pairWith = s.pair ? readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))) : null;
   known.count = w => vocab.count.get(letters(w)) || 0;
   const marksWitness = s.witnessPages && !s.pair ? ocrText(readHocr(await fetchTo(iaFile(s.witness, s.witnessFile, '_hocr.html'), join(CACHE, `${s.witness}_hocr.html`))), { ...s, pages: s.witnessPages, marks: null }, { raw: true, known }) : null;
-  const { text: raw, problems, stats } = ocrText(maskParts(readHocr(hocr), s.maskOut), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness, three: src2 && [src, src2], pairWith });
+  const { text: raw, problems, stats } = ocrText(maskParts(s.prepare ? s.prepare(readHocr(hocr)) : readHocr(hocr), s.maskOut), s, { witness: src && witnessWords(src, { from: s.witnessFrom, to: s.witnessTo, drop: s.witnessDrop }), known, restart, log, marksWitness, three: src2 && [src, src2], pairWith });
   let text = raw;
   // (`runOn`: a paragraph the layout parted from its own beginning, a page's turn or a line set in, joins it again: one
   // that opens in a small letter after one with no stop at its end, or that closes a bracket the one before opened; a
@@ -1549,7 +1551,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   if (typed) {
     console.log(`${entry.title}: the typed text has ${typed.words.toLocaleString('en-GB')} words, ${typed.same.toLocaleString('en-GB')} (${(100 * typed.same / typed.words).toFixed(1)}%) as the scan's OCR layer reads them, in the same order`);
     if (process.argv.includes('--log')) console.log(`typed | layer\n${typed.differ.join('\n')}`);
-  } else if (alone) console.log(`${entry.title}: ${stats.same.toLocaleString('en-GB')} words as both scans read them, ${stats.witness} put right from the witness, ${stats.gone} dropped as no words, ${stats.left.toLocaleString('en-GB')} left as the scan reads them`);
+  } else if (alone && !stats) console.log(`${entry.title}: read from its one scan, no word taken from another copy here`);
+  else if (alone) console.log(`${entry.title}: ${stats.same.toLocaleString('en-GB')} words as both scans read them, ${stats.witness} put right from the witness, ${stats.gone} dropped as no words, ${stats.left.toLocaleString('en-GB')} left as the scan reads them`);
   else {
     const [b, n] = stats;
     console.log(`${entry.title}: text ${b.same.toLocaleString('en-GB')} words as both read them, ${b.transcription.toLocaleString('en-GB')} the transcription's, ${b.scan} the scan's; notes ${n.same.toLocaleString('en-GB')}, ${n.transcription.toLocaleString('en-GB')}, ${n.scan}`);

@@ -241,6 +241,10 @@ export const TYPE_OVERRIDES = {
   Q52389: 'idea', Q164142: 'idea', Q193219: 'idea', Q331662: 'idea', Q826716: 'idea', Q831403: 'idea',
   Q1140228: 'idea', Q1821974: 'idea', Q12352799: 'idea', Q120999319: 'idea',
   Q170161: 'topic', Q152507: 'topic',
+  // The ideas MacNutt's Letters of Cortes name (2 January 2027; each item's label and description read in Wikidata that
+  // day): human sacrifice, cannibalism, the encomienda and the repartimiento (systems of labour, as serfdom is above). The
+  // trial of residence, a proceeding at law, stays a topic.
+  Q119094: 'idea', Q396287: 'idea', Q2853058: 'idea', Q2993888: 'idea',
   // The ideas of Mahan's Influence of Sea Power upon History, the Treaty of Versailles and the Fourteen Points (17 December
   // 2026; each item's label and description read in Wikidata that day): maritime power ("sea power"), the blockade,
   // commerce raiding, neutrality, naval strategy, the secret treaty, the right of visit, universal monarchy, war

@@ -897,6 +897,10 @@ const STATED = {
   // chapters are numbered through both, the Preface 0 and the Epilogue 17.
   'my-war-memories-1': { n: range(0, 11), notes: 4, verse: 1, words: [135100, 135300] },
   'my-war-memories-2': { n: range(12, 17), notes: 3, verse: 0, words: [123100, 123300] },
+  // MacNutt's Letters of Cortes (2 January 2027): the English of 1908 from its scans, in the two volumes of the print; the chapters
+  // are numbered through both: the Preface 0, the Biographical Note 1 to 4, then the letters, each with its appendices.
+  'letters-of-cortes-1': { n: range(0, 19), notes: 130, verse: 1, words: [121700, 121850] },
+  'letters-of-cortes-2': { n: range(20, 25), notes: 142, verse: 0, words: [126400, 126550] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },
   // Zola's letter to President Faure: one chapter.
@@ -1225,7 +1229,8 @@ test('form: a book file stores each entity once and a term as its place and key;
   // And Trotsky's My Life and Hobson's Imperialism (26 December 2026).
   // And step 8's card 13.1 (31 December 2026): Bismarck, the Man and the Statesman in its two volumes.
   // And step 8's card 17.1 (1 January 2027): Ludendorff's My War Memories in its two volumes.
-  assert.equal(files.length, 144);
+  // And step 8's card 16.1 (2 January 2027): MacNutt's Letters of Cortes in its two volumes.
+  assert.equal(files.length, 146);
   for (const f of files) {
     const text = readFileSync(join(BOOKS, f), 'utf8'), raw = JSON.parse(text);
     assert.ok(isCompact(raw), `${f}: the stored form`);
@@ -1342,6 +1347,12 @@ test('built: the first and last words of the three books of 16 December 2026, an
   ends('my-war-memories-1', 11, /^I$/, /Weeds, too, grew up and choked what had hitherto been a good crop\.$/);
   ends('my-war-memories-2', 12, /^I$/, /It took place\. Nothing definite was achieved\.$/);
   ends('my-war-memories-2', 17, /^From the end of October events followed one another at an increasing pace\./, /God grant it!$/);
+  ends('letters-of-cortes-1', 0, /^The narrative contained in the Letters of Fernando Cortes is the first/, /^Rome, October, 1907\.$/);
+  ends('letters-of-cortes-1', 7, /^Sent to the Queen Doña Juana, and the Emperor Charles V\./, /^From the Rica Villa de la Vera Cruz, on the tenth July, 1519\.$/);
+  ends('letters-of-cortes-1', 19, /^Montezuma’s assurance to the people/, /he procured the royal protection for his children\.$/);
+  ends('letters-of-cortes-2', 20, /^Sent by Fernando Cortes, Captain and Superior Justice of Yucatan/, /^Fernando Cortes\.$/);
+  ends('letters-of-cortes-2', 24, /^Sacred Catholic Cæsarian Majesty:/, /^Hernando Cortes\.$/);
+  ends('letters-of-cortes-2', 25, /^On August 27, 1529, Fray Juan de Zumarraga/, /during the absence of Cortes in Spain\.$/);
   ends('economic-consequences-of-the-peace', 0, /^Preface$/, /King’s College, Cambridge, November, 1919\.$/);
   ends('economic-consequences-of-the-peace', 1, /^The power to become habituated to his surroundings/, /but may also create a new world\.$/);
   ends('economic-consequences-of-the-peace', 7, /^It is difficult to maintain true perspective in large affairs/, /I dedicate this book\.$/);

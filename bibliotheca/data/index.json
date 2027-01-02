@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T02:39:26.198Z",
+ "generated": "2027-01-02T08:54:14.951Z",
  "books": [
   {
    "slug": "the-prince",
@@ -2638,6 +2638,214 @@
        "name": "English Wikipedia, Stab-in-the-back myth",
        "url": "https://en.wikipedia.org/wiki/Stab-in-the-back_myth",
        "read": "2027-01-01"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "letters-of-cortes-1",
+   "title": "Letters of Cortés, Volume I",
+   "shelf": "books",
+   "author": "Hernán Cortés",
+   "translator": "Francis Augustus MacNutt",
+   "year": 1522,
+   "era": [
+    1519,
+    1526
+   ],
+   "words": 121765,
+   "chapters": 20,
+   "paragraphs": 819,
+   "terms": 2732,
+   "generated": "2027-01-02T08:54:08.992Z",
+   "set": {
+    "slug": "letters-of-cortes",
+    "title": "Letters of Cortés",
+    "volume": 1,
+    "volumes": 2
+   },
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a series of letters to the Spanish monarch Charles V, giving a contemporary account of the conquest from his point of view, in which he justified his actions",
+     "source": {
+      "name": "English Wikipedia, Spanish conquest of the Aztec Empire",
+      "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+      "read": "2027-01-02",
+      "locator": "the section Sources for the conquest of Mesoamerica (revision 1393882231)"
+     }
+    },
+    "facts": [
+     {
+      "text": "Cortés, a Spanish conquistador, is best known for the expedition that led to the Spanish conquest of the Aztec Empire and that brought large parts of what is now mainland Mexico under the King of Castile.",
+      "source": {
+       "name": "English Wikipedia, Hernán Cortés",
+       "url": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The article counts the letters, which he wrote to the king during the campaign in Mexico, as probably the best source on him, and adds that they must be read critically, since their set purpose was to put what he did in a favourable light.",
+      "source": {
+       "name": "English Wikipedia, Hernán Cortés",
+       "url": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The accounts of the conquest, the Spanish and the indigenous alike, have their biases and exaggerations.",
+      "source": {
+       "name": "English Wikipedia, Spanish conquest of the Aztec Empire",
+       "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "His own first letter was considered lost, and the letter of the municipality of Veracruz takes its place.",
+      "source": {
+       "name": "English Wikipedia, Hernán Cortés",
+       "url": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "In the Second Letter (page 218) Cortés tells the king that at Cholula, where he says he forestalled a plot against his men, he shut up the lords of the city and had the crowd near his quarters attacked, and that more than three thousand persons had perished in two hours. The translator’s note (pages 218 and 219) says that “Nothing can excuse the wholesale massacre of a defenceless population taken in a trap”.",
+      "source": {
+       "name": "the book itself (Internet Archive scan lettersofcorts01cortuoft)",
+       "url": "https://archive.org/details/lettersofcorts01cortuoft",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The first wave of smallpox, in 1520, killed five to eight million people.",
+      "source": {
+       "name": "English Wikipedia, Spanish conquest of the Aztec Empire",
+       "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The siege article gives 100,000 to 240,000 killed in the campaign overall, warriors and civilians together, and at least 40,000 Aztec civilians killed and captured.",
+      "source": {
+       "name": "English Wikipedia, Fall of Tenochtitlan",
+       "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The judgements of the introduction, the appendices and the notes are the translator’s, of his own day: he signed the Preface at Rome in October 1907.",
+      "source": {
+       "name": "the book itself (Internet Archive scan lettersofcorts01cortuoft)",
+       "url": "https://archive.org/details/lettersofcorts01cortuoft",
+       "read": "2027-01-02"
+      }
+     }
+    ]
+   },
+   "positionNone": "applies-none"
+  },
+  {
+   "slug": "letters-of-cortes-2",
+   "title": "Letters of Cortés, Volume II",
+   "shelf": "books",
+   "author": "Hernán Cortés",
+   "translator": "Francis Augustus MacNutt",
+   "year": 1522,
+   "era": [
+    1519,
+    1526
+   ],
+   "words": 126469,
+   "chapters": 6,
+   "paragraphs": 568,
+   "terms": 1876,
+   "generated": "2027-01-02T08:54:13.606Z",
+   "set": {
+    "slug": "letters-of-cortes",
+    "title": "Letters of Cortés",
+    "volume": 2,
+    "volumes": 2
+   },
+   "context": {
+    "kind": "sensitive",
+    "decided": "BI-32",
+    "lawChecked": null,
+    "describedAs": {
+     "text": "a series of letters to the Spanish monarch Charles V, giving a contemporary account of the conquest from his point of view, in which he justified his actions",
+     "source": {
+      "name": "English Wikipedia, Spanish conquest of the Aztec Empire",
+      "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+      "read": "2027-01-02",
+      "locator": "the section Sources for the conquest of Mesoamerica (revision 1393882231)"
+     }
+    },
+    "facts": [
+     {
+      "text": "Cortés, a Spanish conquistador, is best known for the expedition that led to the Spanish conquest of the Aztec Empire and that brought large parts of what is now mainland Mexico under the King of Castile.",
+      "source": {
+       "name": "English Wikipedia, Hernán Cortés",
+       "url": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The article counts the letters, which he wrote to the king during the campaign in Mexico, as probably the best source on him, and adds that they must be read critically, since their set purpose was to put what he did in a favourable light.",
+      "source": {
+       "name": "English Wikipedia, Hernán Cortés",
+       "url": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The accounts of the conquest, the Spanish and the indigenous alike, have their biases and exaggerations.",
+      "source": {
+       "name": "English Wikipedia, Spanish conquest of the Aztec Empire",
+       "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The Third Letter (page 126) reckons that, when the city of Mexico fell, more than fifty thousand of its people had perished from the salt water they drank, from starvation and from pestilence. The translator’s appendix (page 153) adds Cortés’s figure of 67,000 killed in the last three assaults, and sets beside it Ixtlilxochitl’s, written from the Mexican standpoint, of 240,000 dead from all causes.",
+      "source": {
+       "name": "the book itself (Internet Archive scan lettersofcorts02cortuoft)",
+       "url": "https://archive.org/details/lettersofcorts02cortuoft",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "Cortés reports that captives of a rising were made slaves, branded and sold by auction (Fourth Letter, page 166), and that he had Quauhtemotzin, whom the translator names the last of the Aztec sovereigns, hanged on a charge of conspiracy (Fifth Letter, page 262). The translator’s note to that page calls the hanging “the blackest deed of his life”.",
+      "source": {
+       "name": "the book itself (Internet Archive scan lettersofcorts02cortuoft)",
+       "url": "https://archive.org/details/lettersofcorts02cortuoft",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The first wave of smallpox, in 1520, killed five to eight million people.",
+      "source": {
+       "name": "English Wikipedia, Spanish conquest of the Aztec Empire",
+       "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The siege article gives 100,000 to 240,000 killed in the campaign overall, warriors and civilians together, and at least 40,000 Aztec civilians killed and captured.",
+      "source": {
+       "name": "English Wikipedia, Fall of Tenochtitlan",
+       "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+       "read": "2027-01-02"
+      }
+     },
+     {
+      "text": "The judgements of the appendices and the notes are the translator’s, of his own day: he signed the Preface, which stands in volume I, at Rome in October 1907.",
+      "source": {
+       "name": "the book itself (Internet Archive scan lettersofcorts01cortuoft)",
+       "url": "https://archive.org/details/lettersofcorts01cortuoft",
+       "read": "2027-01-02"
       }
      }
     ]

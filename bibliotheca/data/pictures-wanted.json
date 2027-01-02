@@ -1787,6 +1787,22 @@
           "died": [{ "name": "Hugo Vogel", "year": 1934, "source": "https://www.wikidata.org/wiki/Q1635814" }],
           "motion": { "kind": "pan", "from": [40, 50, 1.06], "to": [60, 45, 1.12], "seconds": 26 } }
       ]
+    },
+    "letters-of-cortes-1": {
+      "pictures": [
+        { "id": "cortes-weiditz-1529", "place": "front", "file": "File:Weiditz Trachtenbuch 077 Hernan Cortés.jpg", "basis": "pd-art",
+          "alt": "Christoph Weiditz’s coloured drawing of Hernán Cortés in his costume book, with the year 1529 written above him in German: a bearded man in a dark cap, doublet and hose stands with one hand at his belt and holds with the other a large painted shield of arms that rests on the grass",
+          "died": [{ "name": "Christoph Weiditz", "year": 1559, "source": "https://www.wikidata.org/wiki/Q828775" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 45, 1.12], "seconds": 26 } }
+      ]
+    },
+    "letters-of-cortes-2": {
+      "pictures": [
+        { "id": "cortes-weiditz-1529", "place": "front", "file": "File:Weiditz Trachtenbuch 077 Hernan Cortés.jpg", "basis": "pd-art",
+          "alt": "Christoph Weiditz’s coloured drawing of Hernán Cortés in his costume book, with the year 1529 written above him in German: a bearded man in a dark cap, doublet and hose stands with one hand at his belt and holds with the other a large painted shield of arms that rests on the grass",
+          "died": [{ "name": "Christoph Weiditz", "year": 1559, "source": "https://www.wikidata.org/wiki/Q828775" }],
+          "motion": { "kind": "pan", "from": [50, 30, 1.04], "to": [50, 45, 1.12], "seconds": 26 } }
+      ]
     }
   },
   "refused": [

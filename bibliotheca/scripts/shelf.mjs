@@ -28,6 +28,7 @@ import { NEUILLY_FIX } from './treaty-of-neuilly.mjs';
 import { SEVRES_FIX } from './treaty-of-sevres.mjs';
 import { CODE_LAYOUT } from './code-napoleon.mjs';
 import { ludendorffEntry } from './ludendorff-memories.mjs';
+import { cortesEntry } from './cortes-letters.mjs';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 export const DATA = join(ROOT, 'bibliotheca', 'data');
@@ -17913,6 +17914,17 @@ export const SHELF = [
       ...at('democracy', null, 'c12-p250'),
     },
   }),
+  /* Cortés's letters to Charles V, 1519 to 1526, in MacNutt's English of 1908: one work in the two volumes it was printed in, tied by `set`
+     (card 16.1, 2 January 2027). Each volume is read from its scan; the pages, the mends, the rights finding, the context mark and the entry
+     itself, which the two share, are in cortes-letters.mjs and cortes-words.mjs. */
+  cortesEntry(1, {
+    decisions: {
+    },
+  }),
+  cortesEntry(2, {
+    decisions: {
+    },
+  }),
   {
     // Marx's speech on the question of free trade, given in French at Brussels on 9 January 1848, in the first English
     // translation, Florence Kelley Wischnewetzky's (Boston, 1888), with Engels's preface to it, as English Wikisource
@@ -21223,6 +21235,8 @@ const DEATH_SOURCES = {
   // Card 11.5 (1 January 2027): the translator of the Code Napoleon, by the attribution of later books.
   'a Barrister of the Inner Temple, named by later books as George Spence': 'Dictionary of National Biography, volume 53 (1898), page 335, George Spence, by J. M. Rigg: born 1787, died 12 December 1850 (Wikisource, page 341 of its scan); English Wikipedia, George Spence (MP) (revision 1274891040), gives the same; both read 1 January 2027',
   'Erich Ludendorff': `${wdLater('Q58579', 1937, '1 January 2027')} (20 December 1937); English Wikipedia, Erich Ludendorff, revision 1393693479, gives 20 December 1937, read the same day`,
+  'Hernán Cortés': `${wdLater('Q7326', 1547, '2 January 2027')} (2 December 1547); English Wikipedia, Hernán Cortés, revision 1393796863, gives 2 December 1547, read the same day`,
+  'Francis Augustus MacNutt': `${wdLater('Q23017082', 1927, '2 January 2027')}; English Wikipedia, Francis Augustus MacNutt, revision 1354026453, gives 30 December 1927, read the same day`,
   'John, King of England': `${wdLater('Q129308', 1216, '23 December 2026')} (19 October 1216, through the cast's Wikidata client); English Wikipedia, John, King of England (revision 1386781706), the lead and the infobox: Christmastide 1166/7 – 19 October 1216, read the same day`,
   'W. S. McKechnie': 'English Wikipedia, William Sharp McKechnie (revision 1390048734), the lead and the infobox: 2 September 1863 – 2 July 1930; '
     + 'Wikisource, Author:William Sharp McKechnie (revision 10804589), gives 1930; both read 23 December 2026',

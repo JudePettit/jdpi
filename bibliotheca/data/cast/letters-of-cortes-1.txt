@@ -1,0 +1,679 @@
+Letters of Cortés, Volume I: the cast — 486 names the lake does not know, seen at least twice (Wikidata: 0 requests, 3576 answers from the cache)
+  resolved 196 into 157 records: 146 auto (fed to the lake), 11 review (fed once a human flips them); 196 unresolved; 94 skipped by the overrides
+  threshold 0.75; 228 overrides; era 1519–1526, names bound to 1526 (1522 for a name only a note uses)
+
+Auto: fed to the lake: 146
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.87  Q7326      person       1485–1547   Cortes (354) + Fernando Cortes, FERNANDO CORTE  Hernán Cortés — Spanish conquistador
+  0.63  Q36747     null                     Indians (223) + Indian                          indigenous peoples of the Americas — peoples indigenous to the Western Hemisphere
+  0.83  Q141791    person       1466–1520   Montezuma (214) + Montezuma II                  Moctezuma II — 9th tlatoani of Tenochtitlan and ruler of the Aztec Triple Alliance (1466-1520)
+  0.73  Q310566    person       1465–1524   Diego Velasquez (83)                            Diego Velazquez de Cuéllar — Spanish military officer and first ruler of Cuba
+  0.87  Q315795    person       1492–1584   Bernal Diaz (74) + Bernal Diaz del Castillo, B  Bernal Díaz del Castillo — Spanish conquistador
+  0.91  Q40524     person       1470–1528   Narvaez (66) + Panfilo de Narvaez               Pánfilo de Narváez — Spanish conquistador and soldier in the Americas
+  0.60  Q173270    place        1519–       Vera Cruz (56)                                  Veracruz — town in Veracruz Municipality, State of Veracruz, Mexico
+  0.83  Q721423    person       1511–1564   Gomara (42) + Francisco Lopez de Gomara, FRANC  Francisco López de Gómara — Spanish historian
+  0.72  Q2047652   polity                   Texcoco (40) + Tezcuco                          Texcoco — pre-Columbian city-state
+  0.87  Q130978    place                    Yucatan (37)                                    Yucatán Peninsula — peninsula in Central America
+  0.62  Q11259243  person       1816–1881   Orozco y Berra (36)                             Manuel Orozco y Berra — Mexican historian (1816-1881)
+  0.99  Q12542     polity       1200–1523   Aztec (34) + Aztecs                             Aztec — ethnic groups of central Mexico and their civilization
+  0.71  Q614072    polity       1348–1520   Tlascala (34) + Tascaltecal, Tascalteca         Tlaxcala — Nahua state
+  0.83  Q7380613   place                    Churultecal (32) + Cholula                      Cholula — important city of pre-Columbian Mesoamerica
+  0.80  Q230314    person                   Marina (31) + Doña Marina, Malintzin            La Malinche — Nahua woman who was the interpreter, advisor, and intermediary to Hernán Cortés
+  0.91  Q13695     polity       1325–1521   Temixtitan (30) + Tenochtitlan, Mexico-Tenocht  Tenochtitlan — former city-state in the Valley of Mexico
+  0.57  Q1442029   person       1731–1787   Clavigero (26)                                  Francisco Javier Clavijero — mesoamericanist, 1731-1787
+  0.54  Q187897    null         650–1168    Toltecs (24) + Toltec                           Tolteca — pre-columbian civilization in Tula, Hidalgo, Mexico
+  0.63  Q586657    place                    Island of Fernandina (22) + Fernandina          Cuba — island in the Caribbean
+  0.62  Q1053364   place                    Cempoal (20)                                    Cempoala — Mesoamerican archaeological site in Veracruz, Mexico
+  0.90  Q7322      person       1450–1506   Columbus (20) + Christopher Columbus            Christopher Columbus — Italian navigator, explorer, and colonist (1451–1506)
+  0.73  Q20119933  place                    Cozumel (20) + Island of Cozumel                Cozumel Island — island in Quintana Roo, Mexico
+  0.74  Q207416    person       1474–1566   Las Casas (20)                                  Bartolomé de las Casas — Spanish Dominican friar, historian, and social reformer (1474–1566)
+  0.56  Q919967    person       1478–1557   Oviedo (20)                                     Gonzalo Fernández de Oviedo y Valdés — Spanish naturalist and historian (1478–1557)
+  0.85  Q8717      place                    Seville (20)                                    Seville — municipality of Andalusia, Spain
+  0.77  Q179818    null                     Quetzalcoatl (17)                               Quetzalcoatl — deity in Mesoamerican culture and literature
+  0.91  Q25277     place                    Hispaniola (16)                                 Hispaniola — island in the Caribbean
+  0.70  Q45914     polity                   Maya (16) + Mayas                               Maya people — Mesoamerican ethnic group
+  0.79  Q2574259   person       1494–1520   Cacamazin (15) + Cacamatzin                     Cacamatzin — King of Texcoco
+  0.79  Q117040    place        1514–       Santiago (15)                                   Santiago de Cuba — city in Cuba
+  0.82  Q1140671   polity                   Tacuba (15) + Tlacopan                          Tlacopan — Mesoamerican city-state
+  0.84  Q32500     person       1500–1558   Charles V (14) + Emperor Charles V              Charles V, Holy Roman Emperor — Holy Roman Emperor from 1519 to 1556 (1500–1558)
+  0.87  Q3926949   person       –1519       Qualpopoca (14) + Quauhpopoca                   Qualpopoca — Aztec administrator and military officer
+  0.74  Q356785    person       1475–1518   Francisco Fernandez de Cordoba (13) + Francisc  Francisco Hernández de Cordoba — conquistador, explorer
+  0.71  Q828       place                    New World (13) + America                        Americas — North America and South America taken together as a single continent or landmass
+  0.91  Q925893    person       1475–1523   Francisco de Garay (12)                         Francisco de Garay — Spanish explorer
+  0.33  Q266443    person       1557–1624   Torquemada (12)                                 Juan de Torquemada — Spanish scholar 1557-1624
+  0.91  Q34820     place        1496–       San Domingo (11)                                Santo Domingo — capital of the Dominican Republic
+  0.70  Q2682937   person       1508–1565   Francisco de Montejo (10) + Montejo             Francisco de Montejo — Spanish explorer
+  0.39  Q1396999   person       1569–1650   Ixtlilxochitl (10)                              Fernando de Alva Cortés Ixtlilxóchitl — Novohispanic Mexican historian (1569-1650)
+  0.84  Q65174022  person       1450–1520   Maxixcatzin (10) + Magiscatzin                  Maxixcatzin — Tlaxcaltec noble
+  0.83  Q2656      place                    Palermo (10)                                    Palermo — capital of Sicily, Italy
+  0.93  Q210900    person       1486–1541   Pedro de Alvarado (10)                          Pedro de Alvarado — Spanish conquistador, explorer and condottiero
+  0.55  Q379972    person       1499–1590   Sahagun (10)                                    Bernardino de Sahagún — ca. 1499-1590, Spanish mesoamericanist, evangelizador, fraile franciscano,
+  0.59  Q1028779   person       1478–1526   Ayllon (9) + Lucas Vasquez de Ayllon            Lucas Vázquez de Ayllón — Spanish explorer
+  0.60  Q379970    person       1484–1521   Xicotencatl (9)                                 Xicotencatl II — Tlaxcaltec prince
+  0.87  Q551554    person       1489–1531   Jeronimo de Aguilar (8) + Geronimo de Aguilar   Jerónimo de Aguilar — Friar, conquistador
+  0.45  Q1474312   null         1374–       Jeronymite Fathers (8) + Jeronymites            Order of Saint Jerome — Catholic religious order
+  0.66  Q26722     person       1490–1527   Juan de Grijalba (8) + Captain Juan de Grijalb  Juan de Grijalva — Spanish conquistador (1490-1527)
+  0.60  Q23984122  place                    Medellin (8)                                    Medellín — town in the province of Badajoz in Spain, capital of the homonymous municipality
+  0.63  Q622030    place        1322–       Palos (8)                                       Palos de la Frontera — municipality in Huelva, Spain
+  0.68  Q2839260   person       1495–1526   Puertocarrero (8) + Alonzo Hernandez Puertocar  Alonso Hernández Puertocarrero — Spanish conquistador
+  0.69  Q796925    null         1337–1473   Tlatelolco (8)                                  Tlatelolco — pre-Columban city (altepetl) in Mexico
+  0.88  Q46        place                    Europe (7)                                      Europe — terrestrial continent located in north-western Eurasia
+  0.96  Q90        place        300 BC–     Paris (7)                                       Paris — capital of France
+  0.42  Q9283157   null                     residencia (7)                                  Trial of residence — Spanish judicial procedure
+  0.69  Q2889246   person       1498–1561   Andres de Tapia (6)                             Andrés de Tapia — Spanish captain
+  0.74  Q21711020  person       –1522       Catalina Xuarez (6)                             Catalina Suárez Marcayda — Spanish woman of the 16th-century
+  0.66  Q1072137   null                     Chichimeca (6) + Chichimecas                    Chichimeca — ethnic group
+  0.81  Q452379    person       1479–1526   Diego Columbus (6)                              Diego Columbus — Spanish governor of the Indies and son of Christopher Columbus
+  0.71  Q8810      place                    Granada (6)                                     Granada — municipality and capital of the province of Granada, Spain
+  0.48  Q119094    null                     human sacrifices (6)                            human sacrifice — offering of a human being to a god or goddess in tribute, as an act of repentanc
+  0.84  Q532539    person       1482–1568   Motolinia (6) + MOTOLINIA                       Toribio de Benavente — Spanish Friar Minor, Catholic missionar in Mexico, Novohispanic mesoamerica
+  0.70  Q163381    person       1457–1526   Peter Martyr (6) + PETER MARTYR                 Peter Martyr d'Anghiera — Italo-Spanish historian and diplomat
+  0.86  Q8356      place        1072–       Valladolid (6)                                  Valladolid — municipality of the Province of Valladolid in Spain
+  0.84  Q641       polity       421–        Venice (6)                                      Venice — capital city of Veneto, Italy
+  0.83  Q9580      place        884–        Burgos (5)                                      Burgos — municipality in Castile and Leon, Spain
+  0.86  Q911242    person       1480–1532   Diego de Ordaz (5) + Diègo de Ordaz             Diego de Ordaz — Spanish explorer
+  0.70  Q7325      null                     Jews (5)                                        Jewish people — ethnoreligious group from the Levant
+  0.63  Q1333486   person       1490–1544   Nuñez de Guzman (5)                             Nuño de Guzmán — Spanish conqueror
+  0.66  Q1308854   battle       1520–1520   Sorrowful Night (5)                             La Noche Triste — important event during the Spanish Conquest of Mexico, wherein Hernán Cortés, hi
+  0.85  Q15        place                    Africa (4)                                      Africa — continent
+  0.84  Q610569    person       1482–1600   Anton de Alaminos (4)                           Antón de Alaminos — Spanish navigator and explorer
+  0.57  Q1066666   person       1814–1874   Brasseur de Bourbourg (4)                       Charles Étienne Brasseur de Bourbourg — French Mesoamericanist (1814–1874)
+  0.65  Q2853058   null                     cannibalism (4)                                 human cannibalism — practice of humans eating the flesh or internal organs of other human beings
+  0.26  Q2116002   person       1613–1665   Cogolludo (4)                                   Diego López de Cogolludo — Spanish historian of Mexico (1613-1665)
+  0.66  Q828435    war          1519–1521   conquest of Mexico (4)                          Spanish conquest of the Aztec Empire — 16th-century Spanish invasion of Mesoamerica
+  0.87  Q550491    person       1487–1524   Cristobal de Olid (4)                           Cristóbal de Olid — Spanish conquistador
+  0.87  Q315628    person       1476–1520   Cuitlahuac (4)                                  Cuitláhuac — Tlatoani of Tenochtitlan (1476-1638)
+  0.34  Q396287    null                     encomiendas (4)                                 encomienda — labour system used in various former Spanish colonial territories
+  0.45  Q531056    person       1470–1530   Estrada (4)                                     Alonso de Estrada — Spanish colonial administrator
+  0.79  Q165005    organisation 1209–       Franciscan (4) + Franciscans                    Franciscans — from 1517, group of three religious orders within the Catholic Church
+  0.42  Q2063108   person       1809–1897   Gayangos (4)                                    Pascual de Gayangos y Arce — Spanish scholar and orientalist (1809–1897)
+  0.85  Q1374269   person       1497–1528   Gonzalo de Sandoval (4)                         Gonzalo de Sandoval — Spanish conquistador
+  0.64  Q378235    person       1440–1531   Pedrarias de Avila (4)                          Pedro Arias Dávila — Royal Governor of Panama (c.1440-1531)
+  0.75  Q44741     person       1478–1541   Pizarro (4)                                     Francisco Pizarro — Spanish conquistador who conquered the Inca Empire
+  0.66  Q297050    person       1495–1525   Quauhtemotzin (4)                               Cuauhtémoc — tlatoani of Tenochtitlan
+  0.71  Q15695     place                    Salamanca (4)                                   Salamanca — city in Castile and León, Spain
+  0.78  Q10305     place                    Saragossa (4)                                   Zaragoza — municipality in the autonomous community of Aragon, Spain
+  0.72  Q5836      place                    Toledo (4)                                      Toledo — municipality in central Spain
+  0.87  Q81398     place        1520–       Acapulco (3)                                    Acapulco — municipal seat of Acapulco, State of Guerrero, Mexico
+  0.87  Q3561      place        944–        Algiers (3)                                     Algiers — capital city of Algeria
+  0.50  Q19080     person       1475–1519   Balboa (3)                                      Vasco Núñez de Balboa — Spanish explorer, governor, and conquistador
+  0.33  Q2748811   person       1832–1918   Bancroft (3)                                    Hubert Howe Bancroft — American historian and ethnologist (1832–1918)
+  0.52  Q442901    person       1468–1548   Bishop Zumarraga (3)                            Juan de Zumárraga — Archbishop of Mexico
+  0.71  Q27611     place                    Central America (3)                             Central America — subregion of the Americas
+  0.79  Q1631311   place                    Cuellar (3)                                     Cuéllar — town in Spain
+  0.68  Q15098     place                    Cuenca (3)                                      Cuenca — municipality and capital of the province of Cuenca, Spain
+  0.87  Q1563      place        1515–       Havana (3)                                      Havana — capital and largest city of Cuba
+  0.79  Q219412    war                      Huitzilopochtli (3)                             Huitzilopochtli — deity in Aztec mythology
+  0.62  Q3808593   person       1825–1894   Joaquin Garcia Icazbalceta (3)                  Joaquín García Icazbalceta — Mexican academic (1825-1894)
+  0.78  Q95596033  person       1504–1578   Juan Xuarez (3)                                 Juan Xuárez
+  0.64  Q8757      place                    La Coruña (3)                                   A Coruña — city and municipality in the province of A Coruña, Galicia, Spain
+  0.76  Q2634      place                    Naples (3)                                      Naples — capital city of Campania, Italy
+  0.83  Q720589    person       1451–1511   Nicolas de Ovando (3)                           Nicolás de Ovando — Spanish explorer, colonial governors
+  0.85  Q345       person       18 BC–48    Our Lady (3)                                    Mary — mother of Jesus Christ
+  0.45  Q181157    null                     Popocatapetl (3)                                Popocatépetl — North American volcano
+  0.45  Q2568485   person       1500–1550   Prince Ixtlilxochitl (3)                        Ixtlilxóchitl II — Aztec noble
+  0.78  Q756797    war                      Tezcatlipoca (3)                                Tezcatlipoca — deity
+  0.70  Q1607442   place                    Acolhuacan (2)                                  Acolhuacan — pre-Columbian province in the east of the Valley of Mexico
+  0.81  Q351758    person       1450–1502   Ahuitzotl (2)                                   Ahuitzotl — 8th tlatoani of Tenochtitlan and ruler of the Aztec Triple Alliance
+  0.79  Q351751    person       1449–1481   Axayacatl (2)                                   Axayacatl — 6th tlatoani of Tenochtitlan and ruler of the Aztec Triple Alliance
+  0.75  Q1492      place                    Barcelona (2)                                   Barcelona — city in Catalonia, Spain
+  0.84  Q1841      organisation 33–         Catholic Faith (2)                              Catholicism — Christian doctrine professed by the Catholic Church
+  0.83  Q302       person       7 BC–30     Christ (2)                                      Jesus Christ — central figure of Christianity (c. 6 or 4 BC – AD 30 or 33)
+  0.57  Q1622240   person       –1525       Coanococh (2)                                   Coanacoch — Ruler of Texcoco
+  0.77  Q16869     place        330–1922    Constantinople (2)                              Constantinople — capital of the Eastern Roman, Latin and Ottoman Empires, currently Istanbul, Turk
+  0.77  Q5186539   person       1500–1600   Cristobal de Tapia (2)                          Cristóbal de Tapia — 2nd Governor of New Spain
+  0.83  Q379672    person       1524–1579   Diego de Landa (2)                              Diego de Landa — Spanish Bishop of Yucatán (1524-1579)
+  0.60  Q593267    battle       1521–1521   fall of Mexico (2)                              Fall of Tenochtitlan — capture and fall of Tenochtitlan by the Spanish Empire
+  0.66  Q157070    polity       866–1797    Flanders (2)                                    County of Flanders — county and historic territory in the Low Countries
+  0.76  Q5868012   person       1401–1520   Francisco de Morla (2)                          Francisco de Morla
+  0.82  Q715754    person       1501–1540   Francisco de Ulloa (2)                          Francisco de Ulloa — Spanish explorer
+  0.55  Q5721453   person       1484–1524   Fray Bartolomé de Olmedo (2)                    Bartolomé de Olmedo — Spanish priest
+  0.79  Q38060     polity                   Gaul (2)                                        Gaul — historical region of Western Europe inhabited by Celtic tribes
+  0.59  Q318699    person       1453–1515   Gonsalvo de Cordoba (2)                         Gonzalo Fernández de Córdoba — Spanish general (1453-1515)
+  0.81  Q540324    person       1479–1512   Hatuey (2)                                      Hatuey — hispaniolan Cacique (died 1512)
+  0.87  Q43173     organisation 1184–       Inquisition (2)                                 Inquisition — religious procedure in the ancient régime to persecute those not aligned with Cathol
+  0.56  Q323254    person       1500–1520   Juan Velasquez (2)                              Juan Velázquez de León — Spanish explorer
+  0.60  Q768072    null                     Kukulcan (2)                                    Kukulkan — serpent deity in Mesoamerican mythology
+  0.78  Q6701006   person       –1526       Luis Ponce de Leon (2)                          Luis Ponce de León — Governor of New Spain
+  0.77  Q693913    place                    Medina del Campo (2)                            Medina del Campo — city of Spain in Valladolid province
+  0.61  Q169260    null                     Moors (2)                                       Moors — an exonym used in European languages to designate primarily the Muslim populations of Nort
+  0.55  Q238147    place                    Orizaba (2)                                     Pico de Orizaba — highest mountain and volcano in Mexico
+  0.86  Q181427    place        226 BC–     Palenque (2)                                    Palenque — former Maya city state in southern Mexico
+  0.76  Q67442251  person       1518–1521   Pedro Barba (2)                                 Pedro Barba — Spanish explorer and soldier
+  0.73  Q185974    person       1460–1521   Ponce de Leon (2)                               Juan Ponce de León — Spanish explorer and conquistador
+  0.62  Q108316    person       1431–1503   Pope Alexander (2)                              Alexander VI — pope of the Catholic Church 1492–1503 from the Borgia family (1430/32-1503)
+  0.63  Q171136    person       1479–1555   Queen Doña Juana (2)                            Juana I of Castile — Queen of Castile from 1504 and of Aragon from 1516
+  0.79  Q778550    person       1320–1426   Tezozomoc (2)                                   Tezozomoc — Ruler of Azcapotzalco (1320-1426)
+  0.75  Q286004    place                    Tordesillas (2)                                 Tordesillas — town and municipality in the province of Valladolid, Castile and León, central Spain
+  0.85  Q1419      person       9–79        Vespasian (2)                                   Vespasian — ninth Roman Emperor and founder of the Flavian dynasty (69–79)
+  0.86  Q1741      polity       100 BC–     Vienna (2)                                      Vienna — capital of and state in Austria
+  0.57  Q732535    person       1500–1522   Xicotencatl, lord of Titzatlan (2)              Xicotencatl I — Tlaxcaltec ruler
+  0.53  Q3636381   battle       1519–       battle of Ceutla (1)                            Battle of Centla
+  0.34  Q2993888   null                     repartimientos (1)                              repartimiento — system of forced labour historically imposed by the Spanish Empire upon indigenous
+
+Review: not fed until a human flips them (overrides): 11
+  conf  qid        type         dates       name (mentions) + other forms                  label — description
+  0.92  Q726664    place        1327–       Orozco (32)                                     Orozko — municipality of Spain
+        the name is one of its aliases; 1327–, in the era 1519–1526; 38 sitelinks; 32 mentions; next: Q11259243 Manuel Orozco y Berra; held: a one-word name for an item known to 38 sites
+  0.69  Q1405      person       63 BC–14    Cæsar (4) + Julius Cæsar                        Augustus — first emperor of the Roman Empire and founder of the Julio-Claudian dynasty
+        the name’s words are in its name; 63 BC–14, before the era; 248 sitelinks; 2 mentions; next: Q1048 Julius Caesar; also as Julius Cæsar (2)
+  0.66  Q828435    war          1519–1521   Conquista de Mexico (4)                         Spanish conquest of the Aztec Empire — 16th-century Spanish invasion of Mesoamerica
+        only the start of its name matches; 1519–1521, in the era 1519–1526; 44 sitelinks; 4 mentions; no other candidate; held: only the start of its name matches
+  0.53  Q11259243  person       1816–1881   Manuel Orozco (3)                               Manuel Orozco y Berra — Mexican historian (1816-1881)
+        the name’s words are in its name; first dated 1816, after 1526; 6 sitelinks; 3 mentions; no other candidate
+  0.72  Q19080     person       1475–1519   Nuñez (3)                                       Vasco Núñez de Balboa — Spanish explorer, governor, and conquistador
+        the name is one word of its name; 1475–1519, in the era 1519–1526; 61 sitelinks; 3 mentions; no other candidate
+  0.46  Q653884    place                    Castilian (2)                                   Hispanic America — countries in the Americas with predominantly Spanish-speaking populations
+        the name is one word of its name; undated; 45 sitelinks; 2 mentions; next: Q2301372 Kingdom of Toledo; held: Q2301372 Kingdom of Toledo is close behind
+  0.65  Q32500     person       1500–1558   Charles the Fifth (2)                           Charles V, Holy Roman Emperor — Holy Roman Emperor from 1519 to 1556 (1500–1558)
+        the name’s words are in its name; 1500–1558, in the era 1519–1526; 128 sitelinks; 2 mentions; next: Q167782 Charles V of France; held: Q167782 Charles V of France is close behind
+  0.85  Q1489      place        1521–       City of Mexico (2)                              Mexico City — capital and largest city of Mexico
+        the name is one of its aliases; 1521–, in the era 1519–1526; 261 sitelinks; 2 mentions; no other candidate; held: "Mexico" tags Q96 in the book now
+  0.63  Q207416    person       1474–1566   Fray Bartolomé de Las Casas (2)                 Bartolomé de las Casas — Spanish Dominican friar, historian, and social reformer (1474–1566)
+        only the start of its name matches; 1474–1566, in the era 1519–1526; 71 sitelinks; 2 mentions; no other candidate; held: only the start of its name matches
+  0.69  Q49        place                    North America (2)                               North America — continent in the Americas
+        the name is its label; undated; 305 sitelinks; 2 mentions; next: Q828 Americas
+  0.68  Q125445913 person       –1550       Vasco Porcallo (2)                              Vasco Porcallo de Figueroa — Spanish conquistador
+        the name’s words are in its name; 1480–1550, in the era 1519–1526; 2 sitelinks; 2 mentions; no other candidate
+
+Book-only names: 10, names the lake does not get as aliases, since they would tag the man in every book (given names, alone or after a regnal title, that Wikidata does not give him) or are the book's sense alone (the overrides' "local": a title, a name other books give other men); their entities are fed, and these shelf decisions (shelf.mjs, decisions) give the names to them in this book:
+  "Cortes": 'Q7326', // Hernán Cortés (in the shelf)
+  "Tlascala": 'Q614072', // Tlaxcala (in the shelf)
+  "Fernandina": 'Q586657', // Cuba (in the shelf)
+  "New World": 'Q828', // Americas (in the shelf)
+  "America": 'Q828', // Americas
+  "Xicotencatl": 'Q379970', // Xicotencatl II (in the shelf)
+  "Bancroft": 'Q2748811', // Hubert Howe Bancroft
+  "Our Lady": 'Q345', // Mary (in the shelf)
+  "Popocatapetl": 'Q181157', // Popocatépetl (in the shelf)
+  "Pope Alexander": 'Q108316', // Alexander VI
+
+Skipped by the overrides: 94
+  "Spanish" (75) → Q828435 Spanish conquest of the Aztec Empire: in this book the name is not the run's pick (2 January 2027)
+  "Berra" (37) → Q95091 Berra: in this book the name is not the run's pick (2 January 2027)
+  "Mexican" (34) → Q12630 Gulf of Mexico: in this book the name is not the run's pick (2 January 2027)
+  "Grijalba" (30) → Q1650272 Grijalba: in this book the name is not the run's pick (2 January 2027)
+  "Martin" (23) → Q27001 Martin: in this book the name is not the run's pick (2 January 2027)
+  "St" (22) → Q345 Mary: in this book the name is not the run's pick (2 January 2027)
+  "Casas" (17) → Q207416 Bartolomé de las Casas: in this book the name is not the run's pick (2 January 2027)
+  "Doña Catalina" (17) → Q5758124 Catalina Fernández de Córdoba y Enríquez: in this book the name is not the run's pick (2 January 2027)
+  "Alvarado" (14) → Q1575371 Alvarado: in this book the name is not the run's pick (2 January 2027)
+  "English" (13) → Q34640 English Channel: in this book the name is not the run's pick (2 January 2027)
+  "Spaniard" (13) → Q6348379 ambassador of Spain: in this book the name is not the run's pick (2 January 2027)
+  "Anáhuac" (11) → Q204982 Anahuac: in this book the name is not the run's pick (2 January 2027)
+  "His Majesty" (11) → Q62378 Tower of London: in this book the name is not the run's pick (2 January 2027)
+  "American" (10) → Q49 North America: in this book the name is not the run's pick (2 January 2027)
+  "Darien" (9) → Q2355352 Darien: in this book the name is not the run's pick (2 January 2027)
+  "Panuco" (8) → Q1893265 Pánuco River: in this book the name is not the run's pick (2 January 2027)
+  "Aguilar" (7) → Q2425071 Aguilar: in this book the name is not the run's pick (2 January 2027)
+  "Juan de Salcedo" (7) → Q88706222 Juan de Salcedo Villandrando: in this book the name is not the run's pick (2 January 2027)
+  "Chalco" (6) → Q1646652 Chalco Municipality: in this book the name is not the run's pick (2 January 2027)
+  "Tepeaca" (6) → Q942512 Tepeaca Municipality: in this book the name is not the run's pick (2 January 2027)
+  "Catalina" (5) → Q648864 Consolidated PBY Catalina: in this book the name is not the run's pick (2 January 2027)
+  "Chapultepec" (5) → Q523194 Chapultepec: in this book the name is not the run's pick (2 January 2027)
+  "Doña Maria" (5) → Q1447770 Las Tres Villas: in this book the name is not the run's pick (2 January 2027)
+  "John" (5) → Q44015 John the Apostle: in this book the name is not the run's pick (2 January 2027)
+  "Latin" (5) → Q19814 Romance langages: in this book the name is not the run's pick (2 January 2027)
+  "August" (4) → Q84 London: in this book the name is not the run's pick (2 January 2027)
+  "Blessed Virgin" (4) → Q345 Mary: the index has the name itself, as Mary’s (2 January 2027)
+  "Chiapa" (4) → Q27035 Grijalva River: in this book the name is not the run's pick (2 January 2027)
+  "Conquista" (4) → Q1616129 Conquista: in this book the name is not the run's pick (2 January 2027)
+  "Cronica" (4) → Q107549069 Cronica: in this book the name is not the run's pick (2 January 2027)
+  "European" (4) → Q46 Europe: in this book the name is not the run's pick (2 January 2027)
+  "Melchor" (4) → Q644162 Melchor Cano: in this book the name is not the run's pick (2 January 2027)
+  "Peter" (4) → Q33923 Saint Peter: in this book the name is not the run's pick (2 January 2027)
+  "Puebla" (4) → Q615841 Puebla de Don Fadrique: in this book the name is not the run's pick (2 January 2027)
+  "Romans" (4) → Q48203 Epistle to the Romans: in this book the name is not the run's pick (2 January 2027)
+  "Tehuantepec" (4) → Q2272405 Gulf of Tehuantepec: in this book the name is not the run's pick (2 January 2027)
+  "Alaminos" (3) → Q508707 Alaminos: in this book the name is not the run's pick (2 January 2027)
+  "Asiatic" (3) → Q51614 Anatolia: in this book the name is not the run's pick (2 January 2027)
+  "Astorga" (3) → Q465078 Astorga: in this book the name is not the run's pick (2 January 2027)
+  "Cordoba" (3) → Q5818 Córdoba: in this book the name is not the run's pick (2 January 2027)
+  "Frontera" (3) → Q622030 Palos de la Frontera: in this book the name is not the run's pick (2 January 2027)
+  "Indias Occidentales" (3) → Q669037 West Indies: in this book the name is not the run's pick (2 January 2027)
+  "Isla" (3) → Q25277 Hispaniola: in this book the name is not the run's pick (2 January 2027)
+  "Itinerario" (3) → Q22679671 Itinerario de Ludovico de Verthema Bolognese: in this book the name is not the run's pick (2 January 2027)
+  "James" (3) → Q43999 Saint James the Elder: in this book the name is not the run's pick (2 January 2027)
+  "Jerome" (3) → Q44248 Jerome: in this book the name is not the run's pick (2 January 2027)
+  "Juan" (3) → Q185974 Juan Ponce de León: in this book the name is not the run's pick (2 January 2027)
+  "Leon" (3) → Q15699 León: in this book the name is not the run's pick (2 January 2027)
+  "Luis" (3) → Q6701006 Luis Ponce de León: in this book the name is not the run's pick (2 January 2027)
+  "Moorish" (3) → Q1250763 Muslim Sicily: in this book the name is not the run's pick (2 January 2027)
+  "Pope" (3) → Q33923 Saint Peter: in this book the name is not the run's pick (2 January 2027)
+  "Salmeron" (3) → Q1766745 Salmerón: in this book the name is not the run's pick (2 January 2027)
+  "San Martin" (3) → Q1751908 San Martín de Valdeiglesias: in this book the name is not the run's pick (2 January 2027)
+  "Segura" (3) → Q532136 Segura: in this book the name is not the run's pick (2 January 2027)
+  "Tabasco" (3) → Q27035 Grijalva River: in this book the name is not the run's pick (2 January 2027)
+  "Tapia" (3) → Q826603 Tapia de Casariego: in this book the name is not the run's pick (2 January 2027)
+  "Tula" (3) → Q2770 Tula: in this book the name is not the run's pick (2 January 2027)
+  "Ascension" (2) → Q46197 Ascension Island: in this book the name is not the run's pick (2 January 2027)
+  "Avila" (2) → Q15688 Ávila: in this book the name is not the run's pick (2 January 2027)
+  "Bejar" (2) → Q695375 Béjar: in this book the name is not the run's pick (2 January 2027)
+  "Carrillo" (2) → Q35170527 Carillo: in this book the name is not the run's pick (2 January 2027)
+  "Castelan" (2) → Q207083 Castellane: in this book the name is not the run's pick (2 January 2027)
+  "Doña Beatriz" (2) → Q5724139 Beatriz Enríquez de Mendoza: in this book the name is not the run's pick (2 January 2027)
+  "Doña Isabel" (2) → Q10303819 Isabel de Portugal, Countess of Monsanto: in this book the name is not the run's pick (2 January 2027)
+  "Fr" (2) → Q1794 Frankfurt: in this book the name is not the run's pick (2 January 2027)
+  "Francisco" (2) → Q44741 Francisco Pizarro: in this book the name is not the run's pick (2 January 2027)
+  "Gen" (2) → Q71 Geneva: in this book the name is not the run's pick (2 January 2027)
+  "Infante" (2) → Q29171 infantry: in this book the name is not the run's pick (2 January 2027)
+  "Insulis" (2) → Q4313 Alain of Lille: in this book the name is not the run's pick (2 January 2027)
+  "Jimenez" (2) → Q196158 Jimenez: in this book the name is not the run's pick (2 January 2027)
+  "Marcaida" (2) → Q21711020 Catalina Suárez Marcayda: in this book the name is not the run's pick (2 January 2027)
+  "Mora" (2) → Q174800 Mora: in this book the name is not the run's pick (2 January 2027)
+  "Nails" (2) → Q1234747 Nailsworth: in this book the name is not the run's pick (2 January 2027)
+  "Nov" (2) → Q6046 Novara: in this book the name is not the run's pick (2 January 2027)
+  "Oriental" (2) → Q1239 Indian Ocean: in this book the name is not the run's pick (2 January 2027)
+  "Otumba" (2) → Q2641440 Otumba Municipality: in this book the name is not the run's pick (2 January 2027)
+  "Portuguese" (2) → Q45 Portugal: in this book the name is not the run's pick (2 January 2027)
+  "Puerto del Principe" (2) → Q115329 Camagüey: in this book the name is not the run's pick (2 January 2027)
+  "Queen" (2) → Q345 Mary: in this book the name is not the run's pick (2 January 2027)
+  "Remedios" (2) → Q280795 Remedios: in this book the name is not the run's pick (2 January 2027)
+  "San Cristobal" (2) → Q54898 San Cristóbal de La Laguna: in this book the name is not the run's pick (2 January 2027)
+  "San Francisco" (2) → Q316332 San Francisco: in this book the name is not the run's pick (2 January 2027)
+  "San Nicolas" (2) → Q39653 San Nicolas: in this book the name is not the run's pick (2 January 2027)
+  "Sanmin" (2) → Q68614 Sanming: in this book the name is not the run's pick (2 January 2027)
+  "Senate" (2) → Q130614 Roman Senate: in this book the name is not the run's pick (2 January 2027)
+  "Sire" (2) → Q587746 Siret: in this book the name is not the run's pick (2 January 2027)
+  "Storia del Messico" (2) → Q212763 history of Mexico: in this book the name is not the run's pick (2 January 2027)
+  "Tabasco River" (2) → Q27035 Grijalva River: in this book the name is not the run's pick (2 January 2027)
+  "Tau" (2) → Q845619 Taunton: in this book the name is not the run's pick (2 January 2027)
+  "Terranova" (2) → Q54024 Terranova da Sibari: in this book the name is not the run's pick (2 January 2027)
+  "Third Letter" (2) → Q131462 Third Epistle of John: in this book the name is not the run's pick (2 January 2027)
+  "Vues" (2) → Q79460 antibody: in this book the name is not the run's pick (2 January 2027)
+  "Xochimilco" (2) → Q643026 Xochimilco: in this book the name is not the run's pick (2 January 2027)
+  "Xuarez" (2) → Q21711020 Catalina Suárez Marcayda: in this book the name is not the run's pick (2 January 2027)
+
+Unresolved: 196
+  "Spaniards" (244): no candidate fits: Q19170352 Ispantsy (first dated 1830, after 1526); Q66107741 Spaniards (first dated 1879, after 1526)
+        c02-p10: …he extreme point of Yucatan, and from it the [Spaniards] saw what seemed to them a large and importan…
+  "Your Majesty" (138): no candidate fits: Q100374973 Your Majesty (undated and little known (0 sitelinks): a namesake)
+        c04-p19: …ly answered, “Sire, I am a man who has given [Your Majesty] more provinces than you possessed cities.” W…
+  "Your Highness" (111): no candidate fits: Q66214166 Q66214166 (first dated 1990, after 1526)
+        c12-p02: …h this has caused me, for I have wished that [Your Highness] should understand the affairs of this countr…
+  "Your Majesties" (64): Wikidata has no item of that name
+        c07-p02: …Great Sovereigns and Rulers. We believe that [Your Majesties] by a letter from Diego Velasquez,[1] Lieuten…
+  "Your Royal Highnesses" (51): Wikidata has no item of that name
+        c07-p08: … sect or law they obey, and the profit which [Your Royal Highnesses] may derive from it; and may also know who ha…
+  "Velasquez" (48): no candidate fits: Q122557189 Velasquez (undated and little known (0 sitelinks): a namesake); Q28464575 Yelitza Velásquez (first dated 1901, after 1526); Q21611588 Justiniano Velásquez (first dated 1936, after 1526)
+        c02-p01: … Hernando Cortes (New York, 1843), says that [Velasquez] was brother-in-law to Cortes, having married…
+  "Mexicans" (29): no candidate fits: Q79287828 Mexicans and Texas Soldiers; Battle (San Jacinto) during Texas Revolution (undated and little known (0 sitelinks): a namesake); Q51490615 Mexicanos Contra la Corrupción y la Impunidad (first dated 2015, after 1526); Q58397957 Mexicans & Americans Thinking Together (MATT) (first dated 2006, after 1526)
+        c03-p16: …he history of their early relations with the [Mexicans]. The restraints the commander placed on the …
+  "Hist" (26): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p07: …e were the daughter of a duchess (Las Casas, [Hist]. de las Indias, lib. iii, cap. xxvii.).
+  "Christian" (25): no candidate fits: Q160422 Theo van Doesburg (first dated 1883, after 1526); Q3675612 Christian (first dated 1943, after 1526); Q76349 Christian Gottfried Daniel Nees von Esenbeck (first dated 1776, after 1526)
+        c02-p16: …edition which remained was the rescue of the [Christian] captives in Yucatan, and, although Velasquez…
+  "Culuans" (23): Wikidata has no item of that name
+        c12-p86: …a good road, and that the other by which the [Culuans] wished to take us was not good. The Spaniard…
+  "Your Sacred Majesty" (19): Wikidata has no item of that name
+        c12-p02: …ord. In a ship, which I despatched from this [Your Sacred Majesty]’s New Spain, on the sixteenth of July 1519, …
+  "Our Lord" (18): no candidate fits: Q493160 Our Lord in the Attic Museum (first dated 1661, after 1526); Q140285230 Maa Swamy (undated and little known (0 sitelinks): a namesake); Q116007552 Our Lord of the Redemption (first dated 1714, after 1526)
+        c05-p36: …XII. Item: I direct that, when it may please [Our Lord] that the said Doña Catalina, my daughter, sh…
+  "Captain Fernando Cortes" (16): Wikidata has no item of that name
+        c07-p51: … though it had never been inhabited, and the [Captain Fernando Cortes], wishing to know the cause of that place bei…
+  "Tlascalans" (15): Wikidata has no item of that name
+        c03-p11: He next beat the [Tlascalans], not into submission but into an alliance, a…
+  "Christians" (14): no candidate fits: Q2415 Kristiansand Municipality (first dated 1641, after 1526); Q1896595 Christiansø (undated and little known (18 sitelinks): a namesake)
+        c02-p10: …y captured two natives who afterwards became [Christians], baptised under the names of Julian and Melc…
+  "Culua" (13): no candidate fits: Q137706695 CULUA (undated and little known (0 sitelinks): a namesake)
+        c02-p13: …h they named San Juan de Ulua (from the word [Culua] which they imperfectly caught from the nativ…
+  "July" (13): no candidate fits: Q16183076 July (first dated 1980, after 1526)
+        c04-p05: …Cortes and his descendants, by patents dated [July] 6, 1529, to which was joined a vast grant of…
+  "Coyoacan" (12): no candidate fits: Q661315 Coyoacán (first dated 1928, after 1526); Q20135353 Coyoacán (undated and little known (6 sitelinks): a namesake); Q20135344 Coyoacán (undated and little known (3 sitelinks): a namesake)
+        c05-p03: … that he transport them thence to my town of [Coyoacan], and there give them sepulture in the monast…
+  "Guacachula" (12): Wikidata has no item of that name
+        c12-p253: …ame to me from the chief of the city, called [Guacachula],[79] about five leagues from this province, …
+  "Your Royal Highness" (12): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p02: …in, on the sixteenth of July 1519, I sent to [Your Royal Highness] a very long and particular account of everyt…
+  "Your Royal" (11): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p89: …ll, it was necessary to install a person for [Your Royal] service to act in the name of Your Majesties…
+  "October" (10): no candidate fits: Q124307785 October (first dated 1997, after 1526); Q116476883 October (first dated 1787, after 1526)
+        c00-p14: Rome, [October], 1907.
+  "Señor Alaman" (10): Wikidata has no item of that name
+        c04-p53: …n. Notwithstanding the friendship with which [Señor Alaman] has honoured me, I never could obtain from h…
+  "Italian" (8): no candidate fits: Q38 Italy (first dated 1946, after 1526); Q214195 Italian National Institute of Statistics (first dated 1926, after 1526)
+        c01-p04: …overing between the rival attractions of the [Italian] campaign under Gonsalvo de Cordoba, and thos…
+  "Izzucan" (8): Wikidata has no item of that name
+        c12-p80: … of which was called Acancigo, and the other [Izzucan].[32] They said that there existed a certain …
+  "Your Highnesses" (8): Wikidata has no item of that name
+        c07-p02: …ll appear from this account which we send to [Your Highnesses], up till now no one has known them.
+  "Cempoalans" (7): Wikidata has no item of that name
+        c03-p10: …r obligations. This was done by opposing the [Cempoalans]’ wish to sacrifice the collectors forthwith,…
+  "Doña Juana" (7): no candidate fits: Q26546 Doña Juana (undated and little known (17 sitelinks): a namesake); Q20587949 Doña Juana (undated and little known (1 sitelinks): a namesake); Q101402720 Doña Juana de Orozco, Señora de Pinto (undated and little known (0 sitelinks): a namesake)
+        c03-p39: …t that time was universal in noble families. [Doña Juana] could have seen but little of her restless h…
+  "Francis" (7): no candidate fits: Q450675 Pope Francis (first dated 1936, after 1526); Q5432 Francisco Goya (first dated 1746, after 1526); Q209615 Francisco de Zurbarán (first dated 1598, after 1526)
+        c04-p46: …sepulture was chosen in the monastery of St. [Francis] in Texcoco, where his mother and one of his …
+  "French" (7): no candidate fits: Q142 France (first dated 1958, after 1526); Q30971 French Polynesia (first dated 1842, after 1526); Q691791 French River (undated and little known (14 sitelinks): a namesake)
+        c00-p10: …lioteca Occidental of Barcia, the voluminous [French] translations of Ternaux-Compans, and finally…
+  "Iztapalapan" (7): no candidate fits: Q741771 Iztapalapa (first dated 1928, after 1526); Q5923757 Iztapalapa de Cuitláhuac (undated and little known (5 sitelinks): a namesake)
+        c12-n101: …o insists that, after leaving Cuitlahuac for [Iztapalapan], the two discontented brothers of the King o…
+  "November" (7): no candidate fits: Q141393881 November (undated and little known (0 sitelinks): a namesake)
+        c02-p18: …ot yet, nor did Velasquez, in a letter dated [November] 17, 1519, to the licenciate Figueroa which w…
+  "Tascaltecas" (7): Wikidata has no item of that name
+        c12-p55: … no less vassals of Your Highness than these [Tascaltecas].
+  "April" (6): no candidate fits: Q12813086 April (undated and little known (1 sitelinks): a namesake); Q35389 April Flowers (first dated 1978, after 1526); Q2858967 April (first dated 1996, after 1526)
+        c02-p17: …tatement of Puertocarrero made in La Coruña, [April], 1520, the witness said that Cortes had paid…
+  "Captain Grijalba" (6): Wikidata has no item of that name
+        c07-p36: …they killed a Spaniard, and wounded the said [Captain Grijalba] and many others. That same afternoon they re…
+  "Catoche" (6): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p10: …ozumel, and, in a battle with the Indians at [Catoche], they captured two natives who afterwards be…
+  "German" (6): no candidate fits: Q16957 East Germany (first dated 1949, after 1526); Q183 Germany (first dated 1949, after 1526); Q189266 Eastern Front (first dated 1941, after 1526)
+        c06-p09: …t published by Juan Cronberger, a celebrated [German] printer in Seville, November 8, 1522. It was…
+  "Marquesa Doña Juana de Zuñiga" (6): Wikidata has no item of that name
+        c05-p09: …ilt, that this shall be done by order of the [Marquesa Doña Juana de Zuñiga], my wife, and in such wise as she or my son …
+  "Melchor de Mojica" (6): Wikidata has no item of that name
+        c05-p24: …r this sum irrevocably during my lifetime to [Melchor de Mojica], my administrator and secretary, who is here…
+  "Quasucingo" (6): Wikidata has no item of that name
+        c12-p244: …fs of the said province and some of those of [Quasucingo], came to see and speak to me, showing much g…
+  "Rebus Gestis" (6): Wikidata has no item of that name
+        c01-p01: …ther described by the anonymous author of De [Rebus Gestis] as “pietate tamen et religione toto vitæ tem…
+  "Cholulans" (5): Wikidata has no item of that name
+        c03-p13: …t, he disavowed responsibility, and left the [Cholulans] to suffer the consequences.
+  "Coyohuacan" (5): Wikidata has no item of that name
+        c04-p41: …n Mexico, and for a college and monastery at [Coyohuacan], but the funds ran short, and only the hospi…
+  "December" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p02: … arrival at Palos is given by Bernal Diaz as [December] 1527, but Herrera’s authority for the later …
+  "Fifth Letter" (5): no candidate fits: Q5447533 Fifth Letter (undated and little known (3 sitelinks): a namesake); Q99237754 letter 5 (first dated 1650, after 1526)
+        c03-p40: The [Fifth Letter] reports the events of his long journey of ex…
+  "Florida" (5): no candidate fits: Q812 Florida (first dated 1845, after 1526); Q842472 Florida (first dated 1809, after 1526); Q1093490 Florida (first dated 1825, after 1526)
+        c02-p09: …in 1512, discovered the coast which he named [Florida], where, instead of the fountain of eternal y…
+  "Historia" (5): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p08: …e first volume of his Disertaciones sobre la [Historia] de la Republica Mexicana.
+  "Juan Altamirano" (5): no candidate fits: Q115446422 Juan Altamirano (undated and little known (1 sitelinks): a namesake)
+        c05-p39: …aking account of all that the licenciate Don [Juan Altamirano] has furnished and sent me, I direct that the…
+  "Oaxaca" (5): no candidate fits: Q34110 Oaxaca (first dated 1824, after 1526); Q2000066 Oaxaca de Juárez Municipality (first dated 1879, after 1526); Q131405793 HMS Pelargonium (undated and little known (0 sitelinks): a namesake)
+        c04-p12: …ion of the affairs of his vast marquisate of [Oaxaca]. The capture of the picturesque town of Cuer…
+  "Penn" (5): no candidate fits: Q49117 University of Pennsylvania (first dated 1740, after 1526); Q1400 Pennsylvania (first dated 1787, after 1526); Q739627 Pennsylvania State University (first dated 1855, after 1526)
+        c03-p20: … each ghost defending its own system. Friend [Penn] in one passage says to Cortes:
+  "Quacucalco" (5): Wikidata has no item of that name
+        c12-p192: …fty men, to form a settlement at the port of [Quacucalco]), to whom I wrote, that, as I had learned th…
+  "Royal Council" (5): no candidate fits: Q2993870 Royal Council of the Throne (first dated 1993, after 1526); Q10550241 Royal Council (Sweden) (undated and little known (1 sitelinks): a namesake); Q142927320 Royal Council of Portugal (undated and little known (1 sitelinks): a namesake)
+        c04-p08: …ked an order from the Empress-Regent and the [Royal Council], to take their residencia, and that they be …
+  "Señor Garcia Icazbalceta" (5): Wikidata has no item of that name
+        c00-p10: …ns, and finally the indefatigable labours of [Señor Garcia Icazbalceta] and Don Pascual Gayangos have cleared the mo…
+  "Sunday" (5): no candidate fits: Q2366171 Sunday (first dated 1987, after 1526); Q131457038 Sunday (undated and little known (3 sitelinks): a namesake)
+        c03-p15: …reprimanded from the pulpit on the following [Sunday], and, to the stupefaction of the Indians, su…
+  "Bernardino del Castillo" (4): Wikidata has no item of that name
+        c05-p31: …r receipt, of four hundred pesos, made me by [Bernardino del Castillo], for mares, likewise coming from the propert…
+  "Cholulan" (4): Wikidata has no item of that name
+        c12-n61: … letter to be drawn up by a notary; that the [Cholulan] priests could not understand a word of it di…
+  "Coatelicamat" (4): Wikidata has no item of that name
+        c12-p128: …lua, and the ruler of that country is called [Coatelicamat]. His country lies in a very high rugged moun…
+  "February" (4): no candidate is a person, place, polity, battle, war, organisation or work
+        c03-p01: …re fleet sailed for the island of Cozumel on [February] 10, 1519, and the first vessel to land was t…
+  "His Holiness" (4): no candidate fits: Q465033 His Holiness the 17th Gyalwang Karmapa Orgyen Trinley Dorje (first dated 1985, after 1526); Q17310872 Shankaracharya Swami Swaroopanand Saraswati (first dated 1924, after 1526); Q4173641 His Holiness: The Secret Papers of Benedict XVI (dated 2012, after 1526)
+        c05-p21: …he said rights of patronage by concession of [His Holiness], the bull for which is deposited with His Ma…
+  "Historia General" (4): no candidate fits: Q4141106 Historia general de las Indias (undated and little known (8 sitelinks): a namesake); Q5815564 Historia general de los hechos de los castellanos en las Islas y Tierra Firme del mar Océano que llaman Indias Occidentales (undated and little known (3 sitelinks): a namesake); Q125563013 Historia general (undated and little known (0 sitelinks): a namesake)
+        c06-p33: The [Historia General] de las Indias and the Cronica de la Conquist…
+  "Julian" (4): no candidate fits: Q188045 Julian Andretti (first dated 1970, after 1526); Q250148 Julian Alfred Steyermark (first dated 1909, after 1526); Q110347097 Julian (undated and little known (0 sitelinks): a namesake)
+        c02-p10: …came Christians, baptised under the names of [Julian] and Melchor, and rendered valuable services …
+  "June" (4): no candidate fits: Q123512004 June (undated and little known (0 sitelinks): a namesake)
+        c02-p12: …been reported to the Emperor. On the 17th of [June], a landing was made on a small island, where…
+  "Lazaro" (4): no candidate fits: Q11758 L. L. Zamenhof (first dated 1859, after 1526); Q296718 Lázaro Cárdenas segundo (first dated 1895, after 1526); Q6710808 Lázaro Fonseca Costa Oliveira (first dated 1967, after 1526)
+        c04-p55: …f the Conqueror, and burning his body at St. [Lazaro]. Fearing the execution of this threat, which…
+  "Mexique" (4): no candidate fits: Q96 Mexico (first dated 1821, after 1526); Q82112 State of Mexico (first dated 1823, after 1526); Q2776455 Mexico Pavilion (undated and little known (7 sitelinks): a namesake)
+        c03-p40: … says: “La conquête de Cortes ..... coûta au [Mexique] plus de dix millions d’êtres humains emporté…
+  "Relaciones" (4): no candidate fits: Q21483830 Relaciones (Domingo Chimalpain) (undated and little known (2 sitelinks): a namesake); Q139747476 Relaciones geográficas del siglo XVI. México. Tomo 3 (undated and little known (0 sitelinks): a namesake); Q139747479 Relaciones geográficas del siglo XVI. Nueva Galicia (undated and little known (0 sitelinks): a namesake)
+        c00-p03: …nglish translation of the complete series of [Relaciones]. The translation of sixteenth century Spanis…
+  "Royal Highnesses" (4): Wikidata has no item of that name
+        c07-p02: …ut its being the one or the other. This your [Royal Highnesses] will be able to perceive from our narration …
+  "San Juan de Puerta Latina" (4): Wikidata has no item of that name
+        c07-n06: …ish flag on this turret, and named the place [San Juan de Puerta Latina]. The Chaplain Fray Juan Diaz said mass. Cris…
+  "Spanish-American" (4): no candidate fits: Q12583 Spanish–American War (first dated 1898, after 1526); Q1123201 Spanish American wars of independence (first dated 1808, after 1526); Q7058785 Northern New Mexico College (first dated 1909, after 1526)
+        c00-p11: …e it was my privilege to begin my studies in [Spanish-American] history. The death of my delightful and acco…
+  "Tuchintecla" (4): Wikidata has no item of that name
+        c12-p138: …he chart. The chief of that province, called [Tuchintecla], received them very well and gave them canoe…
+  "Valdivia" (4): no candidate fits: Q160687 Valdivia (first dated 1552, after 1526); Q23660540 Valdivia (undated and little known (2 sitelinks): a namesake); Q5965435 La Valdivia (undated and little known (2 sitelinks): a namesake)
+        c07-n07: …n 1511, a boat-load of men from the wreck of [Valdivia]’s caravel drifted onto the coast, and the me…
+  "Andres de Duero" (3): Wikidata has no item of that name
+        c02-p16: … a certain ascendency over Velasquez, and of [Andres de Duero], the Governor’s private secretary, both of w…
+  "Appendix I" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-n12: …ndled. This subject is more fully noticed in [Appendix I]. to the Fourth Letter.
+  "Appendix II" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-n75: [32] See [Appendix II]. at close of Letter. The appearance of the s…
+  "Appendix III" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-n92: [37] See [Appendix III]. at close of Letter.
+  "Biblioteca de Autores Españoles" (3): no candidate fits: Q5727958 Biblioteca de Autores Españoles (undated and little known (7 sitelinks): a namesake); Q60983310 Q60983310 (undated and little known (1 sitelinks): a namesake)
+        c00-p10: … published by Rivadeneira under the title of [Biblioteca de Autores Españoles], that of Navarrete published in Madrid in 18…
+  "Campeche" (3): no candidate fits: Q80908 Campeche (first dated 1858, after 1522); Q61301 Campeche (first dated 1540, after 1522); Q678943 Campeche (undated and little known (9 sitelinks): a namesake)
+        c07-n16: …n p. 105). Cortes here confuses Catoche with [Campeche] (in Maya, Kimpech), further westward on the …
+  "Chief Justice" (3): no candidate fits: Q11153 John Roberts (first dated 1955, after 1526); Q311197 Earl Warren (first dated 1891, after 1526); Q311562 William Rehnquist (first dated 1924, after 1526)
+        c07-n88: …r powers to appoint him Captain-General, and [Chief Justice], of the new colony, and thus, by due form of…
+  "Cuetravacin" (3): Wikidata has no item of that name
+        c12-p268: … his, lord of the city of Iztapalapa, called [Cuetravacin],[84] had succeeded to the lordship, because …
+  "Dialogos de Cervantes" (3): Wikidata has no item of that name
+        c13-p03: … Icazbalceta in Note 37 to the second of the [Dialogos de Cervantes], gives us a critical study of Marina. The co…
+  "Dissertazioni" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p01: …the French in the campaign of 1809. (Alaman, [Dissertazioni] sulla Storia del Messico; Dissert. V.) Both …
+  "Doc" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-n103: …people, ancient or modern (Apud Icazbalceta, [Doc]. Ined. Il Modo di Sacrificare, etc.).
+  "Doña Juana de Zuñiga" (3): Wikidata has no item of that name
+        c03-p39: His marriage with [Doña Juana de Zuñiga] took place when he was at the zenith of his …
+  "Fourth Letters" (3): Wikidata has no item of that name
+        c06-p13: The Second, Third, and [Fourth Letters], which were the only ones known until Dr. Ro…
+  "Francisco de Santa Cruz" (3): no candidate fits: Q139794155 Francisco de Santa Cruz (dated 1710, after 1526)
+        c05-p46: …ned, especially a large one in possession of [Francisco de Santa Cruz], which my secretary and scrivener Juan de Ri…
+  "Garay" (3): no candidate fits: Q441411 Juan de Garay (first dated 1528, after 1526); Q2937426 Leslie Andrew Garay (first dated 1924, after 1526); Q66010086 Garay (first dated 1988, after 1526)
+        c03-p05: …ically deserted in a body to Cortes, leaving [Garay] to humble himself before the man he had come…
+  "God Our Lord" (3): Wikidata has no item of that name
+        c05-p21: …ove set forth, being properties dedicated to [God Our Lord], and to His holy temples, shall be used and …
+  "Guasucingo" (3): Wikidata has no item of that name
+        c12-p89: … or two days’ journey through the country of [Guasucingo], whose people were their enemies, and theref…
+  "Guzman" (3): no candidate fits: Q20225432 Guzmán (undated and little known (3 sitelinks): a namesake); Q2838810 Gastón Guzmán (first dated 1932, after 1526); Q5868880 Fray Juan del Santísimo Sacramento (first dated 1611, after 1526)
+        c04-p08: …ortes to depose against him on the one hand, [Guzman] found excuses for persecuting his friends on…
+  "Historia de Nueva España" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c00-p09: … del Messico of Clavigero, 1780, Lorenzana’s [Historia de Nueva Espana], 1770, and of C. St. John Fancourt’s History…
+  "Holy Catholic Faith" (3): Wikidata has no item of that name
+        c05-p15: …and to train and instruct the natives in our [Holy Catholic Faith]. This college shall be provided with faculti…
+  "Holy Ghost" (3): no candidate fits: Q687562 Holy Ghost Fathers (first dated 1703, after 1526)
+        c01-p06: …e those present who claimed to recognise the [Holy Ghost] in the white-winged pilot sent to rescue the…
+  "Ined" (3): no candidate fits: Q3152388 Institut national d'études démographiques (first dated 1945, after 1526)
+        c07-n103: …e, ancient or modern (Apud Icazbalceta, Doc. [Ined]. Il Modo di Sacrificare, etc.).
+  "Island of Santa Cruz" (3): Wikidata has no item of that name
+        c07-p31: …it was agreed to return to the said port and [Island of Santa Cruz], where he anchored and went on shore, findin…
+  "Jalisco" (3): no candidate fits: Q13160 Jalisco (first dated 1823, after 1526); Q20148497 Jalisco (undated and little known (4 sitelinks): a namesake); Q20148501 Jalisco (undated and little known (4 sitelinks): a namesake)
+        c04-p12: …ever heard of again, while the other reached [Jalisco] after many perils. The misfortunes of this e…
+  "Juan Escudero" (3): no candidate fits: Q6299685 Juan Escudero (first dated 1920, after 1526); Q88548002 Juan Escudero-Ramirez (undated and little known (0 sitelinks): a namesake)
+        c02-p04: …himself before the church door, the alguacil [Juan Escudero] seized him from behind, and, aided by others…
+  "Los Tres Siglos de Mexico" (3): Wikidata has no item of that name
+        c03-p15: … pain of stripes. The Jesuit historian Cavo ([Los Tres Siglos de Mexico], tom. i., p. 151) says that on one occasion …
+  "Majesties" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-p99: …he country in which we are now settled. Your [Majesties] may rest assured that, according to the size…
+  "Malinaltepeque" (3): Wikidata has no item of that name
+        c12-p127: …gent. Others went to another province called [Malinaltepeque], another seventy leagues from the said great…
+  "Manicaro" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c01-p09: …ervices in Cuba, an encomienda of Indians at [Manicaro] where he settled, becoming a citizen of Sant…
+  "Olid" (3): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p14: …ristobal de Olid with a ship to look for it. [Olid] landed also at Cozumel, and took formal poss…
+  "Ovando" (3): no candidate fits: Q1780127 Alfredo Ovando Candía (first dated 1918, after 1526); Q1201732 Owando (first dated 1903, after 1526); Q55025520 Ovando (undated and little known (0 sitelinks): a namesake)
+        c01-p04: … it was, his bruises laid him up until after [Ovando]’s fleet had sailed, and, upon his recovery, …
+  "President of the Royal Council" (3): Wikidata has no item of that name
+        c03-p06: … wished to disregard unpalatable orders. The [President of the Royal Council] for the Indies, who was in reality the highe…
+  "Puntunchan" (3): Wikidata has no item of that name
+        c12-p115: …are of all that has happened to you, between [Puntunchan] and here, and I know very well, that the peo…
+  "Relacion" (3): no candidate fits: Q2142467 Relación (dated 1822, after 1526); Q120097498 Relación del descubrimiento del río Apure hasta su ingreso en el Orinoco (undated and little known (1 sitelinks): a namesake); Q21483830 Relaciones (Domingo Chimalpain) (undated and little known (2 sitelinks): a namesake)
+        c06-p97: Diego de Landa, [Relacion] de las Cosas de Yucatan.
+  "Reverend Fathers of St" (3): Wikidata has no item of that name
+        c07-p22: …with a certain account, which he made to the [Reverend Fathers of St]. Jerome,[16] who resided there as Governors …
+  "Rica Villa" (3): Wikidata has no item of that name
+        c07-p87: …eople a town, to which the name was given of [Rica Villa] de la Vera Cruz.[36] He named those of us wh…
+  "Sacred Majesty" (3): Wikidata has no item of that name
+        c12-p01: Sent to his [Sacred Majesty], the Emperor of Our Realm, by the Captain-Ge…
+  "Sumario" (3): no candidate fits: Q7636965 Sumario Compendioso (undated and little known (3 sitelinks): a namesake); Q115780297 Sumario de las antigüedades romanas que hay en España, en especial las pertenecientes a las Bellas Artes (undated and little known (2 sitelinks): a namesake)
+        c02-p11: … de Montejo (Bernal Diaz, cap. viii; Oviedo, [Sumario], lib. xvii., cap. viii., Orozco y Berra, Con…
+  "Thomas Gage" (3): no candidate fits: Q581935 Thomas Gage (first dated 1719, after 1526); Q504421 Thomas Gage (first dated 1603, after 1526); Q1371508 Sir Thomas Gage, 7th Baronet (first dated 1781, after 1526)
+        c06-p90: [Thomas Gage], Voyage 1626.
+  "Tuchitepeque" (3): Wikidata has no item of that name
+        c12-p130: The others went to another province, called [Tuchitepeque],[47] which is almost in a direct line toward…
+  "William H" (3): no candidate fits: Q5284 Bill Gates (first dated 1955, after 1526); Q35648 William Howard Taft (first dated 1857, after 1526); Q11869 William Henry Harrison (first dated 1773, after 1526)
+        c00-p10: …f historical research, Washington Irving and [William H]. Prescott laboured with results that have wo…
+  "William Penn" (3): no candidate fits: Q209152 William Penn (first dated 1644, after 1526); Q656629 William Penn (first dated 1621, after 1526); Q8016748 William Penn (first dated 1894, after 1526)
+        c03-p20: …f the Dead the shades of Fernando Cortes and [William Penn] are made to discourse with one another upon …
+  "Alonzo de Avila" (2): Wikidata has no item of that name
+        c06-p06: …aez, or the one taken by Juan de Florez from [Alonzo de Avila], and thus prevented from reaching the Empero…
+  "Ancient Cities of the New World" (2): Wikidata has no item of that name
+        c06-p109: Desiré Charnay, [Ancient Cities of the New World]. Paris, 1887.
+  "Andres Gonzalez de Barcia" (2): no candidate fits: Q4760204 Andrés González de Barcia (first dated 1673, after 1526)
+        c06-p18: …, Third, and Fourth Letters was published by [Andrés Gonzalez de Barcia] in the first volume of his work entitled His…
+  "Anonymous Conqueror" (2): no candidate fits: Q17280396 Anonymous Conquistador (undated and little known (1 sitelinks): a namesake)
+        c07-n103: …ere found in the temples at Cozumel, and the [Anonymous Conqueror] describes in language which I do not transla…
+  "Appendix IV" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-n100: [41] See [Appendix IV]. at close of Letter.
+  "Appendix VII" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c10-p02: … Coruña, April 30, 1520, copied by Prescott, [Appendix VII]. The memorial of Benito Martin is found, acc…
+  "Banderas" (2): no candidate fits: Q20241229 Banderas (undated and little known (6 sitelinks): a namesake)
+        c02-p12: …a. On arriving at the river which they named [Banderas], because of the numerous Indians carrying wh…
+  "Benito Martin" (2): no candidate fits: Q817351 Benito Martinez (first dated 1971, after 1526); Q3355199 Benito Martínez (first dated 1880, after 1526); Q4888107 Benito Martinez (first dated 1932, after 1526)
+        c10-p01: …e envoys landed, early in October, 1512, but [Benito Martin], a friend and agent of Velasquez’s, was alre…
+  "California" (2): no candidate fits: Q99 California (first dated 1850, after 1526); Q161562 California Institute of Technology (first dated 1891, after 1526); Q1026925 California State University, Fullerton (first dated 1957, after 1526)
+        c03-p48: …tions to the South Sea, and his discovery of [California], all cost him immense sums, plunged him into…
+  "Caltanmi" (2): Wikidata has no item of that name
+        c12-p26: …ments. This valley and its people are called [Caltanmi].[12] I was very well received, and lodged by…
+  "Captain General" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p02: …ernando Cortes, Marques del Valle de Oaxaca, [Captain General] of New Spain and the South Sea for the Cæsar…
+  "Chiametla" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c04-p13: …he remaining sailors got back to the port of [Chiametla], where Nuñez de Guzman, who was then in Jali…
+  "Christendom" (2): no candidate fits: Q133528649 Christendom (undated and little known (0 sitelinks): a namesake); Q5109164 Christendom Astray from the Bible (undated and little known (1 sitelinks): a namesake); Q1375200 Christendom or Europa (first dated 1799, after 1526)
+        c03-p19: …l of salvation — the Cross — the standard of [Christendom], around which the faithful must rally, and f…
+  "Coastoaca" (2): Wikidata has no item of that name
+        c12-p264: …e from eight of the towns of the province of [Coastoaca].[81] This is one of those mentioned in previ…
+  "Coatzacoalco" (2): no candidate fits: Q868103 Coatzacoalcos River (undated and little known (19 sitelinks): a namesake); Q20270881 Coatzacoalcos Municipality (undated and little known (14 sitelinks): a namesake)
+        c12-n136: [50] [Coatzacoalco] was the name of the river; the place describ…
+  "Codex Ramirez" (2): no candidate fits: Q1172098 Ramírez Codex (undated and little known (9 sitelinks): a namesake)
+        c19-p01: …ollowed, one struck the Emperor on the head ([Codex Ramirez] in Orozco y Berra, tom. iv., cap. x.; Acosta…
+  "Commenting" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p02: …d ambitious; withal no easy master to serve. [Commenting] on the reproaches he afterwards heaped upon …
+  "Compendio" (2): no candidate fits: Q12156694 Compendio della Flora Italiana (undated and little known (4 sitelinks): a namesake); Q1711593 edited volume (undated and little known (4 sitelinks): a namesake); Q114862690 Compendio foral de la provincia de Álava (dated 1858, after 1522)
+        c07-n07: …catan; Bancroft, Native Races; and Carrillo, [Compendio] de la Hist. Yucatan.
+  "Cosas de Yucatan" (2): Wikidata has no item of that name
+        c06-p97: Diego de Landa, Relacion de las [Cosas de Yucatan].
+  "Cuernavaca" (2): no candidate fits: Q5793859 Cuernavaca Municipality (undated and little known (13 sitelinks): a namesake); Q122561984 Cuernavaca (undated and little known (0 sitelinks): a namesake)
+        c04-p12: …xaca. The capture of the picturesque town of [Cuernavaca] is described in the third letter, and for be…
+  "Cuetlachtla" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c07-n75: …qui and Cuitlalpitoc, to Pinotl, governor of [Cuetlachtla], commanding him to provide in every way for …
+  "Cuitlalpitoc" (2): Wikidata has no item of that name
+        c07-n75: …d he sent the two envoys, Teutlamacazqui and [Cuitlalpitoc], to Pinotl, governor of Cuetlachtla, command…
+  "Diego Cermeño" (2): Wikidata has no item of that name
+        c07-n105: …es did not mince matters; he promptly hanged [Diego Cermeño], and Juan Escudero. The latter was the same …
+  "Disertaciones" (2): no candidate fits: Q4357914 Epiktētou diatribai (undated and little known (12 sitelinks): a namesake)
+        c06-p08: …man reproduced it in the first volume of his [Disertaciones] sobre la Historia de la Republica Mexicana.
+  "Documentos" (2): no candidate fits: Q56166389 Documentos y estudios sobre el corsarismo en Canarias: descripción archivística, transcripción y edición facsímil (dated 2011, after 1526)
+        c06-p16: …ed in Augsburg in 1550. (Garcia Icazbalceta, [Documentos], vol. i., p. xxxvi.)
+  "Documentos Ineditos" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p11: …e larmata del Re Cattolico apud Icazbalceta, [Documentos Ineditos], vol. i.).
+  "Doña Ana" (2): no candidate fits: Q20139783 Doña Ana (undated and little known (6 sitelinks): a namesake); Q112953 Doña Ana County (first dated 1852, after 1526); Q110422315 Doña Ana Ramirez de Arellano, Condesa de Aguilar (undated and little known (0 sitelinks): a namesake)
+        c03-p36: … commander’s companionship, and was known as [Doña Ana]. She lived openly with Cortes in his quarter…
+  "Doña Luisa" (2): no candidate fits: Q110935023 Doña Luisa Antonia Mesia Portocarrero, 7.Marquesa de la Guardia (undated and little known (0 sitelinks): a namesake); Q110935089 Doña Luisa Enriquez (undated and little known (0 sitelinks): a namesake); Q96317077 Doña Luisa Boza y Betancourt (undated and little known (0 sitelinks): a namesake)
+        c05-p52: …usand maravedis be paid to Doña Beatriz, and [Doña Luisa], her sister, daughters of the marquesa my wi…
+  "Easter Day" (2): no candidate fits: Q121742179 Easter Day (undated and little known (1 sitelinks): a namesake)
+        c01-p05: …omen, land was sighted by Cristobal Zorno on [Easter Day], and four days later, the weather-beaten cra…
+  "Essai Politique" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c06-p100: Humboldt, [Essai Politique]; Vues des Cordillieres.
+  "Estabentun" (2): Wikidata has no item of that name
+        c07-n68: …others without stings, which make the honey “[Estabentun],” the clearest, sweetest, and most aromatic …
+  "Figueroa" (2): no candidate fits: Q20281867 Figueroa (undated and little known (4 sitelinks): a namesake); Q108763033 Figueroa family (undated and little known (0 sitelinks): a namesake)
+        c02-p18: …r dated November 17, 1519, to the licenciate [Figueroa] which was to be delivered to Charles V., all…
+  "Fourth Letter" (2): no candidate fits: Q17996175 Fourth Letter (undated and little known (3 sitelinks): a namesake); Q141689647 Fourth Letter of Saint Clare to Saint Agnes of Prague (undated and little known (1 sitelinks): a namesake)
+        c06-p11: The [Fourth Letter] was dated from the city of Temixtitan (Mexic…
+  "Gil Gonzale de Benevides" (2): Wikidata has no item of that name
+        c05-p29: …pts, made to me by Hernando de Saavedra, and [Gil Gonzale de Benevides], for a certain amount in gold for some cows …
+  "Good Friday" (2): no candidate fits: Q16549906 Good Friday (dated 2012, after 1526); Q50698201 Good Friday (first dated 1987, after 1526); Q59525027 Good Friday (first dated 1963, after 1526)
+        c01-p05: …d provisions was like to be lost. At dawn on [Good Friday] a dove was seen perching on the rigging, and…
+  "Grand Cairo" (2): Wikidata has no item of that name
+        c02-p10: …ngs, to which they gave the fanciful name of [Grand Cairo]. They discovered the island of Cozumel, and,…
+  "Greeks" (2): no candidate fits: Q141446915 Greeks (undated and little known (1 sitelinks): a namesake)
+        c08-p05: … among the Egyptians, Persians, Macedonians, [Greeks], and Romans, as also among Buddhist peoples.…
+  "Guajocingo" (2): Wikidata has no item of that name
+        c12-n91: [36] Spelled in various ways. [Guajocingo], or Huejocingo, in the state of Puebla.
+  "Guaniguanico" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-n197: … to join the others of the fleet who were at [Guaniguanico]. He also discovered that most of the able-bo…
+  "Guazincango" (2): Wikidata has no item of that name
+        c12-p55: …ides those of another small province, called [Guazincango], which joins it, whose people live as these …
+  "Haculuacan" (2): Wikidata has no item of that name
+        c12-p142: …ve of the latter’s, and had dominions called [Haculuacan],[53] adjoining those of Montezuma. The capit…
+  "Hibueras" (2): no candidate fits: Q20144875 Hibueras (undated and little known (4 sitelinks): a namesake)
+        c05-p41: … captain Alvaro de Saavedra, and one sent to [Hibueras], with settlers commanded by Geronimo Prima, …
+  "Histoire" (2): no candidate fits: Q2635218 Histoire de Gil Blas de Santillane (dated 1715, after 1526); Q106809406 Histoire de la ville de Gray et de ses monuments (dated 1892, after 1526)
+        c06-p104: …exico in Vol. X. Abbé Brasseur de Bourbourg. [Histoire] des Nations Civilisées du Mexique, 1839.
+  "Indian of Tascaltecal" (2): Wikidata has no item of that name
+        c12-p236: …oad, nor where we were going, except that an [Indian of Tascaltecal] told us he would guide us to his country if …
+  "Indias de Nueva España" (2): Wikidata has no item of that name
+        c06-p63: …converting the Mexicans. His Historia de los [Indias de Nueva España] embraces first religion and rites of the Azt…
+  "Itztapalapan" (2): Wikidata has no item of that name
+        c07-n75: … easily be crushed. Only Cuitlahuac, lord of [Itztapalapan], opposed this view (Ixtlilxochitl, Hist. Chi…
+  "Juan Cronberger" (2): Wikidata has no item of that name
+        c06-p09: …st in Spain, where it was first published by [Juan Cronberger], a celebrated German printer in Seville, Nov…
+  "Juan Xaramillo" (2): Wikidata has no item of that name
+        c13-p07: …ain. In October, 1524, Marina was married to [Juan Xaramillo], described as an hildalgo. Bernal Diaz says …
+  "Machocobon" (2): Wikidata has no item of that name
+        c07-p15: …st, where they again landed at a town called [Machocobon],[12] whose chief was Champoto. Here they wer…
+  "Mala Pelea" (2): Wikidata has no item of that name
+        c07-n17: …Poton-Chan, and the bay received the name of [Mala Pelea] from the Spanish sailors, on account of the …
+  "Marques de Astorga" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p66: … of Medina Sidonia; Don Pedro Alvare Osorio, [Marques de Astorga]; and Don Pedro de Arellano, Count de Aguilar…
+  "Monarchia Indiana" (2): Wikidata has no item of that name
+        c17-p01: … victims, estimated by Torquemada at 72,344 ([Monarchia Indiana], lib. ii., cap. lxiii.), by Ixtlilxochitl at…
+  "Montezuma Xocoyotzin" (2): Wikidata has no item of that name
+        c12-n05: …best English and American usage — Montezuma. [Montezuma Xocoyotzin] was one of the six sons of the King Axayacat…
+  "Most Catholic Lord" (2): Wikidata has no item of that name
+        c12-p56: Being, [Most Catholic Lord], in our camp in the country while I was at w…
+  "Most Excellent Prince" (2): Wikidata has no item of that name
+        c12-p04: In my other account, [Most Excellent Prince], I told Your Majesty of all the cities and t…
+  "Nat" (2): no candidate fits: Q7320 Nazi Party (first dated 1920, after 1526); Q214867 National Gallery of Art (first dated 1937, after 1526); Q666063 National Library of Wales (first dated 1907, after 1526)
+        c13-p07: … death is not recorded (Oviedo, Hist. Gen. y [Nat]. lib. xxxiii., cap. i.; Las Casas, Hist. de …
+  "National Museum" (2): no candidate fits: Q188112 National Museum in Prague (first dated 1818, after 1526); Q1132918 National Museum of Art, Architecture and Design (first dated 2003, after 1526)
+        c04-p55: …at the monument should be transferred to the [National Museum]. The following year, 1823, was marked by the…
+  "New York" (2): no candidate fits: Q1384 New York (first dated 1788, after 1526); Q60 New York City (first dated 1624, after 1526); Q49210 New York University (first dated 1831, after 1526)
+        c02-p01: …lation of the Despatches of Hernando Cortes ([New York], 1843), says that Velasquez was brother-in-l…
+  "Ocotelolco" (2): no candidate fits: Q569227 Ocotelolco (undated and little known (8 sitelinks): a namesake)
+        c12-n31: …atl, lord of Titzatlan, Maxixcatzin, lord of [Ocotelolco], Tlehuexolotzin, lord of Tepeticpac, and Cit…
+  "Order of St" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c05-p14: …the nuns of the Conception, belonging to the [Order of St]. Francis, shall be built in my town of Coyoa…
+  "Our Lady of the Conception" (2): no candidate fits: Q9709757 Our Lady of the Conception Cathedral, Guarulhos (undated and little known (5 sitelinks): a namesake); Q17624316 Our Lady of the Conception Cathedral, Sumbe (first dated 1966, after 1526); Q18482282 Our Lady of the Conception Cathedral, Aracaju (first dated 1862, after 1526)
+        c05-p11: IX. Item: I direct that the hospital of [Our Lady of the Conception], which I directed to be founded in the city …
+  "Pelaez" (2): no candidate fits: Q4348194 Amelia Peláez (first dated 1896, after 1526); Q33687999 Fernando Peláez Campomanes (undated and little known (1 sitelinks): a namesake); Q98380160 Pelaez (undated and little known (0 sitelinks): a namesake)
+        c04-p55: … Messico Dissert. V., Italian translation by [Pelaez], 1859).
+  "Priors" (2): no candidate fits: Q2511374 Priors Marston (undated and little known (11 sitelinks): a namesake); Q2057393 Priors Hardwick (undated and little known (10 sitelinks): a namesake); Q23893817 Priorslee (undated and little known (3 sitelinks): a namesake)
+        c07-n23: … for service in the Indies. A chapter of the [Priors] of Castile, which the General assembled, ass…
+  "Re Cattolico" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c02-p11: …ozumel on May 3rd (Itinerario de larmata del [Re Cattolico] apud Icazbalceta, Documentos Ineditos, vol. …
+  "Señor" (2): no candidate fits: Q2329115 Juan Antonio Señor (first dated 1958, after 1526); Q676171 Las Vegas (first dated 1835, after 1526); Q106666188 Señorita Charleston (dated 1927, after 1526)
+        c05-p17: …r the said hospital, may not belong to me as [Señor] (proprietary lord) of that place, or by othe…
+  "September" (2): no candidate fits: Q230066 Petra Marklund (first dated 1984, after 1522); Q150812 1939 Invasion of Poland (first dated 1939, after 1522)
+        c07-n68: … flower called “Estabentun,” which blooms in [September].
+  "Sicutengal" (2): Wikidata has no item of that name
+        c12-p51: The following day, [Sicutengal], Captain General of this province, came to s…
+  "Sienchimalen" (2): Wikidata has no item of that name
+        c12-p18: …fourth day, I arrived in the province called [Sienchimalen],[8] where there is a very strong town ably f…
+  "Siglos" (2): no candidate fits: Q137806781 9th and 10th Centuries: From Louis the Pious (814) to the death of Otto III (1002) (dated 1997, after 1526)
+        c04-p57: …e Riva Palacio, entitled Mexico a Traves los [Siglos], it is stated in a note on page 353 of the s…
+  "Spaniards I" (2): no candidate is a person, place, polity, battle, war, organisation or work
+        c12-p121: … should use every means he could to kill the [Spaniards I] had left there, so that they could not aid n…
+  "Spanish Court" (2): no candidate fits: Q46928127 Spanish Courtyard (first dated 1883, after 1526); Q98683688 Spanish Courting (first dated 1885, after 1526)
+        c04-p01: Cortes had arranged that his arrival at the [Spanish Court] should be of the nature of a veritable pagea…
+  "Swallows" (2): no candidate fits: Q27995430 Swallows (undated and little known (1 sitelinks): a namesake); Q132198797 SWALLOWS (dated 1985, after 1522); Q59348946 Swallows (first dated 2016, after 1522)
+        c07-n06: …mes called Acuzamil (Ah-Cuzamil meaning the “[Swallows]”), was discovered by Juan de Grijalba on the…
+  "Tabzcoob" (2): Wikidata has no item of that name
+        c02-p12: …h the correct Indian name seems to have been [Tabzcoob], received the name of Grijalba. On arriving …
+  "Thomas" (2): no candidate fits: Q2614509 Thomas (first dated 1894, after 1526); Q316120 Thomas Schütte (first dated 1954, after 1526); Q299282 Tom Kenny (first dated 1962, after 1526)
+        c16-p07: …ers have even thought he was the apostle St. [Thomas]. This startling opinion has not lacked eloqu…
+  "Tierra Firma" (2): Wikidata has no item of that name
+        c07-p57: … the reefs of Jamaica,[28] while coming from [Tierra Firma], they had escaped in one of the boats of the…
+  "Titzatlan" (2): Wikidata has no item of that name
+        c12-n31: …ation at that time were Xicotencatl, lord of [Titzatlan], Maxixcatzin, lord of Ocotelolco, Tlehuexolo…
+  "Tlascalan" (2): Wikidata has no item of that name
+        c04-p01: …t whom were the sons of Montezuma and of the [Tlascalan] chief, Maxixcatzin.
+  "Tollan" (2): no candidate fits: Q1368626 Tollan (undated and little known (11 sitelinks): a namesake); Q54246 Tolland County (first dated 1785, after 1526); Q979824 Tolland (undated and little known (12 sitelinks): a namesake)
+        c15-p03: …, whence they again moved in 667 to Tula, or [Tollan], from which date, their monarchy, which last…
+  "Verdugo" (2): no candidate fits: Q2742970 Verdugo River (undated and little known (10 sitelinks): a namesake); Q90401478 Verdugo (undated and little known (1 sitelinks): a namesake); Q7921151 Verdugo Mountains (undated and little known (5 sitelinks): a namesake)
+        c02-p19: … whom Velasquez relied, especially Ordaz and [Verdugo]. The very messengers who brought the officia…
+  "Very Powerful Lord" (2): Wikidata has no item of that name
+        c12-p18: …nd chickens and other provisions. I marched, [Very Powerful Lord], three days through the country and lordship…
+  "Xagua" (2): no candidate fits: Q6122893 Jaguar Land Rover (first dated 2013, after 1522)
+        c12-n197: … gone, and there learned that Narvaez was at [Xagua], some fourteen leagues distant, ready to joi…
+  "Xocotla" (2): no candidate fits: Q20274133 Xocotla (undated and little known (6 sitelinks): a namesake); Q20274135 Q20274135 (undated and little known (7 sitelinks): a namesake); Q20232871 Q20232871 (undated and little known (6 sitelinks): a namesake)
+        c12-n27: … valley was Caltanmic, and that of the town, [Xocotla]; its chief, Olintetl, was so enormous that h…
+  "Your Royal Excellency" (2): Wikidata has no item of that name
+        c12-p159: …s things of this great city of Temixtitan to [Your Royal Excellency], and of all the dominions and splendour of M…
+  "Yztacmastitan" (2): Wikidata has no item of that name
+        c12-p29: … I said, up the valley which place is called [Yztacmastitan].[13] This lordship has an extension of three…

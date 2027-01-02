@@ -47,7 +47,7 @@ export const CORTES_NAMES = {
     // Place by place, where the name is not what it mostly is.
     ...at('Trinity', 'Q37090', 'c16-p07'),
     ...at('Vera Cruz', null, 'c12-n13 c12-n180'), // the state and the intendancy
-    ...at('Tezozomoc', null, 'c07-n75'), // the chronicler
+    ...at('Tezozomoc', null, 'c07-n77'), // the chronicler
     ...at('sovereignty', null, 'c12-p268 c12-p272 c15-p03'), // the throne
     ...at('Ixtlilxochitl', 'Q2568485', 'c12-n144#1 c12-n147#1 c12-n147#2'), // the prince of Texcoco, not the historian his descendant
     ...at('Xicotencatl', 'Q732535', 'c12-n31#1 c12-n31#2'), // the elder, lord of Titzatlan
@@ -57,9 +57,9 @@ export const CORTES_NAMES = {
     ...at('Italy', null, 'c00-p11 c04-p57 c04-p59 c04-p52'), // the same
     ...at('Spain', 'Q3399982', 'c07-n27'), // the kingdom of 1825
     ...at('Mexico', 'Q96', 'c07-n27#2'), // the republic of 1825
-    ...at('Diaz', null, 'c02-p09 c05-p54 c06-p77 c07-n06 c07-n27#1 c07-n105#1'), // other men of the name
+    ...at('Diaz', null, 'c02-p09 c05-p54 c06-p77 c07-n06 c07-n27#1 c07-n106#1'), // other men of the name
     ...at('Pizarro', null, 'c01-p01 c03-p37 c05-p10 c05-p29#1 c05-p29#2 c05-p29#3 c05-p33 c05-p35#1 c05-p35#2 c06-p88'), // the women of that name; a title
-    ...at('Santiago', null, 'c02-p11 c04-p05#1 c04-p05#2 c04-p49 c06-p39 c07-n27 c07-n59 c07-n82 c10-p02 c13-p07'), // a ship, the Order, the saint, Jamaica, Guatemala, Compostella
+    ...at('Santiago', null, 'c02-p11 c04-p05#1 c04-p05#2 c04-p49 c06-p39 c07-n27 c07-n59 c07-n83 c10-p02 c13-p07'), // a ship, the Order, the saint, Jamaica, Guatemala, Compostella
     ...at('Marques del Valle', null, 'c04-p46 c04-p47 c06-p34#2'), // his descendants
     ...at('Aguilar', null, 'c03-p49 c04-p04 c05-p66 c05-p68'), // other men of the name
     ...at('Alvarado', null, 'c05-p16 c05-p19'), // Jorge, his brother
@@ -72,12 +72,12 @@ export const CORTES_NAMES = {
     // Writers later than the letters: linked in the translator's notes (1908), plain in the text and in his own chapters.
     ...at('Prescott', 'Q505844', 'c07-n46 c12-n05 c12-n10 c12-n240'),
     ...at('Torquemada', 'Q266443', 'c07-n20 c12-n31'),
-    ...at('Clavigero', 'Q1442029', 'c07-n68 c07-n103 c12-n10 c12-n31 c12-n33 c12-n39 c12-n101'),
-    ...at('Orozco y Berra', 'Q11259243', 'c07-n06 c07-n16 c07-n27#1 c07-n27#2 c07-n75 c07-n82 c07-n86 c07-n103 c07-n105 c12-n05 c12-n10 c12-n76'),
+    ...at('Clavigero', 'Q1442029', 'c07-n68 c07-n104 c12-n10 c12-n31 c12-n33 c12-n39 c12-n101'),
+    ...at('Orozco y Berra', 'Q11259243', 'c07-n06 c07-n16 c07-n27#1 c07-n27#2 c07-n77 c07-n83 c07-n87 c07-n104 c07-n106 c12-n05 c12-n10 c12-n76'),
     ...at('Joaquin Garcia Icazbalceta', 'Q3808593', 'c07-n27'),
-    ...at('Icazbalceta', 'Q3808593', 'c07-n103'),
-    ...at('Ixtlilxochitl', 'Q1396999', 'c07-n75 c12-n144#2'),
-    ...at('Humboldt', 'Q6694', 'c07-n95 c12-n85 c12-n145 c12-n180'),
+    ...at('Icazbalceta', 'Q3808593', 'c07-n104'),
+    ...at('Ixtlilxochitl', 'Q1396999', 'c07-n77 c12-n144#2'),
+    ...at('Humboldt', 'Q6694', 'c07-n96 c12-n85 c12-n145 c12-n180'),
     ...at('Cogolludo', 'Q2116002', 'c07-n06 c07-n07 c07-n20 c07-n27'),
     ...at('Bancroft', 'Q2748811', 'c07-n07 c07-n46'),
     ...at('Brasseur de Bourbourg', 'Q1066666', 'c07-n07#1 c07-n07#2'),

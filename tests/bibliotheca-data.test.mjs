@@ -899,7 +899,7 @@ const STATED = {
   'my-war-memories-2': { n: range(12, 17), notes: 3, verse: 0, words: [123100, 123300] },
   // MacNutt's Letters of Cortes (2 January 2027): the English of 1908 from its scans, in the two volumes of the print; the chapters
   // are numbered through both: the Preface 0, the Biographical Note 1 to 4, then the letters, each with its appendices.
-  'letters-of-cortes-1': { n: range(0, 19), notes: 130, verse: 1, words: [121700, 121850] },
+  'letters-of-cortes-1': { n: range(0, 19), notes: 131, verse: 1, words: [121700, 121850] },
   'letters-of-cortes-2': { n: range(20, 25), notes: 142, verse: 0, words: [126400, 126550] },
   // Marx's Free Trade: Engels's preface (0, its three notes) and the speech (1).
   'free-trade': { n: [0, 1], notes: 3, verse: 0, words: [11850, 12150] },

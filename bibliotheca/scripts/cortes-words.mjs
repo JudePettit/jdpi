@@ -138,7 +138,7 @@ export const WORDS_READ = {
     167: [['^', '<1|'], ['obHged', 'obliged'], ['"Estabentun,"', '“Estabentun,”']], // p. 145
     168: [['^\'^^^', 'said'], ['it ;', 'it;'], ['f^j-g^', 'first'], ['Majesties ;', 'Majesties;']], // p. 146
     169: [['^', '<1|'], ['»', '1']], // p. 147
-    170: [['thorn.', 'them.'], ['Wlion', 'When'], ['bcinp', 'being'], ['wtnindcd', 'wounded'], ['to\\\\Ti,', 'town,'], ['\'', '<1|'], ['>', ''], ['Iviii.,', 'lviii.,'], ['torn,', 'tom.'], ['envoi\'s,', 'envoys,']], // p. 148
+    170: [['thorn.', 'them.'], ['Wlion', 'When'], ['bcinp', 'being'], ['wtnindcd', 'wounded'], ['to\\\\Ti,', 'town,'], ['\'', '<1|'], ['>', '1'], ['Iviii.,', 'lviii.,'], ['torn,', 'tom.'], ['envoi\'s,', 'envoys,']], // p. 148
     171: [['Ixxx.)', 'lxxx.)']], // p. 149
     172: [['neighbourhcxxl', 'neighbourhood'], ['oiir', 'our']], // p. 150
     173: [['liberated,\'and', 'liberated, and'], ['^', '<1|'], ['«', '1']], // p. 151
@@ -217,7 +217,7 @@ export const WORDS_READ = {
     258: [['Huchilohuchico,\'', 'Huchilohuchico,1'], ['causeway.', 'causeway,'], ['cj \'', ''], ['afterw^ards', 'afterwards'], ['>', '1']], // p. 232
     260: [['w4th', 'with'], ['w^ork,', 'work,'], ['^', '<1|'], ['^j^^ ^^^d,', 'also hold,'], ['living ;', 'living;'], ['2', '<2|'], ['\'[See', '1 See'], ['\'', '2']], // p. 234
     261: [['"vassals;', 'vassals;'], ['da3^s', 'days'], ['deception ;', 'deception;']], // p. 235
-    262: [['sliall', 'shall'], ['Hve;', 'live;'], ['country."', 'country.1'], ['semce', 'service'], ['lords,', 'lords.'], ['y', ''], ['beginning.', 'beginning,'], ['Chuiultecal,', 'Churultecal,'], ['^', '<1|'], ['Y^^^ ggj^^', 'had sent'], ['3^et', 'yet'], ['\'', '']], // p. 236
+    262: [['sliall', 'shall'], ['Hve;', 'live;'], ['semce', 'service'], ['lords,', 'lords.'], ['y', ''], ['beginning.', 'beginning,'], ['Chuiultecal,', 'Churultecal,'], ['^', '<1|'], ['Y^^^ ggj^^', 'had sent'], ['3^et', 'yet'], ['\'', '']], // p. 236
     264: [['serv-e', 'serve'], ['ser\\4ce', 'service'], ['afterguards', 'afterwards'], ['g^^^^^pi^gj^ ^j^^g^', 'accomplish this,'], ['or', 'dal or'], ['occun-ence', 'occurrence']], // p. 238
     265: [['beHeve', 'believe'], ['Hkewise;', 'likewise;'], ['/', '']], // p. 239
     266: [['w^eeping,', 'weeping,'], ['ow^n', 'own'], ['marv^ellous,', 'marvellous,'], ['w^hom', 'whom'], ['w^hether', 'whether']], // p. 240

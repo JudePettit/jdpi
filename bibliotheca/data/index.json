@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T08:54:14.951Z",
+ "generated": "2027-01-02T10:40:00.762Z",
  "books": [
   {
    "slug": "the-prince",
@@ -2655,11 +2655,11 @@
     1519,
     1526
    ],
-   "words": 121765,
+   "words": 121766,
    "chapters": 20,
-   "paragraphs": 819,
+   "paragraphs": 820,
    "terms": 2732,
-   "generated": "2027-01-02T08:54:08.992Z",
+   "generated": "2027-01-02T10:39:53.627Z",
    "set": {
     "slug": "letters-of-cortes",
     "title": "Letters of Cortés",
@@ -2763,7 +2763,7 @@
    "chapters": 6,
    "paragraphs": 568,
    "terms": 1876,
-   "generated": "2027-01-02T08:54:13.606Z",
+   "generated": "2027-01-02T10:39:59.259Z",
    "set": {
     "slug": "letters-of-cortes",
     "title": "Letters of Cortés",
